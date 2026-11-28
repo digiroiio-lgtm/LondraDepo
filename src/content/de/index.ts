@@ -1,10 +1,16 @@
 import type { EnPage } from "../en/types";
 import { deLegalPages, dePages } from "./pages";
+import { deCoreServicesA } from "./core-services-a";
+import { deServicesB } from "./services-b";
+import { deGrowth } from "./growth";
+import { deBlogA } from "./blog-a";
+import { deBlogB } from "./blog-b";
+import { deCases } from "./cases";
 import { PAGE_SETS } from "@/lib/i18n-pairs";
 import { imprintPage } from "../imprint";
 
 /** German pages rendered by EnPageView. The quote page has its own route (/de/angebot-anfordern). */
-export const DE_PAGES: EnPage[] = [...dePages, ...deLegalPages, imprintPage("de")];
+export const DE_PAGES: EnPage[] = [...dePages, ...deCoreServicesA, ...deServicesB, ...deGrowth, ...deBlogA, ...deBlogB, ...deCases, ...deLegalPages, imprintPage("de")];
 
 const bySlug = new Map(DE_PAGES.map((p) => [p.slug, p]));
 

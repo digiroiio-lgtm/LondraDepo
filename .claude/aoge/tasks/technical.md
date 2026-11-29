@@ -38,7 +38,8 @@ submitted vs indexed evidence. Bing / IndexNow only if configured. No Google Ind
 HTML extractability, service-entity clarity, contact info, structured data, `llms.txt`. Separate AI-search access from training
 permissions. Protect customer data, commercial pricing, warehouse security info and internal systems (`(panel)` routes, `api/`).
 
-## Automatic implementation (draft PR only)
+## Automatic implementation
+Low-risk fixes that meet the GOVERNANCE.md auto-merge policy are merged to main automatically; everything else is a draft PR.
 Broken links, missing metadata, invalid schema, hreflang errors, wrong sitemap entries, canonical conflicts, missing translation keys,
 documented unintended noindex. Never change capacity, pricing, service promises, contract terms or location info without verified evidence and approval.
 

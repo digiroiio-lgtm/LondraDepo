@@ -6,7 +6,7 @@ import { kvConfigured } from "@/lib/panel/kv";
 import { fmtDate, safe } from "@/lib/panel/safe";
 import {
   COLUMNS, PALLET_MONTH_GBP, REGIONS, SEGMENTS, STATUSES, TEMPLATE_GROUPS,
-  OPPORTUNITY_CRITERIA, allocate, buildPrompt, emailTemplate, opportunityScore, mixProgress, nextSearch, segmentById, segmentPerformance, targetFrom,
+  OPPORTUNITY_CRITERIA, allocate, buildPrompt, emailTemplate, hasGermanTemplate, opportunityScore, mixProgress, nextSearch, segmentById, segmentPerformance, targetFrom,
   type Lead, type Status, type Tier,
 } from "@/lib/panel/wizard";
 import { contactedDomains } from "@/lib/panel/webcontact-store";
@@ -186,6 +186,15 @@ export default async function WizardPage({ searchParams }: { searchParams: Promi
         <FitCalculator />
       </Card>
 
+      <Card title="Hazır hedefler: Avrupa">
+        <p className="text-sm text-slate-600 mb-3">Tek tıkla 50 adaylık arama görevi hazırlanır; görev metnini ajana verin, sonucu 3. adımda içeri alın. Fırsat skoru aday listesinde otomatik hesaplanır.</p>
+        <div className="flex flex-wrap gap-3">
+          <a className={btn} href="/panel/sihirbaz?go=1&region=global&s=eu_manufacturer&c=Almanya&c=Avusturya&n=50">🇩🇪 Almanya ve Avusturya üreticileri: 50 aday</a>
+          <a className={btn} href="/panel/sihirbaz?go=1&region=global&s=forwarder&c=Hollanda&c=Belçika&n=50">🇳🇱 Hollanda ve Belçika nakliyecileri: 50 aday</a>
+        </div>
+        <p className="text-xs text-slate-500 mt-2">Almanya üreticilerine Almanca, Hollanda ve Belçika nakliyecilerine İngilizce şablonu kullanın (aşağıda).</p>
+      </Card>
+
       <Card title="1. Hedefi seç">
         <TargetForm t={t} hidden={<input type="hidden" name="go" value="1" />} />
       </Card>
@@ -285,9 +294,9 @@ export default async function WizardPage({ searchParams }: { searchParams: Promi
           <details key={group} className="border-t border-[var(--pnl-line)] py-2">
             <summary className="cursor-pointer font-semibold text-sm text-[#1c1a3a]">{label}</summary>
             <div className="grid lg:grid-cols-2 gap-4 mt-3">
-              {(["tr", "en"] as const).map((lang) => (
+              {(hasGermanTemplate(group) ? (["tr", "en", "de"] as const) : (["tr", "en"] as const)).map((lang) => (
                 <div key={lang}>
-                  <h3 className="font-semibold text-sm mb-1">{lang === "tr" ? "Türkçe" : "English"}</h3>
+                  <h3 className="font-semibold text-sm mb-1">{lang === "tr" ? "Türkçe" : lang === "en" ? "English" : "Deutsch"}</h3>
                   <textarea id={`tpl-${group}-${lang}`} readOnly rows={12} className={`${input} text-xs`} value={emailTemplate(group, lang)} />
                   <div className="mt-2"><CopyButton target={`tpl-${group}-${lang}`} /></div>
                 </div>

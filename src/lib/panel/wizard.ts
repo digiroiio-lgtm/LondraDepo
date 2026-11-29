@@ -38,6 +38,7 @@ export const SEGMENTS: Segment[] = [
   { id: "uk_importer", label: "İngiltere distribütörleri ve ithalatçılar", prior: 93, potential: "Yüksek", region: "uk", group: "importer", services: "Konteyner boşaltma · Palet depolama · Dağıtım", dm: "Supply Chain Director, Operations Manager, Managing Director", angle: "Konteynerden depoya: London Gateway, Tilbury ve Felixstowe'a yakın boşaltma, palet depolama ve dağıtım", hint: "Düzenli konteyner ithalatı yapan ve stoğunu dağıtım noktalarına sevk eden İngiltere firmaları" },
   { id: "packaging", label: "Ambalaj ve gıda ambalajı üreticileri", prior: 92, potential: "Yüksek", region: "tr", group: "packauto", services: "Toplu depolama · Palet dağıtımı", dm: "Export Sales Director, İhracat Müdürü", angle: "Palet bazlı İngiltere stoku: müşterilerinize yerel stoktan düzenli palet teslimi", hint: "Koli, pizza kutusu, karton ve gıda ambalajı üreten ve İngiltere'ye sevkiyat yapan şirketler" },
   { id: "auto_parts", label: "Otomotiv yedek parça şirketleri", prior: 90, potential: "Yüksek", region: "tr", group: "packauto", services: "Depolama · Stok yönetimi · B2B teslimat", dm: "Export Manager, Satış Direktörü, Operations Manager", angle: "İngiltere'de yerel yedek parça stoku ve bayi/servislere dağıtım", hint: "İngiltere pazarında yedek parça stoku tutup bayi ve servislere dağıtım yapan veya yapmak isteyen şirketler" },
+  { id: "eu_manufacturer", label: "Avrupalı üreticiler (Almanya, Avusturya vb.)", prior: 92, potential: "Yüksek", region: "global", group: "exporter", services: "Palet depolama · Planlı teslimat (call-off) · UK dağıtım", dm: "Export Manager, Head of Sales UK / International, Logistics Manager, Geschäftsführer", angle: "İngiltere'de stok ve planlı teslimat: konteyneri toplu gönderin, İngiliz müşterilerinize ihtiyaç kadar teslim edelim", hint: "İngiltere'ye düzenli satış yapan ama İngiltere'de kendi deposu olmayan, palet veya koli sevk eden gıda dışı üreticiler: otomotiv yan sanayi, endüstriyel ekipman, el aletleri, elektrik malzemesi, ambalaj, ev ve bahçe ürünleri, Amazon satıcıları" },
   { id: "forwarder", label: "Uluslararası freight forwarder'lar (partner)", prior: 89, potential: "Yüksek", region: "tr", group: "forwarder", services: "Konteyner elleçleme · Depolama · Dağıtım", dm: "UK Operations Manager, Genel Müdür, İş Geliştirme Müdürü", angle: "Yerel depo partnerliği: müşterilerinizin İngiltere'ye gelen yükleri için Essex'te boşaltma, depolama ve dağıtım", hint: "İngiltere'ye düzenli yük taşıyan ama İngiltere'de (özellikle Essex / Güneydoğu İngiltere) kendi deposu olmayan nakliye organizatörleri", partner: true },
   { id: "market_entry", label: "İngiltere pazarına yeni giren yabancı markalar", prior: 88, potential: "Orta–yüksek", region: "global", group: "other", services: "Pazara giriş · Depolama · Fulfilment", dm: "Founder, International Expansion / Export Manager", angle: "İngiltere'de depo ve dağıtım ağı kurmadan pazarı tek paletle test etme", hint: "İngiltere'de yeni distribütör, mağaza veya Amazon.co.uk listesi açan; İngiltere'ye yeni giren markalar" },
   { id: "furniture_home", label: "Mobilya ve ev yaşam ürünleri markaları", prior: 87, potential: "Yüksek", region: "tr", group: "other", services: "Toplu depolama · Dağıtım", dm: "Export Manager, Operations Manager", angle: "Hacimli ürünler için palet depolama ve İngiltere geneli dağıtım", hint: "Hacimli ürünlerinin İngiltere stok ve dağıtımını dış kaynakla yönetmek isteyen mobilya, ev ve fitness markaları" },
@@ -50,7 +51,7 @@ export const segmentById = (id?: string) => SEGMENTS.find((s) => s.id === id);
 
 /** Suggested mix for the first 100 prospects (estimate based on the business analysis). */
 export const MIX: { group: Group; label: string; target: number; segments: string[] }[] = [
-  { group: "exporter", label: "Türk ihracatçılar", target: 30, segments: ["tr_exporter"] },
+  { group: "exporter", label: "Türk ve Avrupalı ihracatçılar", target: 30, segments: ["tr_exporter", "eu_manufacturer"] },
   { group: "amazon", label: "Amazon UK", target: 20, segments: ["amazon_uk"] },
   { group: "shopify", label: "Shopify / DTC", target: 15, segments: ["shopify_dtc"] },
   { group: "importer", label: "UK ithalatçılar", target: 15, segments: ["uk_importer"] },
@@ -650,9 +651,10 @@ export function segmentPerformance(leads: Lead[]) {
 
 // ---------- First-email templates per group ----------
 
-const TPL: Record<Exclude<Group, "other">, { tr: [string, string, string]; en: [string, string, string] }> = {
+const TPL: Record<Exclude<Group, "other">, { tr: [string, string, string]; en: [string, string, string]; de?: [string, string, string] }> = {
   exporter: {
     tr: ["İngiltere'deki müşterilerinize yerel stoktan teslim", "'in İngiltere'ye [ürün] ihraç ettiğini gördük.", "Stoğunuzu İngiltere'de tutarak siparişleri her seferinde Türkiye'den göndermek yerine Essex'teki depomuzdan teslim edebilirsiniz. Konteyner boşaltma, palet depolama ve İngiltere içi dağıtımı biz yürütürüz; nakliye ve gümrüklemeyi de Arca Trade Group üzerinden tek elden sağlarız."],
+    de: ["Lager in Großbritannien für Ihre britischen Kunden", " [Produkt] nach Großbritannien liefert.", "Statt jede Bestellung einzeln vom Festland zu versenden, können Sie Ihre Ware gebündelt nach England schicken. Wir übernehmen in unserem Lager in Rayleigh, Essex, Containerentladung, Palettenlagerung und die Zustellung an Ihre britischen Kunden, auch als regelmäßige Abruflieferung. Transport und britische Zollabfertigung sind über die Arca Trade Group möglich."],
     en: ["Local UK stock for your British customers", " exports [product] to the UK.", "By holding stock in the UK you can deliver from our Essex warehouse instead of shipping every order from abroad. We handle container unloading, pallet storage and UK distribution, and freight and UK customs clearance are available through Arca Trade Group."],
   },
   amazon: {
@@ -673,13 +675,39 @@ const TPL: Record<Exclude<Group, "other">, { tr: [string, string, string]; en: [
   },
   forwarder: {
     tr: ["İngiltere'de depo partneri: Essex", "'in İngiltere'ye düzenli yük taşıdığını gördük.", "Müşterilerinizin İngiltere'ye gelen yükleri için boşaltma, depolama ve İngiltere içi dağıtımda Essex'te yerel depo partneriniz olabiliriz. London Gateway'e yaklaşık 13 mil, Tilbury'ye 16 mil uzaktayız. Ayrıntılar: https://www.londradepo.com/nakliyeciler-icin-ingiltere-depo-ortakligi"],
+    de: ["Lagerpartner in Essex für Ihre UK-Sendungen", " regelmäßig Sendungen nach Großbritannien transportiert.", "Für die Sendungen Ihrer Kunden können wir Ihr Lagerpartner auf britischer Seite sein: Entladung, Lagerung, Cross-Docking und Zustellung in ganz Großbritannien. Sie bleiben der Ansprechpartner Ihres Kunden. Unser Lager liegt ca. 13 Meilen von London Gateway und 16 Meilen von Tilbury. So funktioniert es: https://www.londradepo.com/de/lagerpartner-fuer-spediteure-uk"],
     en: ["A warehouse partner in Essex for your UK loads", " moves freight into the UK.", "We can be your local warehouse partner in Essex for your customers' UK loads: unloading, storage and UK distribution. We are about 13 miles from London Gateway and 16 miles from Tilbury. How it works: https://www.londradepo.com/en/uk-warehouse-partner-for-freight-forwarders"],
   },
 };
 
 export const TEMPLATE_GROUPS = MIX.map((m) => ({ group: m.group as Exclude<Group, "other">, label: m.label }));
 
-export function emailTemplate(group: Exclude<Group, "other">, lang: "tr" | "en"): string {
+export const POSITIONING_DE = "Wir helfen internationalen Herstellern und Marken, ihre Produkte in Großbritannien zu lagern, Bestellungen abzuwickeln und britische Kunden zu beliefern, ohne ein eigenes Lager zu betreiben.";
+
+/** Groups that also have a German first email (EU manufacturers and forwarders). */
+export const hasGermanTemplate = (group: Exclude<Group, "other">) => Boolean(TPL[group].de);
+
+export function emailTemplate(group: Exclude<Group, "other">, lang: "tr" | "en" | "de"): string {
+  if (lang === "de") {
+    const de = TPL[group].de;
+    if (!de) return "";
+    const [subject, hook, body] = de;
+    return `Betreff: ${subject}
+
+Guten Tag [Name],
+
+wir haben gesehen, dass [Firma]${hook} ${body}
+
+${POSITIONING_DE} Die Palettenlagerung beginnt bei 3,50 £ zzgl. MwSt. pro Woche, ohne feste Mindestmenge; Sie können mit einer Testpalette starten.
+
+Wäre ein kurzes Gespräch über Ihre UK-Logistik interessant? https://www.londradepo.com/de/angebot-anfordern
+Unser Team arbeitet auf Englisch und Türkisch; Sie können uns gerne auf Deutsch oder Englisch schreiben.
+
+Mit freundlichen Grüßen
+[Name] · LondraDepo · +44 7554 195190 · support@londradepo.com
+
+Wenn Sie keine weiteren E-Mails wünschen, antworten Sie einfach mit „abmelden“.`;
+  }
   const [subject, hook, body] = TPL[group][lang];
   if (lang === "tr")
     return `Konu: ${subject}

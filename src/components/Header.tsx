@@ -3,15 +3,29 @@
 import Link from "next/link";
 import { useState } from "react";
 import LangSwitch from "./LangSwitch";
+import { trackCtaClick, trackPhoneClick } from "@/lib/gtag";
+import { quoteLink } from "@/lib/quote-params";
 
 const TEL = "tel:+447554195190";
 
+/** Desktop bar: short labels so every item stays on one line next to the quote and phone buttons. */
+const desktopLinks = [
+  { href: "/ingiltere-depo", label: "İngiltere Depo" },
+  { href: "/londra-depo", label: "Londra Depo" },
+  { href: "/ingiltere-depo-fiyatlari", label: "Fiyatlar" },
+  { href: "/ingiltere-e-ticaret-lojistigi", label: "E-Ticaret" },
+  { href: "/case-studies", label: "Örnekler" },
+  { href: "/hakkimizda", label: "Hakkımızda", xlOnly: true },
+  { href: "/iletisim", label: "İletişim" },
+];
+
+/** Mobile menu: every link with its full label. */
 const navLinks = [
   { href: "/ingiltere-depo", label: "İngiltere Depo" },
   { href: "/londra-depo", label: "Londra Depo" },
   { href: "/ingiltere-depo-fiyatlari", label: "Depo Fiyatları" },
   { href: "/ingiltere-e-ticaret-lojistigi", label: "E-Ticaret Lojistiği" },
-  { href: "/turkiyeden-ingiltereye-satis", label: "TR → UK" },
+  { href: "/turkiyeden-ingiltereye-satis", label: "Türkiye'den İngiltere'ye Satış" },
   { href: "/case-studies", label: "Operasyon Örnekleri" },
   { href: "/hakkimizda", label: "Hakkımızda" },
   { href: "/iletisim", label: "İletişim" },
@@ -30,9 +44,9 @@ export default function Header() {
           </span>
         </Link>
 
-        <nav className="hidden lg:flex items-center gap-4 xl:gap-6 text-sm font-medium text-slate-600">
-          {navLinks.map((l) => (
-            <Link key={l.href} href={l.href} className="hover:text-[#0b2545] transition">
+        <nav className="hidden lg:flex items-center gap-3 xl:gap-5 text-sm font-medium text-slate-600">
+          {desktopLinks.map((l) => (
+            <Link key={l.href} href={l.href} className={`whitespace-nowrap hover:text-[#0b2545] transition${l.xlOnly ? " hidden xl:inline" : ""}`}>
               {l.label}
             </Link>
           ))}
@@ -40,8 +54,16 @@ export default function Header() {
 
         <div className="flex items-center gap-2 flex-shrink-0">
           <LangSwitch />
+          <Link
+            href={quoteLink("/teklif-al", { from: "header" })}
+            onClick={() => trackCtaClick("/teklif-al", "header")}
+            className="hidden sm:inline-flex items-center whitespace-nowrap bg-[#0b2545] hover:bg-[#13315c] text-white text-sm font-semibold px-4 py-2.5 rounded-full transition"
+          >
+            Teklif Al
+          </Link>
           <a
             href={TEL}
+            onClick={() => trackPhoneClick("header")}
             className="inline-flex items-center gap-2 bg-[#d62839] hover:bg-[#c1121f] text-white text-sm font-semibold px-4 py-2.5 rounded-full transition"
           >
             <svg className="w-4 h-4 fill-white flex-shrink-0" viewBox="0 0 24 24" aria-hidden="true">

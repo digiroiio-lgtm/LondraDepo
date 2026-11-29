@@ -369,6 +369,19 @@ export const deGrowth: EnPage[] = [
       "Zollabfertigung und Transport über Arca Trade Group",
     ],
     sections: [
+      { type: "routemap" },
+      {
+        type: "table",
+        h2: "Entfernungen und Fahrzeiten ab Rayleigh",
+        head: ["Ziel", "Straßenentfernung", "Fahrzeit Pkw (freier Verkehr)"],
+        rows: [
+          ["London Gateway", "ca. 13 Meilen / 21 km", "ca. 20 Minuten"],
+          ["Hafen Tilbury", "ca. 16 Meilen / 26 km", "ca. 20 Minuten"],
+          ["Londoner Zentrum", "ca. 37 Meilen / 59 km", "ca. 1 Stunde"],
+          ["Hafen Felixstowe", "ca. 62 Meilen / 99 km", "ca. 1¼ Stunden"],
+        ],
+        note: "Lkw und Fahrten zu Stoßzeiten dauern länger. Entfernungen laut Routenplanung ab SS6 7FY, November 2026.",
+      },
       {
         type: "table",
         h2: "Entfernungen vom Lager auf der Straße",
@@ -506,6 +519,19 @@ export const deGrowth: EnPage[] = [
       "Kein Zolllager: Wir lagern Ware nach der Verzollung",
     ],
     sections: [
+      { type: "routemap" },
+      {
+        type: "table",
+        h2: "Entfernungen und Fahrzeiten ab Rayleigh",
+        head: ["Ziel", "Straßenentfernung", "Fahrzeit Pkw (freier Verkehr)"],
+        rows: [
+          ["London Gateway", "ca. 13 Meilen / 21 km", "ca. 20 Minuten"],
+          ["Hafen Tilbury", "ca. 16 Meilen / 26 km", "ca. 20 Minuten"],
+          ["Londoner Zentrum", "ca. 37 Meilen / 59 km", "ca. 1 Stunde"],
+          ["Hafen Felixstowe", "ca. 62 Meilen / 99 km", "ca. 1¼ Stunden"],
+        ],
+        note: "Lkw und Fahrten zu Stoßzeiten dauern länger. Entfernungen laut Routenplanung ab SS6 7FY, November 2026.",
+      },
       {
         type: "table",
         h2: "London Gateway und Tilbury im Vergleich",
@@ -588,6 +614,19 @@ export const deGrowth: EnPage[] = [
       "Kein Zolllager und kein Standort im Hafen",
     ],
     sections: [
+      { type: "routemap" },
+      {
+        type: "table",
+        h2: "Entfernungen und Fahrzeiten ab Rayleigh",
+        head: ["Ziel", "Straßenentfernung", "Fahrzeit Pkw (freier Verkehr)"],
+        rows: [
+          ["London Gateway", "ca. 13 Meilen / 21 km", "ca. 20 Minuten"],
+          ["Hafen Tilbury", "ca. 16 Meilen / 26 km", "ca. 20 Minuten"],
+          ["Londoner Zentrum", "ca. 37 Meilen / 59 km", "ca. 1 Stunde"],
+          ["Hafen Felixstowe", "ca. 62 Meilen / 99 km", "ca. 1¼ Stunden"],
+        ],
+        note: "Lkw und Fahrten zu Stoßzeiten dauern länger. Entfernungen laut Routenplanung ab SS6 7FY, November 2026.",
+      },
       {
         type: "table",
         h2: "Container aus Felixstowe in unser Lager: was zu planen ist",

@@ -376,6 +376,7 @@ export const plGrowth: EnPage[] = [
       "Odprawa celna i transport przez Arca Trade Group",
     ],
     sections: [
+      { type: "routemap" },
       {
         type: "table",
         h2: "Odległości drogowe od magazynu",
@@ -513,6 +514,7 @@ export const plGrowth: EnPage[] = [
       "Nie jesteśmy składem celnym: składujemy towar po odprawie",
     ],
     sections: [
+      { type: "routemap" },
       {
         type: "table",
         h2: "London Gateway i Tilbury w porównaniu",
@@ -596,6 +598,7 @@ export const plGrowth: EnPage[] = [
       "Nie jesteśmy składem celnym i nie znajdujemy się w porcie",
     ],
     sections: [
+      { type: "routemap" },
       {
         type: "table",
         h2: "Kontener z Felixstowe do naszego magazynu: co zaplanować",

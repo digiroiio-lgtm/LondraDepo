@@ -297,6 +297,7 @@ export const plServicesB: EnPage[] = [
       "Bezpośrednie przyjęcie kontenerów FCL i LCL",
     ],
     sections: [
+      { type: "routemap" },
       {
         type: "text",
         h2: "Lokalizacja i dojazd",

@@ -16,15 +16,30 @@ const T = {
     wh: "LondraDepo deposu", whSub: "Rayleigh, Essex", london: "Londra merkezi", tilbury: "Tilbury Limanı", gateway: "London Gateway", felix: "Felixstowe Limanı",
     mi: "mil", note: "Şematiktir, ölçekli değildir. Karayolu rotası mesafeleri, Kasım 2026.",
   },
+  pl: {
+    title: "Odległości drogowe od magazynu LondraDepo w Rayleigh, Essex",
+    desc: "Drogą do London Gateway ok. 13 mil, do portu Tilbury ok. 16 mil, do centrum Londynu ok. 37 mil i do portu Felixstowe ok. 62 mile.",
+    wh: "Magazyn LondraDepo", whSub: "Rayleigh, Essex", london: "Centrum Londynu", tilbury: "Port Tilbury", gateway: "London Gateway", felix: "Port Felixstowe",
+    mi: "mil", note: "Schemat poglądowy, nie w skali. Odległości drogowe według trasy, listopad 2026.",
+  },
+  de: {
+    title: "Straßenentfernungen vom LondraDepo-Lager in Rayleigh, Essex",
+    desc: "Auf der Straße ca. 13 Meilen bis London Gateway, ca. 16 Meilen bis zum Hafen Tilbury, ca. 37 Meilen bis ins Londoner Zentrum und ca. 62 Meilen bis zum Hafen Felixstowe.",
+    wh: "LondraDepo-Lager", whSub: "Rayleigh, Essex", london: "Londoner Zentrum", tilbury: "Hafen Tilbury", gateway: "London Gateway", felix: "Hafen Felixstowe",
+    mi: "Meilen", note: "Schematisch, nicht maßstabsgetreu. Straßenentfernungen laut Routenplanung, November 2026.",
+  },
 } as const;
 
 const WH = { x: 300, y: 236 };
 
-export default function RouteMap({ lang = "en", className = "" }: { lang?: "en" | "tr"; className?: string }) {
+/** Width of a distance pill for "~NN unit" at font size 14 bold. */
+const pillW = (miles: number, unit: string) => Math.max(68, Math.round((`~${miles} ${unit}`.length) * 8.6 + 18));
+
+export default function RouteMap({ lang = "en", className = "" }: { lang?: keyof typeof T; className?: string }) {
   const t = T[lang];
   const id = `routemap-${lang}`;
   const pts = [
-    { key: "london", x: 62, y: 286, miles: 37, label: t.london, lx: 62, ly: 318, anchor: "middle" as const, mx: 180, my: 247 },
+    { key: "london", x: 62, y: 286, miles: 37, label: t.london, lx: 14, ly: 318, anchor: "start" as const, mx: 180, my: 247 },
     { key: "tilbury", x: 214, y: 326, miles: 16, label: t.tilbury, lx: 196, ly: 352, anchor: "middle" as const, mx: 196, my: 286 },
     { key: "gateway", x: 262, y: 312, miles: 13, label: t.gateway, lx: 282, ly: 344, anchor: "start" as const, mx: 330, my: 290 },
     { key: "felix", x: 532, y: 70, miles: 62, label: t.felix, lx: 560, ly: 46, anchor: "end" as const, mx: 432, my: 140 },
@@ -46,7 +61,8 @@ export default function RouteMap({ lang = "en", className = "" }: { lang?: "en" 
             <circle cx={p.x} cy={p.y} r="8" fill="#fff" stroke="#0b2545" strokeWidth="3" />
             <text x={p.lx} y={p.ly} textAnchor={p.anchor} fontSize="15" fontWeight="600" fill="#0b2545">{p.label}</text>
             <g>
-              <rect x={p.mx - 34} y={p.my - 14} width="68" height="26" rx="13" fill="#e63946" />
+              {/* Pill grows with the unit label ("mi", "mil", "Meilen"). */}
+              <rect x={p.mx - pillW(p.miles, t.mi) / 2} y={p.my - 14} width={pillW(p.miles, t.mi)} height="26" rx="13" fill="#e63946" />
               <text x={p.mx} y={p.my + 4} textAnchor="middle" fontSize="14" fontWeight="700" fill="#fff">~{p.miles} {t.mi}</text>
             </g>
           </g>

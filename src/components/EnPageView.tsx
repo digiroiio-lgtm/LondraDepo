@@ -310,7 +310,7 @@ function SectionView({ s, lang }: { s: Section; lang: ViewLocale }) {
       return (
         <section className="mb-12">
           {h2}
-          <RouteMap lang="en" className="max-w-3xl" />
+          <RouteMap lang={lang} className="max-w-3xl" />
         </section>
       );
     case "planner":

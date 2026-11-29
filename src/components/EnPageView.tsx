@@ -9,6 +9,7 @@ import { clusterFor } from "@/content/en/clusters";
 import Icon, { iconFor } from "@/components/visual/Icon";
 import ProcessFlow from "@/components/visual/ProcessFlow";
 import RouteMap from "@/components/visual/RouteMap";
+import RoadDistances from "@/components/visual/RoadDistances";
 import HeroArt, { themeFor } from "@/components/visual/HeroArt";
 import { readable } from "@/lib/readable";
 import QuoteFormEn from "@/components/QuoteFormEn";
@@ -306,11 +307,13 @@ function SectionView({ s, lang }: { s: Section; lang: ViewLocale }) {
           <CostCalculator lang="en" />
         </section>
       );
+    case "distances":
+      return <RoadDistances lang={lang} h2={s.h2} />;
     case "routemap":
       return (
         <section className="mb-12">
           {h2}
-          <RouteMap lang="en" className="max-w-3xl" />
+          <RouteMap lang={lang} className="max-w-3xl" />
         </section>
       );
     case "planner":

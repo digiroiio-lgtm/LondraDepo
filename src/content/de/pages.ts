@@ -29,6 +29,7 @@ export const dePages: EnPage[] = [
       "Transport und Zollabfertigung über Arca Trade Group (Betreiber von LondraDepo, BIFA-Mitglied)",
     ],
     sections: [
+      { type: "distances" },
       {
         type: "cards",
         h2: "Was wir für Unternehmen tun, die in Großbritannien verkaufen",

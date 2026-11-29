@@ -17,6 +17,7 @@ import { trAlternates } from "@/lib/i18n";
 import { SITE_URL } from "@/lib/site";
 import Icon, { iconFor } from "@/components/visual/Icon";
 import ProcessFlow from "@/components/visual/ProcessFlow";
+import RoadDistances from "@/components/visual/RoadDistances";
 import RouteMap from "@/components/visual/RouteMap";
 import HeroArt, { themeFor } from "@/components/visual/HeroArt";
 import { readable } from "@/lib/readable";
@@ -136,6 +137,8 @@ function Block({ s }: { s: TrSection }) {
           {s.note && <p className="text-xs text-slate-500 mt-2">{s.note}</p>}
         </section>
       );
+    case "distances":
+      return <RoadDistances lang="tr" h2={s.h2} />;
     case "routemap":
       return (
         <section className="mb-10">

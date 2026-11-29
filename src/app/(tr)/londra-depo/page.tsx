@@ -1,7 +1,7 @@
 import Emoji from "@/components/visual/Emoji";
 import { ogLocale } from "@/lib/locales";
 import FaqJsonLd from "@/components/FaqJsonLd";
-import RouteMap from "@/components/visual/RouteMap";
+import RoadDistances from "@/components/visual/RoadDistances";
 import TrClusterNav from "@/components/TrClusterNav";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -166,8 +166,7 @@ export default function LondraDepoPage() {
 
         <section className="py-12 px-4 bg-white">
           <div className="max-w-3xl mx-auto">
-            <h2 className="text-2xl font-extrabold text-[#0b2545] mb-4">Depomuz Londra&apos;ya ve limanlara ne kadar uzak?</h2>
-            <RouteMap lang="tr" />
+            <RoadDistances lang="tr" h2="Depomuz Londra'ya ve limanlara ne kadar uzak?" />
           </div>
         </section>
 

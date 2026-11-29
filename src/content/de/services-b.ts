@@ -283,24 +283,13 @@ export const deServicesB: EnPage[] = [
       "Direkte Annahme von FCL- und LCL-Containern",
     ],
     sections: [
+      { type: "distances" },
       {
         type: "text",
         h2: "Lage und Anfahrt",
         paras: [
           "Das Lager liegt im Gewerbegebiet Arterial Park in Rayleigh. Die Lage an der A127 Arterial Road bietet eine direkte Anbindung an die M25 und nach London, und Container aus Felixstowe können auf direktem Weg angeliefert werden.",
           "Rayleigh gehört zum Bezirk Rochford in der Grafschaft Essex und liegt rund 10 km von Southend-on-Sea entfernt. Das Gelände hat eine breite Einfahrt und eine Laderampe für Lkw und Containertransporte und eignet sich für FCL-Entladungen und palettierte Ware.",
-        ],
-      },
-      {
-        type: "table",
-        h2: "Straßenentfernungen ab Rayleigh (SS6 7FY)",
-        head: ["Ziel", "Entfernung"],
-        rows: [
-          ["London Gateway", "13 Meilen"],
-          ["Hafen Tilbury", "16 Meilen"],
-          ["Hafen Felixstowe", "ca. 62 Meilen"],
-          ["Londoner Zentrum", "ca. 37 Meilen"],
-          ["Amazon LCY2", "ca. 16 Meilen"],
         ],
       },
       {

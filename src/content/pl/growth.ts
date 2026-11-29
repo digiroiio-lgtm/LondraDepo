@@ -376,18 +376,7 @@ export const plGrowth: EnPage[] = [
       "Odprawa celna i transport przez Arca Trade Group",
     ],
     sections: [
-      {
-        type: "table",
-        h2: "Odległości drogowe od magazynu",
-        head: ["Cel", "Odległość drogowa", "Typowy czas autem (bez korków)"],
-        rows: [
-          ["DP World London Gateway (SS17)", "ok. 13 mil / 21 km", "ok. 20 minut"],
-          ["Port Tilbury (RM18)", "ok. 16 mil / 26 km", "ok. 20 minut"],
-          ["Port Felixstowe (IP11)", "ok. 62 mil / 99 km", "ok. 1¼ godziny"],
-          ["Centrum Londynu (Charing Cross)", "ok. 37 mil / 59 km", "ok. 1 godziny"],
-        ],
-        note: "Wyliczone przez routing drogowy między kodem pocztowym magazynu a kodem pocztowym każdego portu (10 listopada 2026). Czasy dotyczą samochodu osobowego przy płynnym ruchu; ciężarówki, kolejki w porcie i godziny szczytu wydłużają przejazd.",
-      },
+      { type: "distances" },
       {
         type: "steps",
         h2: "Co się dzieje po przypłynięciu kontenera do portu",
@@ -513,6 +502,7 @@ export const plGrowth: EnPage[] = [
       "Nie jesteśmy składem celnym: składujemy towar po odprawie",
     ],
     sections: [
+      { type: "distances" },
       {
         type: "table",
         h2: "London Gateway i Tilbury w porównaniu",
@@ -596,6 +586,7 @@ export const plGrowth: EnPage[] = [
       "Nie jesteśmy składem celnym i nie znajdujemy się w porcie",
     ],
     sections: [
+      { type: "distances" },
       {
         type: "table",
         h2: "Kontener z Felixstowe do naszego magazynu: co zaplanować",

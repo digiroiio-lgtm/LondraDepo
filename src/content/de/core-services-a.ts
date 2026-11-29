@@ -17,6 +17,8 @@ export const deCoreServicesA: EnPage[] = [
       "LondraDepo.com ist die Lager- und Fulfillment-Marke der Arca Trade Group Ltd, einer in England und Wales eingetragenen Gesellschaft (Company No. 13247691) und Mitglied der BIFA. Wir betreiben ein eigenes Lager in Rayleigh in der Grafschaft Essex und übernehmen für Marken, die aus dem Ausland nach Großbritannien verkaufen, den gesamten Ablauf vom Containerempfang bis zur Zustellung in UK.",
     facts: [
       "Gesellschaft: Arca Trade Group Ltd · Company No. 13247691 · USt-IdNr. GB353315322",
+      "Tätig seit 2021: gegründet im März 2021 in Basildon, Essex, heute in Rayleigh",
+      "Gründer Sertaç Yılmaz: 18 Jahre Erfahrung in der Logistik",
       "Eingetragenes Mitglied der BIFA (British International Freight Association)",
       "Lager: Unit 19 Arterial Park, Arterial Road, Rayleigh, Essex SS6 7FY",
       "Arbeitssprachen des Teams: Englisch und Türkisch",
@@ -37,7 +39,7 @@ export const deCoreServicesA: EnPage[] = [
         type: "list",
         h2: "Teil der Arca Trade Group",
         intro:
-          "LondraDepo ist die Lager- und Fulfillment-Marke der Arca Trade Group, eines Logistikdienstleisters aus Essex mit Sitz am selben Standort in Rayleigh. Die Arca Trade Group ist in zwei Hauptbereichen tätig, Transport und Lagerung, mit einem Schwerpunkt auf dem Warenverkehr zwischen der Türkei und Großbritannien und Irland. Neben den Lagerleistungen von LondraDepo bietet die Gruppe:",
+          "LondraDepo ist die Lager- und Fulfillment-Marke der Arca Trade Group, eines 2021 in Basildon, Essex, gegründeten Logistikdienstleisters, der heute am selben Standort in Rayleigh sitzt. Die Arca Trade Group ist in zwei Hauptbereichen tätig, Transport und Lagerung, mit einem Schwerpunkt auf dem Warenverkehr zwischen der Türkei und Großbritannien und Irland. Neben den Lagerleistungen von LondraDepo bietet die Gruppe:",
         items: [
           "Seefracht von und zu allen Kontinenten",
           "Luftfracht für eilige Sendungen",
@@ -52,7 +54,7 @@ export const deCoreServicesA: EnPage[] = [
         type: "text",
         h2: "Wer den Betrieb führt",
         paras: [
-          "LondraDepo wurde von Sertaç Yılmaz gegründet, Mitgründer der Arca Trade Group mit langjähriger Erfahrung in der Logistik, unter anderem bei Exportprozessen nach Großbritannien, in der Lagerhaltung und im Fulfillment. Das Tagesgeschäft im Lager leitet Yusuf Barış, Operations Manager.",
+          "LondraDepo wurde von Sertaç Yılmaz gegründet, Mitgründer der Arca Trade Group mit 18 Jahren Erfahrung in der Logistik, unter anderem bei Exportprozessen nach Großbritannien, in der Lagerhaltung und im Fulfillment. Das Tagesgeschäft im Lager leitet Yusuf Barış, Operations Manager.",
           "Unser Team arbeitet auf Englisch und Türkisch. Anfragen können Sie auf Deutsch oder Englisch senden; das Angebot erstellen wir auf Englisch.",
         ],
       },
@@ -147,6 +149,7 @@ export const deCoreServicesA: EnPage[] = [
       "Palettenlagerung ab 3,50 £ zzgl. MwSt. pro Palette und Woche",
     ],
     sections: [
+      { type: "distances" },
       {
         type: "list",
         h2: "Entfernungen vom Lager in Rayleigh",

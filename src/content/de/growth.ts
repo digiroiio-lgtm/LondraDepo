@@ -369,31 +369,7 @@ export const deGrowth: EnPage[] = [
       "Zollabfertigung und Transport über Arca Trade Group",
     ],
     sections: [
-      { type: "routemap" },
-      {
-        type: "table",
-        h2: "Entfernungen und Fahrzeiten ab Rayleigh",
-        head: ["Ziel", "Straßenentfernung", "Fahrzeit Pkw (freier Verkehr)"],
-        rows: [
-          ["London Gateway", "ca. 13 Meilen / 21 km", "ca. 20 Minuten"],
-          ["Hafen Tilbury", "ca. 16 Meilen / 26 km", "ca. 20 Minuten"],
-          ["Londoner Zentrum", "ca. 37 Meilen / 59 km", "ca. 1 Stunde"],
-          ["Hafen Felixstowe", "ca. 62 Meilen / 99 km", "ca. 1¼ Stunden"],
-        ],
-        note: "Lkw und Fahrten zu Stoßzeiten dauern länger. Entfernungen laut Routenplanung ab SS6 7FY, November 2026.",
-      },
-      {
-        type: "table",
-        h2: "Entfernungen vom Lager auf der Straße",
-        head: ["Ziel", "Entfernung auf der Straße"],
-        rows: [
-          ["DP World London Gateway (SS17)", "ca. 13 Meilen / 21 km"],
-          ["Hafen Tilbury (RM18)", "ca. 16 Meilen / 26 km"],
-          ["Hafen Felixstowe (IP11)", "ca. 62 Meilen / 99 km"],
-          ["Londoner Zentrum (Charing Cross)", "ca. 37 Meilen / 59 km"],
-        ],
-        note: "Berechnet per Straßenrouting zwischen der Postleitzahl des Lagers und der Postleitzahl des jeweiligen Hafens (10. November 2026). Die tatsächliche Fahrtdauer hängt von Fahrzeug, Wartezeiten im Hafen und Verkehrslage ab.",
-      },
+      { type: "distances" },
       {
         type: "steps",
         h2: "Was nach der Ankunft Ihres Containers im Hafen passiert",
@@ -519,19 +495,7 @@ export const deGrowth: EnPage[] = [
       "Kein Zolllager: Wir lagern Ware nach der Verzollung",
     ],
     sections: [
-      { type: "routemap" },
-      {
-        type: "table",
-        h2: "Entfernungen und Fahrzeiten ab Rayleigh",
-        head: ["Ziel", "Straßenentfernung", "Fahrzeit Pkw (freier Verkehr)"],
-        rows: [
-          ["London Gateway", "ca. 13 Meilen / 21 km", "ca. 20 Minuten"],
-          ["Hafen Tilbury", "ca. 16 Meilen / 26 km", "ca. 20 Minuten"],
-          ["Londoner Zentrum", "ca. 37 Meilen / 59 km", "ca. 1 Stunde"],
-          ["Hafen Felixstowe", "ca. 62 Meilen / 99 km", "ca. 1¼ Stunden"],
-        ],
-        note: "Lkw und Fahrten zu Stoßzeiten dauern länger. Entfernungen laut Routenplanung ab SS6 7FY, November 2026.",
-      },
+      { type: "distances" },
       {
         type: "table",
         h2: "London Gateway und Tilbury im Vergleich",
@@ -614,19 +578,7 @@ export const deGrowth: EnPage[] = [
       "Kein Zolllager und kein Standort im Hafen",
     ],
     sections: [
-      { type: "routemap" },
-      {
-        type: "table",
-        h2: "Entfernungen und Fahrzeiten ab Rayleigh",
-        head: ["Ziel", "Straßenentfernung", "Fahrzeit Pkw (freier Verkehr)"],
-        rows: [
-          ["London Gateway", "ca. 13 Meilen / 21 km", "ca. 20 Minuten"],
-          ["Hafen Tilbury", "ca. 16 Meilen / 26 km", "ca. 20 Minuten"],
-          ["Londoner Zentrum", "ca. 37 Meilen / 59 km", "ca. 1 Stunde"],
-          ["Hafen Felixstowe", "ca. 62 Meilen / 99 km", "ca. 1¼ Stunden"],
-        ],
-        note: "Lkw und Fahrten zu Stoßzeiten dauern länger. Entfernungen laut Routenplanung ab SS6 7FY, November 2026.",
-      },
+      { type: "distances" },
       {
         type: "table",
         h2: "Container aus Felixstowe in unser Lager: was zu planen ist",

@@ -4,6 +4,7 @@ import Header from "@/components/Header";
 import Link from "next/link";
 import HeroSection from "@/components/HeroSection";
 import WarehouseGallery from "@/components/WarehouseGallery";
+import RoadDistances from "@/components/visual/RoadDistances";
 import TrustBar from "@/components/TrustBar";
 import ValuePropositionSection from "@/components/ValuePropositionSection";
 import ServicesSection from "@/components/ServicesSection";
@@ -50,6 +51,7 @@ export default function Home() {
           </nav>
         </section>
         <WarehouseGallery />
+        <div className="max-w-6xl mx-auto px-4 pt-4"><RoadDistances lang="tr" /></div>
         <TrustBar />
         <ValuePropositionSection />
         <ServicesSection />

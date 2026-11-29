@@ -163,7 +163,7 @@ export const plCoreServicesA: EnPage[] = [
       "Przyjęcie towaru, składowanie palet i kartonów, Mintsoft WMS, kompletacja i pakowanie zamówień, dostawy w UK",
     ],
     sections: [
-      { type: "routemap" },
+      { type: "distances" },
       {
         type: "list",
         h2: "Odległości z magazynu w Rayleigh",

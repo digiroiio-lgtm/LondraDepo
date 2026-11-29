@@ -12,6 +12,7 @@ export type TrSection =
   | { type: "table"; h2: string; intro?: string; head: string[]; rows: string[][]; note?: string }
   | { type: "links"; h2: string; items: { href: string; title: string; text: string; tag?: string }[] }
   | { type: "routemap"; h2?: string }
+  | { type: "distances"; h2?: string }
   | { type: "stats"; h2: string; items: { value: string; label: string }[] };
 
 export type TrPage = {
@@ -633,7 +634,7 @@ export const TR_PAGES: Record<string, TrPage> = {
         ],
         note: "SS6 7FY'den liman posta kodlarına karayolu rotasıyla ölçülmüştür (10 Kasım 2026). Tır, liman kuyruğu ve yoğun saatlerde süre uzar. Limanı genellikle hat (armatör) belirler.",
       },
-      { type: "routemap" },
+      { type: "distances" },
       {
         type: "steps",
         h2: "Thames limanlarından raflara",
@@ -803,7 +804,7 @@ export const TR_PAGES: Record<string, TrPage> = {
         ],
         note: "SS6 7FY'den IP11'e karayolu rotasıyla ölçülmüştür (10 Kasım 2026). Süreler trafiksiz araç içindir; konteyner tırları ve liman kuyrukları daha uzun sürer.",
       },
-      { type: "routemap" },
+      { type: "distances" },
       {
         type: "text",
         h2: "Felixstowe konteynerleri için Essex deposu ne zaman mantıklı?",
@@ -1900,19 +1901,7 @@ export const TR_PAGES: Record<string, TrPage> = {
       "Gümrükleme ve taşıma Arca Trade Group üzerinden",
     ],
     sections: [
-      {
-        type: "table",
-        h2: "Depodan karayolu mesafeleri",
-        head: ["Varış noktası", "Karayolu", "Tipik araç süresi (trafiksiz)"],
-        rows: [
-          ["DP World London Gateway (SS17)", "~13 mil / 21 km", "~20 dakika"],
-          ["Tilbury Limanı (RM18)", "~16 mil / 26 km", "~20 dakika"],
-          ["Felixstowe Limanı (IP11)", "~62 mil / 99 km", "~1 saat 15 dakika"],
-          ["Londra merkezi (Charing Cross)", "~37 mil / 59 km", "~1 saat"],
-        ],
-        note: "Depo posta kodundan her limanın posta koduna karayolu rotasıyla hesaplanmıştır (10 Kasım 2026). Süreler trafiksiz araç içindir; tır, liman kuyruğu ve yoğun saatlerde uzar.",
-      },
-      { type: "routemap" },
+      { type: "distances" },
       {
         type: "steps",
         h2: "Konteyneriniz limana geldikten sonra",

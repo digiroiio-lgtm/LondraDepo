@@ -31,7 +31,7 @@ export const plPages: EnPage[] = [
       `Transport i odprawa celna przez ${ARCA}`,
     ],
     sections: [
-      { type: "routemap" },
+      { type: "distances" },
       {
         type: "cards",
         h2: "Co robimy dla firm sprzedających w Wielkiej Brytanii",

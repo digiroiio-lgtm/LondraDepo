@@ -297,25 +297,13 @@ export const plServicesB: EnPage[] = [
       "Bezpośrednie przyjęcie kontenerów FCL i LCL",
     ],
     sections: [
-      { type: "routemap" },
+      { type: "distances" },
       {
         type: "text",
         h2: "Lokalizacja i dojazd",
         paras: [
           "Magazyn znajduje się na terenie przemysłowym Arterial Park w Rayleigh. Położenie przy drodze A127 Arterial Road zapewnia bezpośredni dojazd do M25 i Londynu, a kontenery z Felixstowe mogą być dostarczane po drodze.",
           "Rayleigh leży w dystrykcie Rochford w hrabstwie Essex, około 10 km od Southend-on-Sea. Obiekt ma szeroki wjazd i rampę załadunkową dla ciężarówek i przewoźników kontenerowych, odpowiednią do rozładunku FCL i towaru na paletach.",
-        ],
-      },
-      {
-        type: "table",
-        h2: "Odległości drogowe z Rayleigh (SS6 7FY)",
-        head: ["Cel", "Odległość", "Czas dojazdu"],
-        rows: [
-          ["DP World London Gateway", "ok. 13 mil", "ok. 20 minut"],
-          ["Port Tilbury", "ok. 16 mil", "20–30 minut"],
-          ["Port Felixstowe", "ok. 62 mile", "ok. 1–1¼ godziny"],
-          ["Centrum Londynu", "ok. 37 mil", "ok. 1 godzina"],
-          ["Amazon LCY2 (Tilbury)", "ok. 16 mil", "—"],
         ],
       },
       {

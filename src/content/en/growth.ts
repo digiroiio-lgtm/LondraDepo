@@ -994,19 +994,7 @@ export const growthPagesP2: EnPage[] = [
       "Customs clearance and haulage available through Arca Trade Group",
     ],
     sections: [
-      {
-        type: "table",
-        h2: "Road distances from the warehouse",
-        head: ["Destination", "Road distance", "Typical car time (free-flow)"],
-        rows: [
-          ["DP World London Gateway (SS17)", "~13 miles / 21 km", "~20 minutes"],
-          ["Port of Tilbury (RM18)", "~16 miles / 26 km", "~20 minutes"],
-          ["Port of Felixstowe (IP11)", "~62 miles / 99 km", "~1¼ hours"],
-          ["Central London (Charing Cross)", "~37 miles / 59 km", "~1 hour"],
-        ],
-        note: "Calculated by road routing between the warehouse postcode and each port's postcode (10 November 2026). Times are for a car in free-flowing traffic; HGVs, port queues and peak traffic take longer.",
-      },
-      { type: "routemap" },
+      { type: "distances" },
       {
         type: "steps",
         h2: "What happens after your container arrives at the port",
@@ -1367,7 +1355,7 @@ export const portPages: EnPage[] = [
         ],
         note: "Road routing from SS6 7FY to each port postcode (10 November 2026). HGVs, port queues and peak traffic take longer. Your shipping line usually decides the port.",
       },
-      { type: "routemap" },
+      { type: "distances" },
       {
         type: "steps",
         h2: "From the Thames ports to stock on our shelves",
@@ -1452,7 +1440,7 @@ export const portPages: EnPage[] = [
         ],
         note: "Road distance by routing from SS6 7FY to IP11 (10 November 2026). Times are for a car in free-flowing traffic; container lorries and port queues take longer.",
       },
-      { type: "routemap" },
+      { type: "distances" },
       {
         type: "text",
         h2: "When an Essex warehouse makes sense for Felixstowe containers",

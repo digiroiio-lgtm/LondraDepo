@@ -29,19 +29,7 @@ export const dePages: EnPage[] = [
       "Transport und Zollabfertigung über Arca Trade Group (Betreiber von LondraDepo, BIFA-Mitglied)",
     ],
     sections: [
-      { type: "routemap" },
-      {
-        type: "table",
-        h2: "Entfernungen und Fahrzeiten ab Rayleigh",
-        head: ["Ziel", "Straßenentfernung", "Fahrzeit Pkw (freier Verkehr)"],
-        rows: [
-          ["London Gateway", "ca. 13 Meilen / 21 km", "ca. 20 Minuten"],
-          ["Hafen Tilbury", "ca. 16 Meilen / 26 km", "ca. 20 Minuten"],
-          ["Londoner Zentrum", "ca. 37 Meilen / 59 km", "ca. 1 Stunde"],
-          ["Hafen Felixstowe", "ca. 62 Meilen / 99 km", "ca. 1¼ Stunden"],
-        ],
-        note: "Lkw und Fahrten zu Stoßzeiten dauern länger. Entfernungen laut Routenplanung ab SS6 7FY, November 2026.",
-      },
+      { type: "distances" },
       {
         type: "cards",
         h2: "Was wir für Unternehmen tun, die in Großbritannien verkaufen",

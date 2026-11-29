@@ -2,7 +2,7 @@ import PageFaq from "@/components/PageFaq";
 import { ogLocale } from "@/lib/locales";
 import Emoji from "@/components/visual/Emoji";
 import type { Metadata } from "next";
-import RouteMap from "@/components/visual/RouteMap";
+import RoadDistances from "@/components/visual/RoadDistances";
 import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -177,8 +177,7 @@ export default function EssexDepoPage() {
 
         <section className="py-12 px-4 bg-white">
           <div className="max-w-3xl mx-auto">
-            <h2 className="text-2xl font-extrabold text-[#0b2545] mb-4">Essex depomuzdan Londra ve limanlara mesafeler</h2>
-            <RouteMap lang="tr" />
+            <RoadDistances lang="tr" h2={"Essex depomuzdan Londra ve limanlara mesafeler"} />
           </div>
         </section>
 

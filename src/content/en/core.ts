@@ -47,19 +47,7 @@ export const corePages: EnPage[] = [
           "In percentage terms, London Gateway is 79% closer to us by road than Felixstowe, and Tilbury is 74% closer. Felixstowe still matters: industry estimates put its share of UK container traffic at roughly 40%, so many deep-sea shipments from Asia arrive there. Rayleigh is not a port location, and we do not claim it is. Containers are hauled from the port to our loading ramp, unloaded on site and then stored or sent straight on to customers.",
         ],
       },
-      {
-        type: "table",
-        h2: "Road distances from the warehouse",
-        intro: "Measured by road routing from SS6 7FY to each destination postcode (November 2026). Times are free-flow car times.",
-        head: ["Destination", "Road distance", "Typical car time"],
-        rows: [
-          ["DP World London Gateway (SS17)", "13 miles / 21 km", "~20 minutes"],
-          ["Port of Tilbury (RM18)", "16 miles / 26 km", "~20 minutes"],
-          ["Central London (Charing Cross)", "37 miles / 59 km", "~1 hour"],
-          ["Port of Felixstowe (IP11)", "62 miles / 99 km", "~1¼ hours"],
-        ],
-      },
-      { type: "routemap" },
+      { type: "distances" },
       {
         type: "text",
         h2: "How much does UK warehousing cost at LondraDepo?",

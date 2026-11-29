@@ -1,0 +1,298 @@
+{
+ "collected_at": "2026-11-29",
+ "collected_by": "AOGE data feed (session with GSC/GA4 connectors)",
+ "period_current": "2026-11-01..2026-11-28",
+ "period_previous": "2026-10-04..2026-10-31",
+ "limitations": [
+  "GSC rows are row-limited (top 60 pages / 15 countries per period, ordered by clicks then URL) — not complete totals",
+  "Last 2-3 days of GSC data may be preliminary",
+  "GA4 default range 28daysAgo..yesterday"
+ ],
+ "site": "sc-domain:londradepo.com",
+ "ga4_property": "538800744",
+ "gsc_pages_current": [
+  [
+   "/",
+   8,
+   221,
+   5.7
+  ],
+  [
+   "/en/amazon-uk-fulfilment-centres",
+   2,
+   310,
+   22.0
+  ],
+  [
+   "/hakkimizda",
+   2,
+   34,
+   12.0
+  ],
+  [
+   "/en/ecommerce-fulfilment",
+   1,
+   2395,
+   53.6
+  ],
+  [
+   "/en/uk-warehousing-pricing",
+   1,
+   504,
+   64.4
+  ],
+  [
+   "/en/blog/uk-warehousing-prices-2026",
+   1,
+   19,
+   22.8
+  ],
+  [
+   "/en/blog/uk-warehousing-guide",
+   0,
+   2078,
+   28.6
+  ],
+  [
+   "/en/blog/what-is-uk-fulfilment",
+   0,
+   976,
+   55.6
+  ],
+  [
+   "/en/blog/uk-pallet-storage-costs",
+   0,
+   835,
+   28.5
+  ],
+  [
+   "/en/pick-and-pack",
+   0,
+   744,
+   47.8
+  ],
+  [
+   "/en/pallet-storage",
+   0,
+   483,
+   74.3
+  ],
+  [
+   "/en/blog/bonded-warehouse-vs-duty-paid-storage",
+   0,
+   467,
+   18.4
+  ],
+  [
+   "/en/blog/how-to-choose-a-uk-3pl",
+   0,
+   450,
+   36.6
+  ],
+  [
+   "/en/amazon-fulfilment-uk",
+   0,
+   363,
+   61.5
+  ],
+  [
+   "/en/blog/amazon-prep-uk-guide",
+   0,
+   314,
+   40.5
+  ],
+  [
+   "/en/blog/uk-import-costs",
+   0,
+   314,
+   20.3
+  ],
+  [
+   "/en/amazon-prep-uk",
+   0,
+   207,
+   64.4
+  ],
+  [
+   "/en/industries/food-packaging",
+   0,
+   193,
+   51.8
+  ],
+  [
+   "/en/blog/what-is-a-uk-transit-warehouse",
+   0,
+   191,
+   21.8
+  ],
+  [
+   "/en/blog/uk-importing-guide",
+   0,
+   176,
+   38.0
+  ],
+  [
+   "/en/cargo-handling",
+   0,
+   170,
+   62.9
+  ],
+  [
+   "/en/london-gateway-tilbury-warehousing",
+   0,
+   139,
+   39.2
+  ],
+  [
+   "/en/industries",
+   0,
+   99,
+   56.4
+  ],
+  [
+   "/en/essex-warehouse",
+   0,
+   79,
+   18.1
+  ],
+  [
+   "/en/felixstowe-port-warehousing",
+   0,
+   85,
+   28.9
+  ]
+ ],
+ "gsc_pages_columns": [
+  "path",
+  "clicks",
+  "impressions",
+  "avg_position"
+ ],
+ "gsc_pages_previous_notable": [
+  [
+   "/",
+   8,
+   155,
+   5.3
+  ],
+  [
+   "/shopify-fulfillment",
+   0,
+   497,
+   69.9
+  ],
+  [
+   "londradepo.com/blog/ingiltere-depo-fiyatlari-2026 (non-www)",
+   1,
+   24,
+   5.6
+  ]
+ ],
+ "gsc_countries_current": [
+  [
+   "gbr",
+   5,
+   13216,
+   46.3
+  ],
+  [
+   "tur",
+   9,
+   227,
+   8.8
+  ],
+  [
+   "usa",
+   1,
+   282,
+   31.6
+  ],
+  [
+   "bel",
+   0,
+   45,
+   13.5
+  ]
+ ],
+ "gsc_countries_previous": [
+  [
+   "gbr",
+   3,
+   315,
+   51.8
+  ],
+  [
+   "tur",
+   5,
+   122,
+   6.8
+  ],
+  [
+   "deu",
+   0,
+   83,
+   67.7
+  ],
+  [
+   "ita",
+   0,
+   58,
+   72.0
+  ]
+ ],
+ "ga4_channels_28d": {
+  "AI Assistant": {
+   "sessions": 17,
+   "keyEvents": 40
+  },
+  "Direct": {
+   "sessions": 14,
+   "keyEvents": 158
+  },
+  "Organic Search": {
+   "sessions": 11,
+   "keyEvents": 59
+  },
+  "Referral": {
+   "sessions": 11,
+   "keyEvents": 47
+  },
+  "Unassigned": {
+   "sessions": 6,
+   "keyEvents": 44
+  }
+ },
+ "ga4_top_landing_28d": [
+  [
+   "/",
+   40,
+   262
+  ],
+  [
+   "/en",
+   3,
+   15
+  ],
+  [
+   "/en/amazon-uk-fulfilment-centres",
+   2,
+   6
+  ],
+  [
+   "/en/uk-warehousing-pricing",
+   2,
+   7
+  ],
+  [
+   "/de/palettenlager-england",
+   1,
+   19
+  ]
+ ],
+ "flags": [
+  "UK impressions exploded (315 -> 13,216) but CTR 0.04%: EN pages rank at 28-74 — biggest growth lever is moving EN pages to page 1",
+  "Non-www URLs (londradepo.com/...) still appear in GSC — check canonical/redirect to www (Technical task)",
+  "GA4 keyEvents far exceed sessions (e.g. 262 events / 40 sessions on /): key-event definition likely counts non-lead events — lead measurement needs verification",
+  "AI Assistant is the largest channel (17 sessions/28d)"
+ ]
+}

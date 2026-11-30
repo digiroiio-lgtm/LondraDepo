@@ -15,7 +15,7 @@ const WHATSAPP = "https://wa.me/447554195190?text=Merhaba%2C%20İngiltere%20depo
 const TEL = "tel:+447554195190";
 
 export const metadata: Metadata = {
-  title: "İngiltere Depo Fiyatları 2026 | UK Depolama Maliyeti | LondraDepo",
+  title: "İngiltere Depo Fiyatları 2026 ve Teklif: Palet £3,50 | LondraDepo",
   description:
     "İngiltere'de standart palet depolama haftalık £3,50 + KDV'den başlar. Elleçleme, yükleme, yeniden paletleme, gümrükleme ve fulfillment için özel teklif alın.",
   keywords: [
@@ -33,8 +33,8 @@ export const metadata: Metadata = {
   ],
   alternates: trAlternates("/ingiltere-depo-fiyatlari"),
   openGraph: {
-    title: "İngiltere Depo Fiyatları 2026 | LondraDepo",
-    description: "UK depolama ve fulfillment maliyet kalemleri. Özel teklif için iletişime geçin.",
+    title: "İngiltere Depo Fiyatları 2026 ve Teklif: Palet £3,50 | LondraDepo",
+    description: "Palet depolama haftalık £3,50 + KDV'den. Mal kabul, pick & pack, ambalaj ve kargo kalem kalem nasıl fiyatlanır?",
     url: `${SITE_URL}/ingiltere-depo-fiyatlari`,
     siteName: "LondraDepo.com",
     ...ogLocale("tr"),
@@ -222,11 +222,11 @@ export default function IngiltereDepoFiyatlari() {
             </nav>
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold mb-4 leading-tight">
               İngiltere Depo Fiyatları{" "}
-              <span className="text-[#d62839]">2026</span>
+              <span className="text-[#d62839]">2026</span>: Kalem Kalem Maliyet
             </h1>
             <p className="text-slate-300 text-lg leading-relaxed max-w-3xl mb-4">
-              Depolama, pick & pack, mal kabul, kargo ve sipariş karşılama hizmetlerinin
-              maliyet kalemlerini öğrenin. Her müşteri için ihtiyaca özel teklif hazırlıyoruz.
+              Standart palet depolama haftalık £3,50 + KDV&apos;den başlar. Mal kabul, pick &amp; pack, ambalaj ve kargo ise
+              ürününüze ve hacminize göre ayrı fiyatlanır. Bu sayfa her kalemin neyi kapsadığını ve teklifin nasıl hesaplandığını gösterir.
             </p>
             <div className="bg-white/10 border border-white/20 rounded-xl p-4 mb-8 text-sm text-slate-300 max-w-2xl">
               <strong className="text-white">Not:</strong> Standart palet depolama <strong className="text-white">£3,50 + KDV / palet / hafta</strong> başlangıç fiyatıyla sunulur.

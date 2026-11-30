@@ -19,9 +19,9 @@ const WHATSAPP = "https://wa.me/447554195190?text=Merhaba%2C%20İngiltere%20depo
 const TEL = "tel:+447554195190";
 
 export const metadata: Metadata = {
-  title: "İngiltere Depo: Essex'te Palet £3,50/Hafta | LondraDepo",
+  title: "İngiltere Depo Hizmeti: Nasıl Çalışır, Kimler İçin | LondraDepo",
   description:
-    "İngiltere depo hizmeti: Essex'te mal kabul, palet ve koli depolama, Mintsoft WMS, pick & pack ve UK dağıtım. Palet haftalık £3,50 + KDV'den. Türkçe destek.",
+    "İngiltere depo hizmeti nasıl çalışır: ürününüz Essex'teki depoya gelir, kabul edilir, stoklanır ve siparişler UK geneline gönderilir. Kimler için uygun?",
   keywords: [
     "ingiltere depo",
     "ingiltere depo hizmeti",
@@ -40,8 +40,8 @@ export const metadata: Metadata = {
   ],
   alternates: trAlternates("/ingiltere-depo"),
   openGraph: {
-    title: "İngiltere Depo Hizmeti | LondraDepo",
-    description: "UK depolama, mal kabul, stok yönetimi ve sipariş karşılama. Essex merkezli İngiltere depo hizmeti.",
+    title: "İngiltere Depo Hizmeti Nasıl Çalışır? | LondraDepo",
+    description: "Mal kabul, depolama, sipariş hazırlama ve UK teslimat: İngiltere'de depo hizmetinin dört adımı ve kimler için uygun olduğu.",
     url: `${SITE_URL}/ingiltere-depo`,
     siteName: "LondraDepo.com",
     ...ogLocale("tr"),
@@ -158,13 +158,15 @@ export default function IngiltereDepoPage() {
               <Emoji e="🇬🇧" /> Essex, Londra Yakını • UK Depo Operasyonu
             </p>
             <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold leading-tight text-balance mb-6">
-              İngiltere Depo ve{" "}
-              <span className="text-red-400">Depolama Hizmeti</span>
+              İngiltere Depo Hizmeti{" "}
+              <span className="text-red-400">Nasıl Çalışır?</span>
             </h1>
             <p className="text-slate-300 text-lg md:text-xl leading-relaxed mb-8 max-w-3xl mx-auto">
-              İngiltere depo hizmeti, ürünlerinizin UK&apos;de teslim alınıp depolandığı ve siparişlerinizin buradan
-              gönderildiği hazır altyapıdır. LondraDepo bunu Rayleigh, Essex&apos;teki deposundan yapar: mal kabul, palet ve
-              koli depolama, Mintsoft WMS stok takibi, pick &amp; pack ve UK dağıtım. Palet depolama haftalık £3,50 + KDV&apos;den başlar.
+              İngiltere depo hizmeti dört adımdan oluşur: ürününüz depoya gelir ve kabul edilir, stoklanır, siparişler hazırlanır
+              ve İngiltere geneline teslim edilir. Kendi deponuzu kurmadan İngiltere&apos;de satmak isteyen ihracatçılar, markalar ve
+              ithalatçılar için uygundur. LondraDepo bu adımları Rayleigh, Essex&apos;teki deposundan yürütür. Fiyatlar için{" "}
+              <Link href="/ingiltere-depo-fiyatlari" className="underline">İngiltere Depo Fiyatları</Link>, dış kaynak modelini görmek için{" "}
+              <Link href="/ingiltere-3pl" className="underline">İngiltere 3PL</Link> sayfasına bakın.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center mb-8">
               <a

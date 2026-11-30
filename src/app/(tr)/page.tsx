@@ -31,10 +31,12 @@ export default function Home() {
           <h2 id="key-pages-heading" className="mb-5 text-2xl font-bold text-[#0b2545]">İngiltere Depo, Fulfillment ve Lojistik Çözümlerimiz</h2>
           <nav aria-label="Önemli sayfalar" className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {[
-              { href: "/ingiltere-depo", label: "İngiltere Depo" },
-              { href: "/londra-depo", label: "Londra Depo" },
+              { href: "/ingiltere-depo", label: "İngiltere Depo Hizmeti" },
               { href: "/ingiltere-depo-fiyatlari", label: "İngiltere Depo Fiyatları" },
-              { href: "/palet-depolama", label: "Palet Depolama" },
+              { href: "/ingiltere-3pl", label: "İngiltere 3PL Hizmet Modeli" },
+              { href: "/ingiltere-fulfillment", label: "İngiltere Fulfillment" },
+              { href: "/palet-depolama", label: "Palet Depolama (B2B)" },
+              { href: "/londra-depo", label: "Londra Depo" },
               { href: "/e-ticaret-fulfillment", label: "E-Ticaret Fulfillment" },
               { href: "/ingiltere-e-ticaret-lojistigi", label: "E-Ticaret Lojistiği" },
               { href: "/amazon-prep-uk", label: "Amazon Prep UK (FBA)" },

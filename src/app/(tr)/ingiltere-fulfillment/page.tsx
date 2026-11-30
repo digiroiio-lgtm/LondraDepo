@@ -16,12 +16,12 @@ const WHATSAPP = "https://wa.me/447554195190?text=Merhaba%2C%20fulfillment%20tek
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: "İngiltere Fulfillment Hizmeti, Türk Markalar İçin | LondraDepo",
+  title: "İngiltere Fulfillment: Çok Kanallı Sipariş Karşılama | LondraDepo",
   description:
-    "Türkiye'den ihracat yapan markalar için UK fulfillment: sipariş toplama, paketleme, Amazon, Etsy ve Shopify entegrasyonu. Essex merkezli operasyon.",
+    "Amazon, Shopify, Etsy ve B2B siparişlerinizi tek İngiltere stoğundan karşılıyoruz: toplama, paketleme, etiket ve kargo. Essex'teki depodan, Türkçe destekle.",
   alternates: trAlternates("/ingiltere-fulfillment"),
   openGraph: {
-    title: "İngiltere Fulfillment Hizmeti | LondraDepo",
+    title: "İngiltere Fulfillment: Çok Kanallı Sipariş Karşılama | LondraDepo",
     description:
       "Amazon, Etsy ve Shopify satıcıları için İngiltere fulfillment ve sipariş hazırlama. Essex merkezli UK operasyon.",
     url: PAGE_URL,
@@ -95,10 +95,10 @@ export default function FulfillmentPage() {
         <section className="py-16 px-4 bg-white">
           <div className="max-w-4xl mx-auto">
             <h1 className="text-3xl md:text-4xl font-extrabold text-[#0b2545] mb-4">
-              İngiltere Fulfillment Hizmeti | E-Ticaret Depolama, Paketleme ve Kargo
+              İngiltere Fulfillment: Amazon, Shopify ve B2B Siparişleri Tek Stoktan
             </h1>
             <p className="text-lg text-slate-600 mb-8 leading-relaxed">
-              Türkiye'den İngiltere'ye gelen ürünlerinizin sipariş bazında hazırlanması, paketlenmesi ve müşterilerinize ulaştırılması süreçlerini Essex merkezli UK operasyonumuzdan yönetiyoruz.
+              Fulfillment, her siparişin depodan toplanıp paketlenmesi ve müşteriye gönderilmesidir. Amazon, Shopify, Etsy ve bayi siparişlerinizi İngiltere'deki tek stoğunuzdan, Essex'teki depomuzdan karşılıyoruz; stok kanallar arasında bölünmez, her satış aynı raftan çıkar.
             </p>
 
             <CtaCards />

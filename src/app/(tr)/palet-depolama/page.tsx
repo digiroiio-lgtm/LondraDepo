@@ -18,12 +18,12 @@ const WHATSAPP = "https://wa.me/447554195190?text=Merhaba%2C%20palet%20depolama%
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: "İngiltere Palet Depolama | UK Pallet Storage | LondraDepo",
+  title: "İngiltere Palet Depolama: B2B Palet Deposu, Essex | LondraDepo",
   description:
-    "İngiltere'de standart palet depolama haftalık £3,50 + KDV'den başlar. Essex'teki depo; elleçleme, yükleme ve gümrükleme ihtiyaca göre fiyatlandırılır.",
+    "İthalatçı, toptancı ve üreticiler için İngiltere'de palet depolama: konteyner kabulü, paletleme, stok raporu ve B2B sevkiyat. Haftalık £3,50 + KDV'den.",
   alternates: trAlternates("/palet-depolama"),
   openGraph: {
-    title: "İngiltere Palet Depolama | LondraDepo",
+    title: "İngiltere Palet Depolama: B2B Palet Deposu | LondraDepo",
     description:
       "UK'da palet bazında depolama. İthalatçılar ve toptancılar için maliyet kontrollü İngiltere pallet storage.",
     url: PAGE_URL,
@@ -97,10 +97,10 @@ export default function PaletDepolamaPage() {
         <section className="py-16 px-4 bg-white">
           <div className="max-w-4xl mx-auto">
             <h1 className="text-3xl md:text-4xl font-extrabold text-[#0b2545] mb-4">
-              İngiltere Palet Depolama Hizmeti | Londra ve Essex Palet Deposu
+              İngiltere Palet Depolama: İthalatçı ve Toptancılar İçin B2B Palet Deposu
             </h1>
             <p className="text-lg text-slate-600 mb-8 leading-relaxed">
-              Standart paletler için haftalık £3,50 + KDV'den başlayan depolama sunuyoruz. Türkiye'den İngiltere'ye gelen konteyner yüklerinizin palet bazında güvenli şekilde depolanmasını sağlıyoruz. Essex merkezli UK depolama altyapımız toptancı, ithalatçı ve üretici firmalar için uygun maliyetli çözümler sunuyor.
+              Bu sayfa paletli B2B stok içindir: konteynerle gelen ürünlerinizi palet olarak kabul eder, saklar ve bayilere, mağazalara palet veya koli olarak sevk ederiz. Standart palet depolama haftalık £3,50 + KDV'den başlar. Essex merkezli UK depolama altyapımız toptancı, ithalatçı ve üretici firmalar için uygun maliyetli çözümler sunuyor.
             </p>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">

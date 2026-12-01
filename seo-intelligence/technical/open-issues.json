@@ -1,0 +1,1 @@
+{"issues":[{"id":"tech-001","severity":"minor","title":"4 pages exist in a single language only (intentional landing pages?)","status":"open","risk":"needs owner confirmation"},{"id":"tech-002","severity":"minor","title":"GSC connector has no sitemap-status/URL Inspection tool; indexation not verifiable","status":"blocked"}]}

@@ -1,0 +1,1 @@
+{"audits":[{"date":"2026-12-01","commit":"a991e5e","score":95,"critical":0,"major":0,"minor":2,"checks":{"lint":"pass (warnings: img, unused var)","tsc":"pass","build":"pass","seo:verify":"[] ok","seo:meta":"ok","seo:faq":"ok","seo:sitemap":"73/73","seo:hreflang":"OK","seo:llms":"0 problems","seo:smoke":"[] ok"}}]}

@@ -281,7 +281,7 @@ export const frPages: EnPage[] = [
     ],
     faqs: [
       { q: "Quel est le moyen le plus rapide de contacter LondraDepo ?", a: "WhatsApp au +44 7554 195190 est en général le moyen le plus rapide de joindre l'équipe. Vous pouvez aussi appeler ce même numéro, téléphoner au bureau au +44 1268 203 283, utiliser le formulaire de devis ou réserver un appel de 15 minutes." },
-      { q: "Quels sont vos horaires d'ouverture ?", a: "Le bureau est ouvert de 07h45 à 17h30, heure du Royaume-Uni. Les messages et demandes de devis envoyés en dehors de ces horaires sont traités à l'ouverture du bureau." },
+      { q: "Quels sont vos horaires d'ouverture ?", a: "Le bureau est ouvert de 07h45 à 17h30, heure du Royaume-Uni. Les messages et demandes de devis envoyés en dehors de ces horaires sont traités par l'équipe dès que le bureau ouvre à nouveau, à l'heure indiquée ci-dessus." },
       { q: "Parlez-vous turc en plus de l'anglais ?", a: "Oui. L'équipe LondraDepo travaille en anglais et en turc ; vous pouvez donc échanger sur votre activité britannique, vos documents et vos rapports de stock dans l'une de ces deux langues." },
       { q: "Puis-je visiter l'entrepôt avant d'envoyer mes marchandises ?", a: "Demandez à l'équipe une visite ou une présentation vidéo de l'entrepôt situé à Unit 19 Arterial Park, Arterial Road, Rayleigh, Essex SS6 7FY. Vous pouvez aussi réserver un appel de 15 minutes pour présenter votre activité au préalable." },
     ],
@@ -346,8 +346,8 @@ export const frPages: EnPage[] = [
     ],
     faqs: [
       { q: "Pourquoi un entrepôt au Royaume-Uni est-il utile à une entreprise française ?", a: "Depuis le Brexit, chaque envoi depuis la France nécessite une déclaration en douane. Si vous expédiez une partie plus importante et conservez le stock au Royaume-Uni, vous dédouanez une seule fois puis livrez vos clients depuis un entrepôt local." },
-      { q: "Faut-il créer une société au Royaume-Uni ?", a: "Pas toujours. De nombreuses entreprises de l'UE importent en tant qu'entreprise étrangère disposant d'un numéro GB EORI. Les questions de TVA et de rôle d'importateur doivent être clarifiées avec un conseiller fiscal." },
-      { q: "Comment la marchandise arrive-t-elle de France jusqu'à votre entrepôt ?", a: "Arca Trade Group organise le transport routier depuis l'Europe, en groupage comme en chargement complet, ainsi que la déclaration en douane. Vous pouvez aussi mandater votre propre transitaire." },
+      { q: "Faut-il créer une société au Royaume-Uni ?", a: "Pas toujours. De nombreuses entreprises de l'UE importent en tant qu'entreprise étrangère disposant d'un numéro GB EORI. Les questions de TVA et de rôle d'importateur doivent être clarifiées avec un conseiller fiscal avant le premier envoi." },
+      { q: "Comment la marchandise arrive-t-elle de France jusqu'à votre entrepôt ?", a: "Arca Trade Group organise le transport routier depuis l'Europe, en groupage comme en chargement complet, ainsi que la déclaration en douane. Vous pouvez aussi mandater votre propre transitaire, qui prendra alors en charge le transport jusqu'à Rayleigh et la déclaration en douane." },
       { q: "Le stockage convient-il aux entreprises d'autres pays de l'UE ?", a: "Oui. Les procédures s'appliquent aux livraisons depuis l'ensemble de l'UE, y compris aux fabricants, marques et vendeurs Amazon basés en France ou dans d'autres pays de l'Union qui vendent à des clients britanniques sans entrepôt propre." },
       { q: "Puis-je écrire en français ?", a: "Oui, vous pouvez nous écrire en français ou en anglais. Notre équipe au Royaume-Uni travaille en anglais et en turc ; l'offre et les échanges suivants se font donc en anglais." },
     ],

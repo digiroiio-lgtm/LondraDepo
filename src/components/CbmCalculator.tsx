@@ -20,8 +20,8 @@ const CONTAINERS = [
   { key: "40ft HC", m3: 76 },
 ] as const;
 
-const QUOTE_PATH = { en: "/en/request-a-quote", pl: "/pl/zapytanie-ofertowe", de: "/de/angebot-anfordern" } as const;
-const FROM_PATH = { en: "/en/cbm-pallet-calculator", pl: "/pl/kalkulator-cbm-palet", de: "/de/cbm-paletten-rechner" } as const;
+const QUOTE_PATH = { en: "/en/request-a-quote", pl: "/pl/zapytanie-ofertowe", de: "/de/angebot-anfordern", fr: "/fr/demande-de-devis" } as const;
+const FROM_PATH = { en: "/en/cbm-pallet-calculator", pl: "/pl/kalkulator-cbm-palet", de: "/de/cbm-paletten-rechner", fr: "/fr/calculateur-cbm-palettes" } as const;
 
 const TEXT = {
   en: {
@@ -72,6 +72,18 @@ const TEXT = {
     waText: (c: number, cbm: string, p: number) => `Guten Tag, ich möchte ein Angebot für Lagerung in UK: ${c} Kartons, ${cbm} m³, ca. ${p} Paletten.`,
     locale: "de-DE", source: "cbm_calculator_de",
   },
+  fr: {
+    l: "Longueur du carton (cm)", w: "Largeur du carton (cm)", h: "Hauteur du carton (cm)", qty: "Nombre de cartons", kg: "Poids par carton (kg, facultatif)",
+    pallet: "Type de palette", uk: "Palette britannique standard 1200 × 1000 mm", euro: "Europalette 1200 × 800 mm",
+    height: "Hauteur maximale palette comprise", amazonNote: "1,8 m est la limite habituelle des centres Amazon au Royaume-Uni.",
+    cbm: "Volume total", weight: "Poids total", pallets: "Nombre de palettes estimé", perPallet: "Poids moyen par palette",
+    heavy: "Au-dessus de la limite habituelle de 1 000 kg par palette : répartissez la charge.", containers: "Part du volume intérieur d'un conteneur",
+    storage: "Stockage sur palettes dès", perWeek: "par semaine HT",
+    note: "Estimation de planification, pas un devis. Hypothèses : base de palette de 15 cm et 85 % du volume de chaque palette utilisé ; volumes intérieurs typiques de conteneurs d'environ 33, 67 et 76 m³. Les valeurs réelles dépendent de l'ajustement et de l'empilage des cartons.",
+    cta: "Demander un devis pour cet envoi", wa: "Envoyer ces chiffres sur WhatsApp",
+    waText: (c: number, cbm: string, p: number) => `Bonjour, je souhaite un devis de stockage au Royaume-Uni : ${c} cartons, ${cbm} m³, environ ${p} palettes.`,
+    locale: "fr-FR", source: "cbm_calculator_fr",
+  },
 } as const;
 
 function num(v: string, min: number, max: number) {
@@ -79,7 +91,7 @@ function num(v: string, min: number, max: number) {
   return Number.isFinite(n) ? Math.min(max, Math.max(min, n)) : min;
 }
 
-export default function CbmCalculator({ lang = "en" }: { lang?: "en" | "tr" | "pl" | "de" }) {
+export default function CbmCalculator({ lang = "en" }: { lang?: "en" | "tr" | "pl" | "de" | "fr" }) {
   const t = TEXT[lang];
   const [l, setL] = useState(60);
   const [w, setW] = useState(40);

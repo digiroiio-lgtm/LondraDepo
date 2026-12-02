@@ -1,6 +1,6 @@
 /** Offer markup for the published pallet storage rate (£3.50 + VAT per pallet per week), shared by TR and EN pages. */
-const NAME = { tr: "Palet depolama", en: "Pallet storage", pl: "Składowanie palet", de: "Palettenlagerung" } as const;
-const UNIT = { tr: "palet başına haftalık", en: "pallet per week", pl: "paleta tygodniowo", de: "Palette pro Woche" } as const;
+const NAME = { tr: "Palet depolama", en: "Pallet storage", pl: "Składowanie palet", de: "Palettenlagerung", fr: "Stockage de palettes" } as const;
+const UNIT = { tr: "palet başına haftalık", en: "pallet per week", pl: "paleta tygodniowo", de: "Palette pro Woche", fr: "palette par semaine" } as const;
 
 export function palletOffer(lang: keyof typeof NAME) {
   return {

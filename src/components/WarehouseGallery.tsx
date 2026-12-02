@@ -3,7 +3,7 @@ import Link from "next/link";
 import { warehouseRows } from "@/lib/warehouse";
 import { IMPRINT_PATHS } from "@/content/imprint";
 
-type GalleryLang = "tr" | "en" | "pl" | "de";
+type GalleryLang = "tr" | "en" | "pl" | "de" | "fr";
 
 /** Photos of our own site at Arterial Park, Rayleigh. Alt texts describe what each photo actually shows, per language. */
 const PHOTOS = [
@@ -14,6 +14,7 @@ const PHOTOS = [
       en: "Inside the LondraDepo warehouse: the high-bay storage floor in Rayleigh, Essex",
       pl: "Wnętrze magazynu LondraDepo: wysoka hala magazynowa w Rayleigh, Essex",
       de: "Innenansicht des LondraDepo-Lagers: die hohe Lagerhalle in Rayleigh, Essex",
+      fr: "Intérieur de l'entrepôt LondraDepo : la halle de stockage à grande hauteur à Rayleigh, Essex",
     },
   },
   {
@@ -23,6 +24,7 @@ const PHOTOS = [
       en: "Reach truck putting pallets away in the racking at the LondraDepo UK warehouse",
       pl: "Wózek wysokiego składowania odkłada palety do regałów w magazynie LondraDepo w UK",
       de: "Schubmaststapler lagert Paletten im Regal des LondraDepo-Lagers in Großbritannien ein",
+      fr: "Chariot à mât rétractable rangeant des palettes dans les racks de l'entrepôt LondraDepo au Royaume-Uni",
     },
   },
   {
@@ -32,6 +34,7 @@ const PHOTOS = [
       en: "Exterior and entrance of the LondraDepo warehouse building, Arterial Park, Rayleigh",
       pl: "Budynek magazynu LondraDepo z zewnątrz i wejście, Arterial Park, Rayleigh",
       de: "Außenansicht und Eingang des LondraDepo-Lagergebäudes, Arterial Park, Rayleigh",
+      fr: "Extérieur et entrée du bâtiment de l'entrepôt LondraDepo, Arterial Park, Rayleigh",
     },
   },
   {
@@ -41,6 +44,7 @@ const PHOTOS = [
       en: "Aerial view of Arterial Park, Rayleigh, Essex, where the LondraDepo warehouse is located",
       pl: "Widok z lotu ptaka na Arterial Park w Rayleigh, Essex, gdzie mieści się magazyn LondraDepo",
       de: "Luftaufnahme des Arterial Park in Rayleigh, Essex, Standort des LondraDepo-Lagers",
+      fr: "Vue aérienne d'Arterial Park à Rayleigh, Essex, où se trouve l'entrepôt LondraDepo",
     },
   },
   {
@@ -50,6 +54,7 @@ const PHOTOS = [
       en: "LondraDepo warehouse entrance and car park, Unit 19 Arterial Park",
       pl: "Wejście do magazynu LondraDepo i parking, Unit 19 Arterial Park",
       de: "Eingang und Parkplatz des LondraDepo-Lagers, Unit 19 Arterial Park",
+      fr: "Entrée et parking de l'entrepôt LondraDepo, Unit 19 Arterial Park",
     },
   },
   {
@@ -59,6 +64,7 @@ const PHOTOS = [
       en: "LondraDepo operations office, where the team manages stock and orders",
       pl: "Biuro operacyjne LondraDepo, w którym zespół zarządza stanami i zamówieniami",
       de: "Betriebsbüro von LondraDepo, in dem das Team Bestände und Aufträge verwaltet",
+      fr: "Bureau d'exploitation de LondraDepo, où l'équipe gère les stocks et les commandes",
     },
   },
   {
@@ -68,6 +74,7 @@ const PHOTOS = [
       en: "Lift and stair lobby in the LondraDepo building",
       pl: "Hol z windą i klatką schodową w budynku LondraDepo",
       de: "Aufzug und Treppenhaus im LondraDepo-Gebäude",
+      fr: "Ascenseur et cage d'escalier dans le bâtiment LondraDepo",
     },
   },
 ] as const;
@@ -77,6 +84,7 @@ const SPECS: Record<GalleryLang, { h3: string; more: string }> = {
   en: { h3: "Warehouse specification", more: "Company details and imprint" },
   pl: { h3: "Parametry techniczne magazynu", more: "Dane firmy" },
   de: { h3: "Technische Daten des Lagers", more: "Unternehmensangaben und Impressum" },
+  fr: { h3: "Caractéristiques techniques de l'entrepôt", more: "Informations sur l'entreprise et mentions légales" },
 };
 
 const TEXT: Record<GalleryLang, { h2: string; p: string }> = {
@@ -95,6 +103,10 @@ const TEXT: Record<GalleryLang, { h2: string; p: string }> = {
   de: {
     h2: "Ein echtes Lager in Großbritannien",
     p: "Die Fotos zeigen unseren eigenen Standort im Arterial Park in Rayleigh: die Lagerhalle mit Palettenregalen, das Gebäude von außen, eine Luftaufnahme des Arterial Park und das Büro, in dem das Team Bestände und Aufträge verwaltet. Wareneingang, Palettenlagerung, Fulfillment und Distribution finden in einem Gebäude statt.",
+  },
+  fr: {
+    h2: "Un véritable entrepôt au Royaume-Uni",
+    p: "Ces photos montrent notre propre site à Arterial Park, à Rayleigh : la halle équipée de racks où sont stockées les palettes, le bâtiment vu de l'extérieur, une vue aérienne d'Arterial Park et le bureau où l'équipe gère les stocks et les commandes. La réception des marchandises, le stockage sur palettes, le fulfilment et la distribution se font dans un seul bâtiment.",
   },
 };
 

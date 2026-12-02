@@ -39,7 +39,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     "q": "İngiltere'de 1 palet depolama haftalık maliyeti nedir?",
-    "a": "LondraDepo'da standart palet depolama başlangıç bedeli haftalık £3,50 + KDV / palettir. Bu tutar yalnızca depolama içindir; elleçleme, yükleme, boşaltma, yeniden paletleme ve gümrükleme ayrı tekliflendirilir."
+    "a": "LondraDepo'da standart palet depolama başlangıç bedeli haftalık £4,50 + KDV / palettir. Bu tutar yalnızca depolama içindir; elleçleme, yükleme, boşaltma, yeniden paletleme ve gümrükleme ayrı tekliflendirilir."
   },
   {
     "q": "Palet depolama fiyatını etkileyen faktörler nelerdir?",
@@ -49,7 +49,7 @@ const faqs = [
     "q": "Minimum kaç palet ile çalışabilirsiniz?",
     "a": "Minimum palet miktarı ve kabul koşulları, ürün ve operasyon ihtiyaçlarına göre teklif aşamasında teyit edilir."
   },
-  { q: "10 palet bir ay depolamak ne kadar tutar?", a: "LondraDepo'da 10 standart palet 4 hafta için £140 + KDV'den başlar; %20 KDV dahil £168 tutar. Hesap, yayımlanmış haftalık palet başına £3,50 + KDV fiyatına dayanır." },
+  { q: "10 palet bir ay depolamak ne kadar tutar?", a: "LondraDepo'da 10 standart palet 4 hafta için £180 + KDV'den başlar; %20 KDV dahil £216 tutar. Hesap, yayımlanmış haftalık palet başına £4,50 + KDV fiyatına dayanır." },
   { q: "Palet depolamaya KDV ekleniyor mu?", a: "Evet. Fiyatlar KDV hariç verilir ve İngiltere standart oranı olan %20 KDV eklenir. KDV kayıtlı işletmeler genellikle bu KDV'yi geri alabilir." },
 ];
 
@@ -127,7 +127,7 @@ export default function PaletDepolamaPage() {
               <h2>İngiltere&apos;de Palet Depolama Ücreti — 2026</h2>
               <p>
                 LondraDepo&apos;da standart palet için haftalık depolama başlangıç ücreti
-                <strong>£3,50 + KDV / palet</strong> olarak uygulanır. Bu fiyat yalnızca
+                <strong>£4,50 + KDV / palet</strong> olarak uygulanır. Bu fiyat yalnızca
                 depolama başlangıç bedelidir; özel yükler ve ek operasyonlar ayrıca değerlendirilir:
               </p>
               <ul>
@@ -157,10 +157,10 @@ export default function PaletDepolamaPage() {
                 10 palet, 4 haftalık depolama senaryosu:
               </p>
               <ul>
-                <li>10 standart palet × £3,50/hafta × 4 hafta = <strong>£140 + KDV depolama başlangıç bedeli</strong></li>
+                <li>10 standart palet × £4,50/hafta × 4 hafta = <strong>£180 + KDV depolama başlangıç bedeli</strong></li>
                 <li>Mal kabul, indirme-bindirme ve elleçleme: sevkiyata özel teklif</li>
                 <li>Çıkış pick&amp;pack (sipariş bazlı): ayrıca hesaplanır</li>
-                <li><strong>Yalnızca depolama başlangıç toplamı: £140 + KDV</strong> (ek işlemler hariç)</li>
+                <li><strong>Yalnızca depolama başlangıç toplamı: £180 + KDV</strong> (ek işlemler hariç)</li>
               </ul>
 
               <h2>Palet Depolama Maliyetini Optimize Etme</h2>

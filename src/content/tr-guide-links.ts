@@ -12,7 +12,7 @@ export const GUIDE_NEXT: Record<string, GuideNext> = {
     links: [
       { href: "/ingiltere-depo", label: "İngiltere Depo hizmeti" },
       { href: "/ingiltere-3pl", label: "İngiltere 3PL depo" },
-      { href: "/palet-depolama", label: "Palet depolama (£3.50 + KDV / hafta)" },
+      { href: "/palet-depolama", label: "Palet depolama (£4.50 + KDV / hafta)" },
       { href: "/ingiltere-depo-fiyatlari", label: "İngiltere depo fiyatları" },
       { href: "/essex-depo", label: "Essex depomuz" },
       QUOTE,

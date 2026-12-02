@@ -2,11 +2,11 @@
  * Customer-finding wizard: segments, the agent task text, CSV/JSON import and the commercial priority score.
  * Pure functions only (no storage). Facts about LondraDepo are the verified ones used across the site; never add
  * partner/bonded/returns/cross-dock claims or unconfirmed prices here. The only price used is pallet storage
- * from £3.50 + VAT per pallet per week.
+ * from £4.50 + VAT per pallet per week.
  */
 
-export const PALLET_WEEK_GBP = 3.5;
-export const PALLET_MONTH_GBP = (PALLET_WEEK_GBP * 52) / 12; // ≈ £15.17
+export const PALLET_WEEK_GBP = 4.5;
+export const PALLET_MONTH_GBP = (PALLET_WEEK_GBP * 52) / 12; // ≈ £19.50
 
 export const POSITIONING_EN = "We help international brands and exporters store, fulfil and distribute their products across the UK without the cost of running their own warehouse.";
 export const POSITIONING_TR = "İngiltere'de kendi deponuzu kurmadan ürünlerinizi depolayın, siparişlerinizi hazırlayın ve İngiltere genelindeki müşterilerinize ulaştırın.";
@@ -163,7 +163,7 @@ export type Lead = Record<Col, string> & {
   fit: number;
   value: number;
   prior: number;
-  revenue: number | null; // estimated monthly storage revenue, £ ex VAT (pallets × £15.17)
+  revenue: number | null; // estimated monthly storage revenue, £ ex VAT (pallets × £19.50)
   agent: number | null;
   flags: string[];
   status: Status;
@@ -297,7 +297,7 @@ Hizmetler:
 - Amazon FBA hazırlık (etiketleme, paketleme, Amazon depolarına sevk);
 - İngiltere içi dağıtım (mağaza, toptancı, bayi, son müşteri).
 Uluslararası nakliye ve İngiltere gümrüklemesi Arca Trade Group üzerinden sağlanır.
-Standart palet depolama haftalık £3.50 + KDV'den başlar. Asgari hacim yok; tek paletle başlanabilir.
+Standart palet depolama haftalık £4.50 + KDV'den başlar. Asgari hacim yok; tek paletle başlanabilir.
 Önemli: Antrepo (bonded warehouse) değiliz. Amazon veya Shopify'ın resmi partneri değiliz. Bu iddiaları hiçbir yerde kullanma.
 
 ## Aranacak segmentler ve adetler
@@ -564,7 +564,7 @@ export function opportunityScore(l: Record<Col, string>): { score: number; grade
   return { ...opportunityFrom(met), met };
 }
 
-/** Conservative monthly storage revenue: lower bound of the pallet estimate × £15.17 (storage only, ex VAT). */
+/** Conservative monthly storage revenue: lower bound of the pallet estimate × £19.50 (storage only, ex VAT). */
 export const storageRevenue = (l: Pick<Lead, "est_pallets">): number | null => {
   const p = low(l.est_pallets);
   return p == null || p <= 0 ? null : Math.round(p * PALLET_MONTH_GBP);
@@ -698,7 +698,7 @@ Guten Tag [Name],
 
 wir haben gesehen, dass [Firma]${hook} ${body}
 
-${POSITIONING_DE} Die Palettenlagerung beginnt bei 3,50 £ zzgl. MwSt. pro Woche, ohne feste Mindestmenge; Sie können mit einer Testpalette starten.
+${POSITIONING_DE} Die Palettenlagerung beginnt bei 4,50 £ zzgl. MwSt. pro Woche, ohne feste Mindestmenge; Sie können mit einer Testpalette starten.
 
 Wäre ein kurzes Gespräch über Ihre UK-Logistik interessant? https://www.londradepo.com/de/angebot-anfordern
 Unser Team arbeitet auf Englisch und Türkisch; Sie können uns gerne auf Deutsch oder Englisch schreiben.
@@ -716,7 +716,7 @@ Merhaba [İsim],
 
 [Şirket]${hook} ${body}
 
-${POSITIONING_TR} Palet depolama haftalık £3.50 + KDV'den başlar. Asgari hacim yok; tek paletle deneyebilirsiniz.
+${POSITIONING_TR} Palet depolama haftalık £4.50 + KDV'den başlar. Asgari hacim yok; tek paletle deneyebilirsiniz.
 
 Uygunsa 15 dakikalık bir görüşmede mevcut İngiltere operasyonunuzu konuşabiliriz: https://www.londradepo.com/teklif-al
 
@@ -730,7 +730,7 @@ Hi [Name],
 
 I noticed [Company]${hook} ${body}
 
-${POSITIONING_EN} Pallet storage starts from £3.50 + VAT per week, with no fixed minimum, so you can start with a single trial pallet.
+${POSITIONING_EN} Pallet storage starts from £4.50 + VAT per week, with no fixed minimum, so you can start with a single trial pallet.
 
 Would a 15-minute call about your current UK operation be useful? https://www.londradepo.com/en/request-a-quote
 

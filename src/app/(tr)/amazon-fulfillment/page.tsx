@@ -20,7 +20,7 @@ const WHATSAPP = "https://wa.me/447554195190?text=Merhaba%2C%20Amazon%20fulfillm
 export const metadata: Metadata = {
   title: "Amazon UK Fulfillment: FBA Prep, FBM ve Depolama | LondraDepo",
   description:
-    "Amazon UK için Essex'te FBA prep, FBM sipariş karşılama ve haftalık £3,50 + KDV'den palet depolama; gümrükleme Arca'dan. Sabit minimum yok.",
+    "Amazon UK için Essex'te FBA prep, FBM sipariş karşılama ve haftalık £4,50 + KDV'den palet depolama; gümrükleme Arca'dan. Sabit minimum yok.",
   alternates: trAlternates("/amazon-fulfillment"),
   openGraph: {
     title: "Amazon İngiltere Fulfillment | LondraDepo",
@@ -167,7 +167,7 @@ export default function AmazonFulfillmentPage() {
         <TrClusterNav path="/amazon-fulfillment" />
         <PageFaq title="Amazon UK Fulfillment: Sık Sorulan Sorular" faqs={faqs} />
         <CtaCards />
-        <QuoteForm formId="tr_inline_quote" heading="Amazon Fulfillment Teklifi Alın" intro="Ürün türünüzü, yaklaşık palet veya koli sayınızı ve ihtiyacınız olan hizmetleri yazın; ekibimiz size özel teklif hazırlasın. Standart palet depolama haftalık £3,50 + KDV'den başlar." presetServices={["E-Ticaret Fulfillment", "Pick & Pack"]} />
+        <QuoteForm formId="tr_inline_quote" heading="Amazon Fulfillment Teklifi Alın" intro="Ürün türünüzü, yaklaşık palet veya koli sayınızı ve ihtiyacınız olan hizmetleri yazın; ekibimiz size özel teklif hazırlasın. Standart palet depolama haftalık £4,50 + KDV'den başlar." presetServices={["E-Ticaret Fulfillment", "Pick & Pack"]} />
       </main>
       <Footer />
       <StickyWhatsappCta />

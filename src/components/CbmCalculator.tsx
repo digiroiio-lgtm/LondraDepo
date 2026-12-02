@@ -12,7 +12,7 @@ import { quoteLink } from "@/lib/quote-params";
  */
 const PALLET_BASE_M = 0.15;
 const PALLET_FILL = 0.85;
-const RATE_GBP = 3.5;
+const RATE_GBP = 4.5;
 const PALLETS = { uk: { l: 1.2, w: 1.0 }, euro: { l: 1.2, w: 0.8 } } as const;
 const CONTAINERS = [
   { key: "20ft", m3: 33 },

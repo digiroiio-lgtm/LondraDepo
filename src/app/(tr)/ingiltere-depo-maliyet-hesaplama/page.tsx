@@ -14,7 +14,7 @@ import { trAlternates } from "@/lib/i18n";
 const PATH = "/ingiltere-depo-maliyet-hesaplama";
 const TITLE = "İngiltere Palet Depolama Maliyet Hesaplama";
 const DESCRIPTION =
-  "İngiltere palet depolama maliyetinizi hesaplayın: palet × hafta × £3,50 + KDV. KDV dahil toplamı görün, elleçleme ve fulfillment için teklif isteyin.";
+  "İngiltere palet depolama maliyetinizi hesaplayın: palet × hafta × £4,50 + KDV. KDV dahil toplamı görün, elleçleme ve fulfillment için teklif isteyin.";
 
 export const metadata: Metadata = {
   title: `${TITLE} | LondraDepo`,
@@ -24,17 +24,17 @@ export const metadata: Metadata = {
 };
 
 const faqs = [
-  { q: "İngiltere'de 1 palet depolama ne kadar?", a: "LondraDepo'da standart palet depolama haftalık palet başına £3,50 + KDV'den başlar. Örneğin 10 palet 4 hafta için £140 + KDV, KDV dahil £168 tutar." },
+  { q: "İngiltere'de 1 palet depolama ne kadar?", a: "LondraDepo'da standart palet depolama haftalık palet başına £4,50 + KDV'den başlar. Örneğin 10 palet 4 hafta için £180 + KDV, KDV dahil £216 tutar." },
   { q: "Hesaplayıcının sonucu kesin fiyat mı?", a: "Hayır. Standart paletler için başlangıç fiyatıyla yapılan bir tahmindir. Palet ölçüsü, ürün türü, depolama süresi ve işlem hacmi toplamı değiştirebilir; diğer hizmetler ayrıca tekliflendirilir." },
   { q: "Tahmine mal kabul ve teslimat dahil mi?", a: "Hayır. Mal kabul, konteyner boşaltma, pick & pack, Amazon hazırlık ve teslimat, ürünleriniz ve hacminiz netleştikten sonra ayrıca tekliflendirilir." },
   { q: "Kesin teklifi nasıl alırım?", a: "Hesaplayıcının altındaki butonla sayfadaki teklif formuna geçin ya da tahmini WhatsApp'tan gönderin. Ürün türünüzü ve ihtiyacınız olan hizmetleri yazmanız yeterlidir." },
-  { q: "Hesaplayıcı KDV'yi de gösteriyor mu?", a: "Evet. Hesaplayıcı depolama maliyetini KDV hariç gösterir ve İngiltere standart oranı olan %20 KDV'yi ekleyerek KDV dahil toplamı da verir. Örneğin 10 palet 4 hafta £140 + KDV, KDV dahil £168 tutar." },
+  { q: "Hesaplayıcı KDV'yi de gösteriyor mu?", a: "Evet. Hesaplayıcı depolama maliyetini KDV hariç gösterir ve İngiltere standart oranı olan %20 KDV'yi ekleyerek KDV dahil toplamı da verir. Örneğin 10 palet 4 hafta £180 + KDV, KDV dahil £216 tutar." },
 ];
 
 const ROWS = [
-  ["5 palet × 4 hafta", "£70,00", "£84,00"],
-  ["10 palet × 4 hafta", "£140,00", "£168,00"],
-  ["20 palet × 4 hafta", "£280,00", "£336,00"],
+  ["5 palet × 4 hafta", "£90,00", "£108,00"],
+  ["10 palet × 4 hafta", "£180,00", "£216,00"],
+  ["20 palet × 4 hafta", "£360,00", "£432,00"],
   ["50 palet × 12 hafta", "£2.100,00", "£2.520,00"],
 ];
 
@@ -56,8 +56,8 @@ export default function MaliyetHesaplamaPage() {
             <h1 className="text-3xl sm:text-4xl font-extrabold mb-4 leading-tight">{TITLE}</h1>
             <p className="text-slate-300 text-lg leading-relaxed max-w-3xl">
               Palet sayınızı ve depolama süresini girin; hesaplayıcı LondraDepo&apos;nun yayımlanmış başlangıç fiyatı olan
-              haftalık palet başına £3,50 + KDV ile İngiltere depolama maliyetinizi gösterir. Örneğin 10 palet 4 hafta için
-              £140 + KDV (KDV dahil £168) tutar.
+              haftalık palet başına £4,50 + KDV ile İngiltere depolama maliyetinizi gösterir. Örneğin 10 palet 4 hafta için
+              £180 + KDV (KDV dahil £216) tutar.
             </p>
           </div>
         </section>
@@ -75,7 +75,7 @@ export default function MaliyetHesaplamaPage() {
             <div>
               <h2 className="text-2xl font-extrabold text-[#0b2545] mb-3">Tahmin nasıl hesaplanıyor?</h2>
               <p className="text-slate-600 leading-relaxed mb-3">
-                Hesaplayıcı standart palet sayısını hafta sayısıyla ve haftalık palet başına £3,50 + KDV başlangıç fiyatımızla çarpar,
+                Hesaplayıcı standart palet sayısını hafta sayısıyla ve haftalık palet başına £4,50 + KDV başlangıç fiyatımızla çarpar,
                 ardından %20 KDV ekler. Sadece yayımlanmış fiyatımızı kullandığı için sonuç kesin teklif değil, başlangıç fiyatıdır.
               </p>
               <p className="text-slate-600 leading-relaxed">

@@ -154,7 +154,7 @@ export default function GumruklernePage() {
 
         <CtaCards />
         <RelatedLinks links={[{ href: "/ingiltere-ithalat-lojistigi", label: "İngiltere ithalat lojistiği", note: "Limandan depoya tüm süreç" }, { href: "/blog/ithalat-belgeleri", label: "İthalat belgeleri rehberi" }, { href: "/blog/antrepo-nedir", label: "Antrepo nedir?", note: "Vergisi ödenmemiş depolama farkı" }, { href: "/blog/incoterms-rehberi", label: "Incoterms rehberi" }, { href: "/blog/ingiltere-ithalat-maliyetleri", label: "İthalat maliyetleri", note: "Gümrük vergisi ve KDV" }, { href: "/teklif-al", label: "Teklif al", note: "Size özel fiyat ve plan" }]} />
-        <QuoteForm formId="tr_inline_quote" heading="Gümrükleme Teklifi Alın" intro="Ürün türünüzü, yaklaşık palet veya koli sayınızı ve ihtiyacınız olan hizmetleri yazın; ekibimiz size özel teklif hazırlasın. Standart palet depolama haftalık £3,50 + KDV'den başlar." presetServices={["Gümrükleme Koordinasyonu"]} />
+        <QuoteForm formId="tr_inline_quote" heading="Gümrükleme Teklifi Alın" intro="Ürün türünüzü, yaklaşık palet veya koli sayınızı ve ihtiyacınız olan hizmetleri yazın; ekibimiz size özel teklif hazırlasın. Standart palet depolama haftalık £4,50 + KDV'den başlar." presetServices={["Gümrükleme Koordinasyonu"]} />
       </main>
       <Footer />
       <StickyWhatsappCta />

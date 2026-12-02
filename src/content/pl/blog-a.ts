@@ -2,7 +2,7 @@ import type { EnPage } from "../en/types";
 
 /**
  * Polish blog (wave 2, part A): the blog hub and the first seven guides from src/content/en/blog.ts.
- * Facts are limited to what the EN source states: the £3.50 + VAT weekly pallet rate, the Essex warehouse in
+ * Facts are limited to what the EN source states: the £4.50 + VAT weekly pallet rate, the Essex warehouse in
  * Rayleigh, Mintsoft WMS, Arca Trade Group freight and customs, no fixed minimum, not a bonded warehouse.
  * English-only widgets (calculators, PDF checklists) are left out, and no page promises Polish-language service.
  */
@@ -71,9 +71,9 @@ export const plBlogA: EnPage[] = [
     ],
     faqs: [
       { q: "Dla kogo jest usługa magazynowa w Wielkiej Brytanii?", a: "Dla marek eksportujących do UK, sprzedawców e-commerce, hurtowników, producentów żywności i importerów, którzy potrzebują zapasu towaru na miejscu w Wielkiej Brytanii." },
-      { q: "Czy przyjmujecie towar na paletach?", a: "Tak. LondraDepo oferuje składowanie palet dla firm, które go potrzebują, w cenie od 3,50 £ + VAT za paletę tygodniowo." },
+      { q: "Czy przyjmujecie towar na paletach?", a: "Tak. LondraDepo oferuje składowanie palet dla firm, które go potrzebują, w cenie od 4,50 £ + VAT za paletę tygodniowo." },
       { q: "Czy tylko składujecie towar, czy także go dystrybuujecie?", a: "Jedno i drugie. Oprócz składowania LondraDepo zapewnia kompletację i pakowanie zamówień, fulfillment e-commerce, Amazon FBA prep oraz dystrybucję paczek i palet w UK, wszystko z jednego magazynu w Rayleigh w Essex." },
-      { q: "Ile zwykle kosztuje magazynowanie w Wielkiej Brytanii?", a: "W LondraDepo standardowe składowanie palet zaczyna się od 3,50 £ + VAT za paletę tygodniowo, więc 10 palet przez 4 tygodnie to od 140 £ + VAT. Przyjęcie towaru, fulfillment i dostawa są wyceniane osobno." },
+      { q: "Ile zwykle kosztuje magazynowanie w Wielkiej Brytanii?", a: "W LondraDepo standardowe składowanie palet zaczyna się od 4,50 £ + VAT za paletę tygodniowo, więc 10 palet przez 4 tygodnie to od 180 £ + VAT. Przyjęcie towaru, fulfillment i dostawa są wyceniane osobno." },
       { q: "Jak wybrać partnera magazynowego w UK?", a: "Porównaj operatorów pod kątem lokalizacji, wyceny poszczególnych pozycji, wglądu w stany, obsługiwanych kanałów sprzedaży, zwrotów, minimów, warunków umowy, ubezpieczenia, wsparcia celnego i referencji. Nasz przewodnik po wyborze 3PL zawiera 12 pytań do zadania." },
     ],
     related: [
@@ -139,7 +139,7 @@ export const plBlogA: EnPage[] = [
       { q: "Czym jest usługa fulfillmentu w Wielkiej Brytanii?", a: "Fulfillment to kompletacja, pakowanie i wysyłka zamówień klientów z magazynu. Operator fulfillmentu w UK przechowuje Twoje produkty w Wielkiej Brytanii i wysyła zamówienia do Twoich klientów." },
       { q: "Czy LondraDepo obsługuje Amazon FBA?", a: "Tak. W ramach usługi Amazon prep dostosowujemy produkty do wymogów FBA, etykietujemy je i wysyłamy do centrum logistycznego Amazon." },
       { q: "Czy realizujecie zamówienia z Shopify i Etsy?", a: "Tak. Zamówienia z Shopify, Etsy i innych platform e-commerce mogą zostać włączone do naszego procesu fulfillmentu w magazynie w Essex." },
-      { q: "Jakie pozycje składają się na koszt fulfillmentu w UK?", a: "Składowanie w LondraDepo zaczyna się od 3,50 £ + VAT za paletę tygodniowo. Kompletacja i pakowanie, materiały, dostawa i zwroty są wyceniane za zamówienie i sztukę, według Twoich produktów i miesięcznych wolumenów." },
+      { q: "Jakie pozycje składają się na koszt fulfillmentu w UK?", a: "Składowanie w LondraDepo zaczyna się od 4,50 £ + VAT za paletę tygodniowo. Kompletacja i pakowanie, materiały, dostawa i zwroty są wyceniane za zamówienie i sztukę, według Twoich produktów i miesięcznych wolumenów." },
       { q: "Czym fulfillment różni się od magazynowania?", a: "Magazynowanie to przyjęcie i składowanie zapasu. Fulfillment dodaje to, co dzieje się po zamówieniu klienta: kompletację, pakowanie, etykietowanie, wysyłkę i zwroty. LondraDepo zapewnia oba z tego samego magazynu w Essex." },
     ],
     related: [
@@ -277,7 +277,7 @@ export const plBlogA: EnPage[] = [
       { q: "Czy obsługę tranzytową można połączyć z Amazon prep?", a: "Tak. Gdy towar dotrze do naszego magazynu w Essex, obsługę tranzytową i przygotowanie do Amazon można zrealizować w ramach jednej operacji." },
       { q: "Czym jest cross-docking w Wielkiej Brytanii?", a: "Cross-docking to krótkie zatrzymanie towaru w magazynie w UK, jego posortowanie i oznakowanie, a potem wysyłka do klientów, innych magazynów lub Amazon zamiast długiego składowania. LondraDepo oferuje taką obsługę w Essex." },
       { q: "Komu opłaca się magazyn tranzytowy?", a: "Magazyn tranzytowy pasuje firmom, które wysyłają do UK duże dostawy hurtowe, ale sprzedają mniejsze ilości lub do wielu odbiorców, i chcą szybko podzielić towar i wysłać go dalej zamiast go składować." },
-      { q: "Czy część towaru z tranzytu można zostawić na składzie?", a: "Tak. W LondraDepo część dostawy może od razu pojechać dalej w cross-dockingu, a reszta zostaje na składzie od 3,50 £ + VAT za paletę tygodniowo i jest wydawana w miarę napływu zamówień." },
+      { q: "Czy część towaru z tranzytu można zostawić na składzie?", a: "Tak. W LondraDepo część dostawy może od razu pojechać dalej w cross-dockingu, a reszta zostaje na składzie od 4,50 £ + VAT za paletę tygodniowo i jest wydawana w miarę napływu zamówień." },
     ],
     related: [
       "/pl/uslugi-magazynowe",
@@ -299,11 +299,11 @@ export const plBlogA: EnPage[] = [
     modified: MODIFIED,
     title: "Ceny magazynowania w UK 2026: pełny przewodnik",
     description:
-      "Koszty magazynu i fulfillmentu w UK w 2026: palety od 3,50 £ + VAT tygodniowo, kompletacja, opakowania, dostawa, przyjęcie towaru i Amazon prep.",
+      "Koszty magazynu i fulfillmentu w UK w 2026: palety od 4,50 £ + VAT tygodniowo, kompletacja, opakowania, dostawa, przyjęcie towaru i Amazon prep.",
     label: "Ceny magazynowania w UK 2026",
     h1: "Ceny magazynowania w Wielkiej Brytanii w 2026 roku",
     lead:
-      "Koszty magazynowania w Wielkiej Brytanii zależą od objętości i wagi towaru, czasu, przez jaki zostaje na stanie, lokalizacji magazynu, usług dodatkowych i częstotliwości dostępu do zapasu. W LondraDepo standardowe składowanie palet zaczyna się od 3,50 £ + VAT za paletę tygodniowo; fulfillment, przyjęcie towaru, opakowania i dostawa są wyceniane dodatkowo.",
+      "Koszty magazynowania w Wielkiej Brytanii zależą od objętości i wagi towaru, czasu, przez jaki zostaje na stanie, lokalizacji magazynu, usług dodatkowych i częstotliwości dostępu do zapasu. W LondraDepo standardowe składowanie palet zaczyna się od 4,50 £ + VAT za paletę tygodniowo; fulfillment, przyjęcie towaru, opakowania i dostawa są wyceniane dodatkowo.",
     sections: [
       {
         type: "list",
@@ -329,12 +329,12 @@ export const plBlogA: EnPage[] = [
         h2: "Przykład: 10 palet, 4 tygodnie, 200 zamówień",
         head: ["Pozycja kosztowa", "Kwota"],
         rows: [
-          ["Składowanie: 10 palet × 3,50 £ × 4 tygodnie", "140 £ + VAT (cena wyjściowa)"],
+          ["Składowanie: 10 palet × 4,50 £ × 4 tygodnie", "180 £ + VAT (cena wyjściowa)"],
           ["Kompletacja i pakowanie 200 zamówień", "Wycena indywidualna"],
           ["Materiały opakowaniowe dla 200 zamówień", "Wycena indywidualna"],
           ["Dostawa", "Według stref doręczeń i profilu paczek"],
         ],
-        note: "Znana pozycja wyjściowa: 140 £ + VAT za składowanie. Łączny koszt operacji zależy od usług dodatkowych.",
+        note: "Znana pozycja wyjściowa: 180 £ + VAT za składowanie. Łączny koszt operacji zależy od usług dodatkowych.",
       },
       {
         type: "list",
@@ -348,7 +348,7 @@ export const plBlogA: EnPage[] = [
       },
     ],
     faqs: [
-      { q: "Jaka jest cena wyjściowa składowania palety w UK?", a: "Standardowe składowanie palet w LondraDepo zaczyna się od 3,50 £ + VAT za paletę tygodniowo. Usługi dodatkowe, takie jak obsługa, załadunek i koordynacja celna, są wyceniane osobno." },
+      { q: "Jaka jest cena wyjściowa składowania palety w UK?", a: "Standardowe składowanie palet w LondraDepo zaczyna się od 4,50 £ + VAT za paletę tygodniowo. Usługi dodatkowe, takie jak obsługa, załadunek i koordynacja celna, są wyceniane osobno." },
       { q: "Jak oblicza się koszt fulfillmentu w UK?", a: "Koszt fulfillmentu to suma składowania, kompletacji i pakowania za zamówienie, materiałów opakowaniowych oraz dostawy do klienta; każdą z tych pozycji wycenia się osobno." },
       { q: "Czy mogę połączyć Amazon prep i fulfillment?", a: "Tak. LondraDepo oferuje Amazon prep i fulfillment 3PL w ramach jednej operacji, dzięki czemu nie płacisz za podwójną obsługę tego samego towaru." },
       { q: "Czego nie obejmuje cena składowania palety?", a: "Stawka za składowanie obejmuje tylko składowanie. Przyjęcie towaru, rozładunek kontenera, ponowna paletyzacja, etykietowanie, kompletacja zamówień, opakowania, dostawa, zwroty i odprawa celna są wyceniane osobno dla Twojej operacji." },
@@ -364,18 +364,18 @@ export const plBlogA: EnPage[] = [
   },
   {
     slug: "/pl/blog/koszty-skladowania-palet-uk",
-    serviceBox: { href: "/pl/skladowanie-palet", title: "Szukasz składowania palet w Wielkiej Brytanii?", text: "LondraDepo składuje palety w Rayleigh w Essex, niedaleko Londynu, od 3,50 £ + VAT za paletę tygodniowo, bez stałego minimum.", cta: "Składowanie palet w UK" },
+    serviceBox: { href: "/pl/skladowanie-palet", title: "Szukasz składowania palet w Wielkiej Brytanii?", text: "LondraDepo składuje palety w Rayleigh w Essex, niedaleko Londynu, od 4,50 £ + VAT za paletę tygodniowo, bez stałego minimum.", cta: "Składowanie palet w UK" },
     kind: "article",
     parent: "/pl/blog",
     article: { ...DATE, readMins: 5, section: "Magazynowanie" },
     modified: MODIFIED,
     title: "Składowanie palet w UK: koszt palety w 2026",
     description:
-      "Składowanie palet w UK w 2026: od 3,50 £ + VAT za paletę tygodniowo, co wpływa na cenę, przykład dla 10 palet i sposoby na niższy rachunek.",
+      "Składowanie palet w UK w 2026: od 4,50 £ + VAT za paletę tygodniowo, co wpływa na cenę, przykład dla 10 palet i sposoby na niższy rachunek.",
     label: "Koszty składowania palet w UK",
     h1: "Składowanie palet w Wielkiej Brytanii: ile kosztuje paleta w 2026 roku",
     lead:
-      "Składowanie palet w Wielkiej Brytanii rozlicza się zwykle za paletę tygodniowo. W LondraDepo stawka wyjściowa za standardową paletę to 3,50 £ + VAT tygodniowo i obejmuje samo składowanie; przyjęcie towaru, obsługa oraz kompletacja i pakowanie są rozliczane osobno. Na ostateczną cenę wpływają rozmiar i waga palety, rodzaj produktu, czas składowania i częstotliwość dostępu.",
+      "Składowanie palet w Wielkiej Brytanii rozlicza się zwykle za paletę tygodniowo. W LondraDepo stawka wyjściowa za standardową paletę to 4,50 £ + VAT tygodniowo i obejmuje samo składowanie; przyjęcie towaru, obsługa oraz kompletacja i pakowanie są rozliczane osobno. Na ostateczną cenę wpływają rozmiar i waga palety, rodzaj produktu, czas składowania i częstotliwość dostępu.",
     sections: [
       {
         type: "list",
@@ -395,11 +395,11 @@ export const plBlogA: EnPage[] = [
         h2: "Przykład: 10 palet przez 4 tygodnie",
         head: ["Pozycja kosztowa", "Kwota"],
         rows: [
-          ["10 standardowych palet × 3,50 £ tygodniowo × 4 tygodnie", "140 £ + VAT"],
+          ["10 standardowych palet × 4,50 £ tygodniowo × 4 tygodnie", "180 £ + VAT"],
           ["Przyjęcie towaru, rozładunek i obsługa", "Wyceniane za dostawę"],
           ["Kompletacja i pakowanie wysyłek", "Rozliczane za zamówienie"],
         ],
-        note: "Wyjściowa kwota za samo składowanie: 140 £ + VAT, bez pozostałych czynności.",
+        note: "Wyjściowa kwota za samo składowanie: 180 £ + VAT, bez pozostałych czynności.",
       },
       {
         type: "list",
@@ -413,10 +413,10 @@ export const plBlogA: EnPage[] = [
       },
     ],
     faqs: [
-      { q: "Jaki jest tygodniowy koszt składowania jednej palety w UK?", a: "W LondraDepo standardowe składowanie palet zaczyna się od 3,50 £ + VAT za paletę tygodniowo. Stawka obejmuje samo składowanie; obsługa, załadunek, rozładunek, ponowna paletyzacja i koordynacja celna są wyceniane osobno." },
+      { q: "Jaki jest tygodniowy koszt składowania jednej palety w UK?", a: "W LondraDepo standardowe składowanie palet zaczyna się od 4,50 £ + VAT za paletę tygodniowo. Stawka obejmuje samo składowanie; obsługa, załadunek, rozładunek, ponowna paletyzacja i koordynacja celna są wyceniane osobno." },
       { q: "Od czego zależy cena składowania palet?", a: "Cena zależy od rozmiaru i wagi palety, rodzaju produktu, czasu składowania, częstotliwości dostępu do towaru, lokalizacji magazynu oraz ewentualnych usług dodatkowych, takich jak przepakowanie czy etykietowanie." },
       { q: "Czy do składowania palet w UK wymagana jest minimalna ilość?", a: "W LondraDepo nie ma stałego minimum. Warunki przyjęcia towaru potwierdzamy na etapie wyceny, na podstawie Twoich produktów i potrzeb operacyjnych." },
-      { q: "Ile kosztuje składowanie 10 palet przez miesiąc?", a: "W LondraDepo 10 standardowych palet przez 4 tygodnie to od 140 £ + VAT, czyli 168 £ z 20% VAT, według opublikowanej stawki 3,50 £ + VAT za paletę tygodniowo." },
+      { q: "Ile kosztuje składowanie 10 palet przez miesiąc?", a: "W LondraDepo 10 standardowych palet przez 4 tygodnie to od 180 £ + VAT, czyli 216 £ z 20% VAT, według opublikowanej stawki 4,50 £ + VAT za paletę tygodniowo." },
       { q: "Czy do składowania palet doliczany jest VAT?", a: "Tak. Ceny podajemy bez VAT, a VAT jest doliczany według brytyjskiej stawki podstawowej 20%. Firmy zarejestrowane jako podatnicy VAT w UK zwykle mogą go odzyskać." },
     ],
     related: [
@@ -485,7 +485,7 @@ export const plBlogA: EnPage[] = [
       },
     ],
     faqs: [
-      { q: "Ile wynoszą opłaty Amazon FBA w Wielkiej Brytanii?", a: "Amazon publikuje opłaty FBA dla UK na swojej stronie z cennikiem: opłatę za fulfillment za sztukę według rozmiaru i wagi, miesięczne opłaty za składowanie, ewentualne opłaty za składowanie długoterminowe i prowizję od sprzedaży. Amazon regularnie je zmienia, więc sprawdź aktualną stronę i porównaj ze składowaniem 3PL od 3,50 £ + VAT za paletę tygodniowo w LondraDepo." },
+      { q: "Ile wynoszą opłaty Amazon FBA w Wielkiej Brytanii?", a: "Amazon publikuje opłaty FBA dla UK na swojej stronie z cennikiem: opłatę za fulfillment za sztukę według rozmiaru i wagi, miesięczne opłaty za składowanie, ewentualne opłaty za składowanie długoterminowe i prowizję od sprzedaży. Amazon regularnie je zmienia, więc sprawdź aktualną stronę i porównaj ze składowaniem 3PL od 4,50 £ + VAT za paletę tygodniowo w LondraDepo." },
       { q: "Czy zapas z centrum Amazon w UK można sprzedawać na rynkach Amazon w UE?", a: "Nie bez przekroczenia granicy celnej. Przesunięcie towaru z Wielkiej Brytanii do UE to eksport z UK i import do UE, ze zgłoszeniami, cłem i VAT. Większość sprzedawców utrzymuje osobne zapasy w UK i w UE; LondraDepo obsługuje stronę brytyjską z Essex." },
       { q: "Jaka jest przewaga fulfillmentu 3PL nad Amazon FBA?", a: "W fulfillmencie 3PL możesz obsługiwać kanały poza Amazon, takie jak własny sklep, Etsy i klienci B2B, z jednego magazynu, dopasować opakowania i uniknąć opłat Amazon za składowanie długoterminowe." },
       { q: "Czy można korzystać jednocześnie z Amazon FBA i 3PL w UK?", a: "Tak. W modelu hybrydowym część produktów jest w FBA, a część realizuje operator 3PL, co może pomóc zarówno w kosztach, jak i w zasięgu sprzedaży." },
@@ -516,7 +516,7 @@ export const plBlogA: EnPage[] = [
     facts: [
       "15 praktycznych przewodników, aktualizacja: listopad 2026",
       "Tematy: koszty magazynowania, fulfillment, Amazon, import, wybór 3PL",
-      "Składowanie palet od 3,50 £ + VAT za paletę tygodniowo",
+      "Składowanie palet od 4,50 £ + VAT za paletę tygodniowo",
       "Magazyn: Unit 19 Arterial Park, Rayleigh, Essex SS6 7FY",
     ],
     sections: [
@@ -526,7 +526,7 @@ export const plBlogA: EnPage[] = [
         intro: "Dopiero zaczynasz z magazynowaniem w UK? Te trzy przewodniki omawiają podstawy, koszty i sposób porównywania operatorów.",
         items: [
           { href: "/pl/blog/przewodnik-magazynowanie-uk", title: "Usługi magazynowe w Wielkiej Brytanii: kompletny przewodnik", text: "Co obejmują usługi magazynowe w UK, dla kogo są, jak działają krok po kroku i jak wybrać partnera.", tag: "Magazynowanie" },
-          { href: "/pl/blog/ceny-magazynowania-uk-2026", title: "Ceny magazynowania w Wielkiej Brytanii w 2026 roku", text: "Palety od 3,50 £ + VAT tygodniowo, pick and pack, opakowania, dostawa, przyjęcie towaru i Amazon prep.", tag: "Magazynowanie" },
+          { href: "/pl/blog/ceny-magazynowania-uk-2026", title: "Ceny magazynowania w Wielkiej Brytanii w 2026 roku", text: "Palety od 4,50 £ + VAT tygodniowo, pick and pack, opakowania, dostawa, przyjęcie towaru i Amazon prep.", tag: "Magazynowanie" },
           { href: "/pl/blog/jak-wybrac-3pl-w-uk", title: "Jak wybrać magazyn 3PL w UK: 12 pytań", text: "Lokalizacja, ceny, wgląd w stany, kanały, zwroty, minima, umowa, ubezpieczenie i wsparcie celne.", tag: "Wybór partnera" },
         ],
       },
@@ -534,7 +534,7 @@ export const plBlogA: EnPage[] = [
         type: "links",
         h2: "Magazynowanie i koszty składowania",
         items: [
-          { href: "/pl/blog/koszty-skladowania-palet-uk", title: "Składowanie palet w UK: ile kosztuje paleta w 2026 roku", text: "Od 3,50 £ + VAT za paletę tygodniowo, co wpływa na cenę, przykład dla 10 palet i sposoby na niższy rachunek.", tag: "Magazynowanie" },
+          { href: "/pl/blog/koszty-skladowania-palet-uk", title: "Składowanie palet w UK: ile kosztuje paleta w 2026 roku", text: "Od 4,50 £ + VAT za paletę tygodniowo, co wpływa na cenę, przykład dla 10 palet i sposoby na niższy rachunek.", tag: "Magazynowanie" },
           { href: "/pl/blog/magazyn-tranzytowy-w-uk", title: "Czym jest magazyn tranzytowy w Wielkiej Brytanii?", text: "Cross-docking a zwykłe składowanie: jak przebiega proces i którym firmom się opłaca.", tag: "Magazynowanie" },
         ],
       },
@@ -572,7 +572,7 @@ export const plBlogA: EnPage[] = [
       { q: "Który przewodnik wyjaśnia cło i VAT importowy?", a: "Przewodnik o kosztach importu do UK wyjaśnia cło, VAT importowy wynoszący zwykle 20% wartości z cłem i transportem oraz odroczone rozliczenie VAT. Przewodnik o imporcie omawia GB EORI, kody towarów i zgłoszenia celne." },
       { q: "Który przewodnik opisuje przygotowanie towaru do Amazon FBA?", a: "Przewodnik Amazon prep opisuje proces krok po kroku, a lista kontrolna Amazon FBA prep obejmuje przygotowanie sztuk, etykiety kartonów i dostawę do centrów Amazon w Wielkiej Brytanii." },
       { q: "Kto pisze przewodniki LondraDepo?", a: "Przewodniki powstają na podstawie doświadczeń z prowadzenia magazynu LondraDepo w Rayleigh w Essex. Autorem jest Sertaç Yılmaz, założyciel i współzałożyciel Arca Trade Group, a recenzentem kierownik operacyjny Yusuf Barış." },
-      { q: "Który przewodnik pomoże porównać ceny składowania palet?", a: "Przewodnik o kosztach składowania palet w UK wyjaśnia, z czego składa się cena, a LondraDepo podaje stawkę od 3,50 £ + VAT za paletę tygodniowo, bez stałego minimum. Przyjęcie towaru i wysyłka są wyceniane osobno." },
+      { q: "Który przewodnik pomoże porównać ceny składowania palet?", a: "Przewodnik o kosztach składowania palet w UK wyjaśnia, z czego składa się cena, a LondraDepo podaje stawkę od 4,50 £ + VAT za paletę tygodniowo, bez stałego minimum. Przyjęcie towaru i wysyłka są wyceniane osobno." },
     ],
     related: ["/pl/magazyn-w-wielkiej-brytanii", "/pl/fulfillment-wielka-brytania", "/pl/import-do-wielkiej-brytanii", "/pl/amazon-fba-prep", "/pl/studia-przypadkow"],
     cta: { h2: "Chcesz porozmawiać o swoich produktach?", text: "Napisz, co sprzedajesz, jakie masz wolumeny i kanały sprzedaży, a zaproponujemy rozwiązanie w Wielkiej Brytanii." },

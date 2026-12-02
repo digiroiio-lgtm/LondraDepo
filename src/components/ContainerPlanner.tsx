@@ -9,7 +9,7 @@ import { quoteLink } from "@/lib/quote-params";
 /**
  * Container arrival planner. Produces a suggested planning timeline from the ETA.
  * Uses only published facts: road distances from SS6 7FY, the import steps in the UK
- * importing guide, the unloading process and the £3.50 + VAT pallet storage rate.
+ * importing guide, the unloading process and the £4.50 + VAT pallet storage rate.
  * Planning dates are suggestions, not operational commitments.
  */
 
@@ -27,7 +27,7 @@ const ROUTE: Record<Exclude<Port, "other">, { miles: number; km: number; mins: {
 
 /** Floor positions for standard UK pallets (1200 × 1000 mm), single-stacked: a common rule of thumb. */
 const DEFAULT_PALLETS: Record<Box, number> = { "20": 10, "40": 20, "40hc": 20, lcl: 4 };
-const RATE = 3.5;
+const RATE = 4.5;
 
 const T = {
   en: {
@@ -60,7 +60,7 @@ const T = {
       crossdock: "Sent on to your UK customers or to Amazon.",
       both: "Part stored, part sent straight on to customers or Amazon.",
     },
-    storage: (n: number, w: string) => `Storage for ${n} pallets starts from ${w} + VAT per week (£3.50 + VAT per pallet per week).`,
+    storage: (n: number, w: string) => `Storage for ${n} pallets starts from ${w} + VAT per week (£4.50 + VAT per pallet per week).`,
     note: "Suggested planning dates, not guaranteed timings. Port release, customs checks and haulage availability can change them.",
     quote: "Get an unloading quote with this plan", wa: "Send this plan on WhatsApp", print: "Print or save as PDF",
     locale: "en-GB",
@@ -95,7 +95,7 @@ const T = {
       crossdock: "UK müşterilerinize veya Amazon'a sevk edilir.",
       both: "Bir kısmı depolanır, bir kısmı doğrudan müşterilere veya Amazon'a sevk edilir.",
     },
-    storage: (n: number, w: string) => `${n} palet için depolama haftalık ${w} + KDV'den başlar (palet başına haftalık £3,50 + KDV).`,
+    storage: (n: number, w: string) => `${n} palet için depolama haftalık ${w} + KDV'den başlar (palet başına haftalık £4,50 + KDV).`,
     note: "Önerilen planlama tarihleridir, garanti edilen süreler değildir. Liman tahliyesi, gümrük kontrolleri ve taşıma müsaitliği bunları değiştirebilir.",
     quote: "Bu planla boşaltma teklifi iste", wa: "Planı WhatsApp'tan gönder", print: "Yazdır veya PDF olarak kaydet",
     locale: "tr-TR",

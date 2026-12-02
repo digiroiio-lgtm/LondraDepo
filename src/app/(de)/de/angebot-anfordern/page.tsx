@@ -15,7 +15,7 @@ import { UI } from "@/i18n/ui";
 const PATH = "/de/angebot-anfordern";
 const TITLE = "Angebot anfordern: Lager in Großbritannien";
 const DESCRIPTION =
-  "Angebot für Lagerung, Palettenlager, Containerentladung, Fulfillment, Amazon FBA Prep oder Distribution in UK. Paletten ab 3,50 £ zzgl. MwSt. pro Woche.";
+  "Angebot für Lagerung, Palettenlager, Containerentladung, Fulfillment, Amazon FBA Prep oder Distribution in UK. Paletten ab 4,50 £ zzgl. MwSt. pro Woche.";
 
 export const metadata: Metadata = {
   title: `${TITLE} | LondraDepo`,
@@ -66,7 +66,7 @@ export default function AngebotAnfordernPage() {
             </nav>
             <h1 className="text-3xl sm:text-4xl font-extrabold text-[#0b2545] leading-tight mb-4 max-w-3xl">Angebot für Lagerung in Großbritannien anfordern</h1>
             <p className="text-lg text-slate-700 leading-relaxed max-w-3xl">
-              {"Beschreiben Sie, was Sie in Großbritannien lagern, versenden oder verteilen möchten. LondraDepo betreibt ein Lager in Unit 19 Arterial Park, Rayleigh, Essex. Die Lagerung einer Standardpalette beginnt bei 3,50 £ zzgl. MwSt. pro Woche; Wareneingang, Handling, Fulfillment und Zustellung kalkulieren wir für Ihren konkreten Ablauf."}
+              {"Beschreiben Sie, was Sie in Großbritannien lagern, versenden oder verteilen möchten. LondraDepo betreibt ein Lager in Unit 19 Arterial Park, Rayleigh, Essex. Die Lagerung einer Standardpalette beginnt bei 4,50 £ zzgl. MwSt. pro Woche; Wareneingang, Handling, Fulfillment und Zustellung kalkulieren wir für Ihren konkreten Ablauf."}
             </p>
           </div>
         </div>

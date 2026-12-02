@@ -21,14 +21,14 @@ const WHATSAPP = "https://wa.me/447554195190?text=Merhaba%2C%20depo%20maliyet%20
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: "İngiltere Depo Fiyatları 2026: Palet £3,50/Hafta | LondraDepo",
+  title: "İngiltere Depo Fiyatları 2026: Palet £4,50/Hafta | LondraDepo",
   description:
-    "İngiltere'de palet depolama haftalık £3,50 + KDV'den: 10 palet 4 hafta £140 + KDV. Mal kabul, pick & pack ve teslimat kalemleri tek tabloda; hemen hesaplayın.",
+    "İngiltere'de palet depolama haftalık £4,50 + KDV'den: 10 palet 4 hafta £180 + KDV. Mal kabul, pick & pack ve teslimat kalemleri tek tabloda; hemen hesaplayın.",
   alternates: trAlternates("/blog/ingiltere-depo-fiyatlari-2026"),
   openGraph: {
-    title: "İngiltere Depo Fiyatları 2026: Palet £3,50/Hafta",
+    title: "İngiltere Depo Fiyatları 2026: Palet £4,50/Hafta",
     description:
-      "Palet depolama haftalık £3,50 + KDV'den. Maliyet kalemleri, örnek hesap ve ücretsiz hesaplayıcı.",
+      "Palet depolama haftalık £4,50 + KDV'den. Maliyet kalemleri, örnek hesap ve ücretsiz hesaplayıcı.",
     url: PAGE_URL,
     siteName: "LondraDepo.com",
     ...ogLocale("tr"),
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     "q": "İngiltere'de 1 palet depolama maliyeti ne kadardır?",
-    "a": "LondraDepo standart palet depolama başlangıç fiyatı haftalık £3,50 + KDV / palettir. Elleçleme, yükleme ve gümrükleme gibi ek hizmetler ayrıca tekliflendirilir."
+    "a": "LondraDepo standart palet depolama başlangıç fiyatı haftalık £4,50 + KDV / palettir. Elleçleme, yükleme ve gümrükleme gibi ek hizmetler ayrıca tekliflendirilir."
   },
   {
     "q": "İngiltere fulfillment maliyeti nasıl hesaplanır?",
@@ -136,7 +136,7 @@ export default function DepoFiyatlariPage() {
               <h2>Palet Depolama Maliyetleri — 2026 Karşılaştırması</h2>
               <p>
                 LondraDepo&apos;da standart palet depolama başlangıç bedeli haftalık
-                <strong>£3,50 + KDV / palet</strong> olarak sunulur. Özel ürün koşulları,
+                <strong>£4,50 + KDV / palet</strong> olarak sunulur. Özel ürün koşulları,
                 elleçleme, indirme-bindirme, yeniden paletleme ve gümrükleme
                 ayrıca tekliflendirilir.
               </p>
@@ -178,11 +178,11 @@ export default function DepoFiyatlariPage() {
                 10 standart palet ve 4 haftalık depolama için başlangıç hesabı (200 siparişin diğer maliyetleri ayrıca tekliflendirilir):
               </p>
               <ul>
-                <li>10 palet × £3,50/hafta × 4 hafta = <strong>£140 + KDV depolama başlangıç bedeli</strong></li>
+                <li>10 palet × £4,50/hafta × 4 hafta = <strong>£180 + KDV depolama başlangıç bedeli</strong></li>
                 <li>200 sipariş için pick&amp;pack: özel teklif</li>
                 <li>200 sipariş için paketleme materyali: özel teklif</li>
                 <li>Kargo: teslimat bölgeleri ve paket özelliklerine göre özel teklif</li>
-                <li><strong>Bilinen başlangıç kalemi: £140 + KDV depolama</strong>; toplam operasyon bedeli ek hizmetlere göre belirlenir.</li>
+                <li><strong>Bilinen başlangıç kalemi: £180 + KDV depolama</strong>; toplam operasyon bedeli ek hizmetlere göre belirlenir.</li>
               </ul>
 
               <h2>Maliyet Optimizasyon Önerileri</h2>

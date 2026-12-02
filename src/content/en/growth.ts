@@ -1220,7 +1220,7 @@ export const calculatorPages: EnPage[] = [
           ["5 × 4 weeks", "£90.00", "£108.00"],
           ["10 × 4 weeks", "£180.00", "£216.00"],
           ["20 × 4 weeks", "£360.00", "£432.00"],
-          ["50 × 12 weeks", "£2,100.00", "£2,520.00"],
+          ["50 × 12 weeks", "£2,700.00", "£3,240.00"],
         ],
         note: "Starting-price examples for standard pallets. Other services are quoted separately.",
       },

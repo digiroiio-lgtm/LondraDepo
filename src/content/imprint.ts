@@ -52,8 +52,8 @@ const T = {
     ch: "Eintrag bei Companies House (13247691)", bifa: "Eintrag im BIFA-Mitgliederverzeichnis",
   },
   fr: {
-    title: "Mentions légales : Arca Trade Group Ltd et LondraDepo", h1: "Mentions légales",
-    description: "Mentions légales de LondraDepo.com : Arca Trade Group Ltd, siège, numéros d'immatriculation et de TVA, dirigeant, coordonnées et caractéristiques de l'entrepôt dans l'Essex.",
+    title: "Mentions légales : Arca Trade Group Ltd", h1: "Mentions légales",
+    description: "Mentions légales de LondraDepo.com : Arca Trade Group Ltd, siège, numéros d'immatriculation et de TVA, dirigeant, coordonnées et entrepôt dans l'Essex.",
     lead: "LondraDepo.com est exploité par Arca Trade Group Ltd, société enregistrée en Angleterre et au Pays de Galles. Vous trouverez ci-dessous les informations sur l'entreprise, nos coordonnées et les caractéristiques de notre entrepôt de Rayleigh, dans l'Essex.",
     company: "Informations sur l'entreprise", warehouse: "Caractéristiques techniques de l'entrepôt", sources: "Vérifier nos immatriculations",
     warehouseNote: "Les surfaces sont des surfaces intérieures brutes, d'après la brochure de location du bâtiment.",

@@ -1,8 +1,8 @@
 # LondraDepo.com
 
-> UK warehousing, pallet storage, container unloading, ecommerce fulfilment, Amazon FBA prep and UK distribution from Rayleigh, Essex, near London, for Turkish and international businesses. Operated by Arca Trade Group Ltd. Turkish site at /, English at /en, Polish at /pl, German at /de.
+> UK warehousing, pallet storage, container unloading, ecommerce fulfilment, Amazon FBA prep and UK distribution from Rayleigh, Essex, near London, for Turkish and international businesses. Operated by Arca Trade Group Ltd. Turkish site at /, English at /en, Polish at /pl, German at /de, French at /fr.
 
-Last updated: 2026-12-02. 286 pages. Full text with every page's summary and FAQs: https://www.londradepo.com/llms-full.txt
+Last updated: 2026-12-02. 306 pages. Full text with every page's summary and FAQs: https://www.londradepo.com/llms-full.txt
 
 ## Key facts
 
@@ -17,7 +17,7 @@ Last updated: 2026-12-02. 286 pages. Full text with every page's summary and FAQ
 - Services: goods-in, pallet and carton storage, FCL/LCL container unloading, pick and pack, ecommerce fulfilment (Shopify, Amazon FBM, B2B), Amazon FBA prep, UK distribution. International freight and UK customs clearance are provided by Arca Trade Group.
 - Not a bonded (customs) warehouse: goods are stored after UK customs clearance.
 - Not an official Amazon or Shopify partner; LondraDepo provides independent storage and fulfilment.
-- Languages: Turkish site at /, English site at /en (UK spelling), Polish site at /pl, German site at /de; equivalent pages are linked by reciprocal hreflang.
+- Languages: Turkish site at /, English site at /en (UK spelling), Polish site at /pl, German site at /de, French site at /fr; equivalent pages are linked by reciprocal hreflang.
 
 ## English pages (/en)
 
@@ -372,3 +372,34 @@ Last updated: 2026-12-02. 286 pages. Full text with every page's summary and FAQ
 - [Allgemeine Geschäftsbedingungen](https://www.londradepo.com/de/agb): Allgemeine Bedingungen für Lagerung, Fulfillment, Warenhandling, Zollkoordination und Distribution der Arca Trade Group Ltd unter der Marke LondraDepo.com. (pair: https://www.londradepo.com/en/terms-and-conditions)
 - [Impressum: Arca Trade Group Ltd und LondraDepo](https://www.londradepo.com/de/impressum): Impressum von LondraDepo.com: Arca Trade Group Ltd, Sitz, Handelsregister- und USt-Nummer, Geschäftsführer, Kontaktdaten und technische Daten des Lagers in Essex. (pair: https://www.londradepo.com/en/imprint)
 - [Angebot anfordern: Lager in Großbritannien](https://www.londradepo.com/de/angebot-anfordern): Angebot für Lagerung, Palettenlager, Containerentladung, Fulfillment, Amazon FBA Prep oder Distribution in UK. Paletten ab 3,50 £ zzgl. MwSt. pro Woche. (pair: https://www.londradepo.com/en/request-a-quote)
+
+## French pages (/fr)
+
+### Home
+
+- [Entrepôt au Royaume-Uni, fulfillment et distribution](https://www.londradepo.com/fr): Entrepôt 3PL à Rayleigh, Essex : palettes dès 3,50 £ HT par semaine, déchargement de conteneurs, fulfillment e-commerce et distribution au Royaume-Uni. (pair: https://www.londradepo.com/en)
+
+### Services and locations
+
+- [Entrepôt au Royaume-Uni pour entreprises françaises](https://www.londradepo.com/fr/entrepot-pour-entreprises-francaises): Entrepôt au Royaume-Uni pour entreprises françaises : dédouanement, stockage à Essex et distribution. Palettes dès 3,50 £ HT par semaine, sans minimum fixe.
+- [Entrepôt au Royaume-Uni près de Londres | Essex](https://www.londradepo.com/fr/entrepot-royaume-uni): Entrepôt au Royaume-Uni à Rayleigh, Essex : réception, stockage, Mintsoft WMS, préparation de commandes et distribution. Palettes dès 3,50 £ HT par semaine. (pair: https://www.londradepo.com/en/uk-warehousing)
+- [Logistique 3PL au Royaume-Uni | Entrepôt Essex](https://www.londradepo.com/fr/logistique-3pl-royaume-uni): Logistique 3PL au Royaume-Uni depuis Rayleigh, Essex : réception, stockage, préparation de commandes et livraison. Palettes dès 3,50 £ HT par semaine. (pair: https://www.londradepo.com/en/3pl-uk)
+- [Stockage de palettes au Royaume-Uni | Essex](https://www.londradepo.com/fr/stockage-palettes-royaume-uni): Stockage de palettes au Royaume-Uni à Rayleigh, Essex : 3,50 £ HT par palette et par semaine, réception de conteneurs, rapports et expédition B2B. (pair: https://www.londradepo.com/en/pallet-storage)
+- [Tarifs d'entreposage au Royaume-Uni 2026](https://www.londradepo.com/fr/tarifs-entreposage-royaume-uni): Tarifs d'entreposage au Royaume-Uni : 3,50 £ HT par palette et par semaine, exemples pour 5, 10 et 20 palettes et chaque poste d'un devis 3PL. (pair: https://www.londradepo.com/en/uk-warehousing-pricing)
+- [Fulfillment au Royaume-Uni pour marques importées](https://www.londradepo.com/fr/fulfillment-royaume-uni): Fulfillment au Royaume-Uni depuis Essex : picking, emballage de marque, Amazon FBA prep, commandes Shopify, retours et stock Mintsoft WMS. Sans minimum. (pair: https://www.londradepo.com/en/uk-fulfilment)
+- [Logistique e-commerce au Royaume-Uni, Essex](https://www.londradepo.com/fr/logistique-ecommerce-royaume-uni): Logistique e-commerce au Royaume-Uni depuis Essex : stockage, expédition et retours pour Shopify, Amazon FBM et autres canaux, stock dans Mintsoft WMS. (pair: https://www.londradepo.com/en/uk-ecommerce-logistics)
+- [Préparation de commandes au Royaume-Uni, Essex](https://www.londradepo.com/fr/preparation-de-commandes): Préparation de commandes au Royaume-Uni depuis Essex (pick and pack) : prélèvement, emballage, étiquettes et retours, tarif établi par commande. (pair: https://www.londradepo.com/en/pick-and-pack)
+- [Préparation Amazon FBA au Royaume-Uni, sans minimum](https://www.londradepo.com/fr/preparation-amazon-fba-royaume-uni): Préparation Amazon FBA au Royaume-Uni depuis Essex : étiquetage FNSKU, contrôles, emballage et livraison aux centres Amazon UK. Sans minimum fixe. (pair: https://www.londradepo.com/en/amazon-prep-uk)
+- [Calculateur CBM : cartons, palettes et conteneurs](https://www.londradepo.com/fr/calculateur-cbm-palettes): Calculateur CBM gratuit : dimensions et cartons donnent le volume en m³, le poids, les palettes UK ou Euro et le remplissage d'un conteneur. (pair: https://www.londradepo.com/en/cbm-pallet-calculator)
+- [Calculateur de stockage de palettes au Royaume-Uni](https://www.londradepo.com/fr/calculateur-cout-stockage): Calculateur de coût de stockage de palettes au Royaume-Uni : palettes × semaines à 3,50 £ HT, TVA affichée, puis demandez un devis complet. (pair: https://www.londradepo.com/en/uk-storage-cost-calculator)
+- [Planificateur d'arrivée de conteneur au Royaume-Uni](https://www.londradepo.com/fr/planificateur-arrivee-conteneur): Planificateur d'arrivée de conteneur au Royaume-Uni : port, taille, ETA et dédouanement, puis une checklist datée jusqu'au déchargement dans l'Essex. (pair: https://www.londradepo.com/en/container-arrival-planner)
+
+### Company and legal
+
+- [À propos de LondraDepo : entrepôt au Royaume-Uni](https://www.londradepo.com/fr/a-propos): Découvrez LondraDepo, entrepôt au Royaume-Uni exploité par Arca Trade Group Ltd, membre de la BIFA, à Rayleigh (Essex), pour les marques internationales. (pair: https://www.londradepo.com/en/about-us)
+- [Contacter un entrepôt au Royaume-Uni : LondraDepo](https://www.londradepo.com/fr/contact): Contacter un entrepôt au Royaume-Uni : LondraDepo, WhatsApp ou téléphone au +44 7554 195190. Entrepôt à Rayleigh, Essex SS6 7FY, pour devis et échanges. (pair: https://www.londradepo.com/en/contact)
+- [Politique de confidentialité](https://www.londradepo.com/fr/politique-de-confidentialite): Comment LondraDepo.com (Arca Trade Group Ltd) collecte, utilise et protège les données personnelles selon UK GDPR et PECR, et comment exercer vos droits. (pair: https://www.londradepo.com/en/privacy-policy)
+- [Politique de cookies](https://www.londradepo.com/fr/politique-de-cookies): Cookies utilisés par LondraDepo.com (nécessaires, d'analyse, marketing), conservation de votre consentement et modification de vos préférences. (pair: https://www.londradepo.com/en/cookie-policy)
+- [Conditions générales](https://www.londradepo.com/fr/conditions-generales): Conditions générales de stockage, fulfillment, manutention, coordination douanière et distribution d'Arca Trade Group Ltd sous la marque LondraDepo.com. (pair: https://www.londradepo.com/en/terms-and-conditions)
+- [Mentions légales : Arca Trade Group Ltd](https://www.londradepo.com/fr/mentions-legales): Mentions légales de LondraDepo.com : Arca Trade Group Ltd, siège, numéros d'immatriculation et de TVA, dirigeant, coordonnées et entrepôt dans l'Essex. (pair: https://www.londradepo.com/en/imprint)
+- [Demande de devis : entrepôt au Royaume-Uni](https://www.londradepo.com/fr/demande-de-devis): Devis pour le stockage, le déchargement de conteneurs, le fulfillment, Amazon FBA ou la distribution au UK. Palettes dès 3,50 £ HT par semaine. (pair: https://www.londradepo.com/en/request-a-quote)

@@ -15,7 +15,7 @@ Last updated: 2026-12-02. Generated from the live page content: every page in th
 - Services: goods-in, pallet and carton storage, FCL/LCL container unloading, pick and pack, ecommerce fulfilment (Shopify, Amazon FBM, B2B), Amazon FBA prep, UK distribution. International freight and UK customs clearance are provided by Arca Trade Group.
 - Not a bonded (customs) warehouse: goods are stored after UK customs clearance.
 - Not an official Amazon or Shopify partner; LondraDepo provides independent storage and fulfilment.
-- Languages: Turkish site at /, English site at /en (UK spelling), Polish site at /pl, German site at /de; equivalent pages are linked by reciprocal hreflang.
+- Languages: Turkish site at /, English site at /en (UK spelling), Polish site at /pl, German site at /de, French site at /fr; equivalent pages are linked by reciprocal hreflang.
 
 # English pages
 
@@ -4507,3 +4507,296 @@ Q: Kann das Angebot auch Transport und Zollabfertigung umfassen?
 A: Ja. Die Arca Trade Group, Betreiber von LondraDepo und BIFA-Mitglied, kann internationalen Transport per See, Luft, Straße oder Schiene und die britische Zollabfertigung zusammen mit dem Lager anbieten. Sie können auch nur die Lagerung anfragen.
 Q: In welcher Sprache kann ich das Formular ausfüllen?
 A: Sie können Ihre Anfrage auf Deutsch oder Englisch schreiben. Unser Team in Großbritannien arbeitet auf Englisch und Türkisch, daher erstellen wir das Angebot auf Englisch.
+
+# French pages (Pages en français)
+
+## Entrepôt au Royaume-Uni, fulfillment et distribution
+URL: https://www.londradepo.com/fr
+English version: https://www.londradepo.com/en
+Summary: Entrepôt 3PL à Rayleigh, Essex : palettes dès 3,50 £ HT par semaine, déchargement de conteneurs, fulfillment e-commerce et distribution au Royaume-Uni.
+Short answer: LondraDepo est un entrepôt 3PL (prestataire logistique tiers) situé à Unit 19 Arterial Park, Rayleigh, dans l'Essex. Exploité par Arca Trade Group Ltd, nous déchargeons les conteneurs, stockons les marchandises sur palettes ou en rayonnage à partir de 3,50 £ HT par palette et par semaine, préparons les commandes et livrons dans tout le Royaume-Uni. Les entreprises internationales peuvent ainsi vendre au Royaume-Uni sans ouvrir leur propre entrepôt ni recruter sur place.
+Q: Où se trouve l'entrepôt LondraDepo ?
+A: Notre entrepôt est situé à Unit 19 Arterial Park, Arterial Road, Rayleigh, Essex SS6 7FY, Royaume-Uni. Par la route, il se trouve à environ 13 miles de London Gateway, 16 miles de Tilbury, 37 miles du centre de Londres et 62 miles de Felixstowe.
+Q: Quel est le prix d'entrée pour stocker des palettes chez LondraDepo ?
+A: Le stockage standard de palettes commence à 3,50 £ HT par palette et par semaine, soit 140 £ HT pour 10 palettes pendant quatre semaines. Le déchargement, la préparation, le fulfillment et la livraison sont chiffrés séparément selon vos produits et vos volumes.
+Q: Pouvez-vous acheminer des marchandises depuis l'étranger jusqu'au Royaume-Uni ?
+A: Le service d'entreposage de LondraDepo commence à l'arrivée des marchandises au Royaume-Uni. Le fret international par mer, air, route et rail ainsi que le dédouanement sont proposés par notre maison mère Arca Trade Group, ce qui permet de chiffrer transport et stockage ensemble. Vous pouvez aussi utiliser votre propre transitaire.
+Q: Pouvez-vous gérer les commandes Shopify et Amazon ?
+A: Oui. Nous stockons le stock et préparons les commandes pour les entreprises qui vendent sur Shopify et Amazon (FBM), et nous préparons le stock pour Amazon FBA. LondraDepo n'est pas un partenaire officiel de Shopify ni d'Amazon.
+Q: Existe-t-il un volume minimum ?
+A: Il n'existe pas de quantité minimale fixe de palettes. Les entreprises peuvent commencer avec un petit volume test puis augmenter progressivement ; les conditions d'acceptation sont confirmées au stade du devis.
+Q: LondraDepo est-il un entrepôt sous douane ?
+A: Non. LondraDepo n'est pas un entrepôt sous douane ni un entrepôt sous statut d'entrepôt agréé par HMRC. Les marchandises sont stockées après avoir été dédouanées et mises en libre pratique au Royaume-Uni.
+
+## Entrepôt au Royaume-Uni pour entreprises françaises
+URL: https://www.londradepo.com/fr/entrepot-pour-entreprises-francaises
+Summary: Entrepôt au Royaume-Uni pour entreprises françaises : dédouanement, stockage à Essex et distribution. Palettes dès 3,50 £ HT par semaine, sans minimum fixe.
+Short answer: Depuis le Brexit, chaque envoi depuis la France doit être dédouané. Plutôt que d'expédier chaque commande séparément, vous pouvez acheminer une partie plus importante, la dédouaner une fois et la conserver dans un entrepôt britannique. LondraDepo, à Rayleigh dans l'Essex, reçoit les livraisons depuis la France et l'UE, stocke à partir de 3,50 £ HT par palette et par semaine, sans minimum fixe, et traite vos commandes B2B et e-commerce.
+Q: Pourquoi un entrepôt au Royaume-Uni est-il utile à une entreprise française ?
+A: Depuis le Brexit, chaque envoi depuis la France nécessite une déclaration en douane. Si vous expédiez une partie plus importante et conservez le stock au Royaume-Uni, vous dédouanez une seule fois puis livrez vos clients depuis un entrepôt local.
+Q: Faut-il créer une société au Royaume-Uni ?
+A: Pas toujours. De nombreuses entreprises de l'UE importent en tant qu'entreprise étrangère disposant d'un numéro GB EORI. Les questions de TVA et de rôle d'importateur doivent être clarifiées avec un conseiller fiscal avant le premier envoi.
+Q: Comment la marchandise arrive-t-elle de France jusqu'à votre entrepôt ?
+A: Arca Trade Group organise le transport routier depuis l'Europe, en groupage comme en chargement complet, ainsi que la déclaration en douane. Vous pouvez aussi mandater votre propre transitaire, qui prendra alors en charge le transport jusqu'à Rayleigh et la déclaration en douane.
+Q: Le stockage convient-il aux entreprises d'autres pays de l'UE ?
+A: Oui. Les procédures s'appliquent aux livraisons depuis l'ensemble de l'UE, y compris aux fabricants, marques et vendeurs Amazon basés en France ou dans d'autres pays de l'Union qui vendent à des clients britanniques sans entrepôt propre.
+Q: Puis-je écrire en français ?
+A: Oui, vous pouvez nous écrire en français ou en anglais. Notre équipe au Royaume-Uni travaille en anglais et en turc ; l'offre et les échanges suivants se font donc en anglais.
+
+## Entrepôt au Royaume-Uni près de Londres | Essex
+URL: https://www.londradepo.com/fr/entrepot-royaume-uni
+English version: https://www.londradepo.com/en/uk-warehousing
+Summary: Entrepôt au Royaume-Uni à Rayleigh, Essex : réception, stockage, Mintsoft WMS, préparation de commandes et distribution. Palettes dès 3,50 £ HT par semaine.
+Short answer: LondraDepo, exploité par Arca Trade Group, fournit un entrepôt au Royaume-Uni à Rayleigh, Essex, près de Londres. Les entreprises étrangères y font réceptionner leurs marchandises, les stockent sur palettes ou en cartons, suivent leurs stocks dans Mintsoft WMS, font préparer leurs commandes et distribuer dans tout le Royaume-Uni, sans louer de site ni recruter d'équipe sur place. Le stockage commence à 3,50 £ HT par palette et par semaine.
+Q: Dans quelles zones votre entrepôt au Royaume-Uni livre-t-il ?
+A: Notre entrepôt de Rayleigh, dans l'Essex, dessert l'ensemble du Royaume-Uni. Nous organisons la livraison vers Londres, Birmingham, Manchester et toutes les autres régions, à partir d'un stock unique centralisé dans un seul entrepôt.
+Q: Puis-je faire livrer directement à votre entrepôt des marchandises venant de l'étranger ?
+A: Oui. Votre fournisseur ou votre transitaire peut livrer directement à notre adresse de Rayleigh. Le fret et le dédouanement sont également disponibles par l'intermédiaire de notre société mère, Arca Trade Group, membre de la BIFA.
+Q: Combien coûte un entrepôt au Royaume-Uni ?
+A: Le stockage de palettes commence à 3,50 £ HT par palette et par semaine. La réception, la manutention, le rempaletisage, la coordination douanière et la distribution sont chiffrés selon l'étendue de votre activité. Il n'y a pas de minimum fixe.
+Q: Proposez-vous seulement le stockage, ou aussi la préparation de commandes ?
+A: Les deux. Nous assurons le stockage et la préparation complète des commandes : à chaque commande reçue, nous prélevons, emballons, étiquetons et expédions le colis à votre client britannique, depuis le même stock.
+Q: Combien de temps faut-il pour commencer à utiliser l'entrepôt ?
+A: Une fois le devis accepté, vous pouvez expédier vos marchandises à Unit 19 Arterial Park, Rayleigh. Envoyez la liste de colisage et les références SKU avant l'arrivée, afin que la réception soit planifiée et le stock enregistré dans Mintsoft WMS dès l'arrivée.
+Q: Peut-on vous écrire en français ?
+A: Vous pouvez nous écrire en français ou en anglais. Notre équipe travaille en anglais et en turc. Pour un devis, indiquez le nombre de palettes, la nature des produits et les canaux de vente que vous utilisez.
+
+## Logistique 3PL au Royaume-Uni | Entrepôt Essex
+URL: https://www.londradepo.com/fr/logistique-3pl-royaume-uni
+English version: https://www.londradepo.com/en/3pl-uk
+Summary: Logistique 3PL au Royaume-Uni depuis Rayleigh, Essex : réception, stockage, préparation de commandes et livraison. Palettes dès 3,50 £ HT par semaine.
+Short answer: Un prestataire logistique 3PL (third-party logistics) reçoit vos marchandises dans son entrepôt britannique, les stocke, prépare vos commandes e-commerce et B2B et les livre dans tout le Royaume-Uni, pour que vous vendiez sur ce marché sans exploiter d'entrepôt. LondraDepo, exploité par Arca Trade Group, membre de la BIFA, est un 3PL situé à Rayleigh, Essex. Le stockage de palettes commence à 3,50 £ HT par palette et par semaine, sans minimum fixe.
+Q: Qu'est-ce qu'un 3PL au Royaume-Uni ?
+A: Un 3PL (third-party logistics provider) au Royaume-Uni est une entreprise qui stocke vos marchandises dans son entrepôt britannique et assure la réception, la préparation des commandes et la livraison à votre place. Vous restez propriétaire du stock et payez l'espace et les services utilisés.
+Q: Combien coûte un 3PL au Royaume-Uni ?
+A: Le coût se compose du stockage, de la réception, de la préparation de commandes, de l'emballage et du transport. Chez LondraDepo, le stockage de palettes commence à 3,50 £ HT par palette et par semaine ; les autres postes sont chiffrés selon vos produits et vos volumes.
+Q: Votre service 3PL au Royaume-Uni impose-t-il un volume minimum ?
+A: Non, il n'y a pas de minimum fixe. De nombreux clients commencent par une seule palette d'essai, puis passent à des conteneurs réguliers à mesure que leurs ventes augmentent. Vous ne payez que l'espace et les services que vous utilisez.
+Q: Pouvez-vous gérer à la fois les commandes e-commerce et les commandes B2B ?
+A: Oui. Nous préparons les commandes Shopify et Amazon FBM sous forme de colis, et les commandes B2B sur palettes et en cartons pour les détaillants, grossistes et ateliers, à partir du même stock.
+Q: Où se situe votre entrepôt 3PL ?
+A: À Unit 19 Arterial Park, Rayleigh, Essex SS6 7FY. L'entrepôt se trouve à 13 miles de London Gateway, à 16 miles de Tilbury et à environ 62 miles de Felixstowe.
+Q: Pouvez-vous aussi organiser le fret et le dédouanement ?
+A: Oui. Arca Trade Group, qui exploite LondraDepo, organise le fret maritime, aérien, routier et ferroviaire ainsi que les déclarations en douane britanniques. Vous pouvez aussi utiliser votre propre transitaire et ne faire appel qu'à notre entrepôt.
+Q: Que comprennent généralement les services 3PL au Royaume-Uni ?
+A: Ils comprennent en général la réception, le stockage sur palettes et en cartons, le suivi des stocks, le prélèvement et l'emballage des commandes, la préparation Amazon FBA, les retours et la livraison au Royaume-Uni. LondraDepo assure ces services depuis l'Essex, avec un suivi des stocks dans Mintsoft WMS.
+
+## Stockage de palettes au Royaume-Uni | Essex
+URL: https://www.londradepo.com/fr/stockage-palettes-royaume-uni
+English version: https://www.londradepo.com/en/pallet-storage
+Summary: Stockage de palettes au Royaume-Uni à Rayleigh, Essex : 3,50 £ HT par palette et par semaine, réception de conteneurs, rapports et expédition B2B.
+Short answer: LondraDepo, exploité par Arca Trade Group, propose le stockage de palettes au Royaume-Uni depuis Rayleigh, Essex, près de Londres, à partir de 3,50 £ HT par palette standard et par semaine. Nous réceptionnons les livraisons par conteneur et en lots partiels, stockons les palettes dans un entrepôt fermé à clé et surveillé par vidéosurveillance, communiquons les mouvements de stock et préparons les palettes pour la distribution B2B.
+Q: Comment obtenir un devis pour 10 palettes au Royaume-Uni ?
+A: Indiquez le nombre de palettes, leurs dimensions et leur poids approximatif, la nature des produits, la durée de stockage, le lieu de livraison et les services de réception ou de distribution dont vous avez besoin. Le tarif est établi selon l'étendue de l'opération.
+Q: Comment est tarifé le stockage de palettes au Royaume-Uni ?
+A: Le stockage standard commence à 3,50 £ HT par palette et par semaine. La taille des palettes, les caractéristiques des produits et les conditions de stockage peuvent faire varier le tarif. La manutention, le déchargement, le rempaletisage et la coordination douanière sont évalués séparément.
+Q: Quel est le nombre minimum de palettes ?
+A: Il n'y a pas de minimum fixe. Nous travaillons aussi bien avec de petites entreprises qu'avec des importateurs à gros volumes, qu'il s'agisse de quelques palettes ou de plusieurs dizaines.
+Q: Comment les palettes sont-elles sécurisées ?
+A: L'entrepôt est fermé à clé et l'accès est contrôlé, avec une surveillance par vidéosurveillance. Chaque palette est numérotée et suivie dans le système de gestion des stocks, ce qui permet de la retrouver à tout moment.
+Q: Peut-on stocker des palettes à court terme ?
+A: Oui. Le stockage de palettes est facturé à la semaine à partir de 3,50 £ HT par palette, ce qui permet de stocker quelques semaines ou sur une longue durée. Les séjours courts, par exemple en cross-dock avant une livraison, sont également possibles.
+Q: Qu'est-ce qui est inclus dans le tarif de stockage hebdomadaire ?
+A: Le tarif à partir de 3,50 £ HT par palette standard et par semaine couvre le stockage seul. La réception, le déchargement de conteneurs, la manutention, la préparation et la livraison sont chiffrés séparément, selon vos produits et vos volumes.
+
+## Tarifs d'entreposage au Royaume-Uni 2026
+URL: https://www.londradepo.com/fr/tarifs-entreposage-royaume-uni
+English version: https://www.londradepo.com/en/uk-warehousing-pricing
+Summary: Tarifs d'entreposage au Royaume-Uni : 3,50 £ HT par palette et par semaine, exemples pour 5, 10 et 20 palettes et chaque poste d'un devis 3PL.
+Short answer: Depuis notre entrepôt de Rayleigh, Essex, exploité par Arca Trade Group, le stockage standard de palettes commence à 3,50 £ HT par palette et par semaine. Pour 10 palettes standard stockées quatre semaines, le coût débute donc à 140 £ HT. La réception, la manutention, la préparation de commandes, l'étiquetage, les retours, la livraison et la coordination douanière sont chiffrés séparément, car ils dépendent de vos produits et de votre profil de commandes.
+Q: Comment sont calculés les tarifs d'entreposage au Royaume-Uni ?
+A: Le stockage standard de palettes commence à 3,50 £ HT par palette et par semaine. La taille des palettes, la durée de stockage, la nature des produits et tout service de manutention, de chargement, de rempaletisage, de coordination douanière ou de préparation de commandes modifient le total du devis.
+Q: Combien coûte le stockage de palettes au Royaume-Uni ?
+A: Le stockage standard commence à 3,50 £ HT par palette et par semaine. Par exemple, 10 palettes standard stockées 4 semaines coûtent à partir de 140 £ HT pour le stockage seul. Les autres services sont chiffrés séparément.
+Q: Combien coûte la préparation de commandes au Royaume-Uni ?
+A: La préparation de commandes est facturée par commande et dépend du produit, du nombre d'articles par commande et de l'emballage. Indiquez votre volume mensuel de commandes pour recevoir un devis personnalisé.
+Q: Quelles informations faut-il pour établir un devis ?
+A: Le type de produits, le nombre estimé de palettes ou de cartons, le volume mensuel de commandes, les services souhaités et vos canaux de vente, qu'il s'agisse de Shopify, d'Amazon ou de la vente en gros.
+Q: Existe-t-il un minimum mensuel facturé ?
+A: LondraDepo n'impose pas de volume minimum fixe, et vous pouvez commencer avec une seule palette d'essai. Le stockage commence à 3,50 £ HT par palette et par semaine ; les autres services sont chiffrés selon vos produits et votre profil de commandes.
+
+## Fulfillment au Royaume-Uni pour marques importées
+URL: https://www.londradepo.com/fr/fulfillment-royaume-uni
+English version: https://www.londradepo.com/en/uk-fulfilment
+Summary: Fulfillment au Royaume-Uni depuis Essex : picking, emballage de marque, Amazon FBA prep, commandes Shopify, retours et stock Mintsoft WMS. Sans minimum.
+Short answer: Le fulfillment au Royaume-Uni consiste à stocker vos produits dans un entrepôt britannique, puis à faire prélever, emballer et expédier chaque commande client pour vous. LondraDepo, qui est exploité par Arca Trade Group, assure ce service depuis son entrepôt de Rayleigh, Essex, pour les marques qui importent au Royaume-Uni : picking, emballage, préparation Amazon FBA, commandes multicanaux et retours. Le stockage des palettes commence à 3,50 £ HT par palette et par semaine.
+Q: Puis-je gérer les commandes Shopify et Amazon depuis un seul entrepôt britannique ?
+A: Oui. Les commandes Shopify et les envois Amazon FBM peuvent être préparés depuis le même entrepôt, à condition que l'intégration et la gestion du stock soient correctement mises en place. La préparation Amazon FBA, c'est-à-dire l'étiquetage et l'envoi vers Amazon, est un processus distinct. L'adéquation est confirmée selon vos produits et votre organisation.
+Q: Qu'est-ce que le fulfillment au Royaume-Uni ?
+A: C'est le processus qui consiste à prélever, emballer et expédier les commandes clients depuis un entrepôt britannique. Nous stockons vos produits dans notre entrepôt de Rayleigh, Essex, préparons les commandes et les envoyons à vos clients.
+Q: Proposez-vous la préparation Amazon FBA ?
+A: Oui. Dans le cadre de notre service de préparation Amazon, nous rendons vos produits conformes aux exigences FBA, nous les étiquetons et nous les expédions vers le centre de traitement Amazon au Royaume-Uni. Le détail du service figure sur la page dédiée à la préparation Amazon FBA.
+Q: Existe-t-il un minimum de stock pour le fulfillment ?
+A: Non, il n'existe pas de minimum de stock fixe. Nous proposons des solutions flexibles, adaptées à vos besoins et à votre volume d'activité. Vous pouvez donc commencer avec une quantité limitée et développer votre activité au Royaume-Uni au fil de vos ventes.
+Q: Combien coûte le fulfillment au Royaume-Uni ?
+A: Le stockage commence à 3,50 £ HT par palette et par semaine. La réception des marchandises, le picking et l'emballage, les matériaux, la livraison et les retours sont chiffrés selon vos produits, votre volume de commandes mensuel et le nombre moyen d'articles par commande.
+
+## Logistique e-commerce au Royaume-Uni, Essex
+URL: https://www.londradepo.com/fr/logistique-ecommerce-royaume-uni
+English version: https://www.londradepo.com/en/uk-ecommerce-logistics
+Summary: Logistique e-commerce au Royaume-Uni depuis Essex : stockage, expédition et retours pour Shopify, Amazon FBM et autres canaux, stock dans Mintsoft WMS.
+Short answer: La logistique e-commerce au Royaume-Uni regroupe tout ce qui se passe après l'achat d'un client en ligne : stocker vos produits dans un entrepôt britannique, préparer et emballer la commande, l'étiqueter, la livrer et traiter les retours. LondraDepo, qui est exploité par Arca Trade Group, assure ce processus depuis son entrepôt de Rayleigh, Essex, pour Shopify, Amazon FBM et d'autres canaux en ligne.
+Q: Qu'est-ce que la logistique e-commerce au Royaume-Uni ?
+A: C'est l'ensemble du processus qui suit l'achat d'un client en ligne : stockage des produits dans un entrepôt britannique, préparation et emballage de la commande, étiquetage, livraison et traitement des retours. LondraDepo gère ce processus depuis son entrepôt d'Essex pour Shopify, Amazon FBM et d'autres canaux en ligne.
+Q: Quelle est la différence entre le fulfillment et la logistique ?
+A: La logistique couvre le déplacement et le stockage des marchandises. Le fulfillment couvre l'ensemble du parcours de la commande client : gestion du stock, préparation et emballage, étiquettes d'expédition et expédition.
+Q: Un même stock britannique peut-il servir Shopify, Amazon et d'autres canaux ?
+A: Oui. Nous préparons les commandes des boutiques Shopify et les commandes Amazon FBM depuis notre entrepôt d'Essex. À la réception d'une commande, l'équipe la prélève, l'emballe et l'expédie, quel que soit le canal d'origine.
+Q: Comment est géré mon stock britannique ?
+A: Le stock est suivi dans Mintsoft WMS. Les niveaux de stock sont surveillés en temps réel, et chaque entrée et sortie de marchandises est enregistrée. Vous disposez ainsi d'une vision claire de vos disponibilités au Royaume-Uni.
+Q: Comment les retours sont-ils traités en logistique e-commerce ?
+A: Les articles retournés reviennent dans notre entrepôt d'Essex, où ils sont contrôlés, puis remis en stock ou mis de côté selon vos instructions. Les retours sont chiffrés article par article dans votre proposition de fulfillment.
+
+## Préparation de commandes au Royaume-Uni, Essex
+URL: https://www.londradepo.com/fr/preparation-de-commandes
+English version: https://www.londradepo.com/en/pick-and-pack
+Summary: Préparation de commandes au Royaume-Uni depuis Essex (pick and pack) : prélèvement, emballage, étiquettes et retours, tarif établi par commande.
+Short answer: La préparation de commandes, ou pick and pack, est le processus d'entrepôt qui consiste à prélever les bons articles pour une commande (pick), à les emballer solidement (pack), puis à préparer le colis pour l'expédition. Chez LondraDepo, qui est exploité par Arca Trade Group, notre équipe d'Essex prélève, emballe, étiquette et expédie vos commandes en ligne, et chaque mouvement est mis à jour dans Mintsoft WMS. Le tarif est établi par commande.
+Q: Qu'est-ce que la préparation de commandes ?
+A: C'est le processus qui consiste à prélever les articles commandés sur les rayonnages de l'entrepôt (pick), puis à les emballer pour le transporteur (pack). Chez LondraDepo, la préparation de commandes comprend aussi l'étiquetage d'expédition et la mise à jour du stock.
+Q: Comment fonctionne le pick and pack au Royaume-Uni ?
+A: Votre stock est conservé dans notre entrepôt d'Essex. Dès qu'une commande arrive, elle est transmise à Mintsoft WMS. Notre équipe la prélève, l'emballe dans un conditionnement adapté, crée une étiquette d'expédition et expédie le colis.
+Q: Qui fournit les emballages ?
+A: Contactez-nous pour discuter des options d'emballage disponibles. Le conditionnement est choisi pour convenir au produit. Certains clients font livrer à l'entrepôt leurs propres emballages de marque, que nous utilisons ensuite pour leurs commandes.
+Q: Comment la préparation de commandes est-elle tarifée ?
+A: Le tarif dépend du volume de commandes, du type de produit et des exigences d'emballage. Il est établi par commande, en fonction du nombre d'articles et de l'emballage. Contactez-nous sur WhatsApp pour obtenir un devis personnalisé.
+Q: Pouvez-vous préparer à la fois des commandes de gros et des commandes en ligne ?
+A: Oui. Le même stock peut servir aux colis destinés aux acheteurs en ligne, ainsi qu'aux commandes palettes ou cartons destinées aux clients professionnels et grossistes. Vous n'avez donc pas à répartir votre inventaire entre plusieurs prestataires.
+
+## Préparation Amazon FBA au Royaume-Uni, sans minimum
+URL: https://www.londradepo.com/fr/preparation-amazon-fba-royaume-uni
+English version: https://www.londradepo.com/en/amazon-prep-uk
+Summary: Préparation Amazon FBA au Royaume-Uni depuis Essex : étiquetage FNSKU, contrôles, emballage et livraison aux centres Amazon UK. Sans minimum fixe.
+Short answer: La préparation Amazon FBA désigne l'étiquetage, l'emballage et la préparation nécessaires avant qu'Amazon accepte vos produits dans ses centres de traitement. LondraDepo, qui est exploité par Arca Trade Group, réalise cette préparation depuis Essex : étiquetage FNSKU, contrôles de conformité, emballage, accompagnement pour le plan d'expédition et livraison au centre Amazon du Royaume-Uni attribué par Amazon. LondraDepo n'est pas un partenaire Amazon officiel.
+Q: La préparation Amazon FBA est-elle gratuite, et comment est-elle tarifée ?
+A: Non. L'étiquetage FNSKU, les contrôles produits, le polybagging, l'emballage, ainsi que la préparation des cartons et des palettes, sont facturés selon les besoins. Au Royaume-Uni, la préparation standard se situe souvent entre 0,30 et 0,60 £ par unité. Il s'agit d'un repère indicatif et non d'un devis LondraDepo : nous fixons le tarif exact selon le type de produit, la quantité et le périmètre.
+Q: Combien de temps faut-il pour envoyer du stock à Amazon UK ?
+A: Une fois la préparation terminée dans notre entrepôt d'Essex, les produits arrivent généralement au centre de traitement Amazon en 2 à 5 jours ouvrés. Ce délai ne comprend pas la préparation elle-même, qui dépend du volume et des tâches demandées.
+Q: Quelles places de marché Amazon desservez-vous ?
+A: Notre principal domaine d'intervention est la préparation et l'expédition pour Amazon UK (amazon.co.uk). Nous assurons aussi un accompagnement pour les marketplaces Amazon de l'Union européenne, depuis notre entrepôt d'Essex, et vous pouvez nous écrire en français ou en anglais.
+Q: Faites-vous l'étiquetage FNSKU ?
+A: Oui. L'étiquetage FNSKU et code-barres conforme aux exigences d'Amazon fait partie de notre service de préparation Amazon à Essex. Il s'accompagne de la couverture des anciens codes-barres, de l'emballage de protection et de la préparation des cartons avant la livraison à Amazon UK.
+Q: Quelles dimensions et quelle hauteur de palette Amazon UK accepte-t-il ?
+A: Les recommandations d'Amazon Freight pour le Royaume-Uni indiquent que la plupart des centres Amazon acceptent la palette britannique standard (1200 × 1000 mm) et la palette européenne (1200 × 800 mm). La hauteur est généralement limitée à 1,8 mètre, palette comprise, et le poids à environ 1 000 kg. Nous constituons nos palettes selon ces limites à Essex.
+Q: Pouvez-vous conserver mon stock et l'envoyer à Amazon par petits lots ?
+A: Oui. Nous pouvons conserver le solde de votre stock à Essex, à partir de 3,50 £ HT par palette et par semaine, et préparer les lots suivants au fur et à mesure de vos ventes. Vos unités à faible rotation ne restent ainsi pas dans les entrepôts Amazon.
+Q: Dois-je envoyer mon stock à Amazon par colis ou par palette ?
+A: Cela dépend du volume. Quelques cartons partent généralement en small parcel delivery (SPD). Amazon Freight décrit le LTL comme un envoi de généralement une à six palettes ; des envois réguliers plus importants peuvent justifier un camion complet. Nous vous conseillons sur l'option adaptée à chaque plan d'expédition.
+
+## Calculateur CBM : cartons, palettes et conteneurs
+URL: https://www.londradepo.com/fr/calculateur-cbm-palettes
+English version: https://www.londradepo.com/en/cbm-pallet-calculator
+Summary: Calculateur CBM gratuit : dimensions et cartons donnent le volume en m³, le poids, les palettes UK ou Euro et le remplissage d'un conteneur.
+Short answer: Le CBM (mètre cube) se calcule : longueur × largeur × hauteur en mètres, multipliées par le nombre de cartons. Un carton de 60 × 40 × 40 cm fait 0,096 m³, donc 100 cartons font 9,6 m³. Le calculateur gratuit de LondraDepo, entrepôt de Rayleigh (Essex) exploité par Arca Trade Group, estime palettes, poids et remplissage d'un conteneur 20ft, 40ft ou 40ft High Cube. Le stockage démarre à 3,50 £ HT par palette et par semaine.
+Q: Comment calculer le CBM d'une expédition ?
+A: Multipliez la longueur, la largeur et la hauteur de chaque carton en mètres, puis le résultat par le nombre de cartons. Un carton de 60 × 40 × 40 cm fait 0,6 × 0,4 × 0,4 = 0,096 m³ ; 100 cartons représentent donc 9,6 m³. Le calculateur de LondraDepo effectue ce calcul et estime aussi le nombre de palettes.
+Q: Combien de CBM tiennent dans un conteneur 20ft ou 40ft ?
+A: Un conteneur 20ft a un volume intérieur type d'environ 33 m³, un 40ft d'environ 67 m³ et un 40ft High Cube d'environ 76 m³. En pratique, on charge moins, car les cartons remplissent rarement tous les interstices.
+Q: Combien de cartons tiennent sur une palette UK ?
+A: Cela dépend de la taille des cartons et de la limite de hauteur. Une palette UK mesure 1200 × 1000 mm ; à 1,8 m palette comprise, le calculateur considère qu'environ 85 % de l'espace au-dessus du socle est utilisable. Saisissez les dimensions de vos cartons pour voir l'estimation.
+Q: Quelle est la différence entre une palette UK et une palette Euro ?
+A: La palette standard UK mesure 1200 × 1000 mm, la palette Euro 1200 × 800 mm. Selon les consignes d'Amazon Freight pour le Royaume-Uni, la plupart des centres logistiques Amazon acceptent les deux, et LondraDepo reçoit et stocke les deux dans l'Essex.
+Q: Le résultat du calculateur est-il un devis ?
+A: Non, c'est une estimation de planification. LondraDepo établit un devis pour la réception, la palettisation, le stockage à partir de 3,50 £ HT par palette et par semaine, et la livraison, une fois que nous connaissons votre liste de colisage.
+
+## Calculateur de stockage de palettes au Royaume-Uni
+URL: https://www.londradepo.com/fr/calculateur-cout-stockage
+English version: https://www.londradepo.com/en/uk-storage-cost-calculator
+Summary: Calculateur de coût de stockage de palettes au Royaume-Uni : palettes × semaines à 3,50 £ HT, TVA affichée, puis demandez un devis complet.
+Short answer: Saisissez le nombre de palettes standard et de semaines, et le calculateur affiche votre coût de stockage au Royaume-Uni au tarif de départ publié par LondraDepo, exploité par Arca Trade Group : 3,50 £ HT par palette et par semaine. Par exemple, 10 palettes stockées pendant 4 semaines coûtent à partir de 140,00 £ HT, soit 168,00 £ avec la TVA à 20 %.
+Q: Combien coûte le stockage d'une palette au Royaume-Uni ?
+A: Chez LondraDepo, le stockage d'une palette standard commence à 3,50 £ HT par palette et par semaine. Par exemple, 10 palettes pendant 4 semaines commencent à 140,00 £ HT, soit 168,00 £ avec la TVA.
+Q: Le résultat du calculateur est-il un prix final ?
+A: Non. C'est une estimation du tarif de départ pour des palettes standard. La taille des palettes, la nature des produits, la durée de stockage et l'activité peuvent modifier le total, et les autres prestations sont chiffrées séparément.
+Q: L'estimation inclut-elle la manutention et la livraison ?
+A: Non. La réception, le déchargement, la préparation de commandes, la préparation Amazon et la livraison sont chiffrés séparément, une fois que nous connaissons vos produits et vos volumes.
+Q: Comment obtenir un devis complet ?
+A: Utilisez le bouton sous le calculateur. Le nombre de palettes est transmis au formulaire de demande : vous n'ajoutez que vos coordonnées, vos produits et les prestations souhaitées.
+Q: Le calculateur inclut-il la TVA ?
+A: Oui. Il affiche le coût de stockage hors TVA, puis ajoute la TVA au taux normal britannique de 20 %, pour que vous voyiez les deux montants. Par exemple, 10 palettes pendant 4 semaines coûtent 140,00 £ HT, soit 168,00 £ TVA comprise.
+
+## Planificateur d'arrivée de conteneur au Royaume-Uni
+URL: https://www.londradepo.com/fr/planificateur-arrivee-conteneur
+English version: https://www.londradepo.com/en/container-arrival-planner
+Summary: Planificateur d'arrivée de conteneur au Royaume-Uni : port, taille, ETA et dédouanement, puis une checklist datée jusqu'au déchargement dans l'Essex.
+Short answer: Choisissez le port d'arrivée, la taille du conteneur, le mode de chargement et l'ETA : le planificateur de LondraDepo établit une checklist datée pour amener le conteneur d'un port britannique jusqu'à notre entrepôt de Rayleigh (Essex), exploité par Arca Trade Group. Elle couvre le numéro GB EORI, les codes de nomenclature (commodity codes), la déclaration en douane, la pré-annonce à l'entrepôt, le transport, le déchargement, le comptage et l'enregistrement du stock dans Mintsoft WMS.
+Q: Quelles informations l'entrepôt doit-il recevoir avant l'arrivée d'un conteneur ?
+A: Le numéro de conteneur, l'ETA, la liste de colisage, le nombre de cartons par SKU et l'indication si la marchandise est palettisée ou chargée en vrac. Avec ces éléments, le déchargement peut être planifié et la palettisation ou l'étiquetage chiffrés avant l'arrivée.
+Q: À quelle distance se trouve l'entrepôt des ports à conteneurs britanniques ?
+A: Depuis Rayleigh, dans l'Essex, le port DP World London Gateway se situe à environ 13 miles par la route, le port de Tilbury à environ 16 miles et le port de Felixstowe à environ 62 miles.
+Q: Pouvez-vous organiser le transport et le dédouanement ?
+A: Oui. Arca Trade Group, qui exploite LondraDepo, peut organiser le transport depuis le port et déposer la déclaration d'importation, ou votre propre transitaire peut livrer directement à l'entrepôt.
+Q: Combien de palettes tiennent dans un conteneur ?
+A: Règle empirique : environ 10 palettes standard britanniques tiennent au sol d'un conteneur 20ft, et environ 20 dans un 40ft lorsqu'elles sont posées en une seule couche. Le nombre réel dépend de la taille et de la hauteur des palettes, ainsi que du mode de chargement.
+Q: Les dates du planificateur sont-elles garanties ?
+A: Non. Le planificateur propose des échéances calculées à rebours depuis votre ETA. Les heures d'arrivée des navires, la libération au port et les contrôles douaniers peuvent changer ; les étapes après l'arrivée sont donc présentées comme se déroulant une fois le conteneur libéré.
+
+## À propos de LondraDepo : entrepôt au Royaume-Uni
+URL: https://www.londradepo.com/fr/a-propos
+English version: https://www.londradepo.com/en/about-us
+Summary: Découvrez LondraDepo, entrepôt au Royaume-Uni exploité par Arca Trade Group Ltd, membre de la BIFA, à Rayleigh (Essex), pour les marques internationales.
+Short answer: LondraDepo.com est la marque d'entrepôt et de fulfillment d'Arca Trade Group Ltd, société enregistrée en Angleterre et au pays de Galles (n° 13247691) et active depuis 2021. Nous exploitons un entrepôt physique à Rayleigh, dans l'Essex, et prenons en charge la réception des conteneurs jusqu'à la livraison au Royaume-Uni pour les marques qui vendent au Royaume-Uni depuis l'étranger.
+Q: Qui dirige LondraDepo ?
+A: LondraDepo est la marque d'entrepôt d'Arca Trade Group Ltd, société britannique (n° 13247691) et membre de la BIFA. Elle a été fondée par Sertaç Yılmaz, qui compte 18 ans d'expérience en logistique ; les opérations quotidiennes de l'entrepôt sont dirigées par Yusuf Barış, Operations Manager.
+Q: Où se situe LondraDepo ?
+A: L'entrepôt est situé à Unit 19 Arterial Park, Arterial Road, Rayleigh, Essex SS6 7FY. Il se trouve à environ 13 miles par la route de London Gateway, 16 miles du port de Tilbury et 37 miles du centre de Londres.
+Q: Quels services propose LondraDepo ?
+A: LondraDepo assure la réception et le déchargement des conteneurs, le stockage de palettes et de cartons, la gestion des stocks dans Mintsoft WMS, la préparation de commandes, la préparation Amazon FBA et la distribution au Royaume-Uni. Le fret international et le dédouanement britannique sont disponibles auprès d'Arca Trade Group.
+Q: Quelle est la différence entre LondraDepo et Arca Trade Group ?
+A: LondraDepo est la marque d'entrepôt et de fulfillment ; Arca Trade Group Ltd est la société qui l'exploite. Arca Trade Group assure aussi le fret international et le dédouanement, que vous pouvez utiliser avec l'entrepôt ou remplacer par votre propre transitaire.
+Q: Puis-je vérifier LondraDepo avant de travailler avec vous ?
+A: Oui. Arca Trade Group Ltd figure au registre Companies House sous le numéro 13247691 et apparaît dans l'annuaire des membres de la BIFA ainsi que sur LinkedIn. Vous pouvez aussi réserver un appel de 15 minutes avec l'équipe avant d'envoyer vos marchandises.
+
+## Contacter un entrepôt au Royaume-Uni : LondraDepo
+URL: https://www.londradepo.com/fr/contact
+English version: https://www.londradepo.com/en/contact
+Summary: Contacter un entrepôt au Royaume-Uni : LondraDepo, WhatsApp ou téléphone au +44 7554 195190. Entrepôt à Rayleigh, Essex SS6 7FY, pour devis et échanges.
+Short answer: Le moyen le plus rapide de nous joindre est WhatsApp ou le téléphone au +44 7554 195190. Indiquez-nous votre type de produit, vos volumes et les services souhaités ; nous revenons vers vous avec une offre personnalisée. Vous pouvez nous écrire en français ou en anglais ; notre équipe travaille en anglais et en turc.
+Q: Quel est le moyen le plus rapide de contacter LondraDepo ?
+A: WhatsApp au +44 7554 195190 est en général le moyen le plus rapide de joindre l'équipe. Vous pouvez aussi appeler ce même numéro, téléphoner au bureau au +44 1268 203 283, utiliser le formulaire de devis ou réserver un appel de 15 minutes.
+Q: Quels sont vos horaires d'ouverture ?
+A: Le bureau est ouvert de 07h45 à 17h30, heure du Royaume-Uni. Les messages et demandes de devis envoyés en dehors de ces horaires sont traités par l'équipe dès que le bureau ouvre à nouveau, à l'heure indiquée ci-dessus.
+Q: Parlez-vous turc en plus de l'anglais ?
+A: Oui. L'équipe LondraDepo travaille en anglais et en turc ; vous pouvez donc échanger sur votre activité britannique, vos documents et vos rapports de stock dans l'une de ces deux langues.
+Q: Puis-je visiter l'entrepôt avant d'envoyer mes marchandises ?
+A: Demandez à l'équipe une visite ou une présentation vidéo de l'entrepôt situé à Unit 19 Arterial Park, Arterial Road, Rayleigh, Essex SS6 7FY. Vous pouvez aussi réserver un appel de 15 minutes pour présenter votre activité au préalable.
+
+## Politique de confidentialité
+URL: https://www.londradepo.com/fr/politique-de-confidentialite
+English version: https://www.londradepo.com/en/privacy-policy
+Summary: Comment LondraDepo.com (Arca Trade Group Ltd) collecte, utilise et protège les données personnelles selon UK GDPR et PECR, et comment exercer vos droits.
+Short answer: Cette politique explique comment LondraDepo.com, exploité par Arca Trade Group Ltd, collecte et utilise les données personnelles lorsque vous visitez notre site ou nous contactez, ainsi que les droits dont vous disposez au titre de l'UK GDPR. La version anglaise (Privacy Policy) fait seule foi ; la présente version française est fournie à titre informatif.
+
+## Politique de cookies
+URL: https://www.londradepo.com/fr/politique-de-cookies
+English version: https://www.londradepo.com/en/cookie-policy
+Summary: Cookies utilisés par LondraDepo.com (nécessaires, d'analyse, marketing), conservation de votre consentement et modification de vos préférences.
+Short answer: Cette politique explique ce que sont les cookies, quels cookies LondraDepo.com utilise et comment vous pouvez modifier vos préférences à tout moment. La version anglaise (Cookie Policy) fait seule foi ; la présente version française est fournie à titre informatif. Les cookies sont de petits fichiers texte que votre navigateur enregistre sur votre appareil lorsque vous visitez un site. Ils servent à mémoriser vos préférences, à assurer le bon fonctionnement du site et à analyser son utilisation.
+
+## Conditions générales
+URL: https://www.londradepo.com/fr/conditions-generales
+English version: https://www.londradepo.com/en/terms-and-conditions
+Summary: Conditions générales de stockage, fulfillment, manutention, coordination douanière et distribution d'Arca Trade Group Ltd sous la marque LondraDepo.com.
+Short answer: Ces conditions fixent les modalités générales des prestations d'entreposage, de fulfillment, de manutention, de coordination du dédouanement et de distribution fournies par Arca Trade Group Ltd sous la marque LondraDepo.com. La version anglaise (Terms and Conditions) fait seule foi ; la présente version française est fournie à titre informatif.
+
+## Mentions légales : Arca Trade Group Ltd
+URL: https://www.londradepo.com/fr/mentions-legales
+English version: https://www.londradepo.com/en/imprint
+Summary: Mentions légales de LondraDepo.com : Arca Trade Group Ltd, siège, numéros d'immatriculation et de TVA, dirigeant, coordonnées et entrepôt dans l'Essex.
+Short answer: LondraDepo.com est exploité par Arca Trade Group Ltd, société enregistrée en Angleterre et au Pays de Galles. Vous trouverez ci-dessous les informations sur l'entreprise, nos coordonnées et les caractéristiques de notre entrepôt de Rayleigh, dans l'Essex. Les surfaces sont des surfaces intérieures brutes, d'après la brochure de location du bâtiment.
+
+## Demande de devis : entrepôt au Royaume-Uni
+URL: https://www.londradepo.com/fr/demande-de-devis
+English version: https://www.londradepo.com/en/request-a-quote
+Summary: Devis pour le stockage, le déchargement de conteneurs, le fulfillment, Amazon FBA ou la distribution au UK. Palettes dès 3,50 £ HT par semaine.
+Short answer: Décrivez ce que vous souhaitez stocker, expédier ou distribuer au Royaume-Uni. LondraDepo exploite un entrepôt à Unit 19 Arterial Park, Rayleigh, Essex. Le stockage d'une palette standard commence à 3,50 £ HT par semaine ; la réception, la manutention, le fulfillment et la livraison sont chiffrés selon votre activité.
+Q: Le devis est-il gratuit ?
+A: Oui. Le devis LondraDepo est gratuit et sans engagement. Remplissez le formulaire en indiquant vos produits, vos volumes et les services souhaités, et notre équipe vous répond par e-mail avec une proposition.
+Q: Quelles informations faut-il fournir pour un devis ?
+A: Le type de produit et ses dimensions, le nombre estimé de palettes ou de cartons, le nombre de commandes par mois, vos canaux de vente et le pays d'expédition. Plus vous donnez de détails, plus le devis est précis.
+Q: Existe-t-il un volume minimum pour obtenir un devis ?
+A: Il n'y a pas de minimum fixe. Vous pouvez commencer par une seule palette de test, découvrir notre fonctionnement à l'entrepôt, puis augmenter progressivement les volumes.
+Q: Le devis peut-il inclure le transport et le dédouanement ?
+A: Oui. Arca Trade Group, exploitant de LondraDepo et membre de la BIFA, peut proposer le transport international par mer, air, route ou rail et le dédouanement britannique avec l'entrepôt. Vous pouvez aussi ne demander que le stockage.
+Q: Dans quelle langue puis-je remplir le formulaire ?
+A: Vous pouvez rédiger votre demande en français ou en anglais. Notre équipe au Royaume-Uni travaille en anglais et en turc ; nous établissons donc le devis en anglais.

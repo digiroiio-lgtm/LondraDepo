@@ -15,7 +15,7 @@ import { UI } from "@/i18n/ui";
 const PATH = "/fr/demande-de-devis";
 const TITLE = "Demande de devis : entrepôt au Royaume-Uni";
 const DESCRIPTION =
-  "Demandez un devis pour le stockage, les palettes, le déchargement de conteneurs, le fulfillment, Amazon FBA ou la distribution au UK. Palettes dès 3,50 £ HT par semaine.";
+  "Devis pour le stockage, le déchargement de conteneurs, le fulfillment, Amazon FBA ou la distribution au UK. Palettes dès 3,50 £ HT par semaine.";
 
 export const metadata: Metadata = {
   title: `${TITLE} | LondraDepo`,

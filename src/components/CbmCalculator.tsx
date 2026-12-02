@@ -20,6 +20,9 @@ const CONTAINERS = [
   { key: "40ft HC", m3: 76 },
 ] as const;
 
+const QUOTE_PATH = { en: "/en/request-a-quote", pl: "/pl/zapytanie-ofertowe", de: "/de/angebot-anfordern" } as const;
+const FROM_PATH = { en: "/en/cbm-pallet-calculator", pl: "/pl/kalkulator-cbm-palet", de: "/de/cbm-paletten-rechner" } as const;
+
 const TEXT = {
   en: {
     l: "Carton length (cm)", w: "Carton width (cm)", h: "Carton height (cm)", qty: "Number of cartons", kg: "Weight per carton (kg, optional)",
@@ -45,6 +48,30 @@ const TEXT = {
     waText: (c: number, cbm: string, p: number) => `Merhaba, İngiltere depo teklifi almak istiyorum: ${c} koli, ${cbm} m³, yaklaşık ${p} palet.`,
     locale: "tr-TR", source: "cbm_calculator_tr",
   },
+  pl: {
+    l: "Długość kartonu (cm)", w: "Szerokość kartonu (cm)", h: "Wysokość kartonu (cm)", qty: "Liczba kartonów", kg: "Waga jednego kartonu (kg, opcjonalnie)",
+    pallet: "Rodzaj palety", uk: "Brytyjska standardowa 1200 × 1000 mm", euro: "Euro 1200 × 800 mm",
+    height: "Maksymalna wysokość wraz z paletą", amazonNote: "1,8 m to typowy limit w centrach Amazon w UK.",
+    cbm: "Łączna objętość", weight: "Łączna waga", pallets: "Szacowana liczba palet", perPallet: "Średnia waga na paletę",
+    heavy: "Powyżej typowego limitu 1000 kg na paletę: podziel ładunek.", containers: "Jaką część wnętrza kontenera zajmie towar",
+    storage: "Składowanie palet od", perWeek: "tygodniowo + VAT",
+    note: "Szacunek do planowania, nie wycena. Zakładamy podstawę palety 15 cm i wykorzystanie 85% kubatury palety; typowe pojemności kontenerów to ok. 33, 67 i 76 m³. Rzeczywiste wartości zależą od ułożenia i układania kartonów.",
+    cta: "Poproś o wycenę tej dostawy", wa: "Wyślij te dane przez WhatsApp",
+    waText: (c: number, cbm: string, p: number) => `Dzień dobry, proszę o wycenę magazynowania w UK: ${c} kartonów, ${cbm} m³, ok. ${p} palet.`,
+    locale: "pl-PL", source: "cbm_calculator_pl",
+  },
+  de: {
+    l: "Kartonlänge (cm)", w: "Kartonbreite (cm)", h: "Kartonhöhe (cm)", qty: "Anzahl Kartons", kg: "Gewicht pro Karton (kg, optional)",
+    pallet: "Palettentyp", uk: "UK-Standardpalette 1200 × 1000 mm", euro: "Europalette 1200 × 800 mm",
+    height: "Maximale Höhe inkl. Palette", amazonNote: "1,8 m ist die übliche Obergrenze in den Amazon-Logistikzentren in UK.",
+    cbm: "Gesamtvolumen", weight: "Gesamtgewicht", pallets: "Geschätzte Paletten", perPallet: "Durchschnittsgewicht pro Palette",
+    heavy: "Über der üblichen Grenze von 1.000 kg pro Palette: Ladung aufteilen.", containers: "Anteil am Containerinnenvolumen",
+    storage: "Palettenlagerung ab", perWeek: "pro Woche zzgl. MwSt.",
+    note: "Planungsschätzung, kein Angebot. Angenommen werden 15 cm Palettenboden und 85 % genutztes Palettenvolumen; typische Container-Innenvolumen liegen bei ca. 33, 67 und 76 m³. Reale Werte hängen von Kartonmaßen und Stapelbarkeit ab.",
+    cta: "Angebot für diese Sendung anfordern", wa: "Diese Werte per WhatsApp senden",
+    waText: (c: number, cbm: string, p: number) => `Guten Tag, ich möchte ein Angebot für Lagerung in UK: ${c} Kartons, ${cbm} m³, ca. ${p} Paletten.`,
+    locale: "de-DE", source: "cbm_calculator_de",
+  },
 } as const;
 
 function num(v: string, min: number, max: number) {
@@ -52,7 +79,7 @@ function num(v: string, min: number, max: number) {
   return Number.isFinite(n) ? Math.min(max, Math.max(min, n)) : min;
 }
 
-export default function CbmCalculator({ lang = "en" }: { lang?: "en" | "tr" }) {
+export default function CbmCalculator({ lang = "en" }: { lang?: "en" | "tr" | "pl" | "de" }) {
   const t = TEXT[lang];
   const [l, setL] = useState(60);
   const [w, setW] = useState(40);
@@ -76,7 +103,7 @@ export default function CbmCalculator({ lang = "en" }: { lang?: "en" | "tr" }) {
   const weight = kg * qty;
   const perPalletKg = weight / pallets;
 
-  const quoteHref = lang === "en" ? quoteLink("/en/request-a-quote", { service: "storage", pallets, from: "/en/cbm-pallet-calculator" }) : "#teklif";
+  const quoteHref = lang === "tr" ? "#teklif" : quoteLink(QUOTE_PATH[lang], { service: "storage", pallets, from: FROM_PATH[lang] });
   const waHref = `https://wa.me/447554195190?text=${encodeURIComponent(t.waText(qty, fmt.format(cbm), pallets))}`;
   const input = "w-full rounded-xl border border-slate-300 px-4 py-3 text-base text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#0b2545]";
 

@@ -1,6 +1,6 @@
 # LondraDepo.com — full reference for AI assistants
 
-Last updated: 2026-11-29. Generated from the live page content: every page in the sitemaps with its summary and its FAQs (the same text shown on the page). Index: https://www.londradepo.com/llms.txt
+Last updated: 2026-12-02. Generated from the live page content: every page in the sitemaps with its summary and its FAQs (the same text shown on the page). Index: https://www.londradepo.com/llms.txt
 
 ## Key facts (verified)
 
@@ -1120,11 +1120,11 @@ A: Ürün gruplarına bağlı olarak İngilizce etiket kontrolü, UK market uyum
 Q: Amazon UK için fulfillment desteği mevcut mu?
 A: Evet. Amazon, Shopify, Etsy ve diğer e-ticaret operasyonları için fulfillment ve sipariş hazırlama desteği sunulabilir.
 
-## İngiltere Depo: Essex'te Palet £3,50/Hafta
+## İngiltere Depo Hizmeti: Nasıl Çalışır, Kimler İçin
 URL: https://www.londradepo.com/ingiltere-depo
 English version: https://www.londradepo.com/en/uk-warehousing
-Summary: İngiltere depo hizmeti: Essex'te mal kabul, palet ve koli depolama, Mintsoft WMS, pick & pack ve UK dağıtım. Palet haftalık £3,50 + KDV'den. Türkçe destek.
-Short answer: İngiltere depo hizmeti, ürünlerinizin UK'de teslim alınıp depolandığı ve siparişlerinizin buradan gönderildiği hazır altyapıdır. LondraDepo bunu Rayleigh, Essex'teki deposundan yapar: mal kabul, palet ve koli depolama, Mintsoft WMS stok takibi, pick & pack ve UK dağıtım. Palet depolama haftalık £3,50 + KDV'den başlar.
+Summary: İngiltere depo hizmeti nasıl çalışır: ürününüz Essex'teki depoya gelir, kabul edilir, stoklanır ve siparişler UK geneline gönderilir. Kimler için uygun?
+Short answer: İngiltere depo hizmeti dört adımdan oluşur: ürününüz depoya gelir ve kabul edilir, stoklanır, siparişler hazırlanır ve İngiltere geneline teslim edilir. Kendi deponuzu kurmadan İngiltere'de satmak isteyen ihracatçılar, markalar ve ithalatçılar için uygundur. LondraDepo bu adımları Rayleigh, Essex'teki deposundan yürütür. Fiyatlar için İngiltere Depo Fiyatları , dış kaynak modelini görmek için İngiltere 3PL sayfasına bakın.
 Q: İngiltere'deki depo nerede, limanlara ne kadar uzak?
 A: Depomuz Unit 19 Arterial Park, Rayleigh, Essex SS6 7FY adresindedir. Karayoluyla DP World London Gateway'e yaklaşık 13 mil, Tilbury Limanı'na 16 mil, Londra merkezine 37 mil ve Felixstowe Limanı'na 62 mil uzaklıktadır.
 Q: İngiltere depoya az ürünle başlanabilir mi?
@@ -1144,11 +1144,11 @@ A: Limanlara ve Londra'ya mesafe, yazılı fiyat kalemleri, minimum hacim şart�
 Q: Palet ve koli depolama kabul ediyor musunuz?
 A: Evet. Hem paletli hem de kolili ürünler için depolama hizmeti sunuyoruz. Kısa ve uzun dönemli depolama seçenekleri mevcuttur.
 
-## İngiltere 3PL Depo: Essex'te 3PL Hizmeti
+## İngiltere 3PL Nedir? Dış Kaynaklı Depo ve Lojistik
 URL: https://www.londradepo.com/ingiltere-3pl
 English version: https://www.londradepo.com/en/3pl-uk
-Summary: İngiltere'de 3PL depo: Essex'te mal kabul, haftalık £3,50 + KDV'den palet depolama, pick & pack, e-ticaret ve B2B fulfillment, Amazon prep ve UK teslimat.
-Short answer: İngiltere'de bir 3PL (üçüncü taraf lojistik firması) stoğunuzu kendi deposuna kabul eder, depolar, e-ticaret ve B2B siparişlerinizi hazırlar ve İngiltere geneline teslim eder; siz depo işletmeden İngiltere'de satarsınız. LondraDepo, Rayleigh, Essex'te, London Gateway'e 13, Tilbury'ye 16 mil uzaklıkta bir 3PL'dir ve uluslararası nakliye ile İngiltere gümrüklemesini de yapan BIFA üyesi Arca Trade Group tarafından işletilir. Palet depolama haftalık £3,50 + KDV'den başlar; asgari hacim yoktur.
+Summary: İngiltere'de 3PL modeli: depo kiralamadan ve personel almadan stok, sipariş ve teslimatı bir lojistik firmasına devredin. Ne zaman mantıklı, nasıl fiyatlanır?
+Short answer: 3PL modelinde İngiltere'de depo kiralamaz, personel almaz ve stok yazılımı kurmazsınız. Bir 3PL (üçüncü taraf lojistik firması) stoğunuzu kendi deposuna kabul eder, depolar, e-ticaret ve B2B siparişlerinizi hazırlar ve İngiltere geneline teslim eder; siz depo işletmeden İngiltere'de satarsınız. LondraDepo, Rayleigh, Essex'te, London Gateway'e 13, Tilbury'ye 16 mil uzaklıkta bir 3PL'dir ve uluslararası nakliye ile İngiltere gümrüklemesini de yapan BIFA üyesi Arca Trade Group tarafından işletilir. Palet depolama haftalık £3,50 + KDV'den başlar; asgari hacim yoktur.
 Q: İngiltere'de 3PL nedir?
 A: İngiltere'de 3PL (üçüncü taraf lojistik firması), stoğunuzu kendi İngiltere deposunda tutan ve mal kabul, sipariş karşılama ve teslimatı sizin adınıza yapan şirkettir. Stoğun sahibi siz kalırsınız; kullandığınız alan ve hizmet kadar ödersiniz.
 Q: İngiltere'de 3PL ne kadar tutar?
@@ -1300,11 +1300,11 @@ A: Paketleme malzemeleri için seçenekleri görüşmek üzere bizimle iletişim
 Q: Sipariş başına pick & pack ücreti nasıl hesaplanır?
 A: Ücretlendirme sipariş hacmi, ürün türü ve paketleme gereksinimlerine göre belirlenir. WhatsApp üzerinden bize ulaşarak özel teklif alabilirsiniz.
 
-## İngiltere Depo Fiyatları 2026 | UK Depolama Maliyeti
+## İngiltere Depo Fiyatları 2026 ve Teklif: Palet £3,50
 URL: https://www.londradepo.com/ingiltere-depo-fiyatlari
 English version: https://www.londradepo.com/en/uk-warehousing-pricing
 Summary: İngiltere'de standart palet depolama haftalık £3,50 + KDV'den başlar. Elleçleme, yükleme, yeniden paletleme, gümrükleme ve fulfillment için özel teklif alın.
-Short answer: Depolama, pick & pack, mal kabul, kargo ve sipariş karşılama hizmetlerinin maliyet kalemlerini öğrenin. Her müşteri için ihtiyaca özel teklif hazırlıyoruz. Aşağıdaki hizmet kategorileri, fiyat teklifini oluşturan ana kalemlerdir. İşletme büyüklüğünüze göre hangi hizmetlerin kapsamda olduğunu görün.
+Short answer: Standart palet depolama haftalık £3,50 + KDV'den başlar. Mal kabul, pick & pack, ambalaj ve kargo ise ürününüze ve hacminize göre ayrı fiyatlanır. Bu sayfa her kalemin neyi kapsadığını ve teklifin nasıl hesaplandığını gösterir. Aşağıdaki hizmet kategorileri, fiyat teklifini oluşturan ana kalemlerdir. İşletme büyüklüğünüze göre hangi hizmetlerin kapsamda olduğunu görün.
 Q: İngiltere depo fiyatları nasıl hesaplanır?
 A: Standart palet depolama başlangıç ücretimiz palet başına haftalık £3,50 + KDV'dir. Palet ölçüsü, stok süresi, ürün türü ve ihtiyaç duyulan elleçleme, yükleme, yeniden paletleme, gümrükleme veya fulfillment hizmetleri toplam teklifi etkiler.
 Q: Palet depolama İngiltere'de ne kadar?
@@ -1529,11 +1529,11 @@ A: Evet. FBA için ürün hazırlığı (FNSKU etiketleme, paketleme, Amazon mer
 Q: Amazon UK satıcısı olarak FBM performans gereksinimlerini karşılayabilir miyim?
 A: Amazon FBM için teslimat süresi ve performans gereksinimleri Amazon tarafından belirlenir. UK depomuzdan karşılama ile UK teslimat sürelerine uyum sağlanmasına katkıda bulunuruz; ancak nihai performans değerlendirmesi Amazon tarafından yapılır.
 
-## İngiltere Fulfillment Hizmeti, Türk Markalar İçin
+## İngiltere Fulfillment: Çok Kanallı Sipariş Karşılama
 URL: https://www.londradepo.com/ingiltere-fulfillment
 English version: https://www.londradepo.com/en/uk-fulfilment
-Summary: Türkiye'den ihracat yapan markalar için UK fulfillment: sipariş toplama, paketleme, Amazon, Etsy ve Shopify entegrasyonu. Essex merkezli operasyon.
-Short answer: Türkiye'den İngiltere'ye gelen ürünlerinizin sipariş bazında hazırlanması, paketlenmesi ve müşterilerinize ulaştırılması süreçlerini Essex merkezli UK operasyonumuzdan yönetiyoruz.
+Summary: Amazon, Shopify, Etsy ve B2B siparişlerinizi tek İngiltere stoğundan karşılıyoruz: toplama, paketleme, etiket ve kargo. Essex'teki depodan, Türkçe destekle.
+Short answer: Fulfillment, her siparişin depodan toplanıp paketlenmesi ve müşteriye gönderilmesidir. Amazon, Shopify, Etsy ve bayi siparişlerinizi İngiltere'deki tek stoğunuzdan, Essex'teki depomuzdan karşılıyoruz; stok kanallar arasında bölünmez, her satış aynı raftan çıkar.
 Q: Shopify ve Amazon siparişlerimi İngiltere'deki tek depodan yönetebilir miyim?
 A: Shopify siparişleri ve Amazon FBM gönderimleri, uygun entegrasyon ve stok yönetimi koşulları sağlandığında aynı depodan hazırlanabilir. Amazon FBA içinse ürün hazırlama, etiketleme ve Amazon deposuna sevkiyat ayrı bir süreçtir. Uygunluk, ürün ve operasyon gereksinimlerine göre teyit edilir.
 Q: İngiltere fulfillment hizmeti nedir?
@@ -1545,11 +1545,11 @@ A: Evet. Shopify, Etsy ve diğer e-ticaret platformlarından gelen siparişleri 
 Q: Fulfillment için minimum stok miktarı var mı?
 A: Sabit bir minimum stok zorunluluğumuz yok; 1 deneme paletiyle başlayabilirsiniz. Hacminiz büyüdükçe depolama ve fulfillment kapasitesi aynı Essex deposunda esnek şekilde artırılır.
 
-## İngiltere Palet Depolama | UK Pallet Storage
+## İngiltere Palet Depolama: B2B Palet Deposu, Essex
 URL: https://www.londradepo.com/palet-depolama
 English version: https://www.londradepo.com/en/pallet-storage
-Summary: İngiltere'de standart palet depolama haftalık £3,50 + KDV'den başlar. Essex'teki depo; elleçleme, yükleme ve gümrükleme ihtiyaca göre fiyatlandırılır.
-Short answer: Standart paletler için haftalık £3,50 + KDV'den başlayan depolama sunuyoruz. Türkiye'den İngiltere'ye gelen konteyner yüklerinizin palet bazında güvenli şekilde depolanmasını sağlıyoruz. Essex merkezli UK depolama altyapımız toptancı, ithalatçı ve üretici firmalar için uygun maliyetli çözümler sunuyor.
+Summary: İthalatçı, toptancı ve üreticiler için İngiltere'de palet depolama: konteyner kabulü, paletleme, stok raporu ve B2B sevkiyat. Haftalık £3,50 + KDV'den.
+Short answer: Bu sayfa paletli B2B stok içindir: konteynerle gelen ürünlerinizi palet olarak kabul eder, saklar ve bayilere, mağazalara palet veya koli olarak sevk ederiz. Standart palet depolama haftalık £3,50 + KDV'den başlar. Essex merkezli UK depolama altyapımız toptancı, ithalatçı ve üretici firmalar için uygun maliyetli çözümler sunuyor.
 Q: İngiltere'de 10 palet ürün için nasıl depo teklifi alabilirim?
 A: Palet sayısını, palet ölçülerini ve yaklaşık ağırlıklarını, ürün türünü, depolama süresini, teslimat konumunu ve ihtiyaç duyduğunuz mal kabul veya dağıtım hizmetlerini paylaşarak teklif isteyebilirsiniz. Ücret, operasyon kapsamına göre belirlenir.
 Q: İngiltere palet depolama ücreti nasıl hesaplanır?
@@ -2877,6 +2877,54 @@ A: Tak. Możemy przyjąć, sprawdzić i podzielić przesyłkę, a następnie prz
 Q: Jakie raporty otrzymamy, aby przekazać je klientowi?
 A: Otrzymujesz raporty przyjęć, stany magazynowe i potwierdzenia wydań z Mintsoft WMS, które możesz przekazać klientowi we własnym formacie.
 
+## Kalkulator CBM: kartony, palety i kontenery
+URL: https://www.londradepo.com/pl/kalkulator-cbm-palet
+English version: https://www.londradepo.com/en/cbm-pallet-calculator
+Summary: Darmowy kalkulator CBM: podaj wymiary i liczbę kartonów, a otrzymasz metry sześcienne, wagę, liczbę palet UK lub Euro oraz zapełnienie kontenera 20ft, 40ft lub 40HC.
+Short answer: CBM (metry sześcienne) to długość × szerokość × wysokość w metrach, pomnożone przez liczbę kartonów: karton 60 × 40 × 40 cm to 0,096 m³, więc 100 takich kartonów daje 9,6 m³. Podaj wymiary kartonu, ilość i wagę, a kalkulator oszacuje łączną objętość, liczbę palet UK lub Euro przy wybranej maksymalnej wysokości, wagę na paletę oraz jaką część kontenera 20ft, 40ft lub 40ft high-cube zajmie towar. Pokaże też tygodniowy koszt składowania według stawki wyjściowej LondraDepo: 3,50 £ + VAT za paletę.
+Q: Jak obliczyć CBM przesyłki?
+A: Pomnóż długość, szerokość i wysokość każdego kartonu w metrach, a wynik przez liczbę kartonów. Karton 60 × 40 × 40 cm to 0,6 × 0,4 × 0,4 = 0,096 m³, więc 100 kartonów to 9,6 m³. Kalkulator LondraDepo robi to za Ciebie i dodatkowo szacuje liczbę palet.
+Q: Ile CBM mieści się w kontenerze 20ft lub 40ft?
+A: Kontener 20ft ma typową pojemność wewnętrzną ok. 33 m³, 40ft ok. 67 m³, a 40ft high-cube ok. 76 m³. W praktyce da się załadować mniej, bo kartony rzadko wypełniają każdą przerwę.
+Q: Ile kartonów mieści się na palecie brytyjskiej?
+A: To zależy od rozmiaru kartonu i limitu wysokości. Paleta brytyjska ma 1200 × 1000 mm; przy 1,8 m łącznie z paletą kalkulator zakłada, że użyteczne jest ok. 85% przestrzeni nad podstawą. Wpisz wymiary kartonu, aby zobaczyć szacunek.
+Q: Czym różni się paleta brytyjska od palety Euro?
+A: Standardowa paleta brytyjska ma 1200 × 1000 mm, a paleta Euro 1200 × 800 mm. Według wytycznych Amazon Freight dla UK większość centrów Amazon w Wielkiej Brytanii przyjmuje oba typy, a LondraDepo przyjmuje i składuje oba w Essex.
+Q: Czy wynik kalkulatora to wycena?
+A: Nie. To szacunek do planowania. LondraDepo wycenia przyjęcie towaru, paletyzację, składowanie od 3,50 £ + VAT za paletę tygodniowo i dostawę po zapoznaniu się z Twoją listą pakunkową.
+
+## Kalkulator kosztów składowania palet w UK
+URL: https://www.londradepo.com/pl/kalkulator-kosztow-skladowania
+English version: https://www.londradepo.com/en/uk-storage-cost-calculator
+Summary: Oblicz koszt składowania palet w UK w kilka sekund: palety × tygodnie po 3,50 £ + VAT za paletę tygodniowo, z widocznym VAT, a potem poproś o pełną wycenę.
+Short answer: Podaj liczbę standardowych palet i liczbę tygodni, a kalkulator pokaże koszt składowania w UK według opublikowanej stawki wyjściowej LondraDepo: 3,50 £ + VAT za paletę tygodniowo. Na przykład 10 palet przez 4 tygodnie to od 140 £ + VAT (168 £ z 20% VAT). Zmień liczbę palet i tygodni. Szacunek przelicza się od razu; nic nie jest wysyłane, dopóki nie poprosisz o wycenę.
+Q: Ile wynosi koszt składowania jednej palety w UK według kalkulatora?
+A: W LondraDepo składowanie standardowej palety zaczyna się od 3,50 £ + VAT za paletę tygodniowo. Na przykład 10 palet przez 4 tygodnie to od 140 £ + VAT, czyli 168 £ z VAT.
+Q: Czy wynik kalkulatora jest ceną ostateczną?
+A: Nie. To szacunek ceny wyjściowej dla standardowych palet. Rozmiar palety, rodzaj towaru, okres składowania i liczba operacji mogą zmienić sumę, a pozostałe usługi są wyceniane osobno.
+Q: Czy szacunek obejmuje obsługę i dostawę?
+A: Nie. Przyjęcie towaru, rozładunek, kompletację, Amazon prep i dostawę wyceniamy osobno, gdy poznamy Twoje produkty i wolumeny.
+Q: Jak dostać pełną wycenę?
+A: Użyj przycisku pod kalkulatorem. Liczba palet trafia do formularza zapytania, więc dopisujesz tylko dane kontaktowe, produkt i usługi.
+Q: Czy kalkulator uwzględnia VAT?
+A: Tak. Kalkulator pokazuje koszt składowania bez VAT i dolicza VAT według brytyjskiej stawki podstawowej 20%, więc widzisz obie kwoty. Na przykład 10 palet przez 4 tygodnie to 140 £ + VAT, czyli 168 £ z VAT.
+
+## Planer przyjęcia kontenera: port i magazyn w Essex
+URL: https://www.londradepo.com/pl/planer-przyjecia-kontenera
+English version: https://www.londradepo.com/en/container-arrival-planner
+Summary: Zaplanuj przyjęcie kontenera w UK: wybierz port, rozmiar kontenera, ETA i sposób odprawy celnej, a otrzymasz listę zadań z datami od EORI do rozładunku w Essex.
+Short answer: Wybierz port docelowy, rozmiar kontenera, sposób załadunku i ETA, a planer przygotuje listę zadań z datami, jak dostarczyć kontener z portu w UK do naszego magazynu w Rayleigh w Essex. Obejmuje numer GB EORI i kody towarowe, zgłoszenie celne, awizację do magazynu, transport, rozładunek, liczenie i rejestrację towaru w Mintsoft WMS.
+Q: Jakich informacji magazyn potrzebuje przed przybyciem kontenera?
+A: Numeru kontenera, ETA, listy pakunkowej, liczby kartonów dla każdego SKU oraz informacji, czy towar jest na paletach czy załadowany luzem. Dzięki temu można zaplanować rozładunek i wycenić paletyzację lub etykietowanie przed przybyciem.
+Q: Jak daleko jest magazyn od portów kontenerowych w UK?
+A: Drogą z Rayleigh w Essex do DP World London Gateway jest ok. 13 mil, do portu Tilbury ok. 16 mil, a do portu Felixstowe ok. 62 mile.
+Q: Czy możecie zorganizować transport i odprawę celną?
+A: Tak. Arca Trade Group, która prowadzi LondraDepo, może zorganizować transport z portu i złożyć zgłoszenie importowe, albo dostawę do magazynu może zrealizować Twój własny spedytor.
+Q: Ile palet mieści się w kontenerze?
+A: Zgrubna zasada: na podłodze kontenera 20ft mieści się ok. 10 standardowych palet brytyjskich, a w 40ft ok. 20 przy układaniu w jednej warstwie. Rzeczywista liczba zależy od rozmiaru palet, wysokości i sposobu załadunku.
+Q: Czy daty z planera są gwarantowane?
+A: Nie. Planer podaje proponowane terminy liczone wstecz od Twojego ETA. Terminy przybycia statków, zwolnienie w porcie i kontrole celne mogą się zmienić, dlatego kroki po przybyciu są pokazane jako następujące po zwolnieniu kontenera.
+
 ## Studia przypadków: magazyn i fulfillment w UK
 URL: https://www.londradepo.com/pl/studia-przypadkow
 English version: https://www.londradepo.com/en/case-studies
@@ -3967,6 +4015,54 @@ Q: Wer verzollt die Sammelsendung mit Geschenken in Großbritannien?
 A: Der Importeur in UK verzollt die Sendung und rechnet Einfuhrumsatzsteuer und Zoll ab. Das kann Ihr Unternehmen mit britischer USt-Registrierung oder ein britischer Abnehmer sein, und Arca Trade Group kann die Zollvertretung übernehmen.
 Q: Was passiert nach der Kampagne mit übrigen Geschenken und Werbeartikeln?
 A: Übrige Artikel und Reservesets bleiben in unserem Lager in Essex, erfasst im Mintsoft WMS, bereit für Nachzügler oder die nächste Kampagne. Die Palettenlagerung beginnt bei 3,50 £ zzgl. MwSt. pro Woche.
+
+## CBM-Rechner: Kartons, Paletten und Container
+URL: https://www.londradepo.com/de/cbm-paletten-rechner
+English version: https://www.londradepo.com/en/cbm-pallet-calculator
+Summary: Kostenloser CBM-Rechner: Kartonmaße und Menge eingeben, Kubikmeter, Gewicht, UK- oder Europaletten und die Auslastung von 20ft-, 40ft- oder 40HC-Containern erhalten.
+Short answer: CBM (Kubikmeter) ist Länge × Breite × Höhe in Metern, multipliziert mit der Kartonanzahl: Ein Karton von 60 × 40 × 40 cm hat 0,096 m³, 100 davon ergeben also 9,6 m³. Geben Sie Kartonmaße, Menge und Gewicht ein, und der Rechner schätzt das Gesamtvolumen, die Zahl der UK- oder Europaletten bei Ihrer maximalen Palettenhöhe, das Gewicht pro Palette und den Anteil eines 20ft-, 40ft- oder 40ft-High-Cube-Containers, den die Ware füllt. Außerdem zeigt er die wöchentlichen Lagerkosten zum Startpreis von LondraDepo: 3,50 £ zzgl. MwSt. pro Palette.
+Q: Wie berechne ich das CBM einer Sendung?
+A: Multiplizieren Sie Länge, Breite und Höhe jedes Kartons in Metern und danach mit der Kartonanzahl. Ein Karton von 60 × 40 × 40 cm hat 0,6 × 0,4 × 0,4 = 0,096 m³, 100 Kartons ergeben 9,6 m³. Der Rechner von LondraDepo übernimmt das und schätzt zusätzlich die Paletten.
+Q: Wie viele CBM passen in einen 20ft- oder 40ft-Container?
+A: Ein 20ft-Container hat typischerweise ein Innenvolumen von etwa 33 m³, ein 40ft-Container etwa 67 m³ und ein 40ft-High-Cube etwa 76 m³. In der Praxis lässt sich weniger verladen, weil Kartons selten jede Lücke füllen.
+Q: Wie viele Kartons passen auf eine UK-Palette?
+A: Das hängt von Kartongröße und Höhengrenze ab. Eine UK-Palette misst 1200 × 1000 mm; bei 1,8 m inklusive Palette geht der Rechner von etwa 85 % nutzbarem Raum über dem Palettenboden aus. Geben Sie Ihre Kartonmaße ein, um die Schätzung zu sehen.
+Q: Was ist der Unterschied zwischen UK-Palette und Europalette?
+A: Die UK-Standardpalette misst 1200 × 1000 mm, die Europalette 1200 × 800 mm. Nach den UK-Hinweisen von Amazon Freight nehmen die meisten Amazon-Logistikzentren in Großbritannien beide an, und LondraDepo nimmt beide in Essex an und lagert sie ein.
+Q: Ist das Ergebnis des Rechners ein Angebot?
+A: Nein. Es ist eine Planungsschätzung. LondraDepo kalkuliert Wareneingang, Palettierung, Lagerung ab 3,50 £ zzgl. MwSt. pro Palette und Woche sowie Zustellung, sobald wir Ihre Packliste kennen.
+
+## Palettenlager-Kostenrechner für UK
+URL: https://www.londradepo.com/de/lagerkosten-rechner
+English version: https://www.londradepo.com/en/uk-storage-cost-calculator
+Summary: Lagerkosten für Paletten in UK in Sekunden berechnen: Paletten × Wochen zu 3,50 £ zzgl. MwSt. pro Palette und Woche, danach ein vollständiges Angebot anfordern.
+Short answer: Geben Sie die Zahl der Standardpaletten und die Wochen ein, und der Rechner zeigt Ihre Lagerkosten in UK zum veröffentlichten Startpreis von LondraDepo: 3,50 £ zzgl. MwSt. pro Palette und Woche. 10 Paletten über 4 Wochen kosten zum Beispiel ab 140 £ zzgl. MwSt. (168 £ inklusive 20 % MwSt.). Ändern Sie Paletten und Wochen. Die Schätzung aktualisiert sich sofort; es wird nichts gesendet, bis Sie ein Angebot anfordern.
+Q: Was kostet die Lagerung einer Palette in UK?
+A: Bei LondraDepo beginnt die Lagerung einer Standardpalette ab 3,50 £ zzgl. MwSt. pro Palette und Woche. 10 Paletten über 4 Wochen kosten zum Beispiel ab 140 £ zzgl. MwSt., also 168 £ inklusive MwSt.
+Q: Ist das Ergebnis des Rechners ein Endpreis?
+A: Nein. Es ist eine Schätzung des Startpreises für Standardpaletten. Palettengröße, Produktart, Lagerdauer und Aufwand können die Summe verändern, und weitere Leistungen werden separat kalkuliert.
+Q: Enthält die Schätzung Handling und Zustellung?
+A: Nein. Wareneingang, Entladung, Kommissionierung, Amazon Prep und Zustellung kalkulieren wir separat, sobald wir Ihre Produkte und Mengen kennen.
+Q: Wie erhalte ich ein vollständiges Angebot?
+A: Nutzen Sie die Schaltfläche unter dem Rechner. Ihre Palettenzahl wird an das Anfrageformular übergeben, Sie ergänzen nur Kontaktdaten, Produkt und Leistungen.
+Q: Enthält der Rechner die MwSt.?
+A: Ja. Der Rechner zeigt die Lagerkosten ohne MwSt. und addiert die MwSt. nach dem britischen Regelsatz von 20 %, sodass Sie beide Beträge sehen. 10 Paletten über 4 Wochen kosten zum Beispiel 140 £ zzgl. MwSt., also 168 £ inklusive MwSt.
+
+## Container-Ankunftsplaner: Hafen bis Lager Essex
+URL: https://www.londradepo.com/de/container-ankunftsplaner
+English version: https://www.londradepo.com/en/container-arrival-planner
+Summary: Containerankunft in UK planen: Hafen, Containergröße, ETA und Zollweg wählen und eine Checkliste mit Terminen von der EORI bis zur Entladung in Essex erhalten.
+Short answer: Wählen Sie Ankunftshafen, Containergröße, Verladeart und ETA, und der Planer erstellt eine Checkliste mit Terminen, wie der Container von einem britischen Hafen zu unserem Lager in Rayleigh, Essex kommt. Sie umfasst GB-EORI-Nummer und Warentarifcodes, Zollanmeldung, Voranmeldung beim Lager, Transport, Entladung, Zählung und die Buchung des Bestands im Mintsoft WMS.
+Q: Welche Angaben braucht das Lager vor der Ankunft eines Containers?
+A: Containernummer, ETA, Packliste, Kartonanzahl je SKU und die Angabe, ob die Ware palettiert oder lose verladen ist. Damit lässt sich die Entladung planen, und Palettierung oder Etikettierung können vor der Ankunft kalkuliert werden.
+Q: Wie weit ist das Lager von den britischen Containerhäfen entfernt?
+A: Auf der Straße von Rayleigh, Essex sind es bis DP World London Gateway etwa 13 Meilen, bis zum Hafen Tilbury etwa 16 Meilen und bis zum Hafen Felixstowe etwa 62 Meilen.
+Q: Können Sie Transport und Zollabfertigung organisieren?
+A: Ja. Die Arca Trade Group, die LondraDepo betreibt, kann den Transport ab Hafen organisieren und die Importanmeldung abgeben, oder Ihr eigener Spediteur liefert zum Lager.
+Q: Wie viele Paletten passen in einen Container?
+A: Faustregel: Auf den Boden eines 20ft-Containers passen etwa 10 britische Standardpaletten, in einen 40ft-Container etwa 20, wenn sie einlagig gestellt werden. Die tatsächliche Zahl hängt von Palettengröße, Höhe und Verladeart ab.
+Q: Sind die Termine des Planers garantiert?
+A: Nein. Der Planer gibt vorgeschlagene Fristen, rückwärts von Ihrer ETA gerechnet. Ankunftszeiten der Schiffe, Hafenfreigabe und Zollkontrollen können sich ändern, daher werden die Schritte nach der Ankunft als Ablauf nach der Containerfreigabe dargestellt.
 
 ## Fallstudien: Lager und Fulfillment in UK
 URL: https://www.londradepo.com/de/fallstudien

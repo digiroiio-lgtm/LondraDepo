@@ -2,7 +2,7 @@
  * Readability helper: splits paragraphs longer than ~70 words into two at the sentence boundary
  * closest to the middle. The wording is unchanged; only the paragraph break moves.
  * Sentence boundaries are ". " / "! " / "? " followed by an upper-case letter, digit, £ or quote,
- * so decimals such as £3.50 and abbreviations inside a sentence are never split.
+ * so decimals such as £4.50 and abbreviations inside a sentence are never split.
  */
 const BOUNDARY = /(?<=[.!?])\s+(?=[A-ZÇĞİÖŞÜ0-9£"“(])/u;
 

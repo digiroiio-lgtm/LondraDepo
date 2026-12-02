@@ -15,7 +15,7 @@ export const deServicesB: EnPage[] = [
     eyebrow: "Auftragsabwicklung in Großbritannien",
     h1: "Fulfillment-Dienstleistungen in Großbritannien für importierende Marken",
     lead:
-      "Fulfillment in Großbritannien bedeutet: Ihr Bestand liegt in einem britischen Lager, und jede Kundenbestellung wird für Sie kommissioniert, verpackt und versendet. LondraDepo erbringt Fulfillment-Dienstleistungen aus dem Lager in Essex für Marken, die Ware nach UK importieren: Kommissionierung, Verpackung, Amazon FBA Prep, Mehrkanal-Aufträge und Retouren. Die Palettenlagerung beginnt bei 3,50 £ zzgl. MwSt. pro Palette und Woche.",
+      "Fulfillment in Großbritannien bedeutet: Ihr Bestand liegt in einem britischen Lager, und jede Kundenbestellung wird für Sie kommissioniert, verpackt und versendet. LondraDepo erbringt Fulfillment-Dienstleistungen aus dem Lager in Essex für Marken, die Ware nach UK importieren: Kommissionierung, Verpackung, Amazon FBA Prep, Mehrkanal-Aufträge und Retouren. Die Palettenlagerung beginnt bei 4,50 £ zzgl. MwSt. pro Palette und Woche.",
     facts: [
       "Keine feste Mindestmenge an Bestand",
       "Shopify-Aufträge und Amazon FBM aus demselben Lager",
@@ -41,7 +41,7 @@ export const deServicesB: EnPage[] = [
       { q: "Was bedeutet Fulfillment in Großbritannien konkret?", a: "Fulfillment ist die Kommissionierung, Verpackung und der Versand von Kundenbestellungen aus einem Lager. Wir lagern Ihre Produkte in unserem Lager in Großbritannien, bereiten die Aufträge vor und senden sie an Ihre Kunden." },
       { q: "Unterstützen Sie Verkäufer, die Amazon FBA nutzen?", a: "Ja. Im Rahmen unseres Amazon-Prep-Service bereiten wir Produkte nach den FBA-Vorgaben vor, etikettieren sie und liefern sie an das Amazon-Logistikzentrum, das im Versandplan genannt ist." },
       { q: "Brauche ich für das Fulfillment einen Mindestbestand?", a: "Nein, es gibt keinen festen Mindestbestand. Umfang und Volumen richten wir nach Ihrem Bedarf aus, sodass Sie mit einem kleinen Bestand beginnen und mit Ihrem Absatz wachsen können." },
-      { q: "Wie wird Fulfillment in UK abgerechnet?", a: "Die Lagerung beginnt bei 3,50 £ zzgl. MwSt. pro Palette und Woche. Wareneingang, Kommissionierung und Verpackung, Verpackungsmaterial, Zustellung und Retouren kalkulieren wir nach Produkten, monatlicher Auftragszahl und durchschnittlicher Artikelzahl pro Auftrag." },
+      { q: "Wie wird Fulfillment in UK abgerechnet?", a: "Die Lagerung beginnt bei 4,50 £ zzgl. MwSt. pro Palette und Woche. Wareneingang, Kommissionierung und Verpackung, Verpackungsmaterial, Zustellung und Retouren kalkulieren wir nach Produkten, monatlicher Auftragszahl und durchschnittlicher Artikelzahl pro Auftrag." },
     ],
     related: ["/de/3pl-logistik-grossbritannien", "/de/shopify-fulfillment-uk", "/de/blog/3pl-dienstleister-uk-auswaehlen", "/de/palettenlager-england", "/de/amazon-fba-prep-uk", "/de/vorteile-lager-grossbritannien", "/de/blog/was-ist-fulfillment-in-grossbritannien", "/de/firmengeschenke-fulfillment-uk"],
     quote: { label: "Fulfillment-Angebot anfordern", service: "fulfilment" },
@@ -57,7 +57,7 @@ export const deServicesB: EnPage[] = [
     eyebrow: "Lagerung in Großbritannien",
     h1: "Lagerdienstleistungen in UK: Wareneingang, Bestandsführung und Lagerfläche",
     lead:
-      "Unsere Lagerdienstleistungen in Großbritannien decken die praktische Seite der Bestandshaltung ab: Wareneingang von Paletten und Kartons, Entladung von FCL-Containern, laufende Bestandsführung im Mintsoft WMS und flexible Lagerfläche für kurze oder lange Zeiträume in unserem Lager in Rayleigh, Essex. Eine Standardpalette kostet ab 3,50 £ zzgl. MwSt. pro Woche.",
+      "Unsere Lagerdienstleistungen in Großbritannien decken die praktische Seite der Bestandshaltung ab: Wareneingang von Paletten und Kartons, Entladung von FCL-Containern, laufende Bestandsführung im Mintsoft WMS und flexible Lagerfläche für kurze oder lange Zeiträume in unserem Lager in Rayleigh, Essex. Eine Standardpalette kostet ab 4,50 £ zzgl. MwSt. pro Woche.",
     facts: [
       "Kurz- und langfristige Lagerung",
       "Lagerung von Paletten und Kartons",
@@ -79,11 +79,11 @@ export const deServicesB: EnPage[] = [
       },
     ],
     faqs: [
-      { q: "Ist auch eine kurzfristige Lagerung möglich?", a: "Ja. Die Lagerung wird wöchentlich abgerechnet, ab 3,50 £ zzgl. MwSt. pro Standardpalette. Damit sind Aufenthalte von wenigen Wochen ebenso möglich wie eine langfristige Lagerung oder Cross-Docking für Ware, die direkt weitergeht." },
+      { q: "Ist auch eine kurzfristige Lagerung möglich?", a: "Ja. Die Lagerung wird wöchentlich abgerechnet, ab 4,50 £ zzgl. MwSt. pro Standardpalette. Damit sind Aufenthalte von wenigen Wochen ebenso möglich wie eine langfristige Lagerung oder Cross-Docking für Ware, die direkt weitergeht." },
       { q: "Nehmen Sie sowohl Paletten als auch lose Kartons an?", a: "Ja. LondraDepo nimmt palettierte Ware und Kartons an, auch aus FCL- und LCL-Containerlieferungen. Lose Kartons können wir beim Wareneingang palettieren und kennzeichnen, bevor sie im Mintsoft WMS erfasst werden." },
       { q: "Wie wird der Lagerbestand nachverfolgt?", a: "Bestände und Warenbewegungen werden ab der Einbuchung im Lagerverwaltungssystem Mintsoft WMS erfasst. So sehen Sie, was im Regal liegt, und erhalten regelmäßige Bestandsberichte von uns." },
       { q: "Nehmen Sie Ware von Lieferanten aus dem Ausland an?", a: "Ja. Wir nehmen in Rayleigh Ware von jedem Lieferanten und aus jedem Land an. Transport und britische Zollabfertigung kann Arca Trade Group übernehmen, oder Ihr eigener Spediteur liefert die verzollte Ware an." },
-      { q: "Wie werden Kartonlagerung und Handling berechnet?", a: "Die Lagerung einer Standardpalette beginnt bei 3,50 £ zzgl. MwSt. pro Woche. Kartonlagerung, Wareneingang, Containerentladung und Handling kalkulieren wir nach Ihren Produkten und Mengen." },
+      { q: "Wie werden Kartonlagerung und Handling berechnet?", a: "Die Lagerung einer Standardpalette beginnt bei 4,50 £ zzgl. MwSt. pro Woche. Kartonlagerung, Wareneingang, Containerentladung und Handling kalkulieren wir nach Ihren Produkten und Mengen." },
     ],
     related: ["/de/lager-in-grossbritannien", "/de/palettenlager-england", "/de/lagerkosten-grossbritannien", "/de/blog/transitlager-grossbritannien", "/de/branchen/lebensmittel-und-verpackung", "/de/blog/lagerung-grossbritannien-leitfaden"],
     quote: { label: "Lagerangebot anfordern", service: "storage" },
@@ -205,7 +205,7 @@ export const deServicesB: EnPage[] = [
     serviceType: "Amazon-Fulfillment",
     modified: MODIFIED,
     title: "Amazon-Fulfillment in UK: FBA Prep, FBM, Lager",
-    description: "Amazon-Fulfillment in UK: FBA Prep, FBM-Aufträge, Lagerung ab 3,50 £ zzgl. MwSt. pro Palette und Woche, Mintsoft WMS, Zoll über Arca. Ohne Mindestmenge.",
+    description: "Amazon-Fulfillment in UK: FBA Prep, FBM-Aufträge, Lagerung ab 4,50 £ zzgl. MwSt. pro Palette und Woche, Mintsoft WMS, Zoll über Arca. Ohne Mindestmenge.",
     label: "Amazon-Fulfillment UK",
     eyebrow: "Für Amazon-Verkäufer in UK",
     h1: "Amazon-Fulfillment in Großbritannien: FBA Prep oder FBM?",
@@ -213,7 +213,7 @@ export const deServicesB: EnPage[] = [
       "Amazon-Verkäufer in Großbritannien nutzen eines von zwei Modellen: Fulfilled by Amazon (FBA), bei dem Amazon Ihren Bestand lagert und versendet, oder Fulfilled by Merchant (FBM), bei dem Sie oder Ihr Lager jede Bestellung selbst versenden. LondraDepo unterstützt Unternehmen, die auf Amazon in UK verkaufen, mit Lagerung, Auftragsabwicklung, Kommissionierung und Verpackung, Etikettierung und Zustellung in UK aus Essex. Für Ware, die in das Amazon-Netz geht, umfasst unser Amazon FBA Prep FNSKU-Etiketten und die Einhaltung der FBA-Vorgaben. LondraDepo ist kein offizieller Amazon-Partner; wir bieten unabhängige Lagerung und Fulfillment für Unternehmen, die auf Amazon verkaufen.",
     facts: [
       "Amazon FBA Prep und FBM-Aufträge aus einem Lager",
-      "Lagerung ab 3,50 £ zzgl. MwSt. pro Palette und Woche",
+      "Lagerung ab 4,50 £ zzgl. MwSt. pro Palette und Woche",
       "Bestände im Mintsoft WMS",
       "Zollabfertigung über Arca Trade Group",
       "Keine feste Mindestmenge",
@@ -269,12 +269,12 @@ export const deServicesB: EnPage[] = [
     serviceType: "Lagerung",
     modified: MODIFIED,
     title: "Lager in Essex bei London: Rayleigh, SS6 7FY",
-    description: "Lager in Rayleigh, Essex (SS6 7FY): 13 Meilen bis London Gateway, 16 Meilen bis Tilbury, FCL- und LCL-Annahme, Palettenlagerung ab 3,50 £ zzgl. MwSt.",
+    description: "Lager in Rayleigh, Essex (SS6 7FY): 13 Meilen bis London Gateway, 16 Meilen bis Tilbury, FCL- und LCL-Annahme, Palettenlagerung ab 4,50 £ zzgl. MwSt.",
     label: "Lager in Essex",
     eyebrow: "Lagerstandort",
     h1: "Lager in Essex bei London",
     lead:
-      "Das Lager von LondraDepo befindet sich in Unit 19 Arterial Park, Arterial Road, Rayleigh, Essex SS6 7FY. Von hier sind es 13 Meilen bis London Gateway, 16 Meilen bis Tilbury, ca. 62 Meilen bis Felixstowe und ca. 37 Meilen bis ins Londoner Zentrum. Rampe und breite Zufahrt eignen sich für die Entladung von Containern und Palettenlieferungen. Die Palettenlagerung beginnt bei 3,50 £ zzgl. MwSt. pro Palette und Woche.",
+      "Das Lager von LondraDepo befindet sich in Unit 19 Arterial Park, Arterial Road, Rayleigh, Essex SS6 7FY. Von hier sind es 13 Meilen bis London Gateway, 16 Meilen bis Tilbury, ca. 62 Meilen bis Felixstowe und ca. 37 Meilen bis ins Londoner Zentrum. Rampe und breite Zufahrt eignen sich für die Entladung von Containern und Palettenlieferungen. Die Palettenlagerung beginnt bei 4,50 £ zzgl. MwSt. pro Palette und Woche.",
     facts: [
       "Ca. 37 Meilen bis ins Londoner Zentrum über die A127",
       "13 Meilen bis London Gateway, 16 Meilen bis Tilbury",
@@ -310,7 +310,7 @@ export const deServicesB: EnPage[] = [
       { q: "Wie weit ist das Lager in Essex von London entfernt?", a: "Das Lager liegt ca. 37 Straßenmeilen vom Londoner Zentrum entfernt und ist über die A127 an den Osten Londons angebunden. Es liegt nicht in London selbst, ist aber gut gelegen, um London und den Südosten Englands zu beliefern." },
       { q: "Welche Häfen liegen dem Lager in Rayleigh am nächsten?", a: "London Gateway ist auf der Straße 13 Meilen entfernt, der Hafen Tilbury 16 Meilen. Der Hafen Felixstowe liegt ca. 62 Meilen vom Lager entfernt; Container von dort werden per Lkw direkt nach Rayleigh gebracht." },
       { q: "Nimmt das Lager in Essex komplette Container an?", a: "Ja. Das Lager nimmt FCL-Container mit 20 Fuß, 40 Fuß und 40 Fuß High Cube an, außerdem LCL-Lieferungen und Teilladungen auf Paletten. Jede Lieferung wird gezählt, auf sichtbare Schäden geprüft und im Mintsoft WMS erfasst." },
-      { q: "Was kostet die Lagerung im Lager in Essex?", a: "Die Lagerung einer Standardpalette beginnt bei 3,50 £ zzgl. MwSt. pro Woche, ohne feste Mindestmenge. Wareneingang, Handling, Fulfillment und Zustellung kalkulieren wir passend zu Ihren Abläufen." },
+      { q: "Was kostet die Lagerung im Lager in Essex?", a: "Die Lagerung einer Standardpalette beginnt bei 4,50 £ zzgl. MwSt. pro Woche, ohne feste Mindestmenge. Wareneingang, Handling, Fulfillment und Zustellung kalkulieren wir passend zu Ihren Abläufen." },
     ],
     related: ["/de/lager-london-gateway-tilbury", "/de/lager-hafen-felixstowe", "/de/standorte/hafen-zu-lager-logistik", "/de/containerentladung", "/de/import-nach-grossbritannien", "/de/palettenlager-england", "/de/fulfillment-dienstleistungen-uk", "/de/lager-london", "/de/vorteile-lager-grossbritannien", "/de/ueber-uns"],
     quote: { label: "Lagerangebot für Essex anfordern", service: "storage" },

@@ -2,7 +2,7 @@ import type { EnPage } from "../en/types";
 
 /**
  * German pages (wave 1), rendered by EnPageView in German. Facts are limited to what the site already states:
- * address, road distances from SS6 7FY, the £3.50 + VAT pallet rate, Mintsoft WMS, Arca Trade Group freight and
+ * address, road distances from SS6 7FY, the £4.50 + VAT pallet rate, Mintsoft WMS, Arca Trade Group freight and
  * customs, BIFA membership, no fixed minimum, not a bonded warehouse. The team speaks English and Turkish, so no page
  * promises German-language service.
  */
@@ -14,16 +14,16 @@ export const dePages: EnPage[] = [
     kind: "home",
     modified: MODIFIED,
     title: "Lager und Fulfillment in Großbritannien",
-    description: "3PL-Lager in Essex bei London: Palettenlagerung ab 3,50 £ zzgl. MwSt. pro Woche, Containerentladung, Fulfillment, Amazon FBA Prep und Distribution in UK.",
+    description: "3PL-Lager in Essex bei London: Palettenlagerung ab 4,50 £ zzgl. MwSt. pro Woche, Containerentladung, Fulfillment, Amazon FBA Prep und Distribution in UK.",
     label: "Startseite",
     eyebrow: "Lager in England für Unternehmen aus Deutschland und der EU",
     h1: "Lager, Fulfillment und Distribution in Großbritannien",
     lead:
-      "LondraDepo ist ein 3PL-Lager in Rayleigh in der Grafschaft Essex, 13 Meilen vom Hafen London Gateway und ca. 37 Meilen vom Londoner Zentrum entfernt. Wir nehmen Ihre Ware in Großbritannien an, lagern sie auf Paletten oder in Regalen, wickeln E-Commerce- und B2B-Aufträge ab und liefern im ganzen Land aus. So verkaufen Sie an Kunden in UK aus einem lokalen Bestand, ohne ein eigenes Lager aufzubauen. Die Palettenlagerung beginnt bei 3,50 £ zzgl. MwSt. pro Palette und Woche, ohne feste Mindestmenge.",
+      "LondraDepo ist ein 3PL-Lager in Rayleigh in der Grafschaft Essex, 13 Meilen vom Hafen London Gateway und ca. 37 Meilen vom Londoner Zentrum entfernt. Wir nehmen Ihre Ware in Großbritannien an, lagern sie auf Paletten oder in Regalen, wickeln E-Commerce- und B2B-Aufträge ab und liefern im ganzen Land aus. So verkaufen Sie an Kunden in UK aus einem lokalen Bestand, ohne ein eigenes Lager aufzubauen. Die Palettenlagerung beginnt bei 4,50 £ zzgl. MwSt. pro Palette und Woche, ohne feste Mindestmenge.",
     facts: [
       "Lager: Unit 19 Arterial Park, Rayleigh, Essex SS6 7FY",
       "13 Meilen bis London Gateway, 16 Meilen bis Tilbury, ca. 62 Meilen bis Felixstowe",
-      "Palettenlagerung ab 3,50 £ zzgl. MwSt. pro Palette und Woche",
+      "Palettenlagerung ab 4,50 £ zzgl. MwSt. pro Palette und Woche",
       "Keine feste Mindestmenge: Start mit einer Testpalette möglich",
       "Mintsoft WMS: Bestände und Aufträge jederzeit einsehbar",
       "Transport und Zollabfertigung über Arca Trade Group (Betreiber von LondraDepo, BIFA-Mitglied)",
@@ -58,7 +58,7 @@ export const dePages: EnPage[] = [
         items: [
           { href: "/de/lager-in-grossbritannien", title: "Lager in Großbritannien", text: "Wareneingang, Lagerung und Versand aus Essex.", tag: "Leistung" },
           { href: "/de/3pl-logistik-grossbritannien", title: "3PL-Logistik in UK", text: "Was ein Logistikpartner in England übernimmt.", tag: "Leistung" },
-          { href: "/de/palettenlager-england", title: "Palettenlager England", text: "Palettenlagerung ab 3,50 £ zzgl. MwSt. pro Woche.", tag: "Leistung" },
+          { href: "/de/palettenlager-england", title: "Palettenlager England", text: "Palettenlagerung ab 4,50 £ zzgl. MwSt. pro Woche.", tag: "Leistung" },
           { href: "/de/fulfillment-grossbritannien", title: "Fulfillment Großbritannien", text: "Versandlager für Online-Shops und Marktplätze.", tag: "Leistung" },
           { href: "/de/amazon-fba-prep-uk", title: "Amazon FBA Prep UK", text: "Vorbereitung Ihrer Ware für Amazon-Logistikzentren.", tag: "Leistung" },
           { href: "/de/lagerkosten-grossbritannien", title: "Lagerkosten", text: "Wie sich ein 3PL-Angebot in UK zusammensetzt.", tag: "Preise" },
@@ -69,7 +69,7 @@ export const dePages: EnPage[] = [
     ],
     faqs: [
       { q: "Wo befindet sich das Lager von LondraDepo?", a: "Das Lager liegt in Unit 19 Arterial Park, Rayleigh, Essex SS6 7FY: 13 Meilen vom Hafen London Gateway, 16 Meilen von Tilbury und ca. 37 Meilen vom Londoner Zentrum entfernt." },
-      { q: "Was kostet die Lagerung einer Palette in Großbritannien?", a: "Die Palettenlagerung beginnt bei 3,50 £ zzgl. MwSt. pro Palette und Woche. Wareneingang, Kommissionierung, Verpackungsmaterial und Zustellung kalkulieren wir separat nach Produkt und Volumen." },
+      { q: "Was kostet die Lagerung einer Palette in Großbritannien?", a: "Die Palettenlagerung beginnt bei 4,50 £ zzgl. MwSt. pro Palette und Woche. Wareneingang, Kommissionierung, Verpackungsmaterial und Zustellung kalkulieren wir separat nach Produkt und Volumen." },
       { q: "Gibt es eine Mindestmenge für den Start?", a: "Nein, es gibt keine feste Mindestmenge. Viele Kunden beginnen mit einer einzigen Testpalette, um den britischen Markt zu prüfen, und steigern danach auf regelmäßige Paletten- oder Containerlieferungen." },
       { q: "Unterstützen Sie beim Import aus Deutschland nach Großbritannien?", a: "Ja. Arca Trade Group, der Betreiber von LondraDepo, organisiert den Transport aus der EU und die britische Zollanmeldung. Sie können auch Ihren eigenen Spediteur und Zollagenten nutzen und bei uns nur das Lager buchen." },
       { q: "In welcher Sprache läuft die Betreuung?", a: "Unser Team in Großbritannien arbeitet auf Englisch und Türkisch. Anfragen können Sie über das Formular auf Deutsch oder Englisch senden; das Angebot erstellen wir auf Englisch." },
@@ -83,17 +83,17 @@ export const dePages: EnPage[] = [
     serviceType: "Lagerung",
     modified: MODIFIED,
     title: "Lager in Großbritannien: Essex bei London",
-    description: "Lager in England und Großbritannien: Wareneingang, Paletten- und Kartonlagerung, Mintsoft WMS, Auftragsabwicklung und Versand in UK. Ab 3,50 £ zzgl. MwSt.",
+    description: "Lager in England und Großbritannien: Wareneingang, Paletten- und Kartonlagerung, Mintsoft WMS, Auftragsabwicklung und Versand in UK. Ab 4,50 £ zzgl. MwSt.",
     label: "Lager in Großbritannien",
     eyebrow: "Lagerlogistik in UK für Unternehmen aus dem Ausland",
     h1: "Lager in England und Großbritannien: Wareneingang, Lagerung und Versand aus Essex",
     lead:
-      "Mit einem Lager in Großbritannien halten Sie Ihren Bestand nah an Ihren Kunden in UK und liefern mit inländischen Versanddiensten, statt jede Sendung aus Deutschland zu verschicken. LondraDepo nimmt Ihre Ware in Rayleigh in Essex an, lagert sie auf Paletten oder in Regalen, führt die Bestände im Mintsoft WMS, wickelt B2B- und E-Commerce-Aufträge ab und organisiert die Zustellung im ganzen Land. Die Lagerung beginnt bei 3,50 £ zzgl. MwSt. pro Palette und Woche.",
+      "Mit einem Lager in Großbritannien halten Sie Ihren Bestand nah an Ihren Kunden in UK und liefern mit inländischen Versanddiensten, statt jede Sendung aus Deutschland zu verschicken. LondraDepo nimmt Ihre Ware in Rayleigh in Essex an, lagert sie auf Paletten oder in Regalen, führt die Bestände im Mintsoft WMS, wickelt B2B- und E-Commerce-Aufträge ab und organisiert die Zustellung im ganzen Land. Die Lagerung beginnt bei 4,50 £ zzgl. MwSt. pro Palette und Woche.",
     facts: [
       "Annahme von FCL- und LCL-Containern, Paletten und Kartons",
       "Lagerung auf Paletten oder in Regalen, regelmäßige Bestandsberichte",
       "Mintsoft WMS: Bestände und Aufträge jederzeit einsehbar",
-      "Paletten ab 3,50 £ zzgl. MwSt. pro Woche, keine feste Mindestmenge",
+      "Paletten ab 4,50 £ zzgl. MwSt. pro Woche, keine feste Mindestmenge",
       "Kein Zolllager: Wir lagern verzollte Ware",
     ],
     sections: [
@@ -120,7 +120,7 @@ export const dePages: EnPage[] = [
       },
     ],
     faqs: [
-      { q: "Was kostet ein Lager in Großbritannien?", a: "Die Palettenlagerung beginnt bei 3,50 £ zzgl. MwSt. pro Woche. Weitere Positionen wie Wareneingang, Kommissionierung und Zustellung kalkulieren wir nach Produkt und Volumen." },
+      { q: "Was kostet ein Lager in Großbritannien?", a: "Die Palettenlagerung beginnt bei 4,50 £ zzgl. MwSt. pro Woche. Weitere Positionen wie Wareneingang, Kommissionierung und Zustellung kalkulieren wir nach Produkt und Volumen." },
       { q: "Kann ich mit einer einzigen Palette beginnen?", a: "Ja. Es gibt keine feste Mindestmenge, Sie können also mit einer Testpalette starten und das Volumen mit Ihrem Absatz in Großbritannien steigern." },
       { q: "Sehe ich meine Lagerbestände jederzeit?", a: "Ja. Bestände und Aufträge werden im Mintsoft WMS geführt, und regelmäßige Berichte zeigen, wie viel Ware im Lager ist und was versendet wurde." },
       { q: "Kann die Ware unverzollt bei Ihnen eingelagert werden?", a: "Nein. Wir sind kein Zolllager und nehmen Ware erst nach der britischen Zollabfertigung an. Die Abfertigung kann Arca Trade Group oder Ihr eigener Zollagent übernehmen." },
@@ -135,15 +135,15 @@ export const dePages: EnPage[] = [
     serviceType: "Kontraktlogistik (3PL)",
     modified: MODIFIED,
     title: "3PL-Logistik in Großbritannien (Essex)",
-    description: "Ihr Logistikpartner in England: Wareneingang, Palettenlagerung ab 3,50 £ zzgl. MwSt., Kommissionierung, E-Commerce- und B2B-Fulfillment und Amazon FBA Prep.",
+    description: "Ihr Logistikpartner in England: Wareneingang, Palettenlagerung ab 4,50 £ zzgl. MwSt., Kommissionierung, E-Commerce- und B2B-Fulfillment und Amazon FBA Prep.",
     label: "3PL in Großbritannien",
     eyebrow: "Logistikpartner England",
     h1: "3PL-Logistik in Großbritannien: Ihr Logistikpartner in Essex bei London",
     lead:
-      "Ein 3PL-Dienstleister (Third-Party Logistics) nimmt Ihre Ware in sein Lager in Großbritannien auf, lagert sie, wickelt Ihre E-Commerce- und B2B-Aufträge ab und liefert sie im ganzen Land aus. Sie verkaufen in UK, ohne selbst ein Lager zu betreiben. LondraDepo ist ein 3PL-Lager in Rayleigh in Essex, 13 Meilen von London Gateway, betrieben von Arca Trade Group, einem BIFA-Mitglied, das auch internationale Transporte und die Zollabfertigung übernimmt. Palettenlagerung ab 3,50 £ zzgl. MwSt. pro Woche, ohne feste Mindestmenge.",
+      "Ein 3PL-Dienstleister (Third-Party Logistics) nimmt Ihre Ware in sein Lager in Großbritannien auf, lagert sie, wickelt Ihre E-Commerce- und B2B-Aufträge ab und liefert sie im ganzen Land aus. Sie verkaufen in UK, ohne selbst ein Lager zu betreiben. LondraDepo ist ein 3PL-Lager in Rayleigh in Essex, 13 Meilen von London Gateway, betrieben von Arca Trade Group, einem BIFA-Mitglied, das auch internationale Transporte und die Zollabfertigung übernimmt. Palettenlagerung ab 4,50 £ zzgl. MwSt. pro Woche, ohne feste Mindestmenge.",
     facts: [
       "Wareneingang und Containerentladung",
-      "Palettenlagerung ab 3,50 £ zzgl. MwSt. pro Palette und Woche",
+      "Palettenlagerung ab 4,50 £ zzgl. MwSt. pro Palette und Woche",
       "Kommissionierung und Verpackung pro Auftrag kalkuliert",
       "E-Commerce (Shopify, Amazon FBM), B2B-Aufträge und Amazon FBA Prep",
       "Mintsoft WMS: Bestände und Aufträge jederzeit einsehbar",
@@ -155,7 +155,7 @@ export const dePages: EnPage[] = [
         intro: "Ein 3PL-Angebot besteht aus mehreren Positionen, nicht aus einem Gesamtpreis. Diese Positionen finden Sie bei uns und bei den meisten britischen Anbietern.",
         head: ["Position", "Was sie umfasst", "LondraDepo"],
         rows: [
-          ["Lagerung", "Platz, den Ihre Ware belegt", "Ab 3,50 £ zzgl. MwSt. pro Palette und Woche"],
+          ["Lagerung", "Platz, den Ihre Ware belegt", "Ab 4,50 £ zzgl. MwSt. pro Palette und Woche"],
           ["Wareneingang", "Entladung, Zählung, Prüfung, Erfassung im WMS", "Pro Container, Palette oder Karton"],
           ["Kommissionierung und Verpackung", "Entnahme der Artikel und Verpacken des Auftrags", "Pro Auftrag und zusätzlichem Artikel"],
           ["Verpackungsmaterial", "Kartons, Versandtaschen, Füllmaterial", "Zum Selbstkostenpreis oder von Ihnen gestellt"],
@@ -176,7 +176,7 @@ export const dePages: EnPage[] = [
     ],
     faqs: [
       { q: "Was ist ein 3PL in Großbritannien?", a: "Ein 3PL ist ein Unternehmen, das Ihre Ware in seinem Lager in Großbritannien aufbewahrt und in Ihrem Auftrag Lieferungen annimmt, Bestellungen abwickelt und die Zustellung organisiert. Die Ware bleibt Ihr Eigentum." },
-      { q: "Was kostet ein 3PL-Dienstleister in UK?", a: "Die Kosten setzen sich aus Lagerung, Wareneingang, Kommissionierung, Verpackungsmaterial und Transport zusammen. Bei LondraDepo beginnt die Palettenlagerung bei 3,50 £ zzgl. MwSt. pro Woche, den Rest kalkulieren wir individuell." },
+      { q: "Was kostet ein 3PL-Dienstleister in UK?", a: "Die Kosten setzen sich aus Lagerung, Wareneingang, Kommissionierung, Verpackungsmaterial und Transport zusammen. Bei LondraDepo beginnt die Palettenlagerung bei 4,50 £ zzgl. MwSt. pro Woche, den Rest kalkulieren wir individuell." },
       { q: "Können Sie E-Commerce- und B2B-Aufträge gleichzeitig abwickeln?", a: "Ja. Bestellungen aus Shopify und Amazon FBM versenden wir als Pakete, und Paletten- oder Kartonaufträge für Händler, Großhändler und Werkstätten bereiten wir aus demselben Bestand vor." },
       { q: "Hat die 3PL-Leistung ein Mindestvolumen?", a: "Nein, es gibt keine feste Mindestmenge. Viele Kunden beginnen mit einer Testpalette und wechseln nach einer stabilen Anlaufphase zu regelmäßigen Paletten- und Containerlieferungen." },
       { q: "Organisieren Sie auch den Transport aus Deutschland?", a: "Ja. Arca Trade Group, der Betreiber von LondraDepo, organisiert Transporte per Lkw, See, Luft und Bahn sowie die britische Zollanmeldung. Sie können aber auch Ihren eigenen Spediteur einsetzen." },
@@ -189,15 +189,15 @@ export const dePages: EnPage[] = [
     kind: "service",
     serviceType: "Palettenlagerung",
     modified: MODIFIED,
-    title: "Palettenlager England ab 3,50 £ pro Woche",
-    description: "Palettenlager in England, in Essex bei London: ab 3,50 £ zzgl. MwSt. pro Palette und Woche, Annahme von Containern und Teilladungen, Berichte und B2B-Versand.",
+    title: "Palettenlager England ab 4,50 £ pro Woche",
+    description: "Palettenlager in England, in Essex bei London: ab 4,50 £ zzgl. MwSt. pro Palette und Woche, Annahme von Containern und Teilladungen, Berichte und B2B-Versand.",
     label: "Palettenlager England",
     eyebrow: "Palettenlagerung in Großbritannien",
-    h1: "Palettenlager England: ab 3,50 £ zzgl. MwSt. pro Palette und Woche",
+    h1: "Palettenlager England: ab 4,50 £ zzgl. MwSt. pro Palette und Woche",
     lead:
-      "Palettenlagerung wird in Großbritannien meist pro Palette und Woche abgerechnet. Bei LondraDepo beginnt der Preis für eine Standardpalette bei 3,50 £ zzgl. MwSt. pro Woche und umfasst die reine Lagerung; Wareneingang, Handling und Kommissionierung werden separat kalkuliert. Wir nehmen Container und Teilladungen in Rayleigh in Essex an, führen die Bestände im WMS und bereiten Paletten für den Versand an B2B-Kunden in ganz Großbritannien vor.",
+      "Palettenlagerung wird in Großbritannien meist pro Palette und Woche abgerechnet. Bei LondraDepo beginnt der Preis für eine Standardpalette bei 4,50 £ zzgl. MwSt. pro Woche und umfasst die reine Lagerung; Wareneingang, Handling und Kommissionierung werden separat kalkuliert. Wir nehmen Container und Teilladungen in Rayleigh in Essex an, führen die Bestände im WMS und bereiten Paletten für den Versand an B2B-Kunden in ganz Großbritannien vor.",
     facts: [
-      "Ab 3,50 £ zzgl. MwSt. pro Standardpalette und Woche",
+      "Ab 4,50 £ zzgl. MwSt. pro Standardpalette und Woche",
       "Annahme von Containern und Teilladungen",
       "Regelmäßige Bestandsberichte (Mintsoft WMS)",
       "Palettenversand an B2B-Kunden in ganz Großbritannien",
@@ -210,7 +210,7 @@ export const dePages: EnPage[] = [
         intro: "Der Wochenpreis deckt die Lagerung ab. Alle weiteren Leistungen werden nach Ihrem Bedarf kalkuliert.",
         head: ["Leistung", "Im Lagerpreis enthalten?", "Abrechnung"],
         rows: [
-          ["Lagerung der Palette", "Ja", "Ab 3,50 £ zzgl. MwSt. pro Palette und Woche"],
+          ["Lagerung der Palette", "Ja", "Ab 4,50 £ zzgl. MwSt. pro Palette und Woche"],
           ["Wareneingang und Containerentladung", "Nein", "Pro Container, Palette oder Karton"],
           ["Neupalettierung und Etikettierung", "Nein", "Pro Auftrag oder Aufgabe"],
           ["Kommissionierung und Auslagerung", "Nein", "Pro Auftrag"],
@@ -225,7 +225,7 @@ export const dePages: EnPage[] = [
       },
     ],
     faqs: [
-      { q: "Was kostet ein Palettenstellplatz in England?", a: "Bei LondraDepo kostet eine Standardpalette ab 3,50 £ zzgl. MwSt. pro Woche. Der Preis umfasst nur die Lagerung; Wareneingang, Handling und Transport werden separat kalkuliert." },
+      { q: "Was kostet ein Palettenstellplatz in England?", a: "Bei LondraDepo kostet eine Standardpalette ab 4,50 £ zzgl. MwSt. pro Woche. Der Preis umfasst nur die Lagerung; Wareneingang, Handling und Transport werden separat kalkuliert." },
       { q: "Wie werden die Kosten für die Palettenlagerung berechnet?", a: "Die Lagerkosten ergeben sich aus der Anzahl der Paletten, multipliziert mit der Anzahl der Wochen und dem Wochenpreis. Abgerechnet wird wöchentlich, Sie lagern also so lange wie nötig." },
       { q: "Nehmen Sie Container mit Paletten an?", a: "Ja. Wir nehmen FCL- und LCL-Container sowie Teilladungen an, zählen die Ware, prüfen sie auf sichtbare Schäden und erfassen sie im WMS." },
       { q: "Können Sie Paletten an meine Kunden in UK versenden?", a: "Ja. Wir bereiten Paletten und Kartons für den Versand an Händler, Großhändler und Werkstätten in ganz Großbritannien vor, inklusive Auslieferungsdokumenten." },
@@ -279,7 +279,7 @@ export const dePages: EnPage[] = [
     faqs: [
       { q: "Was umfasst E-Commerce-Fulfillment?", a: "Fulfillment ist die Abwicklung von Online-Bestellungen durch einen Logistikdienstleister: Auftragsübernahme, Kommissionierung, Verpackung, Versand und Retourenbearbeitung, jeweils aus dem Bestand in seinem Lager." },
       { q: "Welche Plattformen können Sie anbinden?", a: "Bestellungen aus Shopify, Amazon FBM, Ihrem eigenen Shop und weiteren Kanälen werden an das Mintsoft WMS übergeben. Die Art der Anbindung stimmen wir vor dem Start mit Ihnen ab." },
-      { q: "Was kostet Fulfillment in Großbritannien?", a: "Die Kosten bestehen aus Lagerung (ab 3,50 £ zzgl. MwSt. pro Palette und Woche), einer Gebühr pro kommissioniertem Auftrag, Verpackungsmaterial und Transport. Wir kalkulieren nach Auftragsvolumen und Produkten." },
+      { q: "Was kostet Fulfillment in Großbritannien?", a: "Die Kosten bestehen aus Lagerung (ab 4,50 £ zzgl. MwSt. pro Palette und Woche), einer Gebühr pro kommissioniertem Auftrag, Verpackungsmaterial und Transport. Wir kalkulieren nach Auftragsvolumen und Produkten." },
       { q: "Übernehmen Sie das Retourenmanagement in UK?", a: "Ja. Rücksendungen von Kunden in Großbritannien gehen an unser Lager in Essex, werden geprüft, im System erfasst und nach Ihren Vorgaben wieder verkauft oder aussortiert." },
       { q: "Brauche ich für das Fulfillment eine eigene Firma in UK?", a: "Nicht unbedingt. Viele ausländische Händler lagern Ware in einem britischen Lager und verkaufen mit ihrem bestehenden Unternehmen und einer GB-EORI-Nummer. Lassen Sie die passende Struktur steuerlich prüfen." },
     ],
@@ -333,7 +333,7 @@ export const dePages: EnPage[] = [
       { q: "Warum sollte ich Bestand außerhalb von Amazon lagern?", a: "Wenn ein Teil des Bestands bei uns liegt, füllen Sie Ihre Amazon-Bestände in Teilmengen auf, halten langsam drehende Ware aus den Amazon-Lagergebühren heraus und bedienen weitere Kanäle aus demselben Bestand." },
       { q: "Wie weit ist Ihr Lager von den Amazon-Standorten entfernt?", a: "Das Lager in Rayleigh liegt ca. 16 Meilen vom Amazon-Logistikzentrum LCY2 entfernt. Wir liefern an die Logistikzentren, die Amazon im jeweiligen Versandplan zuweist." },
       { q: "Wickeln Sie auch Amazon-FBM-Bestellungen ab?", a: "Ja. Bestellungen über Amazon FBM können wir direkt aus unserem Lager an Kunden in Großbritannien versenden, zusätzlich zur Vorbereitung der Ware für FBA." },
-      { q: "Was kostet FBA Prep bei Ihnen?", a: "FBA Prep ist nicht kostenlos; der Preis richtet sich nach Stückzahl, Art der Etikettierung und Verpackung. Die Lagerung des Bestands beginnt bei 3,50 £ zzgl. MwSt. pro Palette und Woche." },
+      { q: "Was kostet FBA Prep bei Ihnen?", a: "FBA Prep ist nicht kostenlos; der Preis richtet sich nach Stückzahl, Art der Etikettierung und Verpackung. Die Lagerung des Bestands beginnt bei 4,50 £ zzgl. MwSt. pro Palette und Woche." },
     ],
     related: ["/de/fulfillment-grossbritannien", "/de/lager-in-grossbritannien", "/de/lager-fuer-deutsche-unternehmen", "/de/angebot-anfordern"],
     quote: { label: "Angebot für Amazon Prep anfordern", service: "amazon-prep" },
@@ -343,15 +343,15 @@ export const dePages: EnPage[] = [
     kind: "service",
     serviceType: "Preise für Lagerung und Fulfillment",
     modified: MODIFIED,
-    title: "Lagerkosten in Großbritannien 2026: ab 3,50 £",
-    description: "Lagerkosten in Großbritannien: Palettenlagerung ab 3,50 £ zzgl. MwSt. pro Woche, alle Positionen eines 3PL-Angebots und welche Faktoren den Preis bestimmen.",
+    title: "Lagerkosten in Großbritannien 2026: ab 4,50 £",
+    description: "Lagerkosten in Großbritannien: Palettenlagerung ab 4,50 £ zzgl. MwSt. pro Woche, alle Positionen eines 3PL-Angebots und welche Faktoren den Preis bestimmen.",
     label: "Lagerkosten",
     eyebrow: "Preise für Lagerlogistik in UK",
     h1: "Lagerkosten in Großbritannien 2026",
     lead:
-      "Die Kosten für ein Lager in Großbritannien setzen sich aus mehreren Positionen zusammen: Lagerung, Wareneingang, Kommissionierung, Verpackungsmaterial und Transport. Bei LondraDepo veröffentlichen wir den Preis für die Lagerung: ab 3,50 £ zzgl. MwSt. pro Standardpalette und Woche, ohne feste Mindestmenge. Alle anderen Positionen kalkulieren wir einzeln nach Ihrem Produkt und Volumen, damit das Angebot nachvollziehbar bleibt.",
+      "Die Kosten für ein Lager in Großbritannien setzen sich aus mehreren Positionen zusammen: Lagerung, Wareneingang, Kommissionierung, Verpackungsmaterial und Transport. Bei LondraDepo veröffentlichen wir den Preis für die Lagerung: ab 4,50 £ zzgl. MwSt. pro Standardpalette und Woche, ohne feste Mindestmenge. Alle anderen Positionen kalkulieren wir einzeln nach Ihrem Produkt und Volumen, damit das Angebot nachvollziehbar bleibt.",
     facts: [
-      "Lagerung: ab 3,50 £ zzgl. MwSt. pro Palette und Woche",
+      "Lagerung: ab 4,50 £ zzgl. MwSt. pro Palette und Woche",
       "Keine feste Mindestmenge",
       "Jede Position wird einzeln kalkuliert",
       "Alle Preise netto, zzgl. britischer Mehrwertsteuer",
@@ -362,7 +362,7 @@ export const dePages: EnPage[] = [
         h2: "Positionen in einem 3PL-Angebot",
         head: ["Position", "Wie sie berechnet wird"],
         rows: [
-          ["Lagerung", "Pro Palette und Woche (ab 3,50 £ zzgl. MwSt.)"],
+          ["Lagerung", "Pro Palette und Woche (ab 4,50 £ zzgl. MwSt.)"],
           ["Karton- und Regallagerung", "Pro Karton oder Lagerplatz, für nicht palettierte Ware"],
           ["Wareneingang", "Pro Container, Palette oder Karton"],
           ["Kommissionierung und Verpackung", "Pro Auftrag und zusätzlichem Artikel"],
@@ -370,7 +370,7 @@ export const dePages: EnPage[] = [
           ["Transport in UK", "Frachttarife nach Gewicht, Maßen und Service"],
           ["Zusatzleistungen", "Etikettierung, FBA Prep, Sets, Retouren: pro Aufgabe"],
         ],
-        note: "Für die reine Lagerung gilt: Anzahl Paletten × Anzahl Wochen × 3,50 £ zzgl. MwSt. Der endgültige Preis hängt von Maßen, Gewicht und Umschlag ab.",
+        note: "Für die reine Lagerung gilt: Anzahl Paletten × Anzahl Wochen × 4,50 £ zzgl. MwSt. Der endgültige Preis hängt von Maßen, Gewicht und Umschlag ab.",
       },
       {
         type: "list",
@@ -385,7 +385,7 @@ export const dePages: EnPage[] = [
       },
     ],
     faqs: [
-      { q: "Wie werden Lagerpreise in Großbritannien berechnet?", a: "Die Lagerung wird pro Palette und Woche berechnet, bei uns ab 3,50 £ zzgl. MwSt. Palettengröße, Lagerdauer, Warenart sowie Handling, Umschlag und Fulfillment bestimmen den Gesamtpreis." },
+      { q: "Wie werden Lagerpreise in Großbritannien berechnet?", a: "Die Lagerung wird pro Palette und Woche berechnet, bei uns ab 4,50 £ zzgl. MwSt. Palettengröße, Lagerdauer, Warenart sowie Handling, Umschlag und Fulfillment bestimmen den Gesamtpreis." },
       { q: "Sind die Preise inklusive Mehrwertsteuer?", a: "Nein. Wir nennen Nettopreise; auf die Rechnungen wird die britische Mehrwertsteuer nach den in Großbritannien geltenden Vorschriften aufgeschlagen." },
       { q: "Warum veröffentlichen Sie nicht alle Preise?", a: "Wareneingang, Kommissionierung und Transport hängen stark von Produkt, Verpackung und Volumen ab. Deshalb veröffentlichen wir den Lagerpreis und kalkulieren die übrigen Positionen individuell." },
       { q: "Gibt es einen monatlichen Mindestbetrag?", a: "Es gibt keine feste Mindestmenge. Sie bezahlen den tatsächlich belegten Platz und die erbrachten Leistungen und können daher mit einer einzigen Testpalette beginnen." },
@@ -410,7 +410,7 @@ export const dePages: EnPage[] = [
       "Transport: Lkw (UK–Europa, Sammelgut und Komplettladungen), See, Luft, Bahn",
       "Britische Zollanmeldungen durch das Zollteam von Arca Trade Group",
       "Annahme von FCL- und LCL-Containern in Rayleigh, SS6 7FY",
-      "Palettenlagerung ab 3,50 £ zzgl. MwSt. pro Woche",
+      "Palettenlagerung ab 4,50 £ zzgl. MwSt. pro Woche",
       "Kein Zolllager: Wir lagern verzollte Ware",
     ],
     sections: [
@@ -423,7 +423,7 @@ export const dePages: EnPage[] = [
           ["Britische Zollanmeldung", "Zollteam von Arca Trade Group oder Ihr Zollagent", "Unterstützung bei Warennummern und Präferenzursprung"],
           ["Importeur (Importer of Record), GB-EORI, Zoll und Einfuhrumsatzsteuer", "Der Importeur (in der Regel Sie)", "LondraDepo wird nicht automatisch Importeur"],
           ["Produktkonformität und Kennzeichnung", "Importeur bzw. Markeninhaber", "Operative Hinweise möglich"],
-          ["Entladung, Lagerung, Fulfillment, Distribution", "LondraDepo", "Lagerung ab 3,50 £ zzgl. MwSt. pro Palette und Woche"],
+          ["Entladung, Lagerung, Fulfillment, Distribution", "LondraDepo", "Lagerung ab 4,50 £ zzgl. MwSt. pro Palette und Woche"],
         ],
       },
       {
@@ -449,16 +449,16 @@ export const dePages: EnPage[] = [
     serviceType: "Pufferlager und Abruflieferungen",
     modified: MODIFIED,
     title: "Pufferlager in UK und Abruflieferungen",
-    description: "Senden Sie einen vollen Container nach UK: Wir lagern die Ware als Pufferlager in Essex und liefern wöchentlich oder auf Abruf. Paletten ab 3,50 £ zzgl. MwSt.",
+    description: "Senden Sie einen vollen Container nach UK: Wir lagern die Ware als Pufferlager in Essex und liefern wöchentlich oder auf Abruf. Paletten ab 4,50 £ zzgl. MwSt.",
     label: "Pufferlager und Abruflieferungen",
     eyebrow: "Abruflager und Distributionsstandort in UK",
     h1: "Pufferlager in Großbritannien und Abruflieferungen nach Plan",
     lead:
-      "Viele britische Kunden verbrauchen ein oder zwei Paletten pro Woche, haben aber keinen Platz für einen ganzen Container. Beim Abruflager verschickt der Hersteller die Ware in großen Mengen, LondraDepo lagert sie als Pufferbestand in Rayleigh in Essex, und wir liefern an den Kunden in UK nach festem Plan oder auf Abruf. Der Hersteller behält effiziente Containerexporte, der Abnehmer erhält nur die benötigte Menge. Die Lagerung beginnt bei 3,50 £ zzgl. MwSt. pro Palette und Woche, ohne feste Mindestmenge.",
+      "Viele britische Kunden verbrauchen ein oder zwei Paletten pro Woche, haben aber keinen Platz für einen ganzen Container. Beim Abruflager verschickt der Hersteller die Ware in großen Mengen, LondraDepo lagert sie als Pufferbestand in Rayleigh in Essex, und wir liefern an den Kunden in UK nach festem Plan oder auf Abruf. Der Hersteller behält effiziente Containerexporte, der Abnehmer erhält nur die benötigte Menge. Die Lagerung beginnt bei 4,50 £ zzgl. MwSt. pro Palette und Woche, ohne feste Mindestmenge.",
     facts: [
       "Lager: Unit 19 Arterial Park, Rayleigh, Essex SS6 7FY",
       "13 Meilen bis London Gateway, 16 Meilen bis Tilbury, ca. 62 Meilen bis Felixstowe",
-      "Palettenlagerung ab 3,50 £ zzgl. MwSt. pro Woche, keine feste Mindestmenge",
+      "Palettenlagerung ab 4,50 £ zzgl. MwSt. pro Woche, keine feste Mindestmenge",
       "Bestände und jede Auslagerung im Mintsoft WMS erfasst",
       "Transport und Zollabfertigung über Arca Trade Group, BIFA-Mitglied",
       "Lieferungen in ganz Großbritannien: wöchentlich, vierzehntägig oder auf Abruf",
@@ -517,7 +517,7 @@ export const dePages: EnPage[] = [
       { q: "Was ist ein Abruflager?", a: "Ein Abruflager ist ein Bestand in einem Lager nahe beim Kunden, der in vereinbarten Mengen auf dessen Abruf geliefert wird. LondraDepo lagert den Bestand in Essex und liefert in ganz Großbritannien." },
       { q: "Kauft oder verkauft LondraDepo die Ware?", a: "Nein. LondraDepo ist Logistikpartner: Wir nehmen die Ware an, lagern sie und liefern sie aus. Verkaufs- und Zahlungsbedingungen bleiben eine Sache zwischen Hersteller und britischem Abnehmer." },
       { q: "Wer zahlt Einfuhrumsatzsteuer und Zoll in UK?", a: "Das übernimmt der Importeur in UK. Das kann der Hersteller mit eigener britischer USt-Registrierung oder der britische Abnehmer sein; Arca Trade Group kann eine Zollvertretung stellen. Das wird vor der ersten Sendung festgelegt." },
-      { q: "Was kostet die Lagerung des Pufferbestands?", a: "Die Palettenlagerung beginnt bei 3,50 £ zzgl. MwSt. pro Palette und Woche, ohne feste Mindestmenge. Wareneingang, Handling und jede Lieferung kalkulieren wir separat nach Produkt, Volumen und Lieferplan." },
+      { q: "Was kostet die Lagerung des Pufferbestands?", a: "Die Palettenlagerung beginnt bei 4,50 £ zzgl. MwSt. pro Palette und Woche, ohne feste Mindestmenge. Wareneingang, Handling und jede Lieferung kalkulieren wir separat nach Produkt, Volumen und Lieferplan." },
       { q: "Sind wöchentliche Lieferungen oder Lieferungen auf Abruf möglich?", a: "Ja. Lieferungen können nach festem wöchentlichem oder vierzehntägigem Plan erfolgen oder gebucht werden, wenn eine berechtigte Person Ware abruft. Jede Auslagerung wird im Mintsoft WMS erfasst." },
       { q: "Wird der Pufferbestand in einem Zolllager gehalten?", a: "Nein. LondraDepo lagert ausschließlich verzollte Ware, die Abfertigung in UK erfolgt also vor der Einlagerung bei uns. Die Zollabfertigung kann Arca Trade Group übernehmen." },
     ],
@@ -530,16 +530,16 @@ export const dePages: EnPage[] = [
     serviceType: "Sammelversand nach UK sowie Paket- und Palettendistribution in Großbritannien",
     modified: MODIFIED,
     title: "Sammelversand nach UK und Distribution in UK",
-    description: "Eine Sammelsendung nach UK statt Hunderter Einzelpakete: Wir zählen, etikettieren und liefern an B2B- und B2C-Empfänger in UK. Paletten ab 3,50 £ zzgl. MwSt.",
+    description: "Eine Sammelsendung nach UK statt Hunderter Einzelpakete: Wir zählen, etikettieren und liefern an B2B- und B2C-Empfänger in UK. Paletten ab 4,50 £ zzgl. MwSt.",
     label: "Sammelversand und Distribution",
     eyebrow: "Eine Sammelsendung, Zustellung in ganz Großbritannien",
     h1: "Sammelversand nach Großbritannien und Distribution in UK",
     lead:
-      "Statt Hunderte einzelner internationaler Pakete aus Deutschland zu verschicken, senden Sie die Ware einmal als Sammelsendung auf Paletten oder in Kartons nach Großbritannien. Die Sendung wird in UK verzollt, von LondraDepo in Rayleigh in Essex angenommen und gezählt, dann nach Ihrer Adressliste kommissioniert, verpackt, etikettiert und an inländische Versanddienste übergeben oder als Palette an Geschäftskunden geliefert. Sie erhalten einen Zustellbericht, und übrige Ware bleibt ab 3,50 £ zzgl. MwSt. pro Palette und Woche auf Lager.",
+      "Statt Hunderte einzelner internationaler Pakete aus Deutschland zu verschicken, senden Sie die Ware einmal als Sammelsendung auf Paletten oder in Kartons nach Großbritannien. Die Sendung wird in UK verzollt, von LondraDepo in Rayleigh in Essex angenommen und gezählt, dann nach Ihrer Adressliste kommissioniert, verpackt, etikettiert und an inländische Versanddienste übergeben oder als Palette an Geschäftskunden geliefert. Sie erhalten einen Zustellbericht, und übrige Ware bleibt ab 4,50 £ zzgl. MwSt. pro Palette und Woche auf Lager.",
     facts: [
       "Lager: Unit 19 Arterial Park, Rayleigh, Essex SS6 7FY",
       "13 Meilen bis London Gateway, 16 Meilen bis Tilbury, ca. 62 Meilen bis Felixstowe",
-      "Palettenlagerung ab 3,50 £ zzgl. MwSt. pro Woche, keine feste Mindestmenge",
+      "Palettenlagerung ab 4,50 £ zzgl. MwSt. pro Woche, keine feste Mindestmenge",
       "Wareneingang und jeder Versand im Mintsoft WMS erfasst",
       "Transport und Zollabfertigung über Arca Trade Group, BIFA-Mitglied",
       "Pakete an B2C-Empfänger und Paletten an B2B-Empfänger in ganz Großbritannien",
@@ -600,7 +600,7 @@ export const dePages: EnPage[] = [
       { q: "Kann eine Sammelsendung Geschäfts- und Privatkunden bedienen?", a: "Ja. Aus demselben Bestand versenden wir Pakete über inländische Versanddienste an Verbraucher und liefern Paletten an Geschäftskunden. Jeder Versand wird im Mintsoft WMS erfasst." },
       { q: "In welchem Format sollte die Adressliste vorliegen?", a: "Am besten eignet sich eine CSV- oder Excel-Datei mit einer Zeile pro Empfänger: Name, vollständige Adresse in UK und die Menge für diesen Empfänger. Wir prüfen die Datei vor dem Etikettieren gemeinsam mit Ihnen." },
       { q: "Wer verzollt die Sammelsendung und zahlt die Einfuhrumsatzsteuer?", a: "Der Importeur in UK verzollt die Ware und rechnet Einfuhrumsatzsteuer und Zoll ab. Das kann der Hersteller mit britischer USt-Registrierung, der britische Abnehmer oder eine Zollvertretung über Arca Trade Group sein." },
-      { q: "Was passiert mit Ware, die nach der Verteilung übrig bleibt?", a: "Übrige Ware bleibt in unserem Lager in Rayleigh, im Mintsoft WMS erfasst und bereit für weitere Aufträge. Die Palettenlagerung beginnt bei 3,50 £ zzgl. MwSt. pro Palette und Woche." },
+      { q: "Was passiert mit Ware, die nach der Verteilung übrig bleibt?", a: "Übrige Ware bleibt in unserem Lager in Rayleigh, im Mintsoft WMS erfasst und bereit für weitere Aufträge. Die Palettenlagerung beginnt bei 4,50 £ zzgl. MwSt. pro Palette und Woche." },
       { q: "Kann ich den britischen Markt mit einer kleinen ersten Sammelsendung testen?", a: "Ja. Es gibt keine feste Mindestmenge, Sie können also mit einer Testpalette beginnen. LondraDepo ist Logistikpartner und kauft oder verkauft Ihre Ware nicht." },
     ],
     related: ["/de/fulfillment-grossbritannien", "/de/konsignationslager-abruflieferung-uk", "/de/import-nach-grossbritannien", "/de/lager-in-grossbritannien", "/de/angebot-anfordern", "/de/lagerpartner-fuer-spediteure-uk"],
@@ -656,12 +656,12 @@ export const dePages: EnPage[] = [
     eyebrow: "Hersteller, Marken und Amazon-Händler aus Deutschland und Österreich",
     h1: "Lager in Großbritannien für deutsche Unternehmen",
     lead:
-      "Deutsche und österreichische Unternehmen, die nach Großbritannien verkaufen, müssen seit dem Brexit für jede Sendung eine Zollabfertigung einplanen. Statt jede Bestellung einzeln aus Deutschland zu verschicken, können Sie die Ware in einer größeren Partie nach UK bringen, einmal verzollen und in einem britischen Lager vorhalten. Von dort beliefern Sie Ihre Kunden mit inländischen Versanddiensten. LondraDepo in Rayleigh in Essex nimmt Lieferungen aus Deutschland und der EU an, lagert sie ab 3,50 £ zzgl. MwSt. pro Palette und Woche und wickelt B2B- und E-Commerce-Aufträge ab.",
+      "Deutsche und österreichische Unternehmen, die nach Großbritannien verkaufen, müssen seit dem Brexit für jede Sendung eine Zollabfertigung einplanen. Statt jede Bestellung einzeln aus Deutschland zu verschicken, können Sie die Ware in einer größeren Partie nach UK bringen, einmal verzollen und in einem britischen Lager vorhalten. Von dort beliefern Sie Ihre Kunden mit inländischen Versanddiensten. LondraDepo in Rayleigh in Essex nimmt Lieferungen aus Deutschland und der EU an, lagert sie ab 4,50 £ zzgl. MwSt. pro Palette und Woche und wickelt B2B- und E-Commerce-Aufträge ab.",
     facts: [
       "Eine Zollabfertigung für die ganze Partie statt vieler Einzelsendungen",
       "Lkw-Transporte UK–Europa (Sammelgut und Komplettladungen) über Arca Trade Group",
       "Lager 13 Meilen von London Gateway, ca. 37 Meilen vom Londoner Zentrum",
-      "Paletten ab 3,50 £ zzgl. MwSt. pro Woche, keine feste Mindestmenge",
+      "Paletten ab 4,50 £ zzgl. MwSt. pro Woche, keine feste Mindestmenge",
       "Betreuung auf Englisch und Türkisch; Anfragen auf Deutsch oder Englisch möglich",
     ],
     sections: [
@@ -706,16 +706,16 @@ export const dePages: EnPage[] = [
     modified: MODIFIED,
     serviceType: "UK-Lagerpartner für Spediteure und europäische Distributoren",
     title: "UK-Lagerpartner für Spediteure",
-    description: "Lagerpartner in Essex für europäische Spediteure und Distributoren: Wareneingang FCL, LCL und Sammelgut, Lagerung, Cross-Docking. Ab 3,50 £ zzgl. MwSt.",
+    description: "Lagerpartner in Essex für europäische Spediteure und Distributoren: Wareneingang FCL, LCL und Sammelgut, Lagerung, Cross-Docking. Ab 4,50 £ zzgl. MwSt.",
     label: "Lagerpartner für Spediteure",
     eyebrow: "Ein Partner in Großbritannien für die Ware Ihrer Kunden",
     h1: "UK-Lagerpartner für Spediteure und europäische Distributoren",
     lead:
-      "Europäische Spediteure, Sammelgutoperateure und Distributoren, die Ware nach Großbritannien bringen, etwa über Rotterdam oder Antwerpen, können LondraDepo in Rayleigh, Essex, als Lagerpartner auf britischer Seite nutzen. Wir übernehmen den Wareneingang von FCL, LCL und Sammelgut, entladen, zählen und prüfen die Ware, lagern sie kurzfristig oder dauerhaft, führen Cross-Docking durch und übergeben sie zur Zustellung im Vereinigten Königreich; der Bestand wird in Mintsoft WMS erfasst. Sie bleiben der Hauptansprechpartner Ihres Kunden, wir arbeiten nach Ihren Anweisungen. Die Palettenlagerung beginnt bei 3,50 £ zzgl. MwSt. pro Palette und Woche, ohne feste Mindestmenge.",
+      "Europäische Spediteure, Sammelgutoperateure und Distributoren, die Ware nach Großbritannien bringen, etwa über Rotterdam oder Antwerpen, können LondraDepo in Rayleigh, Essex, als Lagerpartner auf britischer Seite nutzen. Wir übernehmen den Wareneingang von FCL, LCL und Sammelgut, entladen, zählen und prüfen die Ware, lagern sie kurzfristig oder dauerhaft, führen Cross-Docking durch und übergeben sie zur Zustellung im Vereinigten Königreich; der Bestand wird in Mintsoft WMS erfasst. Sie bleiben der Hauptansprechpartner Ihres Kunden, wir arbeiten nach Ihren Anweisungen. Die Palettenlagerung beginnt bei 4,50 £ zzgl. MwSt. pro Palette und Woche, ohne feste Mindestmenge.",
     facts: [
       "Lager: Unit 19 Arterial Park, Rayleigh, Essex SS6 7FY",
       "13 Meilen bis London Gateway, 16 Meilen bis Tilbury, ca. 62 Meilen bis Felixstowe",
-      "Palettenlagerung ab 3,50 £ zzgl. MwSt. pro Palette und Woche, keine feste Mindestmenge",
+      "Palettenlagerung ab 4,50 £ zzgl. MwSt. pro Palette und Woche, keine feste Mindestmenge",
       "Wareneingang, Bestand und jeder Warenausgang in Mintsoft WMS erfasst",
       "UK-Zollabfertigung über Arca Trade Group, Betreiber von LondraDepo und BIFA-Mitglied",
       "Handling- und Lagerpreise sowie Servicelevels vor der ersten Sendung schriftlich vereinbart",
@@ -728,7 +728,7 @@ export const dePages: EnPage[] = [
         items: [
           { title: "Wareneingang FCL, LCL und Sammelgut", text: "Komplette Container, Teilladungen und Sammelgutsendungen nehmen wir nach Voravis in unserem Lager in Essex an." },
           { title: "Entladung, Zählung und Prüfung", text: "Wir entladen, zählen Kartons und Paletten gegen Ihre Packliste und melden Ihnen jede Abweichung oder sichtbare Beschädigung." },
-          { title: "Kurzfristige oder dauerhafte Lagerung", text: "Ware wird einige Tage bis zur Weiterlieferung gehalten oder dauerhaft gelagert, ab 3,50 £ zzgl. MwSt. pro Palette und Woche." },
+          { title: "Kurzfristige oder dauerhafte Lagerung", text: "Ware wird einige Tage bis zur Weiterlieferung gehalten oder dauerhaft gelagert, ab 4,50 £ zzgl. MwSt. pro Palette und Woche." },
           { title: "Cross-Docking und Übergabe zur UK-Zustellung", text: "Sendungen werden aufgeteilt, bei Bedarf neu palettiert und zur Zustellung an die von Ihnen genannten Empfänger übergeben." },
           { title: "Bestandstransparenz in Mintsoft WMS", text: "Eingänge, Bestände und Ausgänge werden in Mintsoft WMS erfasst, damit Sie Ihrem Kunden verlässlich berichten können." },
           { title: "UK-Zollabfertigung über Arca Trade Group", text: "Arca Trade Group, Betreiber von LondraDepo und BIFA-Mitglied, kann die britische Zollanmeldung abgeben, von Spediteur zu Spediteur." },

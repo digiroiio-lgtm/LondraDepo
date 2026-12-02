@@ -6,7 +6,7 @@ import { trackCtaClick, trackFormStart, trackWhatsappClick, waVariant } from "@/
 import { quoteLink } from "@/lib/quote-params";
 
 /** Published starting rate. Everything else is quoted per operation and never estimated here. */
-const RATE_GBP = 3.5;
+const RATE_GBP = 4.5;
 const VAT = 0.2;
 
 const TEXT = {

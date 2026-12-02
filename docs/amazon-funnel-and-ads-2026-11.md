@@ -39,7 +39,7 @@ Data appears only for visitors who accept analytics cookies, and only from the d
 These claims are already verified on the site:
 - Essex warehouse, about 16 miles from Amazon LCY2 Tilbury;
 - no fixed minimum, start with one pallet;
-- storage from £3.50 + VAT per pallet per week;
+- storage from £4.50 + VAT per pallet per week;
 - customs clearance through Arca Trade Group;
 - English and Turkish spoken.
 
@@ -52,7 +52,7 @@ Do **not** claim partner or SPN status, or unit prices, until they are confirmed
 | 2 | 16 Miles from Amazon LCY2 | 25 |
 | 3 | No Fixed Minimum Volume | 23 |
 | 4 | Start With One Pallet | 21 |
-| 5 | Storage £3.50/Pallet/Week | 25 |
+| 5 | Storage £4.50/Pallet/Week | 25 |
 | 6 | FNSKU Labelling & Packing | 25 |
 | 7 | Container Unloading Essex | 25 |
 | 8 | UK Customs Clearance Too | 24 |
@@ -63,7 +63,7 @@ Do **not** claim partner or SPN status, or unit prices, until they are confirmed
 | # | Description |
 |---|---|
 | 1 | FNSKU labelling, packing and pallet or parcel delivery to Amazon UK from Rayleigh, Essex. |
-| 2 | Keep stock with us from £3.50 + VAT per pallet a week and send batches as Amazon sells. |
+| 2 | Keep stock with us from £4.50 + VAT per pallet a week and send batches as Amazon sells. |
 | 3 | Containers from London Gateway, Tilbury or Felixstowe unloaded, counted and prepped. |
 | 4 | No fixed minimum: start with a trial pallet. Customs clearance via Arca Trade Group. |
 

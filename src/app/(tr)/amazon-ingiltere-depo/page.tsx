@@ -362,7 +362,7 @@ export default function AmazonIngiltereDepo() {
           </div>
         </section>
         <TrClusterNav path="/amazon-ingiltere-depo" />
-        <QuoteForm formId="tr_inline_quote" heading="Amazon Depo Teklifi Alın" intro="Ürün türünüzü, yaklaşık palet veya koli sayınızı ve ihtiyacınız olan hizmetleri yazın; ekibimiz size özel teklif hazırlasın. Standart palet depolama haftalık £3,50 + KDV'den başlar." presetServices={["Depolama", "Pick & Pack"]} />
+        <QuoteForm formId="tr_inline_quote" heading="Amazon Depo Teklifi Alın" intro="Ürün türünüzü, yaklaşık palet veya koli sayınızı ve ihtiyacınız olan hizmetleri yazın; ekibimiz size özel teklif hazırlasın. Standart palet depolama haftalık £4,50 + KDV'den başlar." presetServices={["Depolama", "Pick & Pack"]} />
       </main>
       <Footer />
       <StickyWhatsappCta />

@@ -75,7 +75,7 @@ const features = [
 const faqs = [
   { q: "E-ticaret fulfillment nedir?", a: "E-ticaret fulfillment, online mağazanızın siparişlerinin bir depodan sizin yerinize karşılanmasıdır: stok tutulur, sipariş gelince ürün toplanır, paketlenir, etiketlenir ve müşteriye gönderilir. LondraDepo bunu Rayleigh, Essex'ten yapar." },
   { q: "Hangi satış kanallarının siparişlerini karşılıyorsunuz?", a: "Shopify, Amazon (FBA hazırlık ve FBM), diğer pazaryerleri ve toptan siparişler aynı UK stoğundan karşılanabilir. Sipariş aktarımı ve entegrasyon kapsamı teklif öncesinde birlikte netleştirilir." },
-  { q: "E-ticaret fulfillment ne kadar tutar?", a: "Depolama haftalık palet başına £3,50 + KDV'den başlar. Pick & pack, ambalaj, kargo ve iade; ürün ölçünüze, aylık sipariş hacminize ve sipariş başına ürün sayınıza göre fiyatlandırılır." },
+  { q: "E-ticaret fulfillment ne kadar tutar?", a: "Depolama haftalık palet başına £4,50 + KDV'den başlar. Pick & pack, ambalaj, kargo ve iade; ürün ölçünüze, aylık sipariş hacminize ve sipariş başına ürün sayınıza göre fiyatlandırılır." },
   { q: "İadeler nasıl yönetiliyor?", a: "İade edilen ürünler Essex deposuna döner, kontrol edilir ve talimatınıza göre stoğa geri alınır ya da ayrılır. İade işleme ürün başına fiyatlandırılır." },
   { q: "Stoğumu nasıl takip ederim?", a: "Stok ve siparişler Mintsoft WMS'te yönetilir; ürünler mal kabulde sisteme kaydedilir ve stok seviyeleri ile hareketleri size düzenli olarak raporlanır." },
 ];
@@ -155,7 +155,7 @@ export default function ETicaretFulfillmentPage() {
         <PageFaq title="E-Ticaret Fulfillment: Sık Sorulan Sorular" faqs={faqs} />
         <TrClusterNav path="/e-ticaret-fulfillment" />
         <CtaCards />
-        <QuoteForm formId="tr_inline_quote" heading="E-Ticaret Fulfillment Teklifi Alın" intro="Ürün türünüzü, yaklaşık palet veya koli sayınızı ve ihtiyacınız olan hizmetleri yazın; ekibimiz size özel teklif hazırlasın. Standart palet depolama haftalık £3,50 + KDV'den başlar." presetServices={["E-Ticaret Fulfillment", "Pick & Pack"]} />
+        <QuoteForm formId="tr_inline_quote" heading="E-Ticaret Fulfillment Teklifi Alın" intro="Ürün türünüzü, yaklaşık palet veya koli sayınızı ve ihtiyacınız olan hizmetleri yazın; ekibimiz size özel teklif hazırlasın. Standart palet depolama haftalık £4,50 + KDV'den başlar." presetServices={["E-Ticaret Fulfillment", "Pick & Pack"]} />
       </main>
       <Footer />
       <StickyWhatsappCta />

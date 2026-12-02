@@ -298,7 +298,7 @@ export default function TurkiyeIngiltere() {
           </div>
         </section>
         <TrClusterNav path="/turkiye-ingiltere-lojistik" />
-        <QuoteForm formId="tr_inline_quote" heading="Türkiye–İngiltere Lojistik Teklifi Alın" intro="Ürün türünüzü, yaklaşık palet veya koli sayınızı ve ihtiyacınız olan hizmetleri yazın; ekibimiz size özel teklif hazırlasın. Standart palet depolama haftalık £3,50 + KDV'den başlar." presetServices={["Nakliye", "Gümrükleme Koordinasyonu", "Depolama"]} />
+        <QuoteForm formId="tr_inline_quote" heading="Türkiye–İngiltere Lojistik Teklifi Alın" intro="Ürün türünüzü, yaklaşık palet veya koli sayınızı ve ihtiyacınız olan hizmetleri yazın; ekibimiz size özel teklif hazırlasın. Standart palet depolama haftalık £4,50 + KDV'den başlar." presetServices={["Nakliye", "Gümrükleme Koordinasyonu", "Depolama"]} />
       </main>
       <Footer />
       <StickyWhatsappCta />

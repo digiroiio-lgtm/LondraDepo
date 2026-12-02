@@ -198,14 +198,14 @@ Rule: one port page explains what happens between the port and our warehouse (ha
 
 | Competitor (area) | Positioning | Gap for LondraDepo |
 |---|---|---|
-| Barrington Freight (Basildon) | Storage + WMS | No public pricing → our £3.50 + VAT transparency |
+| Barrington Freight (Basildon) | Storage + WMS | No public pricing → our £4.50 + VAT transparency |
 | Cargo Partner (Basildon) | Large forwarder warehouse | Enterprise focus → SME and small-volume importers |
 | Evri fulfilment (Basildon) | High-volume ecommerce | Not for small B2B or importers |
 | AMZ Prep (Southend) | FBA prep, **min. 300 orders/month** | No fixed minimum → low-volume sellers |
 | Mercium (Witham) | Bonded warehouse | We must **not** compete on bonded claims |
 | Felixstowe devanning (James Kemball, Brinor, C&S) | Port-side unloading | Combined unloading + storage + fulfilment + distribution in one place, closer to London |
 
-UK market pricing reference: ~£3–£6.50 per pallet per week for storage, plus handling (third-party index). Our £3.50 sits at the low-to-mid end and is a citable fact for GEO.
+UK market pricing reference: ~£3–£6.50 per pallet per week for storage, plus handling (third-party index). Our £4.50 sits at the low-to-mid end and is a citable fact for GEO.
 
 **Not yet done:** rankings and backlink comparison (needs Semrush units or Ahrefs).
 

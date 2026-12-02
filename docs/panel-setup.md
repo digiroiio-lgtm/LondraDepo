@@ -181,7 +181,7 @@ Sihirbaz bulunan şirketleri kalıcı olarak saklamak için ücretsiz bir Upstas
 | Segment önceliği | %20 | İş analizindeki segment puanı (65–97) |
 
 - **A:** 75 ve üzeri; **B:** 60–74; **C:** 60'ın altı.
-- **Tahmini depolama geliri:** palet tahmininin alt sınırı × £15.17/ay. Bu tutar £3.50/palet/hafta fiyatından hesaplanır, yalnızca depolamayı kapsar ve KDV hariçtir.
+- **Tahmini depolama geliri:** palet tahmininin alt sınırı × £19.50/ay. Bu tutar £4.50/palet/hafta fiyatından hesaplanır, yalnızca depolamayı kapsar ve KDV hariçtir.
 - Diğer hizmetlere fiyat konmaz.
 
 ### İlk 100 aday için önerilen dağılım
@@ -292,7 +292,7 @@ Aynı şirket tekrar içe aktarılırsa deneme sayısı artar. Form gönderilene
 - "Satış mesajı kabul etmiyoruz" yazan formlara ve iş başvurusu, şikâyet ya da destek formlarına göndermez.
 - Bülten ve pazarlama onay kutularını işaretlemez. Yalnızca zorunlu gizlilik onayını işaretler.
 - Her şirkete en fazla bir kez gönderir.
-- Mesaj yalnızca doğrulanmış bilgileri içerir: Essex deposu, palet başına haftada £3.50 + KDV'den başlayan fiyat, asgari hacim yok.
+- Mesaj yalnızca doğrulanmış bilgileri içerir: Essex deposu, palet başına haftada £4.50 + KDV'den başlayan fiyat, asgari hacim yok.
 - Her mesajın sonunda bir çıkma cümlesi vardır.
 
 ---

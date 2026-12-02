@@ -20,7 +20,7 @@ const TEL = "tel:+447554195190";
 export const metadata: Metadata = {
   title: "Türk Şirketleri İçin İngiltere Depo ve Fulfillment | LondraDepo",
   description:
-    "İngiltere'de şirket veya depo kurmadan satış: Türkiye–İngiltere nakliye ve gümrük, Essex'te depolama ve fulfillment, Türkçe ekip. Palet £3,50 + KDV/hafta.",
+    "İngiltere'de şirket veya depo kurmadan satış: Türkiye–İngiltere nakliye ve gümrük, Essex'te depolama ve fulfillment, Türkçe ekip. Palet £4,50 + KDV/hafta.",
   keywords: [
     "türk şirketleri için ingiltere depo",
     "türkiye ingiltere depo",
@@ -277,7 +277,7 @@ export default function TurkSirketleri() {
           <div className="max-w-3xl mx-auto">
             <h2 className="text-2xl font-extrabold text-[#0b2545] mb-3">İngiltere&apos;de başlamanın maliyeti</h2>
             <p className="text-slate-600 mb-5">
-              Depolama yayımlanmış fiyatımızla haftalık palet başına £3,50 + KDV&apos;den başlar. Nakliye, gümrükleme, mal kabul ve
+              Depolama yayımlanmış fiyatımızla haftalık palet başına £4,50 + KDV&apos;den başlar. Nakliye, gümrükleme, mal kabul ve
               sipariş hazırlama ürününüze ve hacminize göre tekliflendirilir.
             </p>
             <div className="overflow-x-auto rounded-xl border border-slate-200 bg-white">
@@ -287,9 +287,9 @@ export default function TurkSirketleri() {
                 </thead>
                 <tbody>
                   {[
-                    ["1 deneme paleti × 4 hafta", "£14"],
-                    ["5 palet × 4 hafta", "£70"],
-                    ["10 palet × 4 hafta", "£140"],
+                    ["1 deneme paleti × 4 hafta", "£18"],
+                    ["5 palet × 4 hafta", "£90"],
+                    ["10 palet × 4 hafta", "£180"],
                   ].map((r) => (
                     <tr key={r[0]} className="border-t border-slate-200">
                       <th scope="row" className="px-4 py-3 font-medium text-slate-800">{r[0]}</th>

@@ -60,7 +60,7 @@ export const VIEW: Record<ViewLocale, ViewStrings> = {
     trust: [
       "Warehouse at Unit 19 Arterial Park, Rayleigh, Essex SS6 7FY",
       "Operated by Arca Trade Group Ltd (Company No. 13247691), BIFA member",
-      "Storage from £3.50 + VAT per pallet per week",
+      "Storage from £4.50 + VAT per pallet per week",
       "English and Turkish spoken",
     ],
     preferTalk: "Prefer to talk first?",
@@ -99,7 +99,7 @@ export const VIEW: Record<ViewLocale, ViewStrings> = {
     trust: [
       "Magazyn: Unit 19 Arterial Park, Rayleigh, Essex SS6 7FY",
       "Operator: Arca Trade Group Ltd (nr firmy 13247691), członek BIFA",
-      "Składowanie od 3,50 £ + VAT za paletę tygodniowo",
+      "Składowanie od 4,50 £ + VAT za paletę tygodniowo",
       "Obsługa w języku angielskim i tureckim",
     ],
     preferTalk: "Wolisz najpierw porozmawiać?",
@@ -138,7 +138,7 @@ export const VIEW: Record<ViewLocale, ViewStrings> = {
     trust: [
       "Lager: Unit 19 Arterial Park, Rayleigh, Essex SS6 7FY",
       "Betreiber: Arca Trade Group Ltd (Company No. 13247691), BIFA-Mitglied",
-      "Lagerung ab 3,50 £ zzgl. MwSt. pro Palette und Woche",
+      "Lagerung ab 4,50 £ zzgl. MwSt. pro Palette und Woche",
       "Betreut auf Englisch und Türkisch",
     ],
     preferTalk: "Lieber zuerst sprechen?",

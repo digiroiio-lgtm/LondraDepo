@@ -45,7 +45,7 @@ export const TR_ARTICLES: Record<string, TrArticle> = {
     published: "2025-06-01",
     modified: "2026-11-10",
     summary:
-      "LondraDepo'da standart palet depolama haftalık palet başına £3,50 + KDV'den başlar; örneğin 10 palet 4 hafta için £140 + KDV tutar. Mal kabul, elleçleme, pick & pack, yeniden paletleme, gümrükleme ve teslimat ürün ve sipariş yapınıza göre ayrıca fiyatlandırılır. Toplam maliyeti hacim, stokta kalış süresi ve ek hizmetler belirler.",
+      "LondraDepo'da standart palet depolama haftalık palet başına £4,50 + KDV'den başlar; örneğin 10 palet 4 hafta için £180 + KDV tutar. Mal kabul, elleçleme, pick & pack, yeniden paletleme, gümrükleme ve teslimat ürün ve sipariş yapınıza göre ayrıca fiyatlandırılır. Toplam maliyeti hacim, stokta kalış süresi ve ek hizmetler belirler.",
     sources: [VAT_RATES],
   },
   "/blog/ingiltere-depo-rehberi": {
@@ -67,7 +67,7 @@ export const TR_ARTICLES: Record<string, TrArticle> = {
     published: "2025-06-01",
     modified: "2026-11-10",
     summary:
-      "LondraDepo'da standart bir paletin haftalık depolama başlangıç ücreti £3,50 + KDV'dir; 10 standart palet 4 hafta için £140 + KDV tutar. Bu tutar yalnızca depolamayı kapsar. Giriş işlemi, pick & pack, yeniden paletleme ve özel yükler ayrıca değerlendirilir; toplam bütçe için bu kalemleri de hesaba katın.",
+      "LondraDepo'da standart bir paletin haftalık depolama başlangıç ücreti £4,50 + KDV'dir; 10 standart palet 4 hafta için £180 + KDV tutar. Bu tutar yalnızca depolamayı kapsar. Giriş işlemi, pick & pack, yeniden paletleme ve özel yükler ayrıca değerlendirilir; toplam bütçe için bu kalemleri de hesaba katın.",
     sources: [VAT_RATES],
   },
   "/blog/turkiyeden-ingiltereye-ihracat-rehberi": {

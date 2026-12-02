@@ -35,7 +35,7 @@ const ROWS = [
   ["5 palet × 4 hafta", "£90,00", "£108,00"],
   ["10 palet × 4 hafta", "£180,00", "£216,00"],
   ["20 palet × 4 hafta", "£360,00", "£432,00"],
-  ["50 palet × 12 hafta", "£2.100,00", "£2.520,00"],
+  ["50 palet × 12 hafta", "£2.700,00", "£3.240,00"],
 ];
 
 export default function MaliyetHesaplamaPage() {

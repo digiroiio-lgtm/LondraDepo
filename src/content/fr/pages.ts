@@ -245,6 +245,7 @@ export const frPages: EnPage[] = [
     ],
     related: ["/fr/entrepot-royaume-uni", "/fr/logistique-3pl-royaume-uni", "/fr/contact"],
     cta: { h2: "Organisons votre activité au Royaume-Uni", text: "Nous concevrons une organisation adaptée à vos produits, vos volumes et vos canaux de vente." },
+    quote: { label: "Demander un devis", service: "storage" },
   },
   {
     slug: "/fr/contact",
@@ -286,6 +287,7 @@ export const frPages: EnPage[] = [
       { q: "Puis-je visiter l'entrepôt avant d'envoyer mes marchandises ?", a: "Demandez à l'équipe une visite ou une présentation vidéo de l'entrepôt situé à Unit 19 Arterial Park, Arterial Road, Rayleigh, Essex SS6 7FY. Vous pouvez aussi réserver un appel de 15 minutes pour présenter votre activité au préalable." },
     ],
     related: ["/fr/tarifs-entreposage-royaume-uni", "/fr/a-propos", "/fr/entrepot-royaume-uni", "/fr/demande-de-devis"],
+    quote: { label: "Demander un devis", service: "storage" },
   },
   {
     slug: "/fr/entrepot-pour-entreprises-francaises",

@@ -24,7 +24,7 @@ const HERO_BOOKING = new Set([
 ]);
 
 /** Pages that show the warehouse photo gallery besides the home pages (EN slugs; PL/DE equivalents follow via enKey). */
-const GALLERY = new Set(["/en/about-us", "/pl/magazyn-dla-polskich-firm", "/de/lager-fuer-deutsche-unternehmen"]);
+const GALLERY = new Set(["/en/about-us", "/pl/magazyn-dla-polskich-firm", "/de/lager-fuer-deutsche-unternehmen", "/fr/entrepot-pour-entreprises-francaises"]);
 
 /** Pages that state the published pallet rate get it as Offer markup on their Service node. */
 const PALLET_OFFER = new Set([
@@ -38,7 +38,7 @@ const INLINE_FORM = new Set([
   "/en/amazon-fulfilment-uk", "/en/amazon-seller-warehousing-uk", "/en/amazon-prep-uk", "/en/amazon-uk-fulfilment-centres", "/en/uk-distribution",
   "/en/london-gateway-tilbury-warehousing", "/en/felixstowe-port-warehousing", "/en/uk-warehousing-for-turkish-exporters",
   "/en/case-studies", "/en/industries", "/en/blog", "/en/call-off-stock-uk", "/en/bulk-shipping-uk-distribution", "/en/uk-sample-distribution", "/en/corporate-gift-fulfilment-uk", "/en/uk-warehouse-partner-for-freight-forwarders",
-  "/pl/magazyn-dla-polskich-firm", "/de/lager-fuer-deutsche-unternehmen",
+  "/pl/magazyn-dla-polskich-firm", "/de/lager-fuer-deutsche-unternehmen", "/fr/entrepot-pour-entreprises-francaises",
 ]);
 import HeaderEn from "@/components/HeaderEn";
 import FooterEn from "@/components/FooterEn";
@@ -47,6 +47,7 @@ import FaqJsonLd from "@/components/FaqJsonLd";
 import { getEnPage } from "@/content/en";
 import { getPlPage } from "@/content/pl";
 import { getDePage } from "@/content/de";
+import { getFrPage } from "@/content/fr";
 import { VIEW, type ViewLocale } from "@/i18n/view";
 import { UI } from "@/i18n/ui";
 import { LOCALES, localeOf } from "@/lib/locales";
@@ -83,7 +84,7 @@ function enKey(slug: string): string {
 
 /** Any template-language page by slug (parents and related links stay within the site's languages). */
 function getPage(slug: string): EnPage | undefined {
-  return getEnPage(slug) ?? getPlPage(slug) ?? getDePage(slug);
+  return getEnPage(slug) ?? getPlPage(slug) ?? getDePage(slug) ?? getFrPage(slug);
 }
 
 function formatDate(iso: string, lang: ViewLocale = "en"): string {

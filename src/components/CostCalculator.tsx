@@ -9,8 +9,8 @@ import { quoteLink } from "@/lib/quote-params";
 const RATE_GBP = 4.5;
 const VAT = 0.2;
 
-const QUOTE_PATH = { en: "/en/request-a-quote", pl: "/pl/zapytanie-ofertowe", de: "/de/angebot-anfordern" } as const;
-const FROM_PATH = { en: "/en/uk-storage-cost-calculator", pl: "/pl/kalkulator-kosztow-skladowania", de: "/de/lagerkosten-rechner" } as const;
+const QUOTE_PATH = { en: "/en/request-a-quote", pl: "/pl/zapytanie-ofertowe", de: "/de/angebot-anfordern", fr: "/fr/demande-de-devis" } as const;
+const FROM_PATH = { en: "/en/uk-storage-cost-calculator", pl: "/pl/kalkulator-kosztow-skladowania", de: "/de/lagerkosten-rechner", fr: "/fr/calculateur-cout-stockage" } as const;
 
 const TEXT = {
   en: {
@@ -121,6 +121,33 @@ const TEXT = {
     palletsWord: "Paletten",
     weeksWord: "Wochen",
   },
+  fr: {
+    pallets: "Nombre de palettes standard",
+    weeks: "Durée de stockage (semaines)",
+    extras: "Autres services dont vous avez besoin (devis séparé)",
+    services: {
+      goodsIn: "Réception / déchargement de conteneur",
+      pickPack: "Préparation de commandes (commandes e-commerce)",
+      amazon: "Préparation Amazon FBA",
+      distribution: "Distribution au Royaume-Uni",
+    },
+    weekly: "Stockage par semaine",
+    total: "Stockage sur la période",
+    vat: "TVA (20 %)",
+    gross: "Total TTC",
+    perPallet: "par palette et par semaine",
+    quoted: "Chiffré séparément pour votre activité :",
+    none: "Stockage uniquement. La réception, la manutention et la livraison sont chiffrées séparément.",
+    note: "Estimation sur la base du tarif de départ pour des palettes standard, et non devis définitif. Le format de la palette, le type de produit et l'activité modifient le total.",
+    cta: "Demander un devis complet avec cette estimation",
+    wa: "Envoyer cette estimation sur WhatsApp",
+    waText: (p: number, w: number, t: string) =>
+      `Bonjour, je souhaite un devis de stockage au Royaume-Uni : ${p} palettes pendant ${w} semaines (estimation du stockage ${t} HT).`,
+    locale: "fr-FR",
+    vatWord: "TVA",
+    palletsWord: "palettes",
+    weeksWord: "semaines",
+  },
 } as const;
 
 type ServiceKey = keyof (typeof TEXT)["en"]["services"];
@@ -130,7 +157,7 @@ function clamp(n: number, min: number, max: number) {
   return Number.isFinite(n) ? Math.min(max, Math.max(min, Math.round(n))) : min;
 }
 
-export default function CostCalculator({ lang = "en" }: { lang?: "en" | "tr" | "pl" | "de" }) {
+export default function CostCalculator({ lang = "en" }: { lang?: "en" | "tr" | "pl" | "de" | "fr" }) {
   const t = TEXT[lang];
   const [pallets, setPallets] = useState(10);
   const [weeks, setWeeks] = useState(4);

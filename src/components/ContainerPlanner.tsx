@@ -19,24 +19,25 @@ type Load = "pallets" | "loose";
 type Customs = "arca" | "own" | "unsure";
 type Next = "store" | "crossdock" | "both";
 
-const ROUTE: Record<Exclude<Port, "other">, { miles: number; km: number; mins: { en: string; tr: string; pl: string; de: string } }> = {
-  gateway: { miles: 13, km: 21, mins: { en: "~20 minutes", tr: "~20 dakika", pl: "ok. 20 minut", de: "ca. 20 Minuten" } },
-  tilbury: { miles: 16, km: 26, mins: { en: "~20 minutes", tr: "~20 dakika", pl: "ok. 20 minut", de: "ca. 20 Minuten" } },
-  felixstowe: { miles: 62, km: 99, mins: { en: "~1¼ hours", tr: "~1 saat 15 dakika", pl: "ok. 1 godz. 15 min", de: "ca. 1¼ Stunden" } },
+const ROUTE: Record<Exclude<Port, "other">, { miles: number; km: number; mins: { en: string; tr: string; pl: string; de: string; fr: string } }> = {
+  gateway: { miles: 13, km: 21, mins: { en: "~20 minutes", tr: "~20 dakika", pl: "ok. 20 minut", de: "ca. 20 Minuten", fr: "environ 20 minutes" } },
+  tilbury: { miles: 16, km: 26, mins: { en: "~20 minutes", tr: "~20 dakika", pl: "ok. 20 minut", de: "ca. 20 Minuten", fr: "environ 20 minutes" } },
+  felixstowe: { miles: 62, km: 99, mins: { en: "~1¼ hours", tr: "~1 saat 15 dakika", pl: "ok. 1 godz. 15 min", de: "ca. 1¼ Stunden", fr: "environ 1 h 15" } },
 };
 
 /** Floor positions for standard UK pallets (1200 × 1000 mm), single-stacked: a common rule of thumb. */
 const DEFAULT_PALLETS: Record<Box, number> = { "20": 10, "40": 20, "40hc": 20, lcl: 4 };
 const RATE = 4.5;
 
-const QUOTE_PATH = { en: "/en/request-a-quote", pl: "/pl/zapytanie-ofertowe", de: "/de/angebot-anfordern" } as const;
-const FROM_PATH = { en: "/en/container-arrival-planner", pl: "/pl/planer-przyjecia-kontenera", de: "/de/container-ankunftsplaner" } as const;
-const PALLETS_WORD = { en: "pallets", tr: "palet", pl: "palet", de: "Paletten" } as const;
+const QUOTE_PATH = { en: "/en/request-a-quote", pl: "/pl/zapytanie-ofertowe", de: "/de/angebot-anfordern", fr: "/fr/demande-de-devis" } as const;
+const FROM_PATH = { en: "/en/container-arrival-planner", pl: "/pl/planer-przyjecia-kontenera", de: "/de/container-ankunftsplaner", fr: "/fr/planificateur-arrivee-conteneur" } as const;
+const PALLETS_WORD = { en: "pallets", tr: "palet", pl: "palet", de: "Paletten", fr: "palettes" } as const;
 const WA_INTRO = {
   en: "Hello, I'd like to plan a container delivery: ",
   tr: "Merhaba, konteyner teslimatı planlamak istiyorum: ",
   pl: "Dzień dobry, chcę zaplanować dostawę kontenera: ",
   de: "Guten Tag, ich möchte eine Containerlieferung planen: ",
+  fr: "Bonjour, je souhaite planifier une livraison de conteneur : ",
 } as const;
 
 const T = {
@@ -180,6 +181,41 @@ const T = {
     quote: "Angebot für die Entladung mit diesem Plan anfordern", wa: "Plan per WhatsApp senden", print: "Drucken oder als PDF speichern",
     locale: "de-DE",
   },
+  fr: {
+    port: "Port d'arrivée", ports: { gateway: "DP World London Gateway", tilbury: "Port de Tilbury", felixstowe: "Port de Felixstowe", other: "Autre / je ne sais pas" },
+    box: "Conteneur", boxes: { "20": "20ft FCL", "40": "40ft FCL", "40hc": "40ft high-cube FCL", lcl: "LCL / lot partiel" },
+    load: "Comment la marchandise est-elle chargée ?", loads: { pallets: "Palettisée", loose: "En vrac (cartons chargés au sol)" },
+    eta: "Arrivée estimée au port (ETA)",
+    customs: "Qui gère le dédouanement britannique ?", customsOpts: { arca: "Arca Trade Group (notre maison mère)", own: "Mon propre transitaire ou déclarant en douane", unsure: "Pas encore défini" },
+    next: "Après le déchargement", nexts: { store: "Stocker dans l'entrepôt", crossdock: "Réexpédier directement (cross-dock)", both: "Stocker une partie, réexpédier le reste" },
+    pallets: "Nombre de palettes attendu",
+    palletsHint: "Règle empirique : environ 10 palettes britanniques standard tiennent au sol d'un conteneur 20ft et environ 20 dans un 40ft. Indiquez votre nombre réel.",
+    plan: "Votre plan d'arrivée de conteneur",
+    route: (p: string, mi: number, km: number, t: string) => `${p} → Rayleigh, Essex : ${mi} miles / ${km} km, ${t} par la route (hors circulation dense).`,
+    routeOther: "Indiquez-nous le port d'arrivée et nous planifierons le transport jusqu'à Rayleigh, dans l'Essex.",
+    by: "Avant le", onArrival: "À l'arrivée", afterRelease: "Après la mainlevée douanière",
+    steps: {
+      importer: "Vérifiez que l'importateur dispose d'un numéro GB EORI et du code marchandise (commodity code) de chaque produit.",
+      docsArca: "Envoyez la facture commerciale, la liste de colisage et le document de transport à l'équipe douane d'Arca Trade Group.",
+      docsOwn: "Confirmez que votre transitaire ou déclarant en douane déposera la déclaration d'importation dans le CDS, et transmettez-lui les documents.",
+      docsUnsure: "Décidez qui dépose la déclaration d'importation dans le CDS. Arca Trade Group peut s'en charger pour vous.",
+      preadvice: "Envoyez le préavis à LondraDepo : numéro de conteneur, ETA, liste de colisage et nombre de cartons par référence.",
+      preadviceLoose: "Signalez que les cartons sont chargés en vrac afin que la palettisation et l'étiquetage soient planifiés et chiffrés avant l'arrivée.",
+      slot: "Confirmez le transport depuis le port (Arca Trade Group ou votre transitaire) et convenez du créneau de livraison à Rayleigh.",
+      arrive: "Déclaration déposée avant ou à l'arrivée. Les droits de douane sont payés à la mainlevée ; la TVA à l'importation est payée ou autoliquidée (autoliquidation différée si vous êtes assujetti à la TVA).",
+      haul: "Conteneur acheminé à Unit 19 Arterial Park, Rayleigh, Essex SS6 7FY.",
+      unload: "Déchargé, compté d'après la liste de colisage, dommages visibles photographiés et écarts signalés.",
+      palletise: "Cartons en vrac palettisés, étiquetés et triés par référence.",
+      wms: "Stock enregistré dans Mintsoft WMS.",
+      store: "Stocké puis expédié au fil des commandes.",
+      crossdock: "Réexpédié vers vos clients au Royaume-Uni ou vers Amazon.",
+      both: "Une partie stockée, une partie réexpédiée directement aux clients ou à Amazon.",
+    },
+    storage: (n: number, w: string) => `Le stockage de ${n} palettes commence à ${w} HT par semaine (4,50 £ HT par palette et par semaine).`,
+    note: "Dates de planification suggérées, et non délais garantis. La mainlevée au port, les contrôles douaniers et la disponibilité du transport peuvent les modifier.",
+    quote: "Demander un devis de déchargement avec ce plan", wa: "Envoyer ce plan sur WhatsApp", print: "Imprimer ou enregistrer en PDF",
+    locale: "fr-FR",
+  },
 } as const;
 
 function addDays(iso: string, d: number) {
@@ -188,7 +224,7 @@ function addDays(iso: string, d: number) {
   return dt;
 }
 
-export default function ContainerPlanner({ lang = "en" }: { lang?: "en" | "tr" | "pl" | "de" }) {
+export default function ContainerPlanner({ lang = "en" }: { lang?: "en" | "tr" | "pl" | "de" | "fr" }) {
   const t = T[lang];
   const [port, setPort] = useState<Port>("tilbury");
   const [box, setBox] = useState<Box>("40hc");

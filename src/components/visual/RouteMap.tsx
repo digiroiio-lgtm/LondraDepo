@@ -28,6 +28,12 @@ const T = {
     wh: "LondraDepo-Lager", whSub: "Rayleigh, Essex", london: "Londoner Zentrum", tilbury: "Hafen Tilbury", gateway: "London Gateway", felix: "Hafen Felixstowe",
     mi: "Meilen", note: "Schematisch, nicht maßstabsgetreu. Straßenentfernungen laut Routenplanung, November 2026.",
   },
+  fr: {
+    title: "Distances par la route depuis l'entrepôt LondraDepo de Rayleigh, Essex",
+    desc: "Environ 13 miles jusqu'à London Gateway, 16 miles jusqu'au port de Tilbury, 37 miles jusqu'au centre de Londres et 62 miles jusqu'au port de Felixstowe par la route.",
+    wh: "Entrepôt LondraDepo", whSub: "Rayleigh, Essex", london: "Centre de Londres", tilbury: "Port de Tilbury", gateway: "London Gateway", felix: "Port de Felixstowe",
+    mi: "miles", note: "Schéma indicatif, non à l'échelle. Distances par la route d'après le calcul d'itinéraire, novembre 2026.",
+  },
 } as const;
 
 const WH = { x: 300, y: 236 };

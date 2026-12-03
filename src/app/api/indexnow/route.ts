@@ -1,10 +1,10 @@
 import { NextRequest, NextResponse } from "next/server";
 import { submitIndexNow } from "@/lib/indexnow";
 
-import { enEntries, trEntries } from "@/lib/sitemaps";
+import { deEntries, enEntries, frEntries, plEntries, trEntries } from "@/lib/sitemaps";
 
-// Same canonical URLs as sitemap-tr.xml and sitemap-en.xml, so retired URLs are never submitted.
-const ALL_URLS = [...trEntries(), ...enEntries()].map((e) => e.alternates.canonical);
+// Same canonical URLs as the five language sitemaps, so retired URLs are never submitted.
+const ALL_URLS = [...trEntries(), ...enEntries(), ...plEntries(), ...deEntries(), ...frEntries()].map((e) => e.alternates.canonical);
 
 export async function POST(request: NextRequest) {
   const auth = request.headers.get("authorization");

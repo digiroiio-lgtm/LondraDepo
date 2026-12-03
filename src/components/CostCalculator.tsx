@@ -9,6 +9,9 @@ import { quoteLink } from "@/lib/quote-params";
 const RATE_GBP = 4.5;
 const VAT = 0.2;
 
+const QUOTE_PATH = { en: "/en/request-a-quote", pl: "/pl/zapytanie-ofertowe", de: "/de/angebot-anfordern" } as const;
+const FROM_PATH = { en: "/en/uk-storage-cost-calculator", pl: "/pl/kalkulator-kosztow-skladowania", de: "/de/lagerkosten-rechner" } as const;
+
 const TEXT = {
   en: {
     pallets: "Number of standard pallets",
@@ -34,6 +37,8 @@ const TEXT = {
       `Hello, I'd like a UK warehousing quote: ${p} pallets for ${w} weeks (storage estimate ${t} + VAT).`,
     locale: "en-GB",
     vatWord: "VAT",
+    palletsWord: "pallets",
+    weeksWord: "weeks",
   },
   tr: {
     pallets: "Standart palet sayısı",
@@ -59,6 +64,62 @@ const TEXT = {
       `Merhaba, İngiltere depo teklifi almak istiyorum: ${p} palet, ${w} hafta (depolama tahmini ${t} + KDV).`,
     locale: "tr-TR",
     vatWord: "KDV",
+    palletsWord: "palet",
+    weeksWord: "hafta",
+  },
+  pl: {
+    pallets: "Liczba standardowych palet",
+    weeks: "Okres składowania (tygodnie)",
+    extras: "Inne potrzebne usługi (wyceniane osobno)",
+    services: {
+      goodsIn: "Przyjęcie towaru / rozładunek kontenera",
+      pickPack: "Kompletacja i pakowanie (zamówienia e-commerce)",
+      amazon: "Amazon FBA prep",
+      distribution: "Dystrybucja w UK",
+    },
+    weekly: "Składowanie tygodniowo",
+    total: "Składowanie za cały okres",
+    vat: "VAT (20%)",
+    gross: "Razem z VAT",
+    perPallet: "za paletę tygodniowo",
+    quoted: "Wyceniane osobno dla Twojej operacji:",
+    none: "Tylko składowanie. Przyjęcie towaru, obsługa i dostawa są wyceniane osobno.",
+    note: "Szacunek według ceny wyjściowej dla standardowych palet, nie wiążąca wycena. Rozmiar palety, rodzaj towaru i liczba operacji zmieniają kwotę końcową.",
+    cta: "Poproś o pełną wycenę z tym szacunkiem",
+    wa: "Wyślij szacunek przez WhatsApp",
+    waText: (p: number, w: number, t: string) =>
+      `Dzień dobry, proszę o wycenę magazynowania w UK: ${p} palet na ${w} tygodni (szacunek składowania ${t} + VAT).`,
+    locale: "pl-PL",
+    vatWord: "VAT",
+    palletsWord: "palet",
+    weeksWord: "tyg.",
+  },
+  de: {
+    pallets: "Anzahl Standardpaletten",
+    weeks: "Lagerdauer (Wochen)",
+    extras: "Weitere benötigte Leistungen (separat kalkuliert)",
+    services: {
+      goodsIn: "Wareneingang / Containerentladung",
+      pickPack: "Kommissionierung und Verpackung (E-Commerce-Bestellungen)",
+      amazon: "Amazon FBA Prep",
+      distribution: "Distribution in UK",
+    },
+    weekly: "Lagerung pro Woche",
+    total: "Lagerung für den Zeitraum",
+    vat: "MwSt. (20 %)",
+    gross: "Gesamt inkl. MwSt.",
+    perPallet: "pro Palette und Woche",
+    quoted: "Separat für Ihren Betrieb kalkuliert:",
+    none: "Nur Lagerung. Wareneingang, Handling und Zustellung werden separat kalkuliert.",
+    note: "Schätzung auf Basis des Startpreises für Standardpaletten, kein verbindliches Angebot. Palettengröße, Produktart und Aufwand verändern die Summe.",
+    cta: "Vollständiges Angebot mit dieser Schätzung anfordern",
+    wa: "Schätzung per WhatsApp senden",
+    waText: (p: number, w: number, t: string) =>
+      `Guten Tag, ich möchte ein Angebot für Lagerung in UK: ${p} Paletten für ${w} Wochen (Lagerschätzung ${t} zzgl. MwSt.).`,
+    locale: "de-DE",
+    vatWord: "MwSt.",
+    palletsWord: "Paletten",
+    weeksWord: "Wochen",
   },
 } as const;
 
@@ -69,7 +130,7 @@ function clamp(n: number, min: number, max: number) {
   return Number.isFinite(n) ? Math.min(max, Math.max(min, Math.round(n))) : min;
 }
 
-export default function CostCalculator({ lang = "en" }: { lang?: "en" | "tr" }) {
+export default function CostCalculator({ lang = "en" }: { lang?: "en" | "tr" | "pl" | "de" }) {
   const t = TEXT[lang];
   const [pallets, setPallets] = useState(10);
   const [weeks, setWeeks] = useState(4);
@@ -97,11 +158,11 @@ export default function CostCalculator({ lang = "en" }: { lang?: "en" | "tr" }) 
     setExtras((x) => (x.includes(k) ? x.filter((y) => y !== k) : [...x, k]));
   };
 
-  const summary = `${pallets} ${lang === "en" ? "pallets" : "palet"} × ${weeks} ${lang === "en" ? "weeks" : "hafta"} = ${gbp.format(total)} + ${t.vatWord}`;
+  const summary = `${pallets} ${t.palletsWord} × ${weeks} ${t.weeksWord} = ${gbp.format(total)} + ${t.vatWord}`;
   const quoteHref =
-    lang === "en"
-      ? quoteLink("/en/request-a-quote", { service: extras.includes("pickPack") ? "fulfilment" : extras.includes("amazon") ? "amazon-prep" : "storage", pallets, from: "/en/uk-storage-cost-calculator" })
-      : "#teklif";
+    lang === "tr"
+      ? "#teklif"
+      : quoteLink(QUOTE_PATH[lang], { service: extras.includes("pickPack") ? "fulfilment" : extras.includes("amazon") ? "amazon-prep" : "storage", pallets, from: FROM_PATH[lang] });
   const waHref = `https://wa.me/447554195190?text=${encodeURIComponent(t.waText(pallets, weeks, gbp.format(total)))}`;
 
   const input = "w-full rounded-xl border border-slate-300 px-4 py-3 text-base text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#0b2545]";

@@ -296,7 +296,7 @@ function SectionView({ s, lang }: { s: Section; lang: ViewLocale }) {
         <section className="mb-12" id="calculator">
           {h2}
           {s.intro && <p className="text-slate-600 mb-5">{s.intro}</p>}
-          <CbmCalculator lang="en" />
+          <CbmCalculator lang={lang} />
         </section>
       );
     case "calculator":
@@ -304,7 +304,7 @@ function SectionView({ s, lang }: { s: Section; lang: ViewLocale }) {
         <section className="mb-12" id="calculator">
           {h2}
           {s.intro && <p className="text-slate-600 mb-5">{s.intro}</p>}
-          <CostCalculator lang="en" />
+          <CostCalculator lang={lang} />
         </section>
       );
     case "distances":
@@ -321,7 +321,7 @@ function SectionView({ s, lang }: { s: Section; lang: ViewLocale }) {
         <section className="mb-12" id="planner">
           {h2}
           {s.intro && <p className="text-slate-600 mb-5">{s.intro}</p>}
-          <ContainerPlanner lang="en" />
+          <ContainerPlanner lang={lang} />
         </section>
       );
     case "checklist":

@@ -25,6 +25,7 @@ export const LOCALES = {
   en: { htmlLang: "en", hreflang: "en", og: "en_GB", prefix: "/en", home: "/en", label: "English", short: "EN" },
   pl: { htmlLang: "pl", hreflang: "pl", og: "pl_PL", prefix: "/pl", home: "/pl", label: "Polski", short: "PL" },
   de: { htmlLang: "de", hreflang: "de", og: "de_DE", prefix: "/de", home: "/de", label: "Deutsch", short: "DE" },
+  fr: { htmlLang: "fr", hreflang: "fr", og: "fr_FR", prefix: "/fr", home: "/fr", label: "Français", short: "FR" },
 } as const satisfies Record<string, LocaleInfo>;
 
 export type Locale = keyof typeof LOCALES;

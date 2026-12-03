@@ -2,7 +2,7 @@ import type { EnPage } from "./types";
 import { teamQuote } from "@/content/quotes";
 
 export const PRICE_NOTE =
-  "Standard pallet storage starts from £3.50 + VAT per pallet per week. Goods-in, handling, unloading, re-palletising, customs coordination, fulfilment and delivery are quoted separately for each operation.";
+  "Standard pallet storage starts from £4.50 + VAT per pallet per week. Goods-in, handling, unloading, re-palletising, customs coordination, fulfilment and delivery are quoted separately for each operation.";
 
 export const corePages: EnPage[] = [
   {
@@ -12,15 +12,15 @@ export const corePages: EnPage[] = [
     modified: "2026-11-10",
     title: "UK Warehouse & Fulfilment near London (Essex 3PL)",
     description:
-      "UK 3PL warehouse in Rayleigh, Essex: pallet storage from £3.50 + VAT a week, container unloading, ecommerce fulfilment, Amazon prep and UK distribution.",
+      "UK 3PL warehouse in Rayleigh, Essex: pallet storage from £4.50 + VAT a week, container unloading, ecommerce fulfilment, Amazon prep and UK distribution.",
     label: "Home",
     eyebrow: "UK 3PL warehouse · Essex, near London",
     h1: "UK Warehousing and Fulfilment for International Brands",
     lead:
-      "LondraDepo is a UK third-party logistics (3PL) warehouse at Unit 19 Arterial Park, Rayleigh, Essex. We unload containers, store goods on pallets or shelves from £3.50 + VAT per pallet per week, pick and pack orders and deliver across the UK, so international businesses can sell in the UK without opening their own warehouse or hiring UK staff.",
+      "LondraDepo is a UK third-party logistics (3PL) warehouse at Unit 19 Arterial Park, Rayleigh, Essex. We unload containers, store goods on pallets or shelves from £4.50 + VAT per pallet per week, pick and pack orders and deliver across the UK, so international businesses can sell in the UK without opening their own warehouse or hiring UK staff.",
     facts: [
       "Warehouse: Unit 19 Arterial Park, Arterial Road, Rayleigh, Essex SS6 7FY",
-      "Pallet storage from £3.50 + VAT per pallet per week",
+      "Pallet storage from £4.50 + VAT per pallet per week",
       "Road distances: London Gateway 13 miles, Tilbury 16 miles, central London 37 miles, Felixstowe 62 miles",
       "FCL and LCL receiving, including 40ft high-cube containers",
       "Stock managed in Mintsoft WMS (third-party warehouse management software)",
@@ -52,8 +52,8 @@ export const corePages: EnPage[] = [
         type: "text",
         h2: "How much does UK warehousing cost at LondraDepo?",
         paras: [
-          "Standard pallet storage at LondraDepo starts from £3.50 + VAT per pallet per week. Storing 10 standard pallets for four weeks therefore starts at £140 + VAT. Goods-in, unloading, pick and pack, labelling, returns, delivery and customs clearance are quoted separately, because they depend on your products and order profile.",
-          "For context, a published UK 3PL cost index puts typical mid-market storage at about £3 to £5 per pallet per week, with premium South East and short-term overflow space reaching around £6.50. Our £3.50 starting rate is 30% below the £5 top of that mid-market range and 46% below the £6.50 premium rate, and we publish it so you can budget before you call.",
+          "Standard pallet storage at LondraDepo starts from £4.50 + VAT per pallet per week. Storing 10 standard pallets for four weeks therefore starts at £180 + VAT. Goods-in, unloading, pick and pack, labelling, returns, delivery and customs clearance are quoted separately, because they depend on your products and order profile.",
+          "For context, a published UK 3PL cost index puts typical mid-market storage at about £3 to £5 per pallet per week, with premium South East and short-term overflow space reaching around £6.50. Our £4.50 starting rate is 10% below the £5 top of that mid-market range and 31% below the £6.50 premium rate, and we publish it so you can budget before you call.",
           "Pick and pack is charged per order, with a base fee for the first item and a smaller fee for each extra item. Amazon FBA prep is priced per unit and task; standard prep in the UK market is often around £0.30 to £0.60 per unit, although that is an industry indication rather than our quote.",
         ],
       },
@@ -62,9 +62,9 @@ export const corePages: EnPage[] = [
         h2: "Storage cost examples (4 weeks, storage only)",
         head: ["Pallets", "Weekly rate", "4-week storage from"],
         rows: [
-          ["5", "£3.50 + VAT per pallet", "£70 + VAT"],
-          ["10", "£3.50 + VAT per pallet", "£140 + VAT"],
-          ["20", "£3.50 + VAT per pallet", "£280 + VAT"],
+          ["5", "£4.50 + VAT per pallet", "£90 + VAT"],
+          ["10", "£4.50 + VAT per pallet", "£180 + VAT"],
+          ["20", "£4.50 + VAT per pallet", "£360 + VAT"],
         ],
         note: "Starting-price examples, not a final quote. Pallet size, product type, duration and activity levels change the total. Market range source: UK 3PL cost index published by eightx.co.",
       },
@@ -160,7 +160,7 @@ export const corePages: EnPage[] = [
     ],
     faqs: [
       { q: "Where is the LondraDepo warehouse?", a: "Our warehouse is at Unit 19 Arterial Park, Arterial Road, Rayleigh, Essex SS6 7FY, United Kingdom. By road it is about 13 miles from London Gateway, 16 miles from Tilbury, 37 miles from central London and 62 miles from Felixstowe." },
-      { q: "How much does UK pallet storage cost?", a: "Standard pallet storage starts from £3.50 + VAT per pallet per week, so 10 pallets for four weeks start at £140 + VAT. Handling, goods-in, fulfilment and delivery are quoted separately based on your products and volumes." },
+      { q: "How much does UK pallet storage cost?", a: "Standard pallet storage starts from £4.50 + VAT per pallet per week, so 10 pallets for four weeks start at £180 + VAT. Handling, goods-in, fulfilment and delivery are quoted separately based on your products and volumes." },
       { q: "Can you ship goods internationally to the UK?", a: "LondraDepo's warehouse service starts when goods arrive in the UK. International freight by sea, air, road and rail, and customs clearance, are available from our parent company Arca Trade Group, so transport and storage can be quoted together. You can also use your own freight forwarder." },
       { q: "Can you fulfil Shopify and Amazon orders?", a: "Yes. We store stock and fulfil orders for businesses selling on Shopify and Amazon (FBM), and prepare stock for Amazon FBA. LondraDepo is not an official Shopify or Amazon partner." },
       { q: "Is there a minimum volume?", a: "There is no fixed minimum pallet quantity. Businesses can start with a small trial volume and scale up; acceptance terms are confirmed at quotation stage." },
@@ -292,13 +292,13 @@ export const corePages: EnPage[] = [
     serviceType: "Outsourced warehousing",
     title: "Benefits of a UK Warehouse Partner",
     description:
-      "Why use a UK 3PL warehouse: low entry cost from £3.50 + VAT per pallet per week, pallet-based shipments, UK labelling guidance and commodity code pre-checks.",
+      "Why use a UK 3PL warehouse: low entry cost from £4.50 + VAT per pallet per week, pallet-based shipments, UK labelling guidance and commodity code pre-checks.",
     label: "UK Warehousing Benefits",
     h1: "The Benefits of Using a UK Warehouse Partner",
     lead:
-      "Using a UK warehouse partner lets an overseas business hold stock in the UK, deliver to UK customers faster and test the market without leasing a building or hiring staff. With LondraDepo, standard pallet storage starts from £3.50 + VAT per pallet per week and there is no full-truckload requirement to get started.",
+      "Using a UK warehouse partner lets an overseas business hold stock in the UK, deliver to UK customers faster and test the market without leasing a building or hiring staff. With LondraDepo, standard pallet storage starts from £4.50 + VAT per pallet per week and there is no full-truckload requirement to get started.",
     facts: [
-      "Low starting cost: £3.50 + VAT per pallet per week",
+      "Low starting cost: £4.50 + VAT per pallet per week",
       "Pallet-based, part-load and consolidated shipments accepted",
       "UK labelling and packaging guidance",
       "Commodity (HS) code pre-assessment support",
@@ -324,7 +324,7 @@ export const corePages: EnPage[] = [
       },
     ],
     faqs: [
-      { q: "How much does a UK warehouse cost?", a: "LondraDepo standard pallet storage starts from £3.50 + VAT per pallet per week. Handling, loading and unloading, re-palletising, customs coordination and distribution are quoted per shipment." },
+      { q: "How much does a UK warehouse cost?", a: "LondraDepo standard pallet storage starts from £4.50 + VAT per pallet per week. Handling, loading and unloading, re-palletising, customs coordination and distribution are quoted per shipment." },
       { q: "Do you arrange international shipping to the UK?", a: "LondraDepo's warehouse service starts when goods arrive in the UK. International freight by sea, air, road and rail, and customs clearance, are available from our parent company Arca Trade Group, so transport and storage can be quoted together. You can also use your own freight forwarder." },
       { q: "Can I test the UK market with a small shipment?", a: "Yes. Pallet-based and part-load deliveries are accepted and there is no full-truckload requirement or fixed minimum, so you can start with a single trial pallet and scale as UK sales grow." },
       { q: "Do you help with UK labelling compliance?", a: "Depending on the product group, we can guide you on English labelling, UK market requirements and operational suitability. Legal compliance of the product remains the seller's responsibility." },
@@ -338,16 +338,16 @@ export const corePages: EnPage[] = [
     tr: "/ingiltere-depo-fiyatlari",
     kind: "service",
     serviceType: "Warehousing and fulfilment pricing",
-    title: "UK Warehousing Pricing 2026: Pallets from £3.50",
+    title: "UK Warehousing Pricing 2026: Pallets from £4.50",
     description:
-      "UK warehouse and fulfilment pricing: pallet storage from £3.50 + VAT per pallet per week, examples for 5, 10 and 20 pallets and every line in a 3PL quote.",
+      "UK warehouse and fulfilment pricing: pallet storage from £4.50 + VAT per pallet per week, examples for 5, 10 and 20 pallets and every line in a 3PL quote.",
     label: "UK Warehousing Pricing",
     h1: "UK Warehousing Pricing 2026",
     lead:
-      "At LondraDepo, standard pallet storage starts from £3.50 + VAT per pallet per week. Storing 10 standard pallets for four weeks therefore starts at £140 + VAT. Goods-in, handling, pick and pack, labelling, returns, delivery and customs coordination are quoted separately, because they depend on your products and order profile.",
+      "At LondraDepo, standard pallet storage starts from £4.50 + VAT per pallet per week. Storing 10 standard pallets for four weeks therefore starts at £180 + VAT. Goods-in, handling, pick and pack, labelling, returns, delivery and customs coordination are quoted separately, because they depend on your products and order profile.",
     facts: [
-      "Pallet storage: from £3.50 + VAT per pallet per week",
-      "4 weeks, storage only: 5 pallets £70, 10 pallets £140, 20 pallets £280 (all + VAT)",
+      "Pallet storage: from £4.50 + VAT per pallet per week",
+      "4 weeks, storage only: 5 pallets £90, 10 pallets £180, 20 pallets £360 (all + VAT)",
       "Pick and pack: charged per order, based on items and packaging",
       "No fixed minimum: requirements assessed per operation",
     ],
@@ -357,9 +357,9 @@ export const corePages: EnPage[] = [
         h2: "Worked example: storage only, 4 weeks",
         head: ["Pallets", "Weekly rate", "4-week storage (from)"],
         rows: [
-          ["5", "£3.50 + VAT per pallet", "£70 + VAT"],
-          ["10", "£3.50 + VAT per pallet", "£140 + VAT"],
-          ["20", "£3.50 + VAT per pallet", "£280 + VAT"],
+          ["5", "£4.50 + VAT per pallet", "£90 + VAT"],
+          ["10", "£4.50 + VAT per pallet", "£180 + VAT"],
+          ["20", "£4.50 + VAT per pallet", "£360 + VAT"],
         ],
         note: "These are starting-price examples, not a final quote. Pallet size, product type, duration and activity levels affect the total.",
       },
@@ -389,11 +389,11 @@ export const corePages: EnPage[] = [
       },
     ],
     faqs: [
-      { q: "How are UK warehouse prices calculated?", a: "Our standard pallet storage starts from £3.50 + VAT per pallet per week. Pallet size, storage duration, product type and any handling, loading, re-palletising, customs coordination or fulfilment services affect the total quote." },
-      { q: "How much does pallet storage cost in the UK?", a: "Standard pallet storage starts from £3.50 + VAT per week. For example, 10 standard pallets for 4 weeks costs from £140 + VAT for storage only. Other services are quoted separately." },
+      { q: "How are UK warehouse prices calculated?", a: "Our standard pallet storage starts from £4.50 + VAT per pallet per week. Pallet size, storage duration, product type and any handling, loading, re-palletising, customs coordination or fulfilment services affect the total quote." },
+      { q: "How much does pallet storage cost in the UK?", a: "Standard pallet storage starts from £4.50 + VAT per week. For example, 10 standard pallets for 4 weeks costs from £180 + VAT for storage only. Other services are quoted separately." },
       { q: "How much does pick and pack cost in the UK?", a: "Pick and pack is charged per order and depends on the product, the number of items per order and the packaging. Share your monthly order volume for a tailored quote." },
       { q: "What information do you need for a quote?", a: "Product type, estimated pallets or cartons, monthly order volume, the services you need and your sales channels such as Shopify, Amazon or wholesale." },
-      { q: "Is there a monthly minimum charge?", a: "LondraDepo has no fixed minimum volume, and you can start with a single trial pallet. Storage starts from £3.50 + VAT per pallet per week; other services are quoted for your products and order profile." },
+      { q: "Is there a monthly minimum charge?", a: "LondraDepo has no fixed minimum volume, and you can start with a single trial pallet. Storage starts from £4.50 + VAT per pallet per week; other services are quoted for your products and order profile." },
     ],
     related: ["/en/3pl-uk", "/en/blog/uk-import-costs", "/en/uk-storage-cost-calculator", "/en/pallet-storage", "/en/pick-and-pack", "/en/blog/uk-warehousing-prices-2026", "/en/blog/uk-pallet-storage-costs", "/en/uk-warehousing-benefits", "/en/blog/how-to-choose-a-uk-3pl", "/en/blog/uk-warehousing-guide"],
     cta: { h2: "Get a tailored quote", text: "Send us your product type, pallet or carton count, monthly orders and sales channels." },

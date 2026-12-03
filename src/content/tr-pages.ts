@@ -3,7 +3,7 @@ import type { Faq } from "@/components/FaqJsonLd";
 /**
  * Data-driven Turkish pages (rendered by TrDataPage). Each is the 1:1 pair of an English page
  * (see src/lib/i18n-pairs.ts). Facts are limited to what the site already states: road distances
- * from SS6 7FY (10 Nov 2026), the published £3.50 + VAT pallet rate and sourced figures.
+ * from SS6 7FY (10 Nov 2026), the published £4.50 + VAT pallet rate and sourced figures.
  */
 export type TrSection =
   | { type: "text"; h2: string; paras: string[] }
@@ -41,7 +41,7 @@ const PLANNER_LINKS = {
   items: [
     { href: "/konteyner-varis-planlayici", title: "Konteyner Varış Planlayıcı", text: "Limanı, konteyneri ve ETA'yı seçin, tarihli kontrol listesi alın.", tag: "Ücretsiz araç" },
     { href: "/ellecleme", title: "Elleçleme ve Boşaltma", text: "Konteyner boşaltma, sayım, hasar fotoğrafı ve paletleme.", tag: "Hizmet" },
-    { href: "/ingiltere-depo-maliyet-hesaplama", title: "Depo Maliyet Hesaplama", text: "Palet × hafta × £3,50 + KDV.", tag: "Ücretsiz araç" },
+    { href: "/ingiltere-depo-maliyet-hesaplama", title: "Depo Maliyet Hesaplama", text: "Palet × hafta × £4,50 + KDV.", tag: "Ücretsiz araç" },
   ],
 };
 
@@ -55,11 +55,11 @@ export const TR_PAGES: Record<string, TrPage> = {
     crumb: "İngiltere 3PL",
     eyebrow: "İngiltere'de üçüncü taraf lojistik",
     h1: "İngiltere 3PL Hizmet Modeli: Kendi Deponuz Yerine Dış Kaynak",
-    lead: "3PL modelinde İngiltere'de depo kiralamaz, personel almaz ve stok yazılımı kurmazsınız. Bir 3PL (üçüncü taraf lojistik firması) stoğunuzu kendi deposuna kabul eder, depolar, e-ticaret ve B2B siparişlerinizi hazırlar ve İngiltere geneline teslim eder; siz depo işletmeden İngiltere'de satarsınız. LondraDepo, Rayleigh, Essex'te, London Gateway'e 13, Tilbury'ye 16 mil uzaklıkta bir 3PL'dir ve uluslararası nakliye ile İngiltere gümrüklemesini de yapan BIFA üyesi Arca Trade Group tarafından işletilir. Palet depolama haftalık £3,50 + KDV'den başlar; asgari hacim yoktur.",
+    lead: "3PL modelinde İngiltere'de depo kiralamaz, personel almaz ve stok yazılımı kurmazsınız. Bir 3PL (üçüncü taraf lojistik firması) stoğunuzu kendi deposuna kabul eder, depolar, e-ticaret ve B2B siparişlerinizi hazırlar ve İngiltere geneline teslim eder; siz depo işletmeden İngiltere'de satarsınız. LondraDepo, Rayleigh, Essex'te, London Gateway'e 13, Tilbury'ye 16 mil uzaklıkta bir 3PL'dir ve uluslararası nakliye ile İngiltere gümrüklemesini de yapan BIFA üyesi Arca Trade Group tarafından işletilir. Palet depolama haftalık £4,50 + KDV'den başlar; asgari hacim yoktur.",
     facts: [
       "Depo: Unit 19 Arterial Park, Rayleigh, Essex SS6 7FY",
       "London Gateway 13 mil, Tilbury 16 mil, Felixstowe yaklaşık 62 mil",
-      "Palet depolama haftalık £3,50 + KDV'den, asgari hacim yok",
+      "Palet depolama haftalık £4,50 + KDV'den, asgari hacim yok",
       "Mintsoft WMS ile canlı stok ve sipariş takibi",
       "E-ticaret (Shopify, Amazon FBM), B2B palet siparişleri ve Amazon FBA prep",
       "Nakliye ve İngiltere gümrüklemesi Arca Trade Group üzerinden",
@@ -95,7 +95,7 @@ export const TR_PAGES: Record<string, TrPage> = {
         intro: "Bir 3PL teklifi tek fiyat değil, kalemlerden oluşur. Bizden ve çoğu İngiliz 3PL'den göreceğiniz kalemler:",
         head: ["Kalem", "Kapsamı", "LondraDepo"],
         rows: [
-          ["Depolama", "Stoğun kapladığı alan", "Palet başına haftalık £3,50 + KDV'den"],
+          ["Depolama", "Stoğun kapladığı alan", "Palet başına haftalık £4,50 + KDV'den"],
           ["Mal kabul", "Boşaltma, sayım, kontrol, WMS kaydı", "Konteyner, palet veya koli başına fiyatlanır"],
           ["Pick & pack", "Her siparişin toplanıp paketlenmesi", "Sipariş ve ek ürün başına fiyatlanır"],
           ["Ambalaj", "Kutu, zarf, dolgu malzemesi", "Maliyetinden veya sizin tedarikinizle"],
@@ -110,14 +110,14 @@ export const TR_PAGES: Record<string, TrPage> = {
         items: [
           { href: "/blog/ingiltere-3pl-nasil-secilir", title: "İngiltere'de 3PL nasıl seçilir?", text: "Sözleşmeden önce sorulacak 12 soru.", tag: "Rehber" },
           { href: "/ingiltere-depo-fiyatlari", title: "İngiltere depo fiyatları", text: "5, 10 ve 20 palet için örnekler.", tag: "Fiyat" },
-          { href: "/ingiltere-depo-maliyet-hesaplama", title: "Depo maliyet hesaplama", text: "Palet × hafta × £3,50 + KDV.", tag: "Ücretsiz araç" },
+          { href: "/ingiltere-depo-maliyet-hesaplama", title: "Depo maliyet hesaplama", text: "Palet × hafta × £4,50 + KDV.", tag: "Ücretsiz araç" },
           { href: "/case-studies", title: "Vaka çalışmaları", text: "Essex depomuzda yürüyen gerçek operasyonlar.", tag: "Kanıt" },
         ],
       },
     ],
     faqs: [
       { q: "İngiltere'de 3PL nedir?", a: "İngiltere'de 3PL (üçüncü taraf lojistik firması), stoğunuzu kendi İngiltere deposunda tutan ve mal kabul, sipariş karşılama ve teslimatı sizin adınıza yapan şirkettir. Stoğun sahibi siz kalırsınız; kullandığınız alan ve hizmet kadar ödersiniz." },
-      { q: "İngiltere'de 3PL ne kadar tutar?", a: "Maliyet depolama, mal kabul, pick & pack, ambalaj ve taşımadan oluşur. LondraDepo'da palet depolama haftalık £3,50 + KDV'den başlar; diğer kalemler ürününüze ve hacminize göre fiyatlanır." },
+      { q: "İngiltere'de 3PL ne kadar tutar?", a: "Maliyet depolama, mal kabul, pick & pack, ambalaj ve taşımadan oluşur. LondraDepo'da palet depolama haftalık £4,50 + KDV'den başlar; diğer kalemler ürününüze ve hacminize göre fiyatlanır." },
       { q: "İngiltere 3PL hizmetinizde asgari hacim var mı?", a: "Sabit bir asgari hacim yok. Birçok müşterimiz İngiltere pazarını test etmek için tek deneme paletiyle başlıyor, satışlar oturdukça düzenli palet ve konteyner sevkiyatlarına geçiyor; depolama yalnızca kullanılan palet kadar faturalanır." },
       { q: "Hem e-ticaret hem B2B siparişleri karşılıyor musunuz?", a: "Evet. Shopify ve Amazon FBM siparişlerini koli olarak gönderiyor, perakendeci, toptancı ve servisler için palet ve koli siparişlerini aynı stoktan hazırlıyoruz." },
       { q: "3PL deponuz nerede?", a: "Unit 19 Arterial Park, Rayleigh, Essex SS6 7FY: London Gateway'e 13 mil, Tilbury'ye 16 mil ve Felixstowe'a yaklaşık 62 mil." },
@@ -138,15 +138,15 @@ export const TR_PAGES: Record<string, TrPage> = {
     kind: "service",
     serviceType: "Call-off stok ve planlı teslimat",
     title: "İngiltere'de Stoktan Planlı Teslimat (Call-Off) | LondraDepo",
-    description: "Konteyneri İngiltere'ye toplu gönderin; Essex'te tampon stok olarak tutalım, İngiliz müşterinize haftalık veya talebe göre teslim edelim. Palet £3,50 + KDV.",
+    description: "Konteyneri İngiltere'ye toplu gönderin; Essex'te tampon stok olarak tutalım, İngiliz müşterinize haftalık veya talebe göre teslim edelim. Palet £4,50 + KDV.",
     crumb: "Stoktan Planlı Teslimat",
     eyebrow: "İngiltere'de tampon stok ve dağıtım merkezi",
     h1: "İngiltere'de Stoktan Planlı Teslimat (Call-Off Stok)",
-    lead: "Birçok İngiliz müşteri haftada bir iki palet ürün kullanır ama bir konteyneri teslim alacak yeri yoktur. Call-off stok modelinde üretici malı toplu gönderir, LondraDepo ürünü Rayleigh, Essex'teki depoda tampon stok olarak tutar ve İngiliz müşteriye sabit bir planla ya da müşteri istedikçe teslim eder. Üretici konteyner bazında verimli ihracatını sürdürür, alıcı yalnızca ihtiyacı kadar ürün teslim alır. Palet depolama haftalık £3,50 + KDV'den başlar; asgari hacim yoktur.",
+    lead: "Birçok İngiliz müşteri haftada bir iki palet ürün kullanır ama bir konteyneri teslim alacak yeri yoktur. Call-off stok modelinde üretici malı toplu gönderir, LondraDepo ürünü Rayleigh, Essex'teki depoda tampon stok olarak tutar ve İngiliz müşteriye sabit bir planla ya da müşteri istedikçe teslim eder. Üretici konteyner bazında verimli ihracatını sürdürür, alıcı yalnızca ihtiyacı kadar ürün teslim alır. Palet depolama haftalık £4,50 + KDV'den başlar; asgari hacim yoktur.",
     facts: [
       "Depo: Unit 19 Arterial Park, Rayleigh, Essex SS6 7FY",
       "London Gateway 13 mil, Tilbury 16 mil, Felixstowe yaklaşık 62 mil",
-      "Palet depolama haftalık £3,50 + KDV'den, asgari hacim yok",
+      "Palet depolama haftalık £4,50 + KDV'den, asgari hacim yok",
       "Stok seviyesi ve her çıkış Mintsoft WMS'te kayıtlı",
       "Nakliye ve İngiltere gümrüklemesi BIFA üyesi Arca Trade Group üzerinden",
       "İngiltere geneline haftalık, iki haftalık veya talebe göre teslimat",
@@ -218,7 +218,7 @@ export const TR_PAGES: Record<string, TrPage> = {
       { q: "Call-off stok nedir?", a: "Call-off stok, müşteriye yakın bir depoda tutulan ve müşteri istedikçe anlaşılan miktarlarda teslim edilen stoktur. LondraDepo stoğu Essex'te tutar ve İngiltere geneline teslim eder." },
       { q: "LondraDepo ürünü alıp satıyor mu?", a: "Hayır. LondraDepo lojistik ortağıdır: ürünü kabul eder, depolar ve teslim eder. Satış ve ödeme koşulları üretici ile İngiliz alıcı arasında kalır." },
       { q: "Call-off modelinde ithalat KDV'sini ve gümrük vergisini kim öder?", a: "İngiltere'deki ithalatçı öder. Bu, kendi İngiltere KDV kaydı olan üretici veya İngiliz alıcı olabilir; Arca Trade Group gümrük temsilciliği sağlayabilir. İlk sevkiyattan önce yazılı olarak belirlenir." },
-      { q: "Call-off stok depolaması ne kadar tutar?", a: "Palet depolama haftalık £3,50 + KDV'den başlar ve asgari hacim yoktur. Mal kabul, elleçleme ve her teslimat ürüne, hacme ve teslimat takvimine göre ayrıca fiyatlandırılır." },
+      { q: "Call-off stok depolaması ne kadar tutar?", a: "Palet depolama haftalık £4,50 + KDV'den başlar ve asgari hacim yoktur. Mal kabul, elleçleme ve her teslimat ürüne, hacme ve teslimat takvimine göre ayrıca fiyatlandırılır." },
       { q: "Teslimatlar haftalık veya talebe göre olabilir mi?", a: "Evet. Teslimatlar sabit haftalık veya iki haftalık bir plana göre yapılabilir ya da yetkili kişi stok çağırdığında planlanabilir. Her çıkış Mintsoft WMS'te kaydedilir." },
       { q: "Call-off stok antrepoda mı tutuluyor?", a: "Hayır. LondraDepo gümrüğü ödenmiş mal deposudur; ürünler depomuza gelmeden önce İngiltere'de gümrüklenir. Gümrüklemeyi Arca Trade Group yapabilir." },
     ],
@@ -239,15 +239,15 @@ export const TR_PAGES: Record<string, TrPage> = {
     kind: "service",
     serviceType: "İngiltere'ye toplu gönderim ve İngiltere içi koli ve palet dağıtımı",
     title: "İngiltere'ye Toplu Gönderim ve Dağıtım | LondraDepo",
-    description: "Yüzlerce koli yerine İngiltere'ye tek toplu sevkiyat gönderin; gümrükleyelim, sayalım, etiketleyelim, B2B ve B2C alıcılara teslim edelim. Palet £3,50 + KDV.",
+    description: "Yüzlerce koli yerine İngiltere'ye tek toplu sevkiyat gönderin; gümrükleyelim, sayalım, etiketleyelim, B2B ve B2C alıcılara teslim edelim. Palet £4,50 + KDV.",
     crumb: "Toplu Gönderim ve Dağıtım",
     eyebrow: "Tek toplu sevkiyat, İngiltere geneline teslimat",
     h1: "İngiltere'ye Toplu Gönderim ve İngiltere İçi Koli ve Palet Dağıtımı",
-    lead: "Yüzlerce ayrı uluslararası koliyi Türkiye'den tek tek göndermek yerine ürünlerinizi İngiltere'ye bir kez, palet veya koli halinde tek bir toplu sevkiyatla gönderirsiniz. Sevkiyat İngiltere'de gümrüklenir, LondraDepo'nun Rayleigh, Essex'teki deposunda teslim alınıp sayılır, ardından adres listenize göre paketlenip etiketlenir ve İngiltere içi kargo firmalarına verilir ya da kurumsal alıcılara palet olarak teslim edilir. Size teslimat raporu gönderilir; kalan ürün haftalık palet başı £3,50 + KDV'den depoda kalır, asgari hacim yoktur.",
+    lead: "Yüzlerce ayrı uluslararası koliyi Türkiye'den tek tek göndermek yerine ürünlerinizi İngiltere'ye bir kez, palet veya koli halinde tek bir toplu sevkiyatla gönderirsiniz. Sevkiyat İngiltere'de gümrüklenir, LondraDepo'nun Rayleigh, Essex'teki deposunda teslim alınıp sayılır, ardından adres listenize göre paketlenip etiketlenir ve İngiltere içi kargo firmalarına verilir ya da kurumsal alıcılara palet olarak teslim edilir. Size teslimat raporu gönderilir; kalan ürün haftalık palet başı £4,50 + KDV'den depoda kalır, asgari hacim yoktur.",
     facts: [
       "Depo: Unit 19 Arterial Park, Rayleigh, Essex SS6 7FY",
       "London Gateway 13 mil, Tilbury 16 mil, Felixstowe yaklaşık 62 mil",
-      "Palet depolama haftalık £3,50 + KDV'den, asgari hacim yok",
+      "Palet depolama haftalık £4,50 + KDV'den, asgari hacim yok",
       "Mal kabul ve her sevkiyat Mintsoft WMS'te kayıtlı",
       "Nakliye ve İngiltere gümrüklemesi BIFA üyesi Arca Trade Group üzerinden",
       "B2C alıcılara koli, B2B alıcılara palet teslimatı; İngiltere geneli",
@@ -318,7 +318,7 @@ export const TR_PAGES: Record<string, TrPage> = {
       { q: "Aynı toplu sevkiyattan hem şirketlere hem bireysel alıcılara teslimat yapılabilir mi?", a: "Evet. Aynı stoktan bireysel alıcılara İngiltere içi kargo firmalarıyla koli gönderir, kurumsal müşterilere palet teslim ederiz. Her sevkiyat Mintsoft WMS'te kayıt altına alınır." },
       { q: "Alıcı adres listesini hangi formatta hazırlamalıyım?", a: "En pratik yol, her satırda bir alıcının adı, İngiltere'deki tam adresi ve o alıcıya gidecek miktarın yer aldığı bir CSV veya Excel dosyasıdır. Etiketlemeye başlamadan önce dosyayı sizinle birlikte kontrol ederiz." },
       { q: "Toplu sevkiyatı İngiltere'de kim gümrükler ve ithalat KDV'sini kim öder?", a: "Ürünü İngiltere'deki ithalatçı gümrükler; ithalat KDV'si ve gümrük vergisi de ona aittir. Bu, İngiltere KDV kaydı olan üretici, İngiliz alıcı veya Arca Trade Group üzerinden gümrük temsilciliği olabilir ve ilk sevkiyattan önce belirlenir." },
-      { q: "Dağıtımdan sonra kalan ürünlere ne olur?", a: "Kalan ürünler Rayleigh'deki depomuzda, Mintsoft WMS'te kayıtlı olarak sonraki siparişler için bekler. Palet depolama haftalık £3,50 + KDV'den başlar ve asgari hacim yoktur." },
+      { q: "Dağıtımdan sonra kalan ürünlere ne olur?", a: "Kalan ürünler Rayleigh'deki depomuzda, Mintsoft WMS'te kayıtlı olarak sonraki siparişler için bekler. Palet depolama haftalık £4,50 + KDV'den başlar ve asgari hacim yoktur." },
       { q: "İngiltere pazarını küçük bir ilk toplu sevkiyatla test edebilir miyim?", a: "Evet. Türk bir tortilla üreticisi tek paletle başladı ve ayda 6 × 40HC konteynere ulaştı. LondraDepo lojistik ortağıdır; ürününüzü satın almaz veya satmaz." },
     ],
     related: [
@@ -337,15 +337,15 @@ export const TR_PAGES: Record<string, TrPage> = {
     kind: "service",
     serviceType: "İngiltere'de numune dağıtımı (ürün lansmanı gönderileri dahil)",
     title: "İngiltere'de Numune Dağıtımı ve Lansman Gönderileri | LondraDepo",
-    description: "Numunelerinizi İngiltere'ye tek toplu sevkiyatla gönderin; adres listenize göre kişiye özel paketleri hazırlayıp İngiltere'de dağıtalım. Palet £3,50 + KDV.",
+    description: "Numunelerinizi İngiltere'ye tek toplu sevkiyatla gönderin; adres listenize göre kişiye özel paketleri hazırlayıp İngiltere'de dağıtalım. Palet £4,50 + KDV.",
     crumb: "Numune Dağıtımı",
     eyebrow: "İngiltere'de numune gönderimi ve ürün lansmanı",
     h1: "İngiltere'de Numune Dağıtımı: Tek Sevkiyat, Kişiye Özel Paket",
-    lead: "Yüzlerce ayrı uluslararası kargo göndermek yerine numunelerinizi İngiltere'ye tek bir toplu sevkiyatla gönderirsiniz; LondraDepo da adres listenizdeki her alıcıya paketleyip gönderir. Mal İngiltere'de gümrüklenir, Rayleigh, Essex'teki depomuzda kabul edilip sayılır, ardından paket paket etiketlenip hazırlanır ve İngiltere içi kargo firmalarına teslim edilir. Artan numuneler sonraki talepler için stokta kalır, tüm gönderim için size teslimat raporu iletilir. Palet depolama haftalık £3,50 + KDV'den başlar; asgari hacim yoktur.",
+    lead: "Yüzlerce ayrı uluslararası kargo göndermek yerine numunelerinizi İngiltere'ye tek bir toplu sevkiyatla gönderirsiniz; LondraDepo da adres listenizdeki her alıcıya paketleyip gönderir. Mal İngiltere'de gümrüklenir, Rayleigh, Essex'teki depomuzda kabul edilip sayılır, ardından paket paket etiketlenip hazırlanır ve İngiltere içi kargo firmalarına teslim edilir. Artan numuneler sonraki talepler için stokta kalır, tüm gönderim için size teslimat raporu iletilir. Palet depolama haftalık £4,50 + KDV'den başlar; asgari hacim yoktur.",
     facts: [
       "Depo: Unit 19 Arterial Park, Rayleigh, Essex SS6 7FY",
       "London Gateway 13 mil, Tilbury 16 mil, Londra merkezi yaklaşık 37 mil",
-      "Palet depolama haftalık £3,50 + KDV'den, asgari hacim yok",
+      "Palet depolama haftalık £4,50 + KDV'den, asgari hacim yok",
       "Stok ve gönderilen her paket Mintsoft WMS'te kayıtlı",
       "Nakliye ve İngiltere gümrüklemesi BIFA üyesi Arca Trade Group üzerinden",
       "Artan numuneler sonraki talepler için stokta tutulur",
@@ -435,15 +435,15 @@ export const TR_PAGES: Record<string, TrPage> = {
     kind: "service",
     serviceType: "Kurumsal hediye ve promosyon ürünü fulfillment hizmeti",
     title: "İngiltere'de Kurumsal Hediye Dağıtımı | LondraDepo",
-    description: "Kurumsal hediyeleri İngiltere'ye toplu gönderin; setleri hazırlayalım, kartlarınızı ekleyelim, her alıcıya teslim edip raporlayalım. Palet £3,50 + KDV'den.",
+    description: "Kurumsal hediyeleri İngiltere'ye toplu gönderin; setleri hazırlayalım, kartlarınızı ekleyelim, her alıcıya teslim edip raporlayalım. Palet £4,50 + KDV'den.",
     crumb: "Kurumsal Hediye Dağıtımı",
     eyebrow: "İngiltere'de hediye ve promosyon fulfillment",
     h1: "İngiltere'de Kurumsal Hediye ve Promosyon Dağıtımı",
-    lead: "Yüzlerce ayrı uluslararası koli göndermek yerine hediye ve promosyon ürünlerinizi İngiltere'ye tek bir toplu sevkiyatla gönderirsiniz. LondraDepo ürünleri Rayleigh, Essex'te teslim alıp sayar, setleri hazırlar, sizin gönderdiğiniz kart veya insertleri ekler, her paketi hazırlayıp İngiltere'deki alıcı listenize gönderir ve her teslimatı size raporlar. Ofisler, müşteriler, çalışanlar ve etkinlik katılımcıları aynı stoktan beslenir; artan ürünler depoda kalır. Palet depolama haftalık £3,50 + KDV'den başlar; asgari hacim yoktur.",
+    lead: "Yüzlerce ayrı uluslararası koli göndermek yerine hediye ve promosyon ürünlerinizi İngiltere'ye tek bir toplu sevkiyatla gönderirsiniz. LondraDepo ürünleri Rayleigh, Essex'te teslim alıp sayar, setleri hazırlar, sizin gönderdiğiniz kart veya insertleri ekler, her paketi hazırlayıp İngiltere'deki alıcı listenize gönderir ve her teslimatı size raporlar. Ofisler, müşteriler, çalışanlar ve etkinlik katılımcıları aynı stoktan beslenir; artan ürünler depoda kalır. Palet depolama haftalık £4,50 + KDV'den başlar; asgari hacim yoktur.",
     facts: [
       "Depo: Unit 19 Arterial Park, Rayleigh, Essex SS6 7FY",
       "Londra merkezine yaklaşık 37 mil; London Gateway 13 mil, Tilbury 16 mil",
-      "Palet depolama haftalık £3,50 + KDV'den, asgari hacim yok",
+      "Palet depolama haftalık £4,50 + KDV'den, asgari hacim yok",
       "Her mal kabul ve her gönderi Mintsoft WMS'te kayıtlı",
       "Nakliye ve İngiltere gümrüklemesi BIFA üyesi Arca Trade Group üzerinden",
       "Ekibimiz Türkçe ve İngilizce konuşur",
@@ -516,7 +516,7 @@ export const TR_PAGES: Record<string, TrPage> = {
       { q: "Yılbaşı gibi belirli bir tarihten önce teslimatı garanti ediyor musunuz?", a: "Sabit bir tarihte teslimat sözü vermiyoruz. Zamanlamayı ürünlerin varış tarihine, gereken set sayısına ve alıcıların bulunduğu yerlere göre sizinle birlikte planlıyoruz." },
       { q: "Aynı kampanyada hem ev adreslerine hem ofislere gönderim yapılabilir mi?", a: "Evet. Bireysel hediyeler İngiltere içi kargo firmalarıyla koli olarak gider; ofisler veya etkinlik mekânları için büyük miktarlar aynı stoktan palet olarak gönderilebilir." },
       { q: "Hediyelerin toplu sevkiyatını İngiltere gümrüğünden kim geçirir?", a: "Partiyi İngiltere'deki ithalatçı gümrükler ve ithalat KDV'si ile gümrük vergisini öder. Bu, İngiltere KDV kaydı olan şirketiniz veya İngiliz alıcı olabilir; Arca Trade Group gümrük temsilciliği sağlayabilir." },
-      { q: "Kampanyadan sonra artan hediye ve promosyon ürünlerine ne olur?", a: "Artan ürünler ve yedek setler Essex'teki depomuzda, Mintsoft WMS'te kayıtlı olarak kalır; sonradan eklenen alıcılar veya bir sonraki kampanya için hazır bekler. Palet depolama haftalık £3,50 + KDV'den başlar." },
+      { q: "Kampanyadan sonra artan hediye ve promosyon ürünlerine ne olur?", a: "Artan ürünler ve yedek setler Essex'teki depomuzda, Mintsoft WMS'te kayıtlı olarak kalır; sonradan eklenen alıcılar veya bir sonraki kampanya için hazır bekler. Palet depolama haftalık £4,50 + KDV'den başlar." },
     ],
     related: [
       { href: "/ingiltereye-toplu-gonderim-ve-dagitim", label: "Toplu Gönderim ve Dağıtım" },
@@ -533,15 +533,15 @@ export const TR_PAGES: Record<string, TrPage> = {
     kind: "service",
     serviceType: "Nakliyeciler ve Avrupalı distribütörler için İngiltere depo ortaklığı",
     title: "Nakliyeciler için İngiltere Depo Ortaklığı | LondraDepo",
-    description: "Avrupalı nakliyeci ve distribütörler için Essex'te İngiltere depo ortağı: FCL, LCL ve parsiyel mal kabul, depolama, cross-dock ve teslimat. Palet £3,50 + KDV.",
+    description: "Avrupalı nakliyeci ve distribütörler için Essex'te İngiltere depo ortağı: FCL, LCL ve parsiyel mal kabul, depolama, cross-dock ve teslimat. Palet £4,50 + KDV.",
     crumb: "Nakliyeciler için Depo Ortaklığı",
     eyebrow: "Müşterilerinizin yükü için İngiltere'de tek ortak",
     h1: "Nakliyeciler ve Avrupalı Distribütörler için İngiltere Depo Ortaklığı",
-    lead: "Avrupa'dan, örneğin Rotterdam veya Antwerp üzerinden İngiltere'ye yük taşıyan nakliyeciler, parsiyel (groupage) operatörleri ve distribütörler, LondraDepo'yu Rayleigh, Essex'te İngiltere tarafındaki depo ortağı olarak kullanabilir. FCL, LCL ve parsiyel yükü kabul eder, boşaltır, sayar ve kontrol ederiz; kısa süreli veya sürekli depolar, cross-dock yapar ve İngiltere içi teslimata devrederiz; stok Mintsoft WMS'te kayıt altındadır. Müşterinizin ana muhatabı siz kalırsınız, biz sizin talimatlarınızla çalışırız. Palet depolama haftalık £3,50 + KDV'den başlar; asgari hacim yoktur.",
+    lead: "Avrupa'dan, örneğin Rotterdam veya Antwerp üzerinden İngiltere'ye yük taşıyan nakliyeciler, parsiyel (groupage) operatörleri ve distribütörler, LondraDepo'yu Rayleigh, Essex'te İngiltere tarafındaki depo ortağı olarak kullanabilir. FCL, LCL ve parsiyel yükü kabul eder, boşaltır, sayar ve kontrol ederiz; kısa süreli veya sürekli depolar, cross-dock yapar ve İngiltere içi teslimata devrederiz; stok Mintsoft WMS'te kayıt altındadır. Müşterinizin ana muhatabı siz kalırsınız, biz sizin talimatlarınızla çalışırız. Palet depolama haftalık £4,50 + KDV'den başlar; asgari hacim yoktur.",
     facts: [
       "Depo: Unit 19 Arterial Park, Rayleigh, Essex SS6 7FY",
       "London Gateway 13 mil, Tilbury 16 mil, Felixstowe yaklaşık 62 mil",
-      "Palet depolama haftalık £3,50 + KDV'den, asgari hacim yok",
+      "Palet depolama haftalık £4,50 + KDV'den, asgari hacim yok",
       "Mal kabul, stok ve her çıkış Mintsoft WMS'te kayıtlı",
       "İngiltere gümrüklemesi, LondraDepo'yu işleten BIFA üyesi Arca Trade Group üzerinden",
       "Elleçleme ve depolama ücretleri ile hizmet seviyeleri ilk sevkiyattan önce yazılı olarak belirlenir",
@@ -554,7 +554,7 @@ export const TR_PAGES: Record<string, TrPage> = {
         items: [
           "FCL, LCL ve parsiyel mal kabul: ön bildirimle tam konteyner, kısmi yük ve parsiyel sevkiyatların Essex depomuza kabulü",
           "Boşaltma, sayım ve kontrol: koli ve paletlerin çeki listesine göre sayımı, fark veya görünür hasarın size bildirilmesi",
-          "Kısa süreli veya sürekli depolama: ileri teslimat öncesi birkaç gün bekleme ya da düzenli stok, palet başına haftalık £3,50 + KDV'den",
+          "Kısa süreli veya sürekli depolama: ileri teslimat öncesi birkaç gün bekleme ya da düzenli stok, palet başına haftalık £4,50 + KDV'den",
           "Cross-dock ve İngiltere içi teslimata devir: sevkiyatın bölünmesi, gerekirse yeniden paletlenmesi ve belirttiğiniz alıcılara teslimat için devri",
           "Mintsoft WMS ile stok görünürlüğü: kabul, stok seviyesi ve çıkışların kaydı sayesinde müşterinize doğru raporlama",
           "Arca Trade Group üzerinden İngiltere gümrüklemesi: LondraDepo'yu işleten BIFA üyesi Arca Trade Group, nakliyeciden nakliyeciye gümrük beyannamesi verebilir",
@@ -608,12 +608,12 @@ export const TR_PAGES: Record<string, TrPage> = {
     serviceType: "Port warehousing for London Gateway and Tilbury",
     title: "London Gateway ve Tilbury Yakını Depo | LondraDepo",
     description:
-      "London Gateway'e 13, Tilbury'ye 16 mil uzaklıkta Essex deposu: konteyner boşaltma, haftalık £3,50 + KDV'den palet depolama, fulfillment ve UK dağıtım.",
+      "London Gateway'e 13, Tilbury'ye 16 mil uzaklıkta Essex deposu: konteyner boşaltma, haftalık £4,50 + KDV'den palet depolama, fulfillment ve UK dağıtım.",
     crumb: "London Gateway & Tilbury Depo",
     eyebrow: "Thames limanları · karayoluyla ~20 dakika",
     h1: "London Gateway ve Tilbury Yakınında Depo",
     lead:
-      "LondraDepo'nun Rayleigh, Essex'teki deposu karayoluyla DP World London Gateway'e yaklaşık 13 mil (21 km), Tilbury Limanı'na 16 mil (26 km) uzaklıktadır; ikisine de araçla yaklaşık 20 dakika. Bu iki Thames limanına gelen konteynerler gümrükten çekilip kısa bir mesafeyle depomuza taşınır, boşaltılır, sayılır ve stoğa alınır; ardından palet başına haftalık £3,50 + KDV'den depolanır veya UK müşterilerine sevk edilir. Depomuz limanda değildir ve antrepo (bonded) değildir: ürünler gümrükten çekildikten sonra depolanır.",
+      "LondraDepo'nun Rayleigh, Essex'teki deposu karayoluyla DP World London Gateway'e yaklaşık 13 mil (21 km), Tilbury Limanı'na 16 mil (26 km) uzaklıktadır; ikisine de araçla yaklaşık 20 dakika. Bu iki Thames limanına gelen konteynerler gümrükten çekilip kısa bir mesafeyle depomuza taşınır, boşaltılır, sayılır ve stoğa alınır; ardından palet başına haftalık £4,50 + KDV'den depolanır veya UK müşterilerine sevk edilir. Depomuz limanda değildir ve antrepo (bonded) değildir: ürünler gümrükten çekildikten sonra depolanır.",
     facts: [
       "DP World London Gateway: ~13 mil / 21 km, ~20 dakika",
       "Tilbury Limanı: ~16 mil / 26 km, ~20 dakika",
@@ -777,12 +777,12 @@ export const TR_PAGES: Record<string, TrPage> = {
     serviceType: "Port warehousing for Felixstowe",
     title: "Felixstowe Limanı İçin Essex Depo | LondraDepo",
     description:
-      "Felixstowe'a gelen konteynerler için Essex depo: yaklaşık 62 mil taşıma, boşaltma, haftalık £3,50 + KDV'den palet depolama, fulfillment ve Londra dağıtımı.",
+      "Felixstowe'a gelen konteynerler için Essex depo: yaklaşık 62 mil taşıma, boşaltma, haftalık £4,50 + KDV'den palet depolama, fulfillment ve Londra dağıtımı.",
     crumb: "Felixstowe Liman Depo",
     eyebrow: "Felixstowe Limanı · karayoluyla ~62 mil",
     h1: "Felixstowe Limanı Konteynerleri İçin Essex Depo",
     lead:
-      "Felixstowe İngiltere'nin en büyük konteyner limanıdır ve Asya'dan gelen birçok okyanus hattı buraya uğrar. LondraDepo'nun deposu limanda değildir: Rayleigh, Essex'te, karayoluyla yaklaşık 62 mil (99 km), araçla yaklaşık 1 saat 15 dakika uzaklıktadır. Felixstowe'a gelen konteynerler gümrükten çekilip depomuza taşınır, boşaltılır ve stoğa alınır; ardından palet başına haftalık £3,50 + KDV'den depolanır, sipariş olarak hazırlanır veya İngiltere geneline dağıtılır. Londra merkezi depomuza yaklaşık 37 mil uzaklıktadır. Depomuz antrepo değildir; ürünler gümrükten sonra depolanır.",
+      "Felixstowe İngiltere'nin en büyük konteyner limanıdır ve Asya'dan gelen birçok okyanus hattı buraya uğrar. LondraDepo'nun deposu limanda değildir: Rayleigh, Essex'te, karayoluyla yaklaşık 62 mil (99 km), araçla yaklaşık 1 saat 15 dakika uzaklıktadır. Felixstowe'a gelen konteynerler gümrükten çekilip depomuza taşınır, boşaltılır ve stoğa alınır; ardından palet başına haftalık £4,50 + KDV'den depolanır, sipariş olarak hazırlanır veya İngiltere geneline dağıtılır. Londra merkezi depomuza yaklaşık 37 mil uzaklıktadır. Depomuz antrepo değildir; ürünler gümrükten sonra depolanır.",
     facts: [
       "Felixstowe Limanı: ~62 mil / 99 km, araçla ~1 saat 15 dakika",
       "Londra merkezi: depodan ~37 mil",
@@ -800,7 +800,7 @@ export const TR_PAGES: Record<string, TrPage> = {
           ["Taşıma", "Felixstowe'dan Rayleigh'e karayoluyla yaklaşık 62 mil / 99 km; Arca Trade Group veya nakliyeciniz üzerinden"],
           ["Teslim saati", "Ön bildirimden sonra depomuzla önceden netleştirilir"],
           ["Boşaltma", "Ambalaj listesiyle sayım, hasar fotoğrafı, gerekirse dökme kolilerin paletlenmesi"],
-          ["Sonraki adım", "Palet başına haftalık £3,50 + KDV'den depolama, sipariş fulfillment veya UK müşterilerine ve Amazon'a doğrudan sevk"],
+          ["Sonraki adım", "Palet başına haftalık £4,50 + KDV'den depolama, sipariş fulfillment veya UK müşterilerine ve Amazon'a doğrudan sevk"],
         ],
         note: "SS6 7FY'den IP11'e karayolu rotasıyla ölçülmüştür (10 Kasım 2026). Süreler trafiksiz araç içindir; konteyner tırları ve liman kuyrukları daha uzun sürer.",
       },
@@ -868,7 +868,7 @@ export const TR_PAGES: Record<string, TrPage> = {
         h2: "Teklifler nasıl adil karşılaştırılır?",
         paras: [
           "Her firmaya aynı bilgileri gönderin: ürün tipi ve ölçüleri, SKU sayısı, stoktaki palet veya koli, aylık sipariş ve sipariş başına ortalama ürün, satış kanalları, iade oranı ve teslimat bölgeleri. Ardından bu senaryo için aylık toplamı karşılaştırın; düşük depolama fiyatı, yüksek elleçleme veya teslimat ücretiyle dengelenebilir.",
-          "Sadece depolama için ilk tahmin: palet × hafta × palet başına haftalık fiyat. LondraDepo'da 10 standart palet 4 hafta için £140 + KDV'den başlar.",
+          "Sadece depolama için ilk tahmin: palet × hafta × palet başına haftalık fiyat. LondraDepo'da 10 standart palet 4 hafta için £180 + KDV'den başlar.",
         ],
       },
       {
@@ -877,7 +877,7 @@ export const TR_PAGES: Record<string, TrPage> = {
         head: ["Konu", "LondraDepo"],
         rows: [
           ["Konum", "Unit 19 Arterial Park, Rayleigh, Essex SS6 7FY: London Gateway'e ~13 mil, Tilbury'ye ~16 mil, Londra merkezine ~37 mil"],
-          ["Depolama fiyatı", "Palet başına haftalık £3,50 + KDV'den; diğer hizmetler hacminize göre tekliflendirilir"],
+          ["Depolama fiyatı", "Palet başına haftalık £4,50 + KDV'den; diğer hizmetler hacminize göre tekliflendirilir"],
           ["Stok görünürlüğü", "Stok ve siparişler Mintsoft WMS'te yönetilir"],
           ["Kanallar", "Shopify, Amazon FBA hazırlık ve FBM, pazaryerleri ve toptan palet siparişleri aynı stoktan"],
           ["Minimum", "Sabit minimum yok; 1 deneme paletiyle başlanabilir"],
@@ -928,7 +928,7 @@ export const TR_PAGES: Record<string, TrPage> = {
           ["İthalat KDV'si", "Genellikle vergi ve UK'ye taşıma dahil değerin %20'si; bazı ürünlerde %5 veya %0", "HMRC (veya ertelenmiş KDV muhasebesi)"],
           ["Limandan depoya taşıma", "Limana mesafe ve konteyner tipi", "Taşıyıcı veya nakliye firması"],
           ["Boşaltma ve mal kabul", "Konteyner tipi, paletli veya dökme, SKU sayısı", "Depo"],
-          ["Depolama", "Palet veya koli sayısı ve süre", "Depo (LondraDepo: palet başına haftalık £3,50 + KDV'den)"],
+          ["Depolama", "Palet veya koli sayısı ve süre", "Depo (LondraDepo: palet başına haftalık £4,50 + KDV'den)"],
           ["Fulfillment ve teslimat", "Sipariş, sipariş başına ürün, koli veya palet teslimatı", "Depo ve kargo firmaları"],
         ],
       },
@@ -956,7 +956,7 @@ export const TR_PAGES: Record<string, TrPage> = {
       { q: "İngiltere'de ithalat KDV'si ne kadar?", a: "İthalat KDV'si genellikle ürün değeri, gümrük vergisi ve UK'ye taşıma maliyeti dahil tutar üzerinden %20 standart oranla alınır. Bazı ürünlerde oran %5 veya %0'dır." },
       { q: "İngiltere'de gümrük vergisi nasıl hesaplanır?", a: "Vergi, ürünün UK tarifesindeki koduna göre gümrük kıymetinin bir yüzdesidir. Bir UK ticaret anlaşmasının menşe kurallarını karşılayan ürünler, menşe belgesiyle indirimli veya %0 orandan yararlanabilir." },
       { q: "Ertelenmiş KDV muhasebesi (postponed VAT accounting) nedir?", a: "KDV kayıtlı ithalatçıların ithalat KDV'sini sınırda ödemek yerine KDV beyannamesinde beyan etmesini sağlar; nakit akışına yardımcı olur." },
-      { q: "UK depolama ithalata ne kadar maliyet ekler?", a: "LondraDepo'da depolama palet başına haftalık £3,50 + KDV'den başlar. Boşaltma, mal kabul, fulfillment ve teslimat hacminize göre tekliflendirilir." },
+      { q: "UK depolama ithalata ne kadar maliyet ekler?", a: "LondraDepo'da depolama palet başına haftalık £4,50 + KDV'den başlar. Boşaltma, mal kabul, fulfillment ve teslimat hacminize göre tekliflendirilir." },
       { q: "Gümrük vergisi ve ithalat KDV'sini kim öder?", a: "Gümrük vergisini ödeyen ve ithalat KDV'sini beyan eden ithalatçıdır (importer of record), depo değil. LondraDepo'yu veya Arca Trade Group'un gümrük hizmetini kullanmak onları ithalatçı yapmaz." },
     ],
     related: [
@@ -986,7 +986,7 @@ export const TR_PAGES: Record<string, TrPage> = {
       "Toptan: karışık paletler, çok SKU, koli içi adet",
       "Online arbitraj: çok sayıda küçük perakende kolisi",
       "LondraDepo: Essex'te konteyner, palet ve koli hacimleri",
-      "Depolama palet başına haftalık £3,50 + KDV'den; sabit minimum yok",
+      "Depolama palet başına haftalık £4,50 + KDV'den; sabit minimum yok",
     ],
     sections: [
       {
@@ -1006,7 +1006,7 @@ export const TR_PAGES: Record<string, TrPage> = {
         h2: "Private label: konteynerden Amazon'a",
         paras: [
           "Private label sevkiyatı genellikle İngiltere limanına konteynerle gelir. Gümrükten çekildikten sonra London Gateway ve Tilbury'ye 13–16 mil uzaklıktaki Rayleigh, Essex depomuza taşınır, boşaltılır, ambalaj listesine göre sayılır ve Mintsoft WMS'e kaydedilir.",
-          "Satıcıların çoğu konteynerin tamamını Amazon'a göndermek yerine kalanını bizde palet başına haftalık £3,50 + KDV'den tutar ve Amazon stoğu eridikçe hazırlanmış partiler gönderir. Böylece yavaş satan ürünler Amazon depolama ücretine takılmaz ve aynı stok diğer kanallara da hizmet eder.",
+          "Satıcıların çoğu konteynerin tamamını Amazon'a göndermek yerine kalanını bizde palet başına haftalık £4,50 + KDV'den tutar ve Amazon stoğu eridikçe hazırlanmış partiler gönderir. Böylece yavaş satan ürünler Amazon depolama ücretine takılmaz ve aynı stok diğer kanallara da hizmet eder.",
         ],
       },
       {
@@ -1037,7 +1037,7 @@ export const TR_PAGES: Record<string, TrPage> = {
     faqs: [
       { q: "Amazon private label ile toptan satış arasındaki fark nedir?", a: "Private label satıcısı bir üreticiye ürettirdiği kendi markasını satar ve genellikle konteynerle ithal eder. Toptan satıcı mevcut markaları distribütörlerden alıp Amazon'da yeniden satar ve genellikle çok SKU'lu karışık paletler teslim alır." },
       { q: "Toptan ürünlere FNSKU etiketi gerekir mi?", a: "Listelemeye bağlıdır. Bazı toptan listelemeler üretici barkoduyla satılabilir, bazıları her üründe FNSKU etiketi ister; bu ayar Seller Central'da seçilir. LondraDepo stok Amazon'a gitmeden önce her SKU'yu talimatınıza göre etiketler." },
-      { q: "Private label konteynerimi İngiltere'de depolayıp Amazon'a partiler halinde gönderebilir miyim?", a: "Evet. LondraDepo konteyneri Rayleigh, Essex'te boşaltır, stoğu palet başına haftalık £3,50 + KDV'den depolar ve Amazon stoğunuz eridikçe partiler hazırlar; böylece yavaş satan ürünler Amazon deposunda beklemez." },
+      { q: "Private label konteynerimi İngiltere'de depolayıp Amazon'a partiler halinde gönderebilir miyim?", a: "Evet. LondraDepo konteyneri Rayleigh, Essex'te boşaltır, stoğu palet başına haftalık £4,50 + KDV'den depolar ve Amazon stoğunuz eridikçe partiler hazırlar; böylece yavaş satan ürünler Amazon deposunda beklemez." },
       { q: "LondraDepo online arbitraj satıcılarıyla çalışıyor mu?", a: "LondraDepo ağırlıklı olarak konteyner, palet ve koli hacimlerine göre kuruludur; bu en iyi private label ve toptan modeline uyar. Arbitraj stoğu çok sayıda küçük koli olarak geldiği için önce haftalık koli sayınızı paylaşın, uygun olup olmadığını teyit edelim." },
       { q: "Türkiye'den ihracat yapan bir üretici için hangi Amazon modeli uygun?", a: "Amazon UK'de kendi markasını satan bir Türk üretici private label modelini izler: markalı ürünlerini konteyner veya paletle ithal eder, İngiltere gümrüğünden çeker ve LondraDepo gibi bir UK deposunda tutar; Amazon'a partiler gönderir ve diğer kanallara da hizmet verir." },
     ],
@@ -1195,7 +1195,7 @@ export const TR_PAGES: Record<string, TrPage> = {
           "LondraDepo'yu işleten Arca Trade Group veya kendi gümrük müşaviriniz ithalat beyannamesini verir ve ürünü limanda gümrükten çeker.",
           "KDV kayıtlıysanız beyannamede ithalat KDV'sini sınırda ödemek yerine ertelenmiş KDV muhasebesini seçebilirsiniz.",
           "Gümrüklenmiş konteyner veya paletler London Gateway ve Tilbury'ye 13–16 mil uzaklıktaki Rayleigh, Essex depomuza teslim edilir.",
-          "Stok Mintsoft WMS'e kaydedilir, palet başına haftalık £3,50 + KDV'den depolanır; ardından sipariş olarak gönderilir, Amazon'a hazırlanır veya UK müşterilerine teslim edilir.",
+          "Stok Mintsoft WMS'e kaydedilir, palet başına haftalık £4,50 + KDV'den depolanır; ardından sipariş olarak gönderilir, Amazon'a hazırlanır veya UK müşterilerine teslim edilir.",
         ],
       },
     ],
@@ -1274,7 +1274,7 @@ export const TR_PAGES: Record<string, TrPage> = {
         type: "text",
         h2: "LondraDepo her teslim şekline nasıl uyar?",
         paras: [
-          "EXW, FCA veya FOB'da LondraDepo'yu işleten Arca Trade Group ana navlunu, İngiltere gümrüklemesini ve limandan Rayleigh, Essex'teki depomuza taşımayı ayarlayabilir. CIF veya DAP'ta tedarikçinizin forwarder'ı malı İngiltere limanına veya kapımıza getirir; gümrükleme ve boşaltmayı yine biz yapabiliriz. DDP'de gümrüklenmiş malı teslim alır, palet başına haftalık £3,50 + KDV'den depolarız.",
+          "EXW, FCA veya FOB'da LondraDepo'yu işleten Arca Trade Group ana navlunu, İngiltere gümrüklemesini ve limandan Rayleigh, Essex'teki depomuza taşımayı ayarlayabilir. CIF veya DAP'ta tedarikçinizin forwarder'ı malı İngiltere limanına veya kapımıza getirir; gümrükleme ve boşaltmayı yine biz yapabiliriz. DDP'de gümrüklenmiş malı teslim alır, palet başına haftalık £4,50 + KDV'den depolarız.",
         ],
       },
     ],
@@ -1390,13 +1390,13 @@ export const TR_PAGES: Record<string, TrPage> = {
     eyebrow: "Ücretsiz araç",
     h1: "CBM Hesaplama: Koliden Palete ve Konteynere",
     lead:
-      "CBM (metreküp), metre cinsinden uzunluk × genişlik × yükseklik çarpı koli sayısıdır; 60 × 40 × 40 cm'lik bir koli 0,096 m³'tür, 100 koli 9,6 m³ eder. Koli ölçüsünü, adedini ve ağırlığını girin; hesaplayıcı toplam hacmi, seçtiğiniz azami palet yüksekliğinde gereken UK veya Euro palet sayısını, palet başına ağırlığı ve 20ft, 40ft veya 40ft high-cube konteynerin ne kadarını doldurduğunuzu tahmin eder. LondraDepo'nun palet başına haftalık £3,50 + KDV başlangıç fiyatıyla depolama maliyetini de gösterir.",
+      "CBM (metreküp), metre cinsinden uzunluk × genişlik × yükseklik çarpı koli sayısıdır; 60 × 40 × 40 cm'lik bir koli 0,096 m³'tür, 100 koli 9,6 m³ eder. Koli ölçüsünü, adedini ve ağırlığını girin; hesaplayıcı toplam hacmi, seçtiğiniz azami palet yüksekliğinde gereken UK veya Euro palet sayısını, palet başına ağırlığı ve 20ft, 40ft veya 40ft high-cube konteynerin ne kadarını doldurduğunuzu tahmin eder. LondraDepo'nun palet başına haftalık £4,50 + KDV başlangıç fiyatıyla depolama maliyetini de gösterir.",
     facts: [
       "CBM = uzunluk × genişlik × yükseklik (m) × koli sayısı",
       "UK palet 1200 × 1000 mm; Euro palet 1200 × 800 mm",
       "Tipik iç hacim: 20ft ~33 m³, 40ft ~67 m³, 40ft HC ~76 m³",
       "Amazon UK depoları: palet dahil tipik sınır 1,8 m ve yaklaşık 1.000 kg",
-      "Depolama palet başına haftalık £3,50 + KDV'den",
+      "Depolama palet başına haftalık £4,50 + KDV'den",
     ],
     sections: [
       {
@@ -1408,7 +1408,7 @@ export const TR_PAGES: Record<string, TrPage> = {
           ["Tahmini palet", "Toplam CBM ÷ kullanılabilir palet hacmi: palet tabanı × (azami yükseklik − 0,15 m palet) × %85 doluluk"],
           ["Palet başına ağırlık", "Toplam ağırlık ÷ tahmini palet; genel 1.000 kg sınırının üzerindeyse uyarı"],
           ["Konteyner doluluğu", "Toplam CBM'nin tipik iç hacme oranı: 20ft ~33 m³, 40ft ~67 m³, 40ft HC ~76 m³"],
-          ["Haftalık depolama", "Tahmini palet × £3,50 + KDV"],
+          ["Haftalık depolama", "Tahmini palet × £4,50 + KDV"],
         ],
       },
       {
@@ -1423,7 +1423,7 @@ export const TR_PAGES: Record<string, TrPage> = {
         type: "links",
         h2: "Sonraki adımlar",
         items: [
-          { href: "/ingiltere-depo-maliyet-hesaplama", title: "Depo Maliyet Hesaplama", text: "Palet × hafta × £3,50 + KDV; KDV dahil toplam.", tag: "Ücretsiz araç" },
+          { href: "/ingiltere-depo-maliyet-hesaplama", title: "Depo Maliyet Hesaplama", text: "Palet × hafta × £4,50 + KDV; KDV dahil toplam.", tag: "Ücretsiz araç" },
           { href: "/konteyner-varis-planlayici", title: "Konteyner Varış Planlayıcı", text: "Limandan depomuza tarihli kontrol listesi.", tag: "Ücretsiz araç" },
           { href: "/blog/incoterms-rehberi", title: "Incoterms Rehberi", text: "FOB, CIF, DAP ve DDP'de navlunu, vergiyi ve KDV'yi kim öder.", tag: "Rehber" },
           { href: "/konteyner-tipleri", title: "Konteyner Tipleri", text: "20ft, 40ft ve 40HC karşılaştırması; FCL ve LCL.", tag: "Rehber" },
@@ -1435,7 +1435,7 @@ export const TR_PAGES: Record<string, TrPage> = {
       { q: "20ft ve 40ft konteynere kaç CBM sığar?", a: "20ft konteynerin tipik iç hacmi yaklaşık 33 m³, 40ft'in yaklaşık 67 m³, 40ft high-cube'un yaklaşık 76 m³'tür. Koliler her boşluğu dolduramadığı için pratikte yüklenebilen hacim daha azdır." },
       { q: "Bir UK paletine kaç koli sığar?", a: "Koli ölçüsüne ve yükseklik sınırına bağlıdır. UK paleti 1200 × 1000 mm'dir; hesaplayıcı palet dahil 1,8 m yükseklikte taban üstündeki alanın yaklaşık %85'inin kullanılabildiğini varsayar. Koli ölçünüzü girerek tahmini görebilirsiniz." },
       { q: "UK paleti ile Euro palet arasındaki fark nedir?", a: "UK standart paleti 1200 × 1000 mm, Euro palet 1200 × 800 mm'dir. Amazon Freight'in UK rehberine göre Amazon UK depolarının çoğu ikisini de kabul eder; LondraDepo da Essex'te her iki paleti teslim alır ve depolar." },
-      { q: "Hesaplayıcının sonucu teklif mi?", a: "Hayır, planlama tahminidir. LondraDepo ambalaj listenizi gördükten sonra mal kabulü, paletlemeyi, palet başına haftalık £3,50 + KDV'den depolamayı ve teslimatı fiyatlandırır." },
+      { q: "Hesaplayıcının sonucu teklif mi?", a: "Hayır, planlama tahminidir. LondraDepo ambalaj listenizi gördükten sonra mal kabulü, paletlemeyi, palet başına haftalık £4,50 + KDV'den depolamayı ve teslimatı fiyatlandırır." },
     ],
     related: [
       { href: "/teklif-al", label: "Teklif Al" },
@@ -1533,7 +1533,7 @@ export const TR_PAGES: Record<string, TrPage> = {
       "Tır ve konteyner taşıyıcıları için rampa ve geniş kapı",
       "Sayım, hasar fotoğrafı ve fark raporu",
       "Yeniden paletleme, etiketleme ve SKU'ya göre ayırma",
-      "Palet başına haftalık £3,50 + KDV'den depolama veya cross-dock",
+      "Palet başına haftalık £4,50 + KDV'den depolama veya cross-dock",
     ],
     sections: [
       {
@@ -1559,7 +1559,7 @@ export const TR_PAGES: Record<string, TrPage> = {
           ["Hasar veya farklar", "Ek fotoğraf, rapor ve yeniden paketleme"],
           ["Sonraki adım", "Depolama, cross-dock veya doğrudan sevk"],
         ],
-        note: "Boşaltma teslimat başına tekliflendirilir. Depolama palet başına haftalık £3,50 + KDV'den başlar.",
+        note: "Boşaltma teslimat başına tekliflendirilir. Depolama palet başına haftalık £4,50 + KDV'den başlar.",
       },
       {
         type: "text",
@@ -1675,7 +1675,7 @@ export const TR_PAGES: Record<string, TrPage> = {
       "Gıda, ambalaj, otomotiv, moda, büyük hacimli ürünler ve elektronikte canlı UK operasyonları",
       "Mintsoft WMS ile palet, koli ve raf depolama",
       "Aynı stoktan B2B palet dağıtımı ve e-ticaret koli fulfillment",
-      "Palet başına haftalık £3,50 + KDV'den depolama",
+      "Palet başına haftalık £4,50 + KDV'den depolama",
     ],
     sections: [
       {
@@ -1684,7 +1684,7 @@ export const TR_PAGES: Record<string, TrPage> = {
         items: [
           { value: "6", label: "canlı UK operasyonu olan sektör" },
           { value: "7", label: "yayımlanmış operasyon örneği" },
-          { value: "£3,50", label: "+ KDV palet başına haftalık başlangıç depolama" },
+          { value: "£4,50", label: "+ KDV palet başına haftalık başlangıç depolama" },
           { value: "TR + EN", label: "operasyon ekibinin dilleri" },
         ],
       },
@@ -1695,7 +1695,7 @@ export const TR_PAGES: Record<string, TrPage> = {
           { href: "/case-studies/tortilla-uk-distribution", title: "Tortilla üreticisi", text: "1 deneme paletinden aylık 6 × 40HC konteynere.", tag: "Operasyon örneği" },
           { href: "/case-studies/pizza-box-distribution-uk", title: "Pizza kutusu üreticisi", text: "Paletli UK stoğu ve restoranlara programlı dağıtım.", tag: "Operasyon örneği" },
           { href: "/ambalaj-catering-depolama", title: "Ambalaj ve catering depolama", text: "Ambalaj ve catering ürünleri için paletli stok ve programlı B2B teslimat.", tag: "Sektör" },
-          { href: "/palet-depolama", title: "Palet depolama", text: "Haftalık palet başına £3,50 + KDV'den.", tag: "Hizmet" },
+          { href: "/palet-depolama", title: "Palet depolama", text: "Haftalık palet başına £4,50 + KDV'den.", tag: "Hizmet" },
         ],
       },
       {
@@ -1757,11 +1757,11 @@ export const TR_PAGES: Record<string, TrPage> = {
     eyebrow: "Yaklaşık 2 dakika",
     h1: "İngiltere Depo ve Fulfillment Teklifi Alın",
     lead:
-      "Ürününüzü, tahmini palet veya koli sayınızı, aylık sipariş hacminizi ve ihtiyacınız olan hizmetleri yazın; ekibimiz depolama, mal kabul, fulfillment, gümrükleme ve teslimatı operasyonunuza göre fiyatlandırıp size e-postayla dönsün. Palet depolama haftalık palet başına £3,50 + KDV'den başlar. Önce konuşmak isterseniz WhatsApp'tan yazabilir veya +44 7554 195190'ı arayabilirsiniz.",
+      "Ürününüzü, tahmini palet veya koli sayınızı, aylık sipariş hacminizi ve ihtiyacınız olan hizmetleri yazın; ekibimiz depolama, mal kabul, fulfillment, gümrükleme ve teslimatı operasyonunuza göre fiyatlandırıp size e-postayla dönsün. Palet depolama haftalık palet başına £4,50 + KDV'den başlar. Önce konuşmak isterseniz WhatsApp'tan yazabilir veya +44 7554 195190'ı arayabilirsiniz.",
     facts: [
       "Depo: Unit 19 Arterial Park, Rayleigh, Essex SS6 7FY",
       "Arca Trade Group Ltd (Şirket No. 13247691), BIFA üyesi",
-      "Palet depolama haftalık £3,50 + KDV'den",
+      "Palet depolama haftalık £4,50 + KDV'den",
       "Türkçe ve İngilizce destek",
     ],
     sections: [
@@ -1771,7 +1771,7 @@ export const TR_PAGES: Record<string, TrPage> = {
         head: ["Bilgi", "Neden gerekli"],
         rows: [
           ["Ürün tipi ve ölçüleri", "Depolama şekli (palet, raf) ve elleçleme süresi"],
-          ["Tahmini palet veya koli sayısı", "Depolama maliyeti (palet başına haftalık £3,50 + KDV'den)"],
+          ["Tahmini palet veya koli sayısı", "Depolama maliyeti (palet başına haftalık £4,50 + KDV'den)"],
           ["Aylık sipariş ve sipariş başına ürün", "Pick & pack ve kargo fiyatı"],
           ["Satış kanalları", "Shopify, Amazon, toptan: süreç ve entegrasyon kapsamı"],
           ["Çıkış ülkesi ve teslim şekli", "Nakliye ve gümrükleme ihtiyacı"],
@@ -1820,7 +1820,7 @@ export const TR_PAGES: Record<string, TrPage> = {
       "Nakliye: deniz, hava, kara (UK–Avrupa parsiyel ve komple) ve Uzak Doğu ile Avrupa'dan demiryolu",
       "Gümrük beyannameleri Arca Trade Group gümrük ekibince sizin adınıza verilir",
       "FCL ve LCL konteyner kabul: Unit 19 Arterial Park, Rayleigh SS6 7FY",
-      "Palet depolama haftalık £3,50 + KDV'den",
+      "Palet depolama haftalık £4,50 + KDV'den",
       "Antrepo değildir: ürünler gümrükten sonra depolanır",
     ],
     sections: [
@@ -1845,7 +1845,7 @@ export const TR_PAGES: Record<string, TrPage> = {
           ["UK ithalat beyannamesi", "Arca Trade Group gümrük ekibi veya müşaviriniz", "Tarife kodu ve menşe yönlendirmesi mevcut"],
           ["İthalatçı (importer of record), GB EORI, gümrük vergisi ve ithalat KDV'si", "İthalatçı (genellikle siz)", "LondraDepo otomatik olarak ithalatçı olmaz"],
           ["Ürün uygunluğu ve etiketleme", "İthalatçı / marka sahibi", "UK etiketleme konusunda operasyonel yönlendirme verebiliriz"],
-          ["Boşaltma, depolama, fulfillment, UK dağıtım", "LondraDepo", "Depolama palet başına haftalık £3,50 + KDV'den"],
+          ["Boşaltma, depolama, fulfillment, UK dağıtım", "LondraDepo", "Depolama palet başına haftalık £4,50 + KDV'den"],
         ],
       },
       {
@@ -1953,7 +1953,7 @@ export const TR_PAGES: Record<string, TrPage> = {
     lead:
       "Pizza kutuları, paket servis kapları ve catering sarf malzemeleri hacimlidir, palet başına değeri düşüktür ve düzenli bir programla ihtiyaç duyulur. LondraDepo bunları Essex'te paletli depolar ve İngiltere genelindeki restoran, zincir ve toptancılara sabit haftalık veya aylık teslimatlar yapar; operasyon örneklerimizdeki pizza kutusu üreticisi için yaptığımız gibi.",
     facts: [
-      "Palet başına haftalık £3,50 + KDV'den paletli depolama",
+      "Palet başına haftalık £4,50 + KDV'den paletli depolama",
       "Her müşteri için sabit haftalık veya aylık teslimat programı",
       "Geri çağırma senaryolarına hazır lot bazlı stok kaydı",
       "İkmal gerekmeden önce düşük stok uyarısı",
@@ -1989,7 +1989,7 @@ export const TR_PAGES: Record<string, TrPage> = {
         items: [
           { href: "/case-studies/pizza-box-distribution-uk", title: "Pizza kutusu: İngiltere B2B restoran dağıtımı", text: "Sipariş bazlı sevkiyattan paletli UK stoğuna ve programlı restoran teslimatına geçiş.", tag: "B2B dağıtım" },
           { href: "/sektorler", title: "Tüm sektörler", text: "Gıda, otomotiv, moda, büyük hacimli ürünler ve elektronik.", tag: "Sektörler" },
-          { href: "/palet-depolama", title: "Palet depolama", text: "Haftalık palet başına £3,50 + KDV'den.", tag: "Hizmet" },
+          { href: "/palet-depolama", title: "Palet depolama", text: "Haftalık palet başına £4,50 + KDV'den.", tag: "Hizmet" },
         ],
       },
     ],

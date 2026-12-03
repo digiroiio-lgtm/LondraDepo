@@ -153,8 +153,8 @@ export default function EllecelermePage() {
         </section>
 
         <CtaCards />
-        <RelatedLinks links={[{ href: "/konteyner-bosaltma", label: "Konteyner boşaltma" }, { href: "/palet-depolama", label: "Palet depolama", note: "£3.50 + KDV / palet / hafta" }, { href: "/amazon-prep-uk", label: "Amazon prep (FBA hazırlık)" }, { href: "/otomotiv-yedek-parca-depolama", label: "Otomotiv yedek parça depolama" }, { href: "/case-studies/uk-walking-treadmill-distribution", label: "Vaka: koşu bandı dağıtımı" }, { href: "/teklif-al", label: "Teklif al", note: "Size özel fiyat ve plan" }]} />
-        <QuoteForm formId="tr_inline_quote" heading="Elleçleme Teklifi Alın" intro="Ürün türünüzü, yaklaşık palet veya koli sayınızı ve ihtiyacınız olan hizmetleri yazın; ekibimiz size özel teklif hazırlasın. Standart palet depolama haftalık £3,50 + KDV'den başlar." presetServices={["Ürün Elleçleme"]} />
+        <RelatedLinks links={[{ href: "/konteyner-bosaltma", label: "Konteyner boşaltma" }, { href: "/palet-depolama", label: "Palet depolama", note: "£4.50 + KDV / palet / hafta" }, { href: "/amazon-prep-uk", label: "Amazon prep (FBA hazırlık)" }, { href: "/otomotiv-yedek-parca-depolama", label: "Otomotiv yedek parça depolama" }, { href: "/case-studies/uk-walking-treadmill-distribution", label: "Vaka: koşu bandı dağıtımı" }, { href: "/teklif-al", label: "Teklif al", note: "Size özel fiyat ve plan" }]} />
+        <QuoteForm formId="tr_inline_quote" heading="Elleçleme Teklifi Alın" intro="Ürün türünüzü, yaklaşık palet veya koli sayınızı ve ihtiyacınız olan hizmetleri yazın; ekibimiz size özel teklif hazırlasın. Standart palet depolama haftalık £4,50 + KDV'den başlar." presetServices={["Ürün Elleçleme"]} />
       </main>
       <Footer />
       <StickyWhatsappCta />

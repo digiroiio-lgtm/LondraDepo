@@ -12,13 +12,16 @@ import { quoteLink } from "@/lib/quote-params";
  */
 const PALLET_BASE_M = 0.15;
 const PALLET_FILL = 0.85;
-const RATE_GBP = 3.5;
+const RATE_GBP = 4.5;
 const PALLETS = { uk: { l: 1.2, w: 1.0 }, euro: { l: 1.2, w: 0.8 } } as const;
 const CONTAINERS = [
   { key: "20ft", m3: 33 },
   { key: "40ft", m3: 67 },
   { key: "40ft HC", m3: 76 },
 ] as const;
+
+const QUOTE_PATH = { en: "/en/request-a-quote", pl: "/pl/zapytanie-ofertowe", de: "/de/angebot-anfordern", fr: "/fr/demande-de-devis" } as const;
+const FROM_PATH = { en: "/en/cbm-pallet-calculator", pl: "/pl/kalkulator-cbm-palet", de: "/de/cbm-paletten-rechner", fr: "/fr/calculateur-cbm-palettes" } as const;
 
 const TEXT = {
   en: {
@@ -45,6 +48,42 @@ const TEXT = {
     waText: (c: number, cbm: string, p: number) => `Merhaba, İngiltere depo teklifi almak istiyorum: ${c} koli, ${cbm} m³, yaklaşık ${p} palet.`,
     locale: "tr-TR", source: "cbm_calculator_tr",
   },
+  pl: {
+    l: "Długość kartonu (cm)", w: "Szerokość kartonu (cm)", h: "Wysokość kartonu (cm)", qty: "Liczba kartonów", kg: "Waga jednego kartonu (kg, opcjonalnie)",
+    pallet: "Rodzaj palety", uk: "Brytyjska standardowa 1200 × 1000 mm", euro: "Euro 1200 × 800 mm",
+    height: "Maksymalna wysokość wraz z paletą", amazonNote: "1,8 m to typowy limit w centrach Amazon w UK.",
+    cbm: "Łączna objętość", weight: "Łączna waga", pallets: "Szacowana liczba palet", perPallet: "Średnia waga na paletę",
+    heavy: "Powyżej typowego limitu 1000 kg na paletę: podziel ładunek.", containers: "Jaką część wnętrza kontenera zajmie towar",
+    storage: "Składowanie palet od", perWeek: "tygodniowo + VAT",
+    note: "Szacunek do planowania, nie wycena. Zakładamy podstawę palety 15 cm i wykorzystanie 85% kubatury palety; typowe pojemności kontenerów to ok. 33, 67 i 76 m³. Rzeczywiste wartości zależą od ułożenia i układania kartonów.",
+    cta: "Poproś o wycenę tej dostawy", wa: "Wyślij te dane przez WhatsApp",
+    waText: (c: number, cbm: string, p: number) => `Dzień dobry, proszę o wycenę magazynowania w UK: ${c} kartonów, ${cbm} m³, ok. ${p} palet.`,
+    locale: "pl-PL", source: "cbm_calculator_pl",
+  },
+  de: {
+    l: "Kartonlänge (cm)", w: "Kartonbreite (cm)", h: "Kartonhöhe (cm)", qty: "Anzahl Kartons", kg: "Gewicht pro Karton (kg, optional)",
+    pallet: "Palettentyp", uk: "UK-Standardpalette 1200 × 1000 mm", euro: "Europalette 1200 × 800 mm",
+    height: "Maximale Höhe inkl. Palette", amazonNote: "1,8 m ist die übliche Obergrenze in den Amazon-Logistikzentren in UK.",
+    cbm: "Gesamtvolumen", weight: "Gesamtgewicht", pallets: "Geschätzte Paletten", perPallet: "Durchschnittsgewicht pro Palette",
+    heavy: "Über der üblichen Grenze von 1.000 kg pro Palette: Ladung aufteilen.", containers: "Anteil am Containerinnenvolumen",
+    storage: "Palettenlagerung ab", perWeek: "pro Woche zzgl. MwSt.",
+    note: "Planungsschätzung, kein Angebot. Angenommen werden 15 cm Palettenboden und 85 % genutztes Palettenvolumen; typische Container-Innenvolumen liegen bei ca. 33, 67 und 76 m³. Reale Werte hängen von Kartonmaßen und Stapelbarkeit ab.",
+    cta: "Angebot für diese Sendung anfordern", wa: "Diese Werte per WhatsApp senden",
+    waText: (c: number, cbm: string, p: number) => `Guten Tag, ich möchte ein Angebot für Lagerung in UK: ${c} Kartons, ${cbm} m³, ca. ${p} Paletten.`,
+    locale: "de-DE", source: "cbm_calculator_de",
+  },
+  fr: {
+    l: "Longueur du carton (cm)", w: "Largeur du carton (cm)", h: "Hauteur du carton (cm)", qty: "Nombre de cartons", kg: "Poids par carton (kg, facultatif)",
+    pallet: "Type de palette", uk: "Palette britannique standard 1200 × 1000 mm", euro: "Europalette 1200 × 800 mm",
+    height: "Hauteur maximale palette comprise", amazonNote: "1,8 m est la limite habituelle des centres Amazon au Royaume-Uni.",
+    cbm: "Volume total", weight: "Poids total", pallets: "Nombre de palettes estimé", perPallet: "Poids moyen par palette",
+    heavy: "Au-dessus de la limite habituelle de 1 000 kg par palette : répartissez la charge.", containers: "Part du volume intérieur d'un conteneur",
+    storage: "Stockage sur palettes dès", perWeek: "par semaine HT",
+    note: "Estimation de planification, pas un devis. Hypothèses : base de palette de 15 cm et 85 % du volume de chaque palette utilisé ; volumes intérieurs typiques de conteneurs d'environ 33, 67 et 76 m³. Les valeurs réelles dépendent de l'ajustement et de l'empilage des cartons.",
+    cta: "Demander un devis pour cet envoi", wa: "Envoyer ces chiffres sur WhatsApp",
+    waText: (c: number, cbm: string, p: number) => `Bonjour, je souhaite un devis de stockage au Royaume-Uni : ${c} cartons, ${cbm} m³, environ ${p} palettes.`,
+    locale: "fr-FR", source: "cbm_calculator_fr",
+  },
 } as const;
 
 function num(v: string, min: number, max: number) {
@@ -52,7 +91,7 @@ function num(v: string, min: number, max: number) {
   return Number.isFinite(n) ? Math.min(max, Math.max(min, n)) : min;
 }
 
-export default function CbmCalculator({ lang = "en" }: { lang?: "en" | "tr" }) {
+export default function CbmCalculator({ lang = "en" }: { lang?: "en" | "tr" | "pl" | "de" | "fr" }) {
   const t = TEXT[lang];
   const [l, setL] = useState(60);
   const [w, setW] = useState(40);
@@ -76,7 +115,7 @@ export default function CbmCalculator({ lang = "en" }: { lang?: "en" | "tr" }) {
   const weight = kg * qty;
   const perPalletKg = weight / pallets;
 
-  const quoteHref = lang === "en" ? quoteLink("/en/request-a-quote", { service: "storage", pallets, from: "/en/cbm-pallet-calculator" }) : "#teklif";
+  const quoteHref = lang === "tr" ? "#teklif" : quoteLink(QUOTE_PATH[lang], { service: "storage", pallets, from: FROM_PATH[lang] });
   const waHref = `https://wa.me/447554195190?text=${encodeURIComponent(t.waText(qty, fmt.format(cbm), pallets))}`;
   const input = "w-full rounded-xl border border-slate-300 px-4 py-3 text-base text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#0b2545]";
 

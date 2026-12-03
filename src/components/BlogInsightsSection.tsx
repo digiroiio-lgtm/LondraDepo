@@ -40,7 +40,7 @@ const caseStudy = {
 };
 
 const faq = [
-  { q: "İngiltere'de depo maliyeti ne kadardır?", a: "LondraDepo'da standart palet depolama haftalık £3,50 + KDV'den başlar. Elleçleme ve diğer operasyonlar ayrıca tekliflendirilir." },
+  { q: "İngiltere'de depo maliyeti ne kadardır?", a: "LondraDepo'da standart palet depolama haftalık £4,50 + KDV'den başlar. Elleçleme ve diğer operasyonlar ayrıca tekliflendirilir." },
   { q: "Türkçe operasyon desteği var mı?", a: "Evet. Tüm operasyon sürecini Türkçe yönetiyoruz." },
 ];
 

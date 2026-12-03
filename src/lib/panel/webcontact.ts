@@ -177,7 +177,7 @@ export function contactTemplate(group: Group | undefined, lang: "tr" | "en"): st
   if (lang === "tr")
     return `Merhaba [Şirket] ekibi,
 
-[Şirkete özel ilk cümle: ürünleri, İngiltere'deki satış/ithalat kanıtı veya Amazon mağazası]. ${angleFor(group, "tr")} Depomuz Essex, Rayleigh'de, London Gateway limanına yaklaşık 13 mil uzaklıkta. Palet depolama haftalık £3.50 + KDV'den başlar; asgari hacim yok, tek paletle başlanabilir.
+[Şirkete özel ilk cümle: ürünleri, İngiltere'deki satış/ithalat kanıtı veya Amazon mağazası]. ${angleFor(group, "tr")} Depomuz Essex, Rayleigh'de, London Gateway limanına yaklaşık 13 mil uzaklıkta. Palet depolama haftalık £4.50 + KDV'den başlar; asgari hacim yok, tek paletle başlanabilir.
 
 Uygunsa 15 dakikalık kısa bir görüşmede İngiltere operasyonunuzu konuşmak isteriz.
 
@@ -186,7 +186,7 @@ Konu sizin için uygun değilse kısa bir yanıt yeterli; tekrar yazmayız.
 ${SIGNATURE}`;
   return `Hello [Company] team,
 
-[Company-specific first sentence: their products, UK sales/import evidence or Amazon store]. ${angleFor(group, "en")} Our warehouse is in Rayleigh, Essex, about 13 miles from London Gateway. Pallet storage starts from £3.50 + VAT per week, with no fixed minimum, so you can start with a single pallet.
+[Company-specific first sentence: their products, UK sales/import evidence or Amazon store]. ${angleFor(group, "en")} Our warehouse is in Rayleigh, Essex, about 13 miles from London Gateway. Pallet storage starts from £4.50 + VAT per week, with no fixed minimum, so you can start with a single pallet.
 
 Would a 15-minute call about your UK operation be useful?
 
@@ -219,7 +219,7 @@ export function followUpTemplate(o: { company: string; contactName?: string; lan
 
 ${when ? `${when} tarihinde ` : ""}${o.channel === "form" ? "web sitenizdeki iletişim formundan" : "e-postayla"} İngiltere'de depolama ve dağıtım konusunda yazmıştım; kısa bir hatırlatma olarak tekrar yazıyorum.
 
-Essex'teki depomuzda (London Gateway limanına yaklaşık 13 mil) stoğunuzu tutup İngiltere içindeki siparişlerinizi yerelden hazırlayıp gönderebiliriz.${o.service ? ` Sizin için uygun başlangıç: ${o.service.toLocaleLowerCase("tr")}.` : ""} Palet depolama haftalık £3.50 + KDV'den başlar; tek paletle başlanabilir.
+Essex'teki depomuzda (London Gateway limanına yaklaşık 13 mil) stoğunuzu tutup İngiltere içindeki siparişlerinizi yerelden hazırlayıp gönderebiliriz.${o.service ? ` Sizin için uygun başlangıç: ${o.service.toLocaleLowerCase("tr")}.` : ""} Palet depolama haftalık £4.50 + KDV'den başlar; tek paletle başlanabilir.
 
 Uygunsa 15 dakikalık görüşme için size uyan saati buradan seçebilirsiniz: ${meetingLink("tr", "followup_email")}
 
@@ -231,7 +231,7 @@ ${SIGNATURE}`;
 
 I wrote ${o.channel === "form" ? "through the contact form on your website" : "by email"}${when ? ` on ${when}` : ""} about UK warehousing and distribution, so here is a short follow-up.
 
-We can hold your stock at our Essex warehouse (about 13 miles from London Gateway) and fulfil your UK orders locally.${o.service ? ` A good starting point for you: ${o.service}.` : ""} Pallet storage starts from £3.50 + VAT per week, and you can start with a single pallet.
+We can hold your stock at our Essex warehouse (about 13 miles from London Gateway) and fulfil your UK orders locally.${o.service ? ` A good starting point for you: ${o.service}.` : ""} Pallet storage starts from £4.50 + VAT per week, and you can start with a single pallet.
 
 If useful, you can pick a time for a 15-minute call here: ${meetingLink("en", "followup_email")}
 
@@ -311,7 +311,7 @@ ${PHONE_FORMATS.map((f, i) => `      ${i + 1}) ${f.value}  — ${f.when}`).join(
 - Uzunluk 500–900 karakter. Alan daha kısaysa sığacak şekilde kısalt; imza ve çıkma cümlesi kalsın.
 - İlk cümle o şirkete özel olsun: ürünleri, İngiltere'deki satış/ithalat kanıtı veya Amazon mağazası. Genel övgü ve abartı kullanma.
 - Ardından şirketin segmentine uygun satış açısı, tek bir öneri ve tek bir çağrı (15 dakikalık görüşme veya kısa yanıt).
-- Yalnızca şu doğrulanmış bilgileri kullan: Essex, Rayleigh'deki depo; London Gateway ~13 mil, Tilbury ~16 mil; palet depolama haftalık £3.50 + KDV'den; asgari hacim yok, tek paletle başlanabilir; konteyner boşaltma, depolama, pick & pack, e-ticaret fulfilment, Amazon FBA hazırlık, İngiltere içi dağıtım; nakliye ve gümrükleme Arca Trade Group üzerinden.
+- Yalnızca şu doğrulanmış bilgileri kullan: Essex, Rayleigh'deki depo; London Gateway ~13 mil, Tilbury ~16 mil; palet depolama haftalık £4.50 + KDV'den; asgari hacim yok, tek paletle başlanabilir; konteyner boşaltma, depolama, pick & pack, e-ticaret fulfilment, Amazon FBA hazırlık, İngiltere içi dağıtım; nakliye ve gümrükleme Arca Trade Group üzerinden.
 - Antrepo (bonded) olduğumuzu, Amazon/Shopify partneri olduğumuzu veya başka fiyatlar YAZMA.
 - Sonda tek satır çıkma cümlesi: "Konu sizin için uygun değilse kısa bir yanıt yeterli; tekrar yazmayız." / "If this isn't relevant, a short reply is enough and we won't write again."
 - İmza tam olarak:

@@ -16,7 +16,7 @@ export default function OpengraphImage() {
         </div>
         <div style={{ display: "flex", flexDirection: "column", gap: 20 }}>
           <div style={{ fontSize: 56, fontWeight: 800, lineHeight: 1.1 }}>UK warehousing, fulfilment and distribution</div>
-          <div style={{ fontSize: 32, color: "#cbd5e1" }}>Rayleigh, Essex · 13 miles from London Gateway · Pallets from £3.50 + VAT a week</div>
+          <div style={{ fontSize: 32, color: "#cbd5e1" }}>Rayleigh, Essex · 13 miles from London Gateway · Pallets from £4.50 + VAT a week</div>
         </div>
         <div style={{ display: "flex", fontSize: 26, color: "#94a3b8" }}>Operated by Arca Trade Group Ltd · BIFA member</div>
       </div>

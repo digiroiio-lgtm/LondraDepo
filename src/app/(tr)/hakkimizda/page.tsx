@@ -219,7 +219,7 @@ export default function HakkimizdaPage() {
         />
         <PageFaq faqs={faqs} />
         <RelatedLinks links={[{ href: "/essex-depo", label: "Essex depomuz" }, { href: "/case-studies", label: "Vaka çalışmaları" }, { href: "/sektorler", label: "Hizmet verdiğimiz sektörler" }, { href: "/turk-sirketleri-icin-ingiltere-depo", label: "Türk şirketleri için İngiltere depo" }, { href: "/ingiltere-depo-fiyatlari", label: "Fiyatlar" }, { href: "/teklif-al", label: "Teklif al", note: "Size özel fiyat ve plan" }]} />
-        <QuoteForm formId="tr_inline_quote" heading="LondraDepo'dan Teklif Alın" intro="Ürün türünüzü, yaklaşık palet veya koli sayınızı ve ihtiyacınız olan hizmetleri yazın; ekibimiz size özel teklif hazırlasın. Standart palet depolama haftalık £3,50 + KDV'den başlar." presetServices={["Depolama"]} />
+        <QuoteForm formId="tr_inline_quote" heading="LondraDepo'dan Teklif Alın" intro="Ürün türünüzü, yaklaşık palet veya koli sayınızı ve ihtiyacınız olan hizmetleri yazın; ekibimiz size özel teklif hazırlasın. Standart palet depolama haftalık £4,50 + KDV'den başlar." presetServices={["Depolama"]} />
       </main>
       <Footer />
       <StickyWhatsappCta />

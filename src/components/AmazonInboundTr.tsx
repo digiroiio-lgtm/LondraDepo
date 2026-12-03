@@ -55,7 +55,7 @@ export default function AmazonInboundTr() {
       </ul>
       <p className="text-slate-700 text-sm leading-relaxed mb-4">
         Koli ağırlık ve ölçü sınırları Amazon Seller Central&apos;da belirlenir ve zaman zaman değişir; koliler depomuzdan çıkmadan önce güncel kurallara göre kontrol edilir.
-        Stokun tamamı bir anda Amazon&apos;a gitmek zorunda değildir: kalanı palet başına haftalık £3,50 + KDV&apos;den depomuzda tutup Amazon stokunuz eridikçe yeni partiler gönderebilirsiniz.
+        Stokun tamamı bir anda Amazon&apos;a gitmek zorunda değildir: kalanı palet başına haftalık £4,50 + KDV&apos;den depomuzda tutup Amazon stokunuz eridikçe yeni partiler gönderebilirsiniz.
         Amazon bir sevkiyat planını birden fazla depoya bölerse her parçayı ayrı etiketleyip ilgili depoya göndeririz.
       </p>
       <p className="text-sm text-slate-600 mb-3">

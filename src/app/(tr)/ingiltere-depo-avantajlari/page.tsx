@@ -72,7 +72,7 @@ const jsonLd = {
       offers: {
         "@type": "Offer",
         priceCurrency: "GBP",
-        description: "Standart palet depolama £3,50 + KDV / hafta başlangıç fiyatıyla; ek operasyonlar özel teklif ile",
+        description: "Standart palet depolama £4,50 + KDV / hafta başlangıç fiyatıyla; ek operasyonlar özel teklif ile",
       },
     },
   ],
@@ -88,7 +88,7 @@ const advantages = [
       <>
         <p className="text-slate-600 text-sm leading-relaxed mb-3">
           LondraDepo standart palet depolama başlangıç fiyatı haftalık{" "}
-          <strong className="text-[#0b2545]">£3,50 + KDV</strong> / palettir; ek işlemler ayrıca tekliflendirilir.
+          <strong className="text-[#0b2545]">£4,50 + KDV</strong> / palettir; ek işlemler ayrıca tekliflendirilir.
           LondraDepo fiyatları ürün tipi, hacim ve ihtiyaç duyulan hizmetlere göre talep bazlı belirlenmektedir.
         </p>
         <p className="text-slate-600 text-sm leading-relaxed">
@@ -241,7 +241,7 @@ const advantages = [
 const faqs = [
   {
     q: "İngiltere'de depo maliyetleri ne kadar?",
-    a: "LondraDepo standart palet depolama başlangıç ücreti haftalık £3,50 + KDV / palettir. Elleçleme, indirme-bindirme, yeniden paletleme, gümrükleme ve dağıtım için sevkiyata özel teklif verilir.",
+    a: "LondraDepo standart palet depolama başlangıç ücreti haftalık £4,50 + KDV / palettir. Elleçleme, indirme-bindirme, yeniden paletleme, gümrükleme ve dağıtım için sevkiyata özel teklif verilir.",
   },
   {
     q: "Türkiye'den İngiltere'ye konteyner organizasyonu sağlıyor musunuz?",
@@ -476,7 +476,7 @@ export default function IngiltereDepoAvantajlariPage() {
           </div>
         </section>
         <RelatedLinks links={[{ href: "/ingiltere-depo", label: "İngiltere depo hizmeti" }, { href: "/palet-depolama", label: "Palet depolama" }, { href: "/ingiltere-depo-fiyatlari", label: "İngiltere depo fiyatları" }, { href: "/blog/ingiltere-depo-rehberi", label: "İngiltere depo rehberi" }, { href: "/case-studies", label: "Vaka çalışmaları" }, { href: "/teklif-al", label: "Teklif al", note: "Size özel fiyat ve plan" }]} />
-        <QuoteForm formId="tr_inline_quote" heading="İngiltere Depo Teklifi Alın" intro="Ürün türünüzü, yaklaşık palet veya koli sayınızı ve ihtiyacınız olan hizmetleri yazın; ekibimiz size özel teklif hazırlasın. Standart palet depolama haftalık £3,50 + KDV'den başlar." presetServices={["Depolama"]} />
+        <QuoteForm formId="tr_inline_quote" heading="İngiltere Depo Teklifi Alın" intro="Ürün türünüzü, yaklaşık palet veya koli sayınızı ve ihtiyacınız olan hizmetleri yazın; ekibimiz size özel teklif hazırlasın. Standart palet depolama haftalık £4,50 + KDV'den başlar." presetServices={["Depolama"]} />
       </main>
 
       <Footer />

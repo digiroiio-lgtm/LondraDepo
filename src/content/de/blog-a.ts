@@ -64,9 +64,9 @@ export const deBlogA: EnPage[] = [
     ],
     faqs: [
       { q: "Für wen eignet sich ein Lagerdienstleister in Großbritannien?", a: "Für exportierende Marken, Online-Händler, Großhändler, Lebensmittelhersteller und Importeure, die einen Warenbestand direkt in Großbritannien benötigen, um ihre Kunden dort zu beliefern." },
-      { q: "Nehmen Sie palettierte Ware an?", a: "Ja. LondraDepo bietet Palettenlagerung für Unternehmen, die sie benötigen, ab 3,50 £ zzgl. MwSt. pro Palette und Woche, ohne feste Mindestmenge." },
+      { q: "Nehmen Sie palettierte Ware an?", a: "Ja. LondraDepo bietet Palettenlagerung für Unternehmen, die sie benötigen, ab 4,50 £ zzgl. MwSt. pro Palette und Woche, ohne feste Mindestmenge." },
       { q: "Lagern Sie die Ware nur oder verteilen Sie sie auch?", a: "Beides. Neben der Lagerung übernimmt LondraDepo Kommissionierung und Verpackung, E-Commerce-Fulfillment, Amazon FBA Prep und die Distribution von Paketen und Paletten in UK, alles aus demselben Lager in Rayleigh, Essex." },
-      { q: "Was kostet die Lagerung in Großbritannien typischerweise?", a: "Bei LondraDepo beginnt die Standard-Palettenlagerung bei 3,50 £ zzgl. MwSt. pro Palette und Woche; 10 Paletten über 4 Wochen ergeben also 40 Palettenwochen zu diesem Satz. Wareneingang, Fulfillment und Zustellung werden separat kalkuliert." },
+      { q: "Was kostet die Lagerung in Großbritannien typischerweise?", a: "Bei LondraDepo beginnt die Standard-Palettenlagerung bei 4,50 £ zzgl. MwSt. pro Palette und Woche; 10 Paletten über 4 Wochen ergeben also 40 Palettenwochen zu diesem Satz. Wareneingang, Fulfillment und Zustellung werden separat kalkuliert." },
       { q: "Wie wähle ich einen Lagerpartner in Großbritannien aus?", a: "Vergleichen Sie Anbieter nach Standort, Preisgestaltung jeder Kostenposition, Bestandsübersicht, Vertriebskanälen, Retouren, Mindestmengen, Vertragsbedingungen, Versicherung, Zollunterstützung und Referenzen. Unser 3PL-Ratgeber nennt 12 Fragen, die Sie stellen sollten." },
     ],
     related: [
@@ -132,7 +132,7 @@ export const deBlogA: EnPage[] = [
       { q: "Was ist ein Fulfillment-Dienstleister in Großbritannien?", a: "Fulfillment umfasst Kommissionierung, Verpackung und Versand von Kundenaufträgen aus einem Lager. Ein Fulfillment-Dienstleister in UK lagert Ihre Produkte in Großbritannien und versendet die Bestellungen an Ihre Kunden." },
       { q: "Unterstützt LondraDepo Amazon FBA?", a: "Ja. Mit unserem Amazon-Prep-Service machen wir Produkte FBA-konform, etikettieren sie und liefern sie an das von Amazon zugewiesene Logistikzentrum in Großbritannien." },
       { q: "Wickeln Sie Shopify- und Etsy-Bestellungen ab?", a: "Ja. Bestellungen aus Shopify, Etsy und anderen E-Commerce-Plattformen können in unseren Fulfillment-Prozess im Lager in Essex eingebunden werden." },
-      { q: "Aus welchen Positionen setzen sich die Fulfillment-Kosten in UK zusammen?", a: "Die Lagerung beginnt bei LondraDepo bei 3,50 £ zzgl. MwSt. pro Palette und Woche. Kommissionierung und Verpackung, Material, Zustellung und Retouren werden pro Auftrag und Artikel nach Ihren Produkten und Monatsmengen kalkuliert." },
+      { q: "Aus welchen Positionen setzen sich die Fulfillment-Kosten in UK zusammen?", a: "Die Lagerung beginnt bei LondraDepo bei 4,50 £ zzgl. MwSt. pro Palette und Woche. Kommissionierung und Verpackung, Material, Zustellung und Retouren werden pro Auftrag und Artikel nach Ihren Produkten und Monatsmengen kalkuliert." },
       { q: "Worin unterscheiden sich Fulfillment und Lagerung?", a: "Lagerung bedeutet Annahme und Aufbewahrung des Bestands. Fulfillment ergänzt, was nach einer Kundenbestellung geschieht: Kommissionierung, Verpackung, Etikettierung, Versand und Retouren. LondraDepo bietet beides aus demselben Lager in Essex." },
     ],
     related: [
@@ -270,7 +270,7 @@ export const deBlogA: EnPage[] = [
       { q: "Lässt sich die Transitabwicklung mit Amazon Prep kombinieren?", a: "Ja. Sobald die Ware in unserem Lager in Essex eintrifft, können Transitabwicklung und Vorbereitung für Amazon in einem einzigen Arbeitsgang erledigt werden." },
       { q: "Was ist ein Transitlager in Großbritannien?", a: "Ein Transit- oder Cross-Dock-Lager in UK hält Ware kurz an, sortiert und etikettiert sie und schickt sie dann an Kunden in Großbritannien, an andere Lager oder an Amazon, statt sie langfristig zu lagern. LondraDepo bietet das in Essex an." },
       { q: "Für wen lohnt sich ein Transitlager?", a: "Ein Transitlager passt zu Unternehmen, die große Sendungen nach Großbritannien bringen, aber in kleineren Mengen oder an mehrere Empfänger verkaufen und die Ware schnell aufteilen und weiterschicken möchten, statt sie zu lagern." },
-      { q: "Kann ein Teil der Transitware bei Bedarf eingelagert werden?", a: "Ja. Bei LondraDepo kann ein Teil der Lieferung direkt im Cross-Docking weiterlaufen, während der Rest ab 3,50 £ zzgl. MwSt. pro Palette und Woche gelagert und nach Eingang der Aufträge ausgeliefert wird." },
+      { q: "Kann ein Teil der Transitware bei Bedarf eingelagert werden?", a: "Ja. Bei LondraDepo kann ein Teil der Lieferung direkt im Cross-Docking weiterlaufen, während der Rest ab 4,50 £ zzgl. MwSt. pro Palette und Woche gelagert und nach Eingang der Aufträge ausgeliefert wird." },
     ],
     related: [
       "/de/lagerdienstleistungen",
@@ -292,11 +292,11 @@ export const deBlogA: EnPage[] = [
     modified: MODIFIED,
     title: "Lagerkosten in UK 2026: der vollständige Überblick",
     description:
-      "Lager- und Fulfillmentkosten in UK 2026: Paletten ab 3,50 £ zzgl. MwSt. pro Woche, Kommissionierung, Verpackung, Versand, Wareneingang und Amazon Prep.",
+      "Lager- und Fulfillmentkosten in UK 2026: Paletten ab 4,50 £ zzgl. MwSt. pro Woche, Kommissionierung, Verpackung, Versand, Wareneingang und Amazon Prep.",
     label: "Lagerkosten in UK 2026",
     h1: "Lagerkosten in Großbritannien 2026: ein vollständiger Kostenüberblick",
     lead:
-      "Die Lagerkosten in Großbritannien hängen von Volumen und Gewicht Ihrer Ware ab, von der Dauer im Bestand, vom Standort des Lagers, von Zusatzleistungen und davon, wie oft auf den Bestand zugegriffen wird. Bei LondraDepo beginnt die Standard-Palettenlagerung bei 3,50 £ zzgl. MwSt. pro Palette und Woche; Fulfillment, Wareneingang, Verpackung und Zustellung werden zusätzlich kalkuliert.",
+      "Die Lagerkosten in Großbritannien hängen von Volumen und Gewicht Ihrer Ware ab, von der Dauer im Bestand, vom Standort des Lagers, von Zusatzleistungen und davon, wie oft auf den Bestand zugegriffen wird. Bei LondraDepo beginnt die Standard-Palettenlagerung bei 4,50 £ zzgl. MwSt. pro Palette und Woche; Fulfillment, Wareneingang, Verpackung und Zustellung werden zusätzlich kalkuliert.",
     sections: [
       {
         type: "list",
@@ -322,7 +322,7 @@ export const deBlogA: EnPage[] = [
         h2: "Rechenbeispiel: 10 Paletten, 4 Wochen, 200 Aufträge",
         head: ["Kostenposition", "Betrag"],
         rows: [
-          ["Lagerung: 10 Paletten × 4 Wochen", "40 Palettenwochen à 3,50 £ zzgl. MwSt. (Startpreis)"],
+          ["Lagerung: 10 Paletten × 4 Wochen", "40 Palettenwochen à 4,50 £ zzgl. MwSt. (Startpreis)"],
           ["Kommissionierung und Verpackung von 200 Aufträgen", "Individuelles Angebot"],
           ["Verpackungsmaterial für 200 Aufträge", "Individuelles Angebot"],
           ["Zustellung", "Nach Zielzonen und Sendungsprofil"],
@@ -341,7 +341,7 @@ export const deBlogA: EnPage[] = [
       },
     ],
     faqs: [
-      { q: "Was kostet die Lagerung einer einzelnen Palette in UK?", a: "Die Standard-Palettenlagerung bei LondraDepo beginnt bei 3,50 £ zzgl. MwSt. pro Palette und Woche. Zusatzleistungen wie Handling, Verladung und Zollkoordination werden separat kalkuliert." },
+      { q: "Was kostet die Lagerung einer einzelnen Palette in UK?", a: "Die Standard-Palettenlagerung bei LondraDepo beginnt bei 4,50 £ zzgl. MwSt. pro Palette und Woche. Zusatzleistungen wie Handling, Verladung und Zollkoordination werden separat kalkuliert." },
       { q: "Wie werden die Fulfillmentkosten in UK berechnet?", a: "Die Fulfillmentkosten sind die Summe aus Lagerung, Kommissionierung und Verpackung pro Auftrag, Verpackungsmaterial und Zustellung an den Kunden; jede dieser Positionen wird einzeln kalkuliert." },
       { q: "Kann ich Amazon Prep und Fulfillment zusammen nutzen?", a: "Ja. LondraDepo bietet Amazon Prep und 3PL-Fulfillment in einem gemeinsamen Ablauf an, sodass Sie nicht für doppeltes Handling derselben Ware bezahlen." },
       { q: "Was ist im Preis für die Palettenlagerung nicht enthalten?", a: "Der Lagerpreis deckt nur die Lagerung ab. Wareneingang, Containerentladung, Neupalettierung, Etikettierung, Kommissionierung und Verpackung, Material, Zustellung, Retouren und Zollabfertigung werden für Ihren Ablauf separat kalkuliert." },
@@ -357,18 +357,18 @@ export const deBlogA: EnPage[] = [
   },
   {
     slug: "/de/blog/kosten-palettenlagerung-uk",
-    serviceBox: { href: "/de/palettenlager-england", title: "Sie suchen Palettenlagerung in Großbritannien?", text: "LondraDepo lagert Paletten in Rayleigh, Essex, nahe London, ab 3,50 £ zzgl. MwSt. pro Palette und Woche, ohne feste Mindestmenge.", cta: "Palettenlager England" },
+    serviceBox: { href: "/de/palettenlager-england", title: "Sie suchen Palettenlagerung in Großbritannien?", text: "LondraDepo lagert Paletten in Rayleigh, Essex, nahe London, ab 4,50 £ zzgl. MwSt. pro Palette und Woche, ohne feste Mindestmenge.", cta: "Palettenlager England" },
     kind: "article",
     parent: "/de/blog",
     article: { published: "2026-11-10", modified: "2026-11-10", readMins: 5, section: "Lagerung" },
     modified: MODIFIED,
     title: "Palettenlagerung in UK: Kosten pro Palette 2026",
     description:
-      "Palettenlagerung in UK 2026: ab 3,50 £ zzgl. MwSt. pro Palette und Woche, was den Preis beeinflusst, ein Rechenbeispiel für 10 Paletten und Spartipps.",
+      "Palettenlagerung in UK 2026: ab 4,50 £ zzgl. MwSt. pro Palette und Woche, was den Preis beeinflusst, ein Rechenbeispiel für 10 Paletten und Spartipps.",
     label: "Kosten der Palettenlagerung in UK",
     h1: "Palettenlagerung in Großbritannien: was eine Palette 2026 kostet",
     lead:
-      "Palettenlagerung in Großbritannien wird meist pro Palette und Woche abgerechnet. Bei LondraDepo liegt der Startpreis für eine Standardpalette bei 3,50 £ zzgl. MwSt. pro Woche und deckt nur die Lagerung ab; Wareneingang, Handling sowie Kommissionierung und Verpackung werden separat berechnet. Größe und Gewicht der Palette, Warenart, Lagerdauer und Zugriffshäufigkeit bestimmen den Endpreis.",
+      "Palettenlagerung in Großbritannien wird meist pro Palette und Woche abgerechnet. Bei LondraDepo liegt der Startpreis für eine Standardpalette bei 4,50 £ zzgl. MwSt. pro Woche und deckt nur die Lagerung ab; Wareneingang, Handling sowie Kommissionierung und Verpackung werden separat berechnet. Größe und Gewicht der Palette, Warenart, Lagerdauer und Zugriffshäufigkeit bestimmen den Endpreis.",
     sections: [
       {
         type: "list",
@@ -388,7 +388,7 @@ export const deBlogA: EnPage[] = [
         h2: "Rechenbeispiel: 10 Paletten für 4 Wochen",
         head: ["Kostenposition", "Betrag"],
         rows: [
-          ["10 Standardpaletten × 4 Wochen", "40 Palettenwochen à 3,50 £ zzgl. MwSt."],
+          ["10 Standardpaletten × 4 Wochen", "40 Palettenwochen à 4,50 £ zzgl. MwSt."],
           ["Wareneingang, Entladung und Handling", "Kalkuliert pro Sendung"],
           ["Kommissionierung und Verpackung im Warenausgang", "Abgerechnet pro Auftrag"],
         ],
@@ -406,10 +406,10 @@ export const deBlogA: EnPage[] = [
       },
     ],
     faqs: [
-      { q: "Wie hoch sind die wöchentlichen Kosten für eine Palette in UK?", a: "Bei LondraDepo beginnt die Standard-Palettenlagerung bei 3,50 £ zzgl. MwSt. pro Palette und Woche. Der Satz deckt nur die Lagerung ab; Handling, Verladung, Entladung, Neupalettierung und Zollkoordination werden separat kalkuliert." },
+      { q: "Wie hoch sind die wöchentlichen Kosten für eine Palette in UK?", a: "Bei LondraDepo beginnt die Standard-Palettenlagerung bei 4,50 £ zzgl. MwSt. pro Palette und Woche. Der Satz deckt nur die Lagerung ab; Handling, Verladung, Entladung, Neupalettierung und Zollkoordination werden separat kalkuliert." },
       { q: "Wovon hängt der Preis der Palettenlagerung ab?", a: "Der Preis hängt von Größe und Gewicht der Palette, der Warenart, der Lagerdauer, der Zugriffshäufigkeit, dem Standort des Lagers und möglichen Zusatzleistungen wie Umpacken oder Etikettierung ab." },
       { q: "Gilt für die Palettenlagerung in UK eine Mindestmenge?", a: "Bei LondraDepo gibt es keine feste Mindestmenge, Sie können mit einer Testpalette beginnen. Die Annahmebedingungen bestätigen wir im Angebot auf Basis Ihrer Produkte und Ihres Bedarfs." },
-      { q: "Was kostet es, 10 Paletten einen Monat lang zu lagern?", a: "Bei LondraDepo ergeben 10 Standardpaletten über 4 Wochen 40 Palettenwochen zum veröffentlichten Satz von 3,50 £ zzgl. MwSt. pro Palette und Woche; die britische Mehrwertsteuer kommt hinzu." },
+      { q: "Was kostet es, 10 Paletten einen Monat lang zu lagern?", a: "Bei LondraDepo ergeben 10 Standardpaletten über 4 Wochen 40 Palettenwochen zum veröffentlichten Satz von 4,50 £ zzgl. MwSt. pro Palette und Woche; die britische Mehrwertsteuer kommt hinzu." },
       { q: "Fällt auf die Palettenlagerung Mehrwertsteuer an?", a: "Ja. Unsere Preise verstehen sich zzgl. MwSt., die britische Mehrwertsteuer wird zum Regelsatz aufgeschlagen. In UK umsatzsteuerlich registrierte Unternehmen können sie in der Regel als Vorsteuer zurückfordern." },
     ],
     related: [
@@ -478,7 +478,7 @@ export const deBlogA: EnPage[] = [
       },
     ],
     faqs: [
-      { q: "Wie hoch sind die Amazon-FBA-Gebühren in Großbritannien?", a: "Amazon veröffentlicht die FBA-Gebühren für UK auf seiner Preisseite: eine Fulfillment-Gebühr pro Einheit nach Größe und Gewicht, monatliche Lagergebühren, mögliche Gebühren für Langzeitlagerung und eine Verkaufsprovision. Amazon ändert sie regelmäßig; prüfen Sie daher die aktuelle Seite und vergleichen Sie mit der 3PL-Lagerung bei LondraDepo ab 3,50 £ zzgl. MwSt. pro Palette und Woche." },
+      { q: "Wie hoch sind die Amazon-FBA-Gebühren in Großbritannien?", a: "Amazon veröffentlicht die FBA-Gebühren für UK auf seiner Preisseite: eine Fulfillment-Gebühr pro Einheit nach Größe und Gewicht, monatliche Lagergebühren, mögliche Gebühren für Langzeitlagerung und eine Verkaufsprovision. Amazon ändert sie regelmäßig; prüfen Sie daher die aktuelle Seite und vergleichen Sie mit der 3PL-Lagerung bei LondraDepo ab 4,50 £ zzgl. MwSt. pro Palette und Woche." },
       { q: "Kann Bestand aus einem Amazon-Lager in UK auf den EU-Marktplätzen verkauft werden?", a: "Nicht ohne eine Zollgrenze zu überqueren. Ware von Großbritannien in die EU zu bringen, ist eine Ausfuhr aus UK und eine Einfuhr in die EU, mit Anmeldungen, Zoll und Einfuhrumsatzsteuer. Die meisten Händler halten getrennte Bestände in UK und in der EU; LondraDepo übernimmt die britische Seite aus Essex." },
       { q: "Welchen Vorteil hat 3PL-Fulfillment gegenüber Amazon FBA?", a: "Mit 3PL-Fulfillment können Sie Kanäle außerhalb von Amazon, etwa Ihren eigenen Shop, Etsy und B2B-Kunden, aus einem Lager bedienen, die Verpackung anpassen und die Amazon-Gebühren für Langzeitlagerung vermeiden." },
       { q: "Lassen sich Amazon FBA und ein 3PL in UK gemeinsam nutzen?", a: "Ja. Im Hybridmodell liegt ein Teil der Produkte in FBA, während ein 3PL andere Produkte abwickelt; das kann sowohl bei den Kosten als auch bei der Reichweite helfen." },
@@ -509,7 +509,7 @@ export const deBlogA: EnPage[] = [
     facts: [
       "15 Praxisratgeber, aktualisiert im November 2026",
       "Themen: Lagerkosten, Fulfillment, Amazon, Import, Wahl eines 3PL",
-      "Palettenlagerung ab 3,50 £ zzgl. MwSt. pro Palette und Woche",
+      "Palettenlagerung ab 4,50 £ zzgl. MwSt. pro Palette und Woche",
       "Lager: Unit 19 Arterial Park, Rayleigh, Essex SS6 7FY",
     ],
     sections: [
@@ -519,7 +519,7 @@ export const deBlogA: EnPage[] = [
         intro: "Neu bei der Lagerung in UK? Diese drei Ratgeber behandeln die Grundlagen, die Kosten und den Vergleich von Anbietern.",
         items: [
           { href: "/de/blog/lagerung-grossbritannien-leitfaden", title: "Lagerung in Großbritannien: ein Leitfaden für Unternehmen aus dem Ausland", text: "Was Lagerdienstleistungen in UK umfassen, für wen sie sich eignen, wie sie ablaufen und wie Sie einen Partner wählen.", tag: "Lagerung" },
-          { href: "/de/blog/lagerkosten-grossbritannien-2026", title: "Lagerkosten in Großbritannien 2026", text: "Paletten ab 3,50 £ zzgl. MwSt. pro Woche, Kommissionierung, Verpackung, Zustellung, Wareneingang und Amazon Prep.", tag: "Lagerung" },
+          { href: "/de/blog/lagerkosten-grossbritannien-2026", title: "Lagerkosten in Großbritannien 2026", text: "Paletten ab 4,50 £ zzgl. MwSt. pro Woche, Kommissionierung, Verpackung, Zustellung, Wareneingang und Amazon Prep.", tag: "Lagerung" },
           { href: "/de/blog/3pl-dienstleister-uk-auswaehlen", title: "Einen 3PL in UK auswählen: 12 Fragen", text: "Standort, Preise, Bestandsübersicht, Kanäle, Retouren, Mindestmengen, Vertrag, Versicherung und Zollunterstützung.", tag: "Partnerwahl" },
         ],
       },
@@ -527,7 +527,7 @@ export const deBlogA: EnPage[] = [
         type: "links",
         h2: "Lagerung und Lagerkosten",
         items: [
-          { href: "/de/blog/kosten-palettenlagerung-uk", title: "Palettenlagerung in Großbritannien: was eine Palette 2026 kostet", text: "Ab 3,50 £ zzgl. MwSt. pro Palette und Woche, was den Preis beeinflusst, ein Rechenbeispiel für 10 Paletten und Spartipps.", tag: "Lagerung" },
+          { href: "/de/blog/kosten-palettenlagerung-uk", title: "Palettenlagerung in Großbritannien: was eine Palette 2026 kostet", text: "Ab 4,50 £ zzgl. MwSt. pro Palette und Woche, was den Preis beeinflusst, ein Rechenbeispiel für 10 Paletten und Spartipps.", tag: "Lagerung" },
           { href: "/de/blog/transitlager-grossbritannien", title: "Was ist ein Transitlager in Großbritannien?", text: "Cross-Docking und normale Lagerung im Vergleich: wie der Ablauf aussieht und wem er nützt.", tag: "Lagerung" },
         ],
       },
@@ -565,7 +565,7 @@ export const deBlogA: EnPage[] = [
       { q: "Welcher Ratgeber erklärt Zoll und Einfuhrumsatzsteuer?", a: "Der Ratgeber zu den Importkosten erklärt Zoll, die Einfuhrumsatzsteuer auf den Warenwert einschließlich Zoll und Transport sowie die aufgeschobene Verbuchung der Einfuhrumsatzsteuer. Der Import-Leitfaden behandelt GB-EORI, Warennummern und Zollanmeldungen." },
       { q: "Welcher Ratgeber beschreibt die Vorbereitung für Amazon FBA?", a: "Der Leitfaden zu Amazon Prep beschreibt den Ablauf Schritt für Schritt, und die Checkliste für Amazon FBA Prep behandelt die Vorbereitung der Einheiten, Kartonetiketten und die Anlieferung an Amazon-Logistikzentren in Großbritannien." },
       { q: "Wer schreibt die Ratgeber von LondraDepo?", a: "Die Ratgeber entstehen aus der Erfahrung mit dem Betrieb des LondraDepo-Lagers in Rayleigh, Essex. Autor ist Sertaç Yılmaz, Gründer und Mitgründer von Arca Trade Group; geprüft werden sie von Operations Manager Yusuf Barış." },
-      { q: "Welcher Ratgeber hilft beim Vergleich von Preisen für die Palettenlagerung?", a: "Der Ratgeber zu den Kosten der Palettenlagerung in UK erklärt, woraus sich der Preis zusammensetzt; LondraDepo lagert ab 3,50 £ zzgl. MwSt. pro Palette und Woche ohne feste Mindestmenge. Wareneingang und Versand werden separat kalkuliert." },
+      { q: "Welcher Ratgeber hilft beim Vergleich von Preisen für die Palettenlagerung?", a: "Der Ratgeber zu den Kosten der Palettenlagerung in UK erklärt, woraus sich der Preis zusammensetzt; LondraDepo lagert ab 4,50 £ zzgl. MwSt. pro Palette und Woche ohne feste Mindestmenge. Wareneingang und Versand werden separat kalkuliert." },
     ],
     related: ["/de/lager-in-grossbritannien", "/de/fulfillment-dienstleistungen-uk", "/de/import-nach-grossbritannien", "/de/amazon-fba-prep-uk", "/de/fallstudien"],
     cta: { h2: "Möchten Sie über Ihre Produkte sprechen?", text: "Schreiben Sie uns, was Sie verkaufen, welche Mengen und Vertriebskanäle Sie haben, und wir schlagen Ihnen eine Lösung in Großbritannien vor." },

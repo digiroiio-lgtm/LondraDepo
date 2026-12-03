@@ -36,10 +36,10 @@ export const COMPANY = {
   bifa: "https://bifa.org/members/arca-trade-group-ltd/",
 } as const;
 
-export type FactLang = "tr" | "en" | "pl" | "de";
+export type FactLang = "tr" | "en" | "pl" | "de" | "fr";
 
 const sqft = (m2: number) => Math.round(m2 * 10.7639).toLocaleString("en-GB");
-const num = (n: number, lang: FactLang) => n.toLocaleString({ tr: "tr-TR", en: "en-GB", pl: "pl-PL", de: "de-DE" }[lang], { maximumFractionDigits: 2 });
+const num = (n: number, lang: FactLang) => n.toLocaleString({ tr: "tr-TR", en: "en-GB", pl: "pl-PL", de: "de-DE", fr: "fr-FR" }[lang], { maximumFractionDigits: 2 });
 const area = (m2: number, lang: FactLang) => `${num(m2, lang)} m² (${sqft(m2)} sq ft)`;
 
 const LABELS: Record<FactLang, Record<keyof typeof WAREHOUSE, string>> = {
@@ -47,12 +47,13 @@ const LABELS: Record<FactLang, Record<keyof typeof WAREHOUSE, string>> = {
   en: { totalM2: "Total internal area", warehouseM2: "Warehouse area", officeM2: "Office area", eavesM: "Clear internal height", floorKnM2: "Floor loading", powerKva: "Power supply", loadingDoors: "Loading door", parking: "Car parking", yardM: "Yard depth", completed: "Building completed" },
   pl: { totalM2: "Łączna powierzchnia wewnętrzna", warehouseM2: "Powierzchnia magazynowa", officeM2: "Powierzchnia biurowa", eavesM: "Wysokość wewnętrzna", floorKnM2: "Nośność posadzki", powerKva: "Moc przyłącza", loadingDoors: "Brama załadunkowa", parking: "Miejsca parkingowe", yardM: "Głębokość placu manewrowego", completed: "Ukończenie budynku" },
   de: { totalM2: "Gesamte Innenfläche", warehouseM2: "Lagerfläche", officeM2: "Bürofläche", eavesM: "Lichte Innenhöhe", floorKnM2: "Bodenbelastbarkeit", powerKva: "Stromanschluss", loadingDoors: "Ladetor", parking: "Pkw-Stellplätze", yardM: "Tiefe der Hoffläche", completed: "Fertigstellung des Gebäudes" },
+  fr: { totalM2: "Surface intérieure totale", warehouseM2: "Surface d'entrepôt", officeM2: "Surface de bureaux", eavesM: "Hauteur libre intérieure", floorKnM2: "Charge admissible au sol", powerKva: "Alimentation électrique", loadingDoors: "Porte de chargement", parking: "Places de parking", yardM: "Profondeur de la cour", completed: "Achèvement du bâtiment" },
 };
 
-const DOOR: Record<FactLang, string> = { tr: "1 adet, zemin seviyesinde", en: "1 level-access door", pl: "1 brama na poziomie posadzki", de: "1 ebenerdiges Tor" };
-const SPACES: Record<FactLang, (n: number) => string> = { tr: (n) => `${n} araç`, en: (n) => `${n} spaces`, pl: (n) => `${n} miejsc`, de: (n) => `${n} Stellplätze` };
-const DONE: Record<FactLang, string> = { tr: "Ocak 2025 (Grade A yeni bina)", en: "January 2025 (new Grade A building)", pl: "Styczeń 2025 (nowy budynek klasy A)", de: "Januar 2025 (neues Grade-A-Gebäude)" };
-const APPROX: Record<FactLang, string> = { tr: "yaklaşık", en: "approx.", pl: "ok.", de: "ca." };
+const DOOR: Record<FactLang, string> = { tr: "1 adet, zemin seviyesinde", en: "1 level-access door", pl: "1 brama na poziomie posadzki", de: "1 ebenerdiges Tor", fr: "1 porte de plain-pied" };
+const SPACES: Record<FactLang, (n: number) => string> = { tr: (n) => `${n} araç`, en: (n) => `${n} spaces`, pl: (n) => `${n} miejsc`, de: (n) => `${n} Stellplätze`, fr: (n) => `${n} places` };
+const DONE: Record<FactLang, string> = { tr: "Ocak 2025 (Grade A yeni bina)", en: "January 2025 (new Grade A building)", pl: "Styczeń 2025 (nowy budynek klasy A)", de: "Januar 2025 (neues Grade-A-Gebäude)", fr: "Janvier 2025 (nouveau bâtiment de grade A)" };
+const APPROX: Record<FactLang, string> = { tr: "yaklaşık", en: "approx.", pl: "ok.", de: "ca.", fr: "env." };
 
 /** Rows [label, value] of the warehouse specification in one language. */
 export function warehouseRows(lang: FactLang): [string, string][] {

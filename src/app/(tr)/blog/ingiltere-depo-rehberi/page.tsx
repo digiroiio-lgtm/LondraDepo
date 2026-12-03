@@ -74,9 +74,9 @@ const relatedArticles = [
 
 const faqs = [
   { q: "İngiltere depo hizmeti hangi firmalar için uygun?", a: "İngiltere depo hizmeti; Türkiye'den İngiltere'ye ihracat yapan markalar, e-ticaret satıcıları, toptancılar, gıda üreticileri ve ithalatçılar için uygundur. LondraDepo bu firmalara Rayleigh, Essex'ten depolama, fulfillment ve UK dağıtım sunar." },
-  { q: "Paletli ürün kabul ediyor musunuz?", a: "Evet. Paletli ve kolili ürünleri, FCL ve LCL konteyner teslimatları dahil kabul ediyoruz. Standart palet depolama haftalık palet başına £3,50 + KDV'den başlar; dökme koliler mal kabulde paletlenebilir." },
+  { q: "Paletli ürün kabul ediyor musunuz?", a: "Evet. Paletli ve kolili ürünleri, FCL ve LCL konteyner teslimatları dahil kabul ediyoruz. Standart palet depolama haftalık palet başına £4,50 + KDV'den başlar; dökme koliler mal kabulde paletlenebilir." },
   { q: "Sadece depolama mı, dağıtım da yapıyor musunuz?", a: "İkisi de. Depolamanın yanında sipariş toplama ve paketleme, e-ticaret fulfillment, Amazon FBA hazırlığı ve palet ya da koli ile UK dağıtım yapıyoruz; hepsi Essex'teki aynı depodan." },
-  { q: "İngiltere'de depo kiralamak mı, 3PL ile çalışmak mı?", a: "Kendi deponuz kira, personel, sigorta ve yazılım yatırımı gerektirir. 3PL ile bu sabit maliyetler olmadan ödediğiniz hizmet kadar ödersiniz; LondraDepo'da depolama haftalık palet başına £3,50 + KDV'den başlar." },
+  { q: "İngiltere'de depo kiralamak mı, 3PL ile çalışmak mı?", a: "Kendi deponuz kira, personel, sigorta ve yazılım yatırımı gerektirir. 3PL ile bu sabit maliyetler olmadan ödediğiniz hizmet kadar ödersiniz; LondraDepo'da depolama haftalık palet başına £4,50 + KDV'den başlar." },
   { q: "İngiltere depo seçerken nelere bakmalıyım?", a: "Konuma (liman ve müşterilere mesafe), her maliyet kaleminin nasıl fiyatlandığına, stok görünürlüğüne, satış kanallarına, iade sürecine, minimum şartlara, gümrük desteğine ve referanslara bakın. 3PL seçim rehberimizde sorulacak 12 soru var." },
 ];
 

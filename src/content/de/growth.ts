@@ -23,7 +23,7 @@ export const deGrowth: EnPage[] = [
       "Laderampe und breites Tor für Lkw und Containerfahrzeuge",
       "Zählung, Schadensfotos und Abweichungsberichte",
       "Neupalettierung, Etikettierung und Sortierung nach SKU",
-      "Lagerung ab 3,50 £ zzgl. MwSt. pro Palette und Woche oder Cross-Docking zur Weiterlieferung",
+      "Lagerung ab 4,50 £ zzgl. MwSt. pro Palette und Woche oder Cross-Docking zur Weiterlieferung",
     ],
     sections: [
       {
@@ -50,7 +50,7 @@ export const deGrowth: EnPage[] = [
           ["Schäden oder Abweichungen", "Zusätzliche Fotos, Berichte und Umverpackung"],
           ["Nächster Schritt", "Lagerung, Cross-Docking oder sofortige Weiterlieferung"],
         ],
-        note: "Die Entladung kalkulieren wir je Lieferung. Die Lagerung beginnt bei 3,50 £ zzgl. MwSt. pro Palette und Woche.",
+        note: "Die Entladung kalkulieren wir je Lieferung. Die Lagerung beginnt bei 4,50 £ zzgl. MwSt. pro Palette und Woche.",
       },
       {
         type: "text",
@@ -88,7 +88,7 @@ export const deGrowth: EnPage[] = [
       "Laufende Operationen in UK: Lebensmittel, Verpackungen, Automotive, Mode, sperrige Waren und Elektronik",
       "Lagerung auf Paletten, in Kartons und Regalen, Bestände im Mintsoft WMS",
       "B2B-Palettendistribution und E-Commerce-Paketversand aus demselben Bestand",
-      "Lagerung ab 3,50 £ zzgl. MwSt. pro Palette und Woche",
+      "Lagerung ab 4,50 £ zzgl. MwSt. pro Palette und Woche",
     ],
     sections: [
       {
@@ -97,7 +97,7 @@ export const deGrowth: EnPage[] = [
         items: [
           { value: "6", label: "Branchen mit laufenden Operationen in UK" },
           { value: "7", label: "veröffentlichte Fallstudien" },
-          { value: "3,50 £", label: "zzgl. MwSt. pro Palette und Woche, Einstiegspreis" },
+          { value: "4,50 £", label: "zzgl. MwSt. pro Palette und Woche, Einstiegspreis" },
           { value: "EN + TR", label: "Sprachen des operativen Teams" },
         ],
       },
@@ -176,7 +176,7 @@ export const deGrowth: EnPage[] = [
     lead:
       "Pizzakartons, To-go-Behälter und Einwegartikel für die Gastronomie sind voluminös, haben einen geringen Warenwert pro Palette und werden in einem vorhersehbaren Rhythmus gebraucht. LondraDepo lagert sie auf Paletten in Essex und liefert sie in festen wöchentlichen oder monatlichen Touren an Restaurants, Ketten und Großhändler in ganz Großbritannien, so wie wir es für einen Hersteller von Pizzakartons tun, der aus der Türkei liefert.",
     facts: [
-      "Palettenlagerung ab 3,50 £ zzgl. MwSt. pro Palette und Woche",
+      "Palettenlagerung ab 4,50 £ zzgl. MwSt. pro Palette und Woche",
       "Feste wöchentliche oder monatliche Lieferpläne je Kunde",
       "Bestandsführung auf Chargenebene, vorbereitet für Rückrufszenarien",
       "Mindestbestandswarnungen, bevor Nachschub nötig wird",
@@ -298,7 +298,7 @@ export const deGrowth: EnPage[] = [
       "Um in Großbritannien zu verkaufen, brauchen Sie kein eigenes Lager, kein eigenes Personal und keinen Fuhrpark. Unternehmen aus dem Ausland können ihre Ware zu LondraDepo nach Essex schicken, sie verzollen und einlagern lassen und ab dem ersten Tag britische Großhandelskunden, Online-Käufer oder Amazon beliefern. Einer unserer Kunden aus der Lebensmittelbranche hat mit einer einzigen Testpalette begonnen und verschickt heute sechs 40ft-High-Cube-Container im Monat.",
     facts: [
       "Klein anfangen: keine feste Mindestmenge, Paletten- oder Teilladungen",
-      "Palettenlagerung ab 3,50 £ zzgl. MwSt. pro Palette und Woche",
+      "Palettenlagerung ab 4,50 £ zzgl. MwSt. pro Palette und Woche",
       "Transport und Zollabfertigung über Arca Trade Group",
       "Kunden, die aus der Türkei, den Niederlanden und anderen Ländern liefern",
       "Team auf Englisch und Türkisch; Anfragen auf Deutsch oder Englisch möglich",
@@ -333,7 +333,7 @@ export const deGrowth: EnPage[] = [
         items: [
           { value: "1 → 6 × 40HC", label: "Lebensmittelmarke: von der Testpalette zu monatlichen Containern" },
           { value: "7", label: "veröffentlichte Operationen in UK aus verschiedenen Branchen" },
-          { value: "3,50 £", label: "zzgl. MwSt. pro Palette und Woche, ohne feste Mindestmenge" },
+          { value: "4,50 £", label: "zzgl. MwSt. pro Palette und Woche, ohne feste Mindestmenge" },
         ],
       },
     ],
@@ -481,12 +481,12 @@ export const deGrowth: EnPage[] = [
     modified: MODIFIED,
     title: "Lager nahe London Gateway und Tilbury",
     description:
-      "Lager in Essex, 13 Meilen von London Gateway und 16 von Tilbury: Containerentladung, Paletten ab 3,50 £ zzgl. MwSt. pro Woche, Fulfillment und Distribution.",
+      "Lager in Essex, 13 Meilen von London Gateway und 16 von Tilbury: Containerentladung, Paletten ab 4,50 £ zzgl. MwSt. pro Woche, Fulfillment und Distribution.",
     label: "London Gateway und Tilbury",
     eyebrow: "Themsehäfen · 13 bis 16 Meilen auf der Straße",
     h1: "Lager nahe den Häfen London Gateway und Tilbury",
     lead:
-      "Das Lager von LondraDepo in Rayleigh in Essex liegt auf der Straße etwa 13 Meilen (21 km) von DP World London Gateway und 16 Meilen (26 km) vom Hafen Tilbury entfernt. Container, die in einem der beiden Themsehäfen ankommen, können verzollt, auf kurzer Strecke zu unserem Standort gefahren, entladen, gezählt und im Bestand erfasst werden. Danach lagern wir sie ab 3,50 £ zzgl. MwSt. pro Palette und Woche oder schicken sie an Kunden in UK weiter. Das Lager liegt nicht im Hafen und ist kein Zolllager: Wir lagern verzollte Ware.",
+      "Das Lager von LondraDepo in Rayleigh in Essex liegt auf der Straße etwa 13 Meilen (21 km) von DP World London Gateway und 16 Meilen (26 km) vom Hafen Tilbury entfernt. Container, die in einem der beiden Themsehäfen ankommen, können verzollt, auf kurzer Strecke zu unserem Standort gefahren, entladen, gezählt und im Bestand erfasst werden. Danach lagern wir sie ab 4,50 £ zzgl. MwSt. pro Palette und Woche oder schicken sie an Kunden in UK weiter. Das Lager liegt nicht im Hafen und ist kein Zolllager: Wir lagern verzollte Ware.",
     facts: [
       "DP World London Gateway (SS17): ca. 13 Meilen / 21 km",
       "Hafen Tilbury (RM18): ca. 16 Meilen / 26 km",
@@ -564,12 +564,12 @@ export const deGrowth: EnPage[] = [
     modified: MODIFIED,
     title: "Lager für den Hafen Felixstowe in Essex",
     description:
-      "Container aus Felixstowe: Transport über ca. 62 Meilen zum Lager in Essex, Entladung, Paletten ab 3,50 £ zzgl. MwSt. pro Woche, Fulfillment und Distribution.",
+      "Container aus Felixstowe: Transport über ca. 62 Meilen zum Lager in Essex, Entladung, Paletten ab 4,50 £ zzgl. MwSt. pro Woche, Fulfillment und Distribution.",
     label: "Lager für den Hafen Felixstowe",
     eyebrow: "Hafen Felixstowe · ca. 62 Meilen auf der Straße",
     h1: "Lager für Container aus dem Hafen Felixstowe in Essex",
     lead:
-      "Felixstowe ist einer der wichtigsten Containerhäfen Großbritanniens und wird von vielen Liniendiensten aus Asien angelaufen. Das Lager von LondraDepo liegt nicht im Hafen, sondern in Rayleigh in Essex, auf der Straße etwa 62 Meilen (99 km) entfernt. Container aus Felixstowe können verzollt, zu unserem Standort gefahren, entladen und im Bestand erfasst werden. Danach lagern wir sie ab 3,50 £ zzgl. MwSt. pro Palette und Woche, wickeln Aufträge ab oder verteilen die Ware in ganz Großbritannien; das Londoner Zentrum ist etwa 37 Meilen entfernt. Wir sind kein Zolllager und lagern daher verzollte Ware.",
+      "Felixstowe ist einer der wichtigsten Containerhäfen Großbritanniens und wird von vielen Liniendiensten aus Asien angelaufen. Das Lager von LondraDepo liegt nicht im Hafen, sondern in Rayleigh in Essex, auf der Straße etwa 62 Meilen (99 km) entfernt. Container aus Felixstowe können verzollt, zu unserem Standort gefahren, entladen und im Bestand erfasst werden. Danach lagern wir sie ab 4,50 £ zzgl. MwSt. pro Palette und Woche, wickeln Aufträge ab oder verteilen die Ware in ganz Großbritannien; das Londoner Zentrum ist etwa 37 Meilen entfernt. Wir sind kein Zolllager und lagern daher verzollte Ware.",
     facts: [
       "Hafen Felixstowe (IP11): ca. 62 Meilen / 99 km auf der Straße",
       "Londoner Zentrum: ca. 37 Meilen vom Lager",
@@ -588,7 +588,7 @@ export const deGrowth: EnPage[] = [
           ["Transport", "Ca. 62 Meilen / 99 km auf der Straße von Felixstowe nach Rayleigh; gebucht über Arca Trade Group oder Ihren Spediteur"],
           ["Anlieferfenster", "Nach der Avisierung vorab mit unserem Lager vereinbart"],
           ["Entladung", "Abgleich mit der Packliste, Schadensfotos, bei Bedarf Palettierung loser Kartons"],
-          ["Nächster Schritt", "Lagerung ab 3,50 £ zzgl. MwSt. pro Palette und Woche, Auftragsabwicklung oder Cross-Docking an Kunden in UK und an Amazon"],
+          ["Nächster Schritt", "Lagerung ab 4,50 £ zzgl. MwSt. pro Palette und Woche, Auftragsabwicklung oder Cross-Docking an Kunden in UK und an Amazon"],
         ],
         note: "Straßenentfernung per Routing von SS6 7FY nach IP11 (10. November 2026). Die tatsächliche Fahrtdauer hängt von Fahrzeug, Wartezeiten im Hafen und Verkehrslage ab.",
       },
@@ -749,16 +749,16 @@ export const deGrowth: EnPage[] = [
     serviceType: "Musterversand in UK (einschließlich Mailings zur Produkteinführung)",
     title: "Musterversand in UK und Mailings zum Produktstart",
     description:
-      "Senden Sie Muster als eine Sammelsendung nach UK; wir packen persönliche Pakete nach Ihrer Adressliste und versenden sie in UK. Paletten ab 3,50 £ zzgl. MwSt.",
+      "Senden Sie Muster als eine Sammelsendung nach UK; wir packen persönliche Pakete nach Ihrer Adressliste und versenden sie in UK. Paletten ab 4,50 £ zzgl. MwSt.",
     label: "Musterversand in UK",
     eyebrow: "Mustermailings und Produkteinführungen in UK",
     h1: "Musterversand in Großbritannien: eine Sammelsendung, persönliche Pakete",
     lead:
-      "Statt Hunderte einzelner internationaler Pakete aufzugeben, senden Sie Ihre Muster in einer Sammelsendung nach Großbritannien, und LondraDepo packt und verschickt sie an jeden Empfänger auf Ihrer Adressliste. Die Ware wird in UK verzollt, in unserem Lager in Rayleigh in Essex angenommen und gezählt, dann Paket für Paket etikettiert, verpackt und an inländische Versanddienste übergeben. Übrige Muster bleiben für spätere Anfragen auf Lager, und Sie erhalten einen Zustellbericht für das gesamte Mailing. Die Lagerung beginnt bei 3,50 £ zzgl. MwSt. pro Palette und Woche, ohne feste Mindestmenge.",
+      "Statt Hunderte einzelner internationaler Pakete aufzugeben, senden Sie Ihre Muster in einer Sammelsendung nach Großbritannien, und LondraDepo packt und verschickt sie an jeden Empfänger auf Ihrer Adressliste. Die Ware wird in UK verzollt, in unserem Lager in Rayleigh in Essex angenommen und gezählt, dann Paket für Paket etikettiert, verpackt und an inländische Versanddienste übergeben. Übrige Muster bleiben für spätere Anfragen auf Lager, und Sie erhalten einen Zustellbericht für das gesamte Mailing. Die Lagerung beginnt bei 4,50 £ zzgl. MwSt. pro Palette und Woche, ohne feste Mindestmenge.",
     facts: [
       "Lager: Unit 19 Arterial Park, Rayleigh, Essex SS6 7FY",
       "13 Meilen bis London Gateway, 16 Meilen bis Tilbury, ca. 37 Meilen bis zum Londoner Zentrum",
-      "Palettenlagerung ab 3,50 £ zzgl. MwSt. pro Palette und Woche, keine feste Mindestmenge",
+      "Palettenlagerung ab 4,50 £ zzgl. MwSt. pro Palette und Woche, keine feste Mindestmenge",
       "Bestand und jedes versendete Paket im Mintsoft WMS erfasst",
       "Transport und Zollabfertigung in UK über Arca Trade Group, BIFA-Mitglied",
       "Übrige Muster bleiben für Folgeanfragen auf Lager",
@@ -843,16 +843,16 @@ export const deGrowth: EnPage[] = [
     serviceType: "Fulfillment für Firmengeschenke und Werbeartikel",
     title: "Firmengeschenke in UK: Konfektionierung und Versand",
     description:
-      "Firmengeschenke gesammelt nach UK senden; wir stellen Sets zusammen, legen Karten bei und liefern an jeden Empfänger mit Zustellbericht. Ab 3,50 £ zzgl. MwSt.",
+      "Firmengeschenke gesammelt nach UK senden; wir stellen Sets zusammen, legen Karten bei und liefern an jeden Empfänger mit Zustellbericht. Ab 4,50 £ zzgl. MwSt.",
     label: "Fulfillment für Firmengeschenke",
     eyebrow: "Fulfillment für Geschenke und Werbeartikel in UK",
     h1: "Fulfillment für Firmengeschenke in Großbritannien",
     lead:
-      "Statt Hunderte einzelner internationaler Pakete zu verschicken, senden Sie Ihre Geschenke und Werbeartikel in einer Sammelsendung nach Großbritannien. LondraDepo nimmt sie in Rayleigh in Essex an und zählt sie, stellt die Sets zusammen, legt die von Ihnen gelieferten Karten oder Beilagen bei, verpackt jedes Set und verschickt es an Ihre Empfängerliste in UK. Anschließend erhalten Sie einen Bericht über jede Zustellung. Büros, Kunden, Mitarbeitende und Veranstaltungsgäste lassen sich aus demselben Bestand bedienen, und Übriges bleibt eingelagert. Die Lagerung beginnt bei 3,50 £ zzgl. MwSt. pro Palette und Woche, ohne feste Mindestmenge.",
+      "Statt Hunderte einzelner internationaler Pakete zu verschicken, senden Sie Ihre Geschenke und Werbeartikel in einer Sammelsendung nach Großbritannien. LondraDepo nimmt sie in Rayleigh in Essex an und zählt sie, stellt die Sets zusammen, legt die von Ihnen gelieferten Karten oder Beilagen bei, verpackt jedes Set und verschickt es an Ihre Empfängerliste in UK. Anschließend erhalten Sie einen Bericht über jede Zustellung. Büros, Kunden, Mitarbeitende und Veranstaltungsgäste lassen sich aus demselben Bestand bedienen, und Übriges bleibt eingelagert. Die Lagerung beginnt bei 4,50 £ zzgl. MwSt. pro Palette und Woche, ohne feste Mindestmenge.",
     facts: [
       "Lager: Unit 19 Arterial Park, Rayleigh, Essex SS6 7FY",
       "Ca. 37 Meilen bis zum Londoner Zentrum; 13 Meilen bis London Gateway, 16 Meilen bis Tilbury",
-      "Palettenlagerung ab 3,50 £ zzgl. MwSt. pro Palette und Woche, keine feste Mindestmenge",
+      "Palettenlagerung ab 4,50 £ zzgl. MwSt. pro Palette und Woche, keine feste Mindestmenge",
       "Jeder Wareneingang und jeder Versand im Mintsoft WMS erfasst",
       "Transport und Zollabfertigung in UK über Arca Trade Group, BIFA-Mitglied",
       "Team auf Englisch und Türkisch; Anfragen auf Deutsch oder Englisch möglich",
@@ -925,7 +925,7 @@ export const deGrowth: EnPage[] = [
       { q: "Garantieren Sie die Zustellung bis zu einem festen Datum, etwa vor Weihnachten?", a: "Wir sagen keine Zustellung zu einem festen Datum zu. Den Zeitplan planen wir mit Ihnen anhand des Wareneingangs, der Zahl der benötigten Sets und der Standorte der Empfänger." },
       { q: "Kann eine Kampagne Privatadressen und Bürolieferungen kombinieren?", a: "Ja. Einzelne Geschenke gehen als Pakete über inländische Versanddienste in UK, während größere Mengen für Büros oder Veranstaltungsorte als Palettenlieferung aus demselben Bestand verschickt werden können." },
       { q: "Wer verzollt die Sammelsendung mit Geschenken in Großbritannien?", a: "Der Importeur in UK verzollt die Sendung und rechnet Einfuhrumsatzsteuer und Zoll ab. Das kann Ihr Unternehmen mit britischer USt-Registrierung oder ein britischer Abnehmer sein, und Arca Trade Group kann die Zollvertretung übernehmen." },
-      { q: "Was passiert nach der Kampagne mit übrigen Geschenken und Werbeartikeln?", a: "Übrige Artikel und Reservesets bleiben in unserem Lager in Essex, erfasst im Mintsoft WMS, bereit für Nachzügler oder die nächste Kampagne. Die Palettenlagerung beginnt bei 3,50 £ zzgl. MwSt. pro Woche." },
+      { q: "Was passiert nach der Kampagne mit übrigen Geschenken und Werbeartikeln?", a: "Übrige Artikel und Reservesets bleiben in unserem Lager in Essex, erfasst im Mintsoft WMS, bereit für Nachzügler oder die nächste Kampagne. Die Palettenlagerung beginnt bei 4,50 £ zzgl. MwSt. pro Woche." },
     ],
     related: ["/de/sammelversand-und-distribution-uk", "/de/musterversand-grossbritannien", "/de/fulfillment-grossbritannien", "/de/distribution-grossbritannien", "/de/palettenlager-england", "/de/zollabfertigung-uk"],
     quote: { label: "Angebot für Geschenk-Fulfillment anfordern", service: "fulfilment" },

@@ -75,7 +75,7 @@ const jsonLd = {
 const faqs = [
   { q: "Türkiye'den İngiltere'de satış yapmak için UK şirketi gerekir mi?", a: "Her zaman gerekmez. Birçok yurt dışı firma mevcut şirketi ve GB EORI numarasıyla İngiltere'ye ithalat yapıp UK deposundan satış yapar. Doğru yapı satış modelinize bağlıdır; vergi danışmanlığı almanızı öneririz." },
   { q: "İngiltere'de satışa başlamak için ilk adım nedir?", a: "İlk adım satış modelini seçmektir: Shopify, Amazon veya toptan. Ardından ürünlerinizin GTİP kodlarını belirleyin, GB EORI alın ve ürünleri teslim alacak, depolayacak ve siparişleri gönderecek bir UK deposuyla çalışın." },
-  { q: "Ürünlerimi İngiltere'de nerede depolarım?", a: "Ürünlerinizi Rayleigh, Essex'teki LondraDepo deposunda tutabilirsiniz. Palet depolama haftalık palet başına £3,50 + KDV'den başlar; mal kabul, pick & pack ve teslimat ayrıca fiyatlandırılır." },
+  { q: "Ürünlerimi İngiltere'de nerede depolarım?", a: "Ürünlerinizi Rayleigh, Essex'teki LondraDepo deposunda tutabilirsiniz. Palet depolama haftalık palet başına £4,50 + KDV'den başlar; mal kabul, pick & pack ve teslimat ayrıca fiyatlandırılır." },
   { q: "Shopify ve Amazon siparişlerini aynı stoktan karşılayabilir miyim?", a: "Evet. LondraDepo'daki aynı UK stoğu Shopify siparişlerine, Amazon FBA hazırlığına veya FBM siparişlerine ve toptan palet siparişlerine hizmet verebilir; her kanal için ayrı depo gerekmez." },
   { q: "Az ürünle İngiltere pazarını test edebilir miyim?", a: "Evet. Sabit bir minimum yok; 1 deneme paletiyle başlayabilirsiniz. Operasyon örneklerimizdeki Ankara merkezli tortilla üreticisi bu şekilde başladı ve bugün aylık 6 × 40HC konteyner gönderiyor." },
 ];
@@ -355,7 +355,7 @@ export default function TurkiyedenIngiltereye() {
         </section>
         <PageFaq title="İngiltere'de Satış: Sık Sorulan Sorular" faqs={faqs} />
         <TrClusterNav path="/turkiyeden-ingiltereye-satis" />
-        <QuoteForm formId="tr_inline_quote" heading="İngiltere Pazarı İçin Teklif Alın" intro="Ürün türünüzü, yaklaşık palet veya koli sayınızı ve ihtiyacınız olan hizmetleri yazın; ekibimiz size özel teklif hazırlasın. Standart palet depolama haftalık £3,50 + KDV'den başlar." presetServices={["Depolama", "E-Ticaret Fulfillment"]} />
+        <QuoteForm formId="tr_inline_quote" heading="İngiltere Pazarı İçin Teklif Alın" intro="Ürün türünüzü, yaklaşık palet veya koli sayınızı ve ihtiyacınız olan hizmetleri yazın; ekibimiz size özel teklif hazırlasın. Standart palet depolama haftalık £4,50 + KDV'den başlar." presetServices={["Depolama", "E-Ticaret Fulfillment"]} />
       </main>
       <Footer />
       <StickyWhatsappCta />

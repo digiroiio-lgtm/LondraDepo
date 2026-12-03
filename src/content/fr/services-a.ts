@@ -9,16 +9,16 @@ export const frServicesA: EnPage[] = [
     serviceType: "Entreposage",
     title: "Entrepôt au Royaume-Uni près de Londres | Essex",
     description:
-      "Entrepôt au Royaume-Uni à Rayleigh, Essex : réception, stockage, Mintsoft WMS, préparation de commandes et distribution. Palettes dès 3,50 £ HT par semaine.",
+      "Entrepôt au Royaume-Uni à Rayleigh, Essex : réception, stockage, Mintsoft WMS, préparation de commandes et distribution. Palettes dès 4,50 £ HT par semaine.",
     label: "Entrepôt Royaume-Uni",
     eyebrow: "Essex, près de Londres",
     h1: "Entrepôt au Royaume-Uni : stockage et distribution",
     lead:
-      "LondraDepo, exploité par Arca Trade Group, fournit un entrepôt au Royaume-Uni à Rayleigh, Essex, près de Londres. Les entreprises étrangères y font réceptionner leurs marchandises, les stockent sur palettes ou en cartons, suivent leurs stocks dans Mintsoft WMS, font préparer leurs commandes et distribuer dans tout le Royaume-Uni, sans louer de site ni recruter d'équipe sur place. Le stockage commence à 3,50 £ HT par palette et par semaine.",
+      "LondraDepo, exploité par Arca Trade Group, fournit un entrepôt au Royaume-Uni à Rayleigh, Essex, près de Londres. Les entreprises étrangères y font réceptionner leurs marchandises, les stockent sur palettes ou en cartons, suivent leurs stocks dans Mintsoft WMS, font préparer leurs commandes et distribuer dans tout le Royaume-Uni, sans louer de site ni recruter d'équipe sur place. Le stockage commence à 4,50 £ HT par palette et par semaine.",
     facts: [
       "Entrepôt : Unit 19 Arterial Park, Rayleigh, Essex SS6 7FY",
       "Réception, stockage sur palettes et en cartons, préparation de commandes, distribution",
-      "Stockage de palettes dès 3,50 £ HT par palette et par semaine",
+      "Stockage de palettes dès 4,50 £ HT par palette et par semaine",
       "Suivi des stocks dans Mintsoft WMS, stockage court ou long terme",
       "Expédition vers Londres, Birmingham, Manchester et tout le Royaume-Uni",
     ],
@@ -58,7 +58,7 @@ export const frServicesA: EnPage[] = [
       },
       {
         q: "Combien coûte un entrepôt au Royaume-Uni ?",
-        a: "Le stockage de palettes commence à 3,50 £ HT par palette et par semaine. La réception, la manutention, le rempaletisage, la coordination douanière et la distribution sont chiffrés selon l'étendue de votre activité. Il n'y a pas de minimum fixe.",
+        a: "Le stockage de palettes commence à 4,50 £ HT par palette et par semaine. La réception, la manutention, le rempaletisage, la coordination douanière et la distribution sont chiffrés selon l'étendue de votre activité. Il n'y a pas de minimum fixe.",
       },
       {
         q: "Proposez-vous seulement le stockage, ou aussi la préparation de commandes ?",
@@ -93,16 +93,16 @@ export const frServicesA: EnPage[] = [
     serviceType: "Logistique tierce partie (3PL)",
     title: "Logistique 3PL au Royaume-Uni | Entrepôt Essex",
     description:
-      "Logistique 3PL au Royaume-Uni depuis Rayleigh, Essex : réception, stockage, préparation de commandes et livraison. Palettes dès 3,50 £ HT par semaine.",
+      "Logistique 3PL au Royaume-Uni depuis Rayleigh, Essex : réception, stockage, préparation de commandes et livraison. Palettes dès 4,50 £ HT par semaine.",
     label: "Logistique 3PL",
     eyebrow: "Logistique tierce partie au Royaume-Uni",
     h1: "Logistique 3PL au Royaume-Uni depuis l'Essex",
     lead:
-      "Un prestataire logistique 3PL (third-party logistics) reçoit vos marchandises dans son entrepôt britannique, les stocke, prépare vos commandes e-commerce et B2B et les livre dans tout le Royaume-Uni, pour que vous vendiez sur ce marché sans exploiter d'entrepôt. LondraDepo, exploité par Arca Trade Group, membre de la BIFA, est un 3PL situé à Rayleigh, Essex. Le stockage de palettes commence à 3,50 £ HT par palette et par semaine, sans minimum fixe.",
+      "Un prestataire logistique 3PL (third-party logistics) reçoit vos marchandises dans son entrepôt britannique, les stocke, prépare vos commandes e-commerce et B2B et les livre dans tout le Royaume-Uni, pour que vous vendiez sur ce marché sans exploiter d'entrepôt. LondraDepo, exploité par Arca Trade Group, membre de la BIFA, est un 3PL situé à Rayleigh, Essex. Le stockage de palettes commence à 4,50 £ HT par palette et par semaine, sans minimum fixe.",
     facts: [
       "Entrepôt : Unit 19 Arterial Park, Rayleigh, Essex SS6 7FY",
       "À 13 miles de London Gateway, 16 miles de Tilbury et environ 62 miles de Felixstowe",
-      "Stockage de palettes dès 3,50 £ HT par palette et par semaine, sans minimum fixe",
+      "Stockage de palettes dès 4,50 £ HT par palette et par semaine, sans minimum fixe",
       "Mintsoft WMS : visibilité en direct sur les stocks et les commandes",
       "E-commerce (Shopify, Amazon FBM), commandes B2B sur palettes et préparation Amazon FBA",
       "Fret et dédouanement via Arca Trade Group ; équipe qui parle anglais et turc",
@@ -137,7 +137,7 @@ export const frServicesA: EnPage[] = [
         intro: "Un devis 3PL est un ensemble de postes, et non un prix unique. Voici les postes que vous retrouverez chez nous et chez la plupart des 3PL britanniques.",
         head: ["Poste de coût", "Ce qu'il couvre", "LondraDepo"],
         rows: [
-          ["Stockage", "L'espace occupé par vos marchandises", "Dès 3,50 £ HT par palette et par semaine"],
+          ["Stockage", "L'espace occupé par vos marchandises", "Dès 4,50 £ HT par palette et par semaine"],
           ["Réception", "Déchargement, comptage, contrôles, enregistrement dans WMS", "Devis par conteneur, palette ou carton"],
           ["Préparation de commandes", "Prélèvement et emballage de chaque commande", "Devis par commande et par article supplémentaire"],
           ["Emballage", "Cartons, enveloppes, calage", "Au coût, ou fournis par vous"],
@@ -162,7 +162,7 @@ export const frServicesA: EnPage[] = [
         h2: "Comparer et planifier",
         items: [
           { href: "/fr/tarifs-entreposage-royaume-uni", title: "Tarifs d'entreposage au Royaume-Uni", text: "Exemples pour 5, 10 et 20 palettes.", tag: "Tarifs" },
-          { href: "/fr/calculateur-cout-stockage", title: "Calculateur de coût de stockage", text: "Palettes × semaines à 3,50 £ HT.", tag: "Outil gratuit" },
+          { href: "/fr/calculateur-cout-stockage", title: "Calculateur de coût de stockage", text: "Palettes × semaines à 4,50 £ HT.", tag: "Outil gratuit" },
           { href: "/fr/fulfillment-royaume-uni", title: "Fulfillment au Royaume-Uni", text: "Préparation et expédition des commandes e-commerce.", tag: "Service" },
           { href: "/fr/demande-de-devis", title: "Demande de devis", text: "Indiquez vos produits et vos volumes.", tag: "Devis" },
         ],
@@ -175,7 +175,7 @@ export const frServicesA: EnPage[] = [
       },
       {
         q: "Combien coûte un 3PL au Royaume-Uni ?",
-        a: "Le coût se compose du stockage, de la réception, de la préparation de commandes, de l'emballage et du transport. Chez LondraDepo, le stockage de palettes commence à 3,50 £ HT par palette et par semaine ; les autres postes sont chiffrés selon vos produits et vos volumes.",
+        a: "Le coût se compose du stockage, de la réception, de la préparation de commandes, de l'emballage et du transport. Chez LondraDepo, le stockage de palettes commence à 4,50 £ HT par palette et par semaine ; les autres postes sont chiffrés selon vos produits et vos volumes.",
       },
       {
         q: "Votre service 3PL au Royaume-Uni impose-t-il un volume minimum ?",
@@ -217,15 +217,15 @@ export const frServicesA: EnPage[] = [
     serviceType: "Stockage de palettes",
     title: "Stockage de palettes au Royaume-Uni | Essex",
     description:
-      "Stockage de palettes au Royaume-Uni à Rayleigh, Essex : 3,50 £ HT par palette et par semaine, réception de conteneurs, rapports et expédition B2B.",
+      "Stockage de palettes au Royaume-Uni à Rayleigh, Essex : 4,50 £ HT par palette et par semaine, réception de conteneurs, rapports et expédition B2B.",
     label: "Stockage de palettes",
     eyebrow: "Essex, près de Londres",
     h1: "Stockage de palettes au Royaume-Uni : entrepôt de l'Essex",
     lead:
-      "LondraDepo, exploité par Arca Trade Group, propose le stockage de palettes au Royaume-Uni depuis Rayleigh, Essex, près de Londres, à partir de 3,50 £ HT par palette standard et par semaine. Nous réceptionnons les livraisons par conteneur et en lots partiels, stockons les palettes dans un entrepôt fermé à clé et surveillé par vidéosurveillance, communiquons les mouvements de stock et préparons les palettes pour la distribution B2B.",
+      "LondraDepo, exploité par Arca Trade Group, propose le stockage de palettes au Royaume-Uni depuis Rayleigh, Essex, près de Londres, à partir de 4,50 £ HT par palette standard et par semaine. Nous réceptionnons les livraisons par conteneur et en lots partiels, stockons les palettes dans un entrepôt fermé à clé et surveillé par vidéosurveillance, communiquons les mouvements de stock et préparons les palettes pour la distribution B2B.",
     facts: [
-      "À partir de 3,50 £ HT par palette standard et par semaine",
-      "4 semaines, stockage seul : 5 palettes 70 £ HT, 10 palettes 140 £ HT, 20 palettes 280 £ HT",
+      "À partir de 4,50 £ HT par palette standard et par semaine",
+      "4 semaines, stockage seul : 5 palettes 90 £ HT, 10 palettes 180 £ HT, 20 palettes 360 £ HT",
       "Aucun minimum fixe de palettes",
       "Facturation hebdomadaire : stockez aussi longtemps que nécessaire",
     ],
@@ -259,7 +259,7 @@ export const frServicesA: EnPage[] = [
       },
       {
         q: "Comment est tarifé le stockage de palettes au Royaume-Uni ?",
-        a: "Le stockage standard commence à 3,50 £ HT par palette et par semaine. La taille des palettes, les caractéristiques des produits et les conditions de stockage peuvent faire varier le tarif. La manutention, le déchargement, le rempaletisage et la coordination douanière sont évalués séparément.",
+        a: "Le stockage standard commence à 4,50 £ HT par palette et par semaine. La taille des palettes, les caractéristiques des produits et les conditions de stockage peuvent faire varier le tarif. La manutention, le déchargement, le rempaletisage et la coordination douanière sont évalués séparément.",
       },
       {
         q: "Quel est le nombre minimum de palettes ?",
@@ -271,11 +271,11 @@ export const frServicesA: EnPage[] = [
       },
       {
         q: "Peut-on stocker des palettes à court terme ?",
-        a: "Oui. Le stockage de palettes est facturé à la semaine à partir de 3,50 £ HT par palette, ce qui permet de stocker quelques semaines ou sur une longue durée. Les séjours courts, par exemple en cross-dock avant une livraison, sont également possibles.",
+        a: "Oui. Le stockage de palettes est facturé à la semaine à partir de 4,50 £ HT par palette, ce qui permet de stocker quelques semaines ou sur une longue durée. Les séjours courts, par exemple en cross-dock avant une livraison, sont également possibles.",
       },
       {
         q: "Qu'est-ce qui est inclus dans le tarif de stockage hebdomadaire ?",
-        a: "Le tarif à partir de 3,50 £ HT par palette standard et par semaine couvre le stockage seul. La réception, le déchargement de conteneurs, la manutention, la préparation et la livraison sont chiffrés séparément, selon vos produits et vos volumes.",
+        a: "Le tarif à partir de 4,50 £ HT par palette standard et par semaine couvre le stockage seul. La réception, le déchargement de conteneurs, la manutention, la préparation et la livraison sont chiffrés séparément, selon vos produits et vos volumes.",
       },
     ],
     related: [
@@ -298,14 +298,14 @@ export const frServicesA: EnPage[] = [
     serviceType: "Tarifs d'entreposage et de logistique",
     title: "Tarifs d'entreposage au Royaume-Uni 2026",
     description:
-      "Tarifs d'entreposage au Royaume-Uni : 3,50 £ HT par palette et par semaine, exemples pour 5, 10 et 20 palettes et chaque poste d'un devis 3PL.",
+      "Tarifs d'entreposage au Royaume-Uni : 4,50 £ HT par palette et par semaine, exemples pour 5, 10 et 20 palettes et chaque poste d'un devis 3PL.",
     label: "Tarifs d'entreposage",
     h1: "Tarifs d'entreposage au Royaume-Uni 2026",
     lead:
-      "Depuis notre entrepôt de Rayleigh, Essex, exploité par Arca Trade Group, le stockage standard de palettes commence à 3,50 £ HT par palette et par semaine. Pour 10 palettes standard stockées quatre semaines, le coût débute donc à 140 £ HT. La réception, la manutention, la préparation de commandes, l'étiquetage, les retours, la livraison et la coordination douanière sont chiffrés séparément, car ils dépendent de vos produits et de votre profil de commandes.",
+      "Depuis notre entrepôt de Rayleigh, Essex, exploité par Arca Trade Group, le stockage standard de palettes commence à 4,50 £ HT par palette et par semaine. Pour 10 palettes standard stockées quatre semaines, le coût débute donc à 180 £ HT. La réception, la manutention, la préparation de commandes, l'étiquetage, les retours, la livraison et la coordination douanière sont chiffrés séparément, car ils dépendent de vos produits et de votre profil de commandes.",
     facts: [
-      "Stockage de palettes : à partir de 3,50 £ HT par palette et par semaine",
-      "4 semaines, stockage seul : 5 palettes 70 £ HT, 10 palettes 140 £ HT, 20 palettes 280 £ HT",
+      "Stockage de palettes : à partir de 4,50 £ HT par palette et par semaine",
+      "4 semaines, stockage seul : 5 palettes 90 £ HT, 10 palettes 180 £ HT, 20 palettes 360 £ HT",
       "Préparation de commandes : facturée par commande, selon les articles et l'emballage",
       "Aucun minimum fixe : besoins évalués pour chaque opération",
     ],
@@ -315,9 +315,9 @@ export const frServicesA: EnPage[] = [
         h2: "Exemple de calcul : stockage seul, 4 semaines",
         head: ["Palettes", "Tarif hebdomadaire", "Stockage sur 4 semaines (à partir de)"],
         rows: [
-          ["5", "3,50 £ HT par palette et par semaine", "70 £ HT"],
-          ["10", "3,50 £ HT par palette et par semaine", "140 £ HT"],
-          ["20", "3,50 £ HT par palette et par semaine", "280 £ HT"],
+          ["5", "4,50 £ HT par palette et par semaine", "90 £ HT"],
+          ["10", "4,50 £ HT par palette et par semaine", "180 £ HT"],
+          ["20", "4,50 £ HT par palette et par semaine", "360 £ HT"],
         ],
         note: "Il s'agit d'exemples de tarifs de départ, et non d'un devis définitif. La taille des palettes, la nature des produits, la durée et le niveau d'activité modifient le total.",
       },
@@ -349,11 +349,11 @@ export const frServicesA: EnPage[] = [
     faqs: [
       {
         q: "Comment sont calculés les tarifs d'entreposage au Royaume-Uni ?",
-        a: "Le stockage standard de palettes commence à 3,50 £ HT par palette et par semaine. La taille des palettes, la durée de stockage, la nature des produits et tout service de manutention, de chargement, de rempaletisage, de coordination douanière ou de préparation de commandes modifient le total du devis.",
+        a: "Le stockage standard de palettes commence à 4,50 £ HT par palette et par semaine. La taille des palettes, la durée de stockage, la nature des produits et tout service de manutention, de chargement, de rempaletisage, de coordination douanière ou de préparation de commandes modifient le total du devis.",
       },
       {
         q: "Combien coûte le stockage de palettes au Royaume-Uni ?",
-        a: "Le stockage standard commence à 3,50 £ HT par palette et par semaine. Par exemple, 10 palettes standard stockées 4 semaines coûtent à partir de 140 £ HT pour le stockage seul. Les autres services sont chiffrés séparément.",
+        a: "Le stockage standard commence à 4,50 £ HT par palette et par semaine. Par exemple, 10 palettes standard stockées 4 semaines coûtent à partir de 180 £ HT pour le stockage seul. Les autres services sont chiffrés séparément.",
       },
       {
         q: "Combien coûte la préparation de commandes au Royaume-Uni ?",
@@ -365,7 +365,7 @@ export const frServicesA: EnPage[] = [
       },
       {
         q: "Existe-t-il un minimum mensuel facturé ?",
-        a: "LondraDepo n'impose pas de volume minimum fixe, et vous pouvez commencer avec une seule palette d'essai. Le stockage commence à 3,50 £ HT par palette et par semaine ; les autres services sont chiffrés selon vos produits et votre profil de commandes.",
+        a: "LondraDepo n'impose pas de volume minimum fixe, et vous pouvez commencer avec une seule palette d'essai. Le stockage commence à 4,50 £ HT par palette et par semaine ; les autres services sont chiffrés selon vos produits et votre profil de commandes.",
       },
     ],
     related: [

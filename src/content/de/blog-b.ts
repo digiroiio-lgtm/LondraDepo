@@ -60,7 +60,7 @@ export const deBlogB: EnPage[] = [
         h2: "Produktvorschriften, die Sie vor dem Versand prüfen sollten",
         paras: [
           "Manche Waren benötigen eine britische Konformitätskennzeichnung (UKCA oder CE, soweit noch anerkannt), eine Kennzeichnung nach britischen Vorgaben oder Lizenzen. Lebensmittel, Pflanzen und tierische Erzeugnisse können Gesundheitszeugnisse und eine Voranmeldung im System IPAFFS erfordern. Prüfen Sie vor der ersten Sendung die Vorschriften für Ihre Produktkategorie auf GOV.UK, denn Ware, die die Anforderungen nicht erfüllt, kann an der Grenze festgehalten werden.",
-          "Zoll und Einfuhrumsatzsteuer sind von den Logistikkosten getrennt. Die Lagerung bei LondraDepo beginnt bei 3,50 £ zzgl. MwSt. pro Palette und Woche; Transport und Zollabfertigung bietet unser Betreiber Arca Trade Group an.",
+          "Zoll und Einfuhrumsatzsteuer sind von den Logistikkosten getrennt. Die Lagerung bei LondraDepo beginnt bei 4,50 £ zzgl. MwSt. pro Palette und Woche; Transport und Zollabfertigung bietet unser Betreiber Arca Trade Group an.",
         ],
       },
     ],
@@ -113,7 +113,7 @@ export const deBlogB: EnPage[] = [
         h2: "So vergleichen Sie Angebote fair",
         paras: [
           "Senden Sie jedem Anbieter dieselbe Beschreibung: Produktart und Maße, Anzahl der SKUs, Paletten oder Kartons im Bestand, monatliche Aufträge und durchschnittliche Artikel pro Auftrag, Vertriebskanäle, Retourenquote und Lieferregionen. Vergleichen Sie dann die Monatssumme für dieses Szenario statt einzelner Preise, denn ein niedriger Lagerpreis kann durch höhere Handling- oder Zustellkosten ausgeglichen werden.",
-          "Für eine erste Schätzung der reinen Lagerkosten multiplizieren Sie die Anzahl der Paletten mit der Anzahl der Wochen und dem Wochenpreis pro Palette. Bei LondraDepo beginnt dieser Preis bei 3,50 £ zzgl. MwSt. pro Palette und Woche.",
+          "Für eine erste Schätzung der reinen Lagerkosten multiplizieren Sie die Anzahl der Paletten mit der Anzahl der Wochen und dem Wochenpreis pro Palette. Bei LondraDepo beginnt dieser Preis bei 4,50 £ zzgl. MwSt. pro Palette und Woche.",
         ],
       },
       {
@@ -122,7 +122,7 @@ export const deBlogB: EnPage[] = [
         head: ["Thema", "LondraDepo"],
         rows: [
           ["Standort", "Unit 19 Arterial Park, Rayleigh, Essex SS6 7FY: ca. 13 Meilen bis London Gateway, ca. 16 Meilen bis Tilbury, ca. 37 Meilen bis ins Londoner Zentrum"],
-          ["Lagerpreis", "Ab 3,50 £ zzgl. MwSt. pro Palette und Woche; weitere Leistungen kalkulieren wir nach Ihren Mengen"],
+          ["Lagerpreis", "Ab 4,50 £ zzgl. MwSt. pro Palette und Woche; weitere Leistungen kalkulieren wir nach Ihren Mengen"],
           ["Bestandsübersicht", "Bestände und Aufträge im Mintsoft WMS"],
           ["Kanäle", "Shopify, Amazon FBA Prep und FBM, Marktplätze und B2B-Palettenaufträge aus demselben Bestand"],
           ["Mindestmengen", "Keine feste Mindestmenge; Start mit einer Testpalette möglich"],
@@ -167,7 +167,7 @@ export const deBlogB: EnPage[] = [
           ["Einfuhrumsatzsteuer", "In der Regel der Normalsatz auf den Wert einschließlich Zoll und Transport bis UK; für manche Waren ermäßigte oder Nullsätze", "HMRC (oder aufgeschobene Verbuchung)"],
           ["Transport vom Hafen zum Lager", "Entfernung vom Hafen und Containergröße", "Transportunternehmen oder Spediteur"],
           ["Entladung und Wareneingang", "Containergröße, palettiert oder lose verladen, Anzahl der SKUs", "Lager"],
-          ["Lagerung", "Anzahl der Paletten oder Kartons und Lagerdauer", "Lager (LondraDepo: ab 3,50 £ zzgl. MwSt. pro Palette und Woche)"],
+          ["Lagerung", "Anzahl der Paletten oder Kartons und Lagerdauer", "Lager (LondraDepo: ab 4,50 £ zzgl. MwSt. pro Palette und Woche)"],
           ["Fulfillment und Zustellung", "Aufträge, Artikel pro Auftrag, Paket- oder Palettenzustellung", "Lager und Zustelldienste"],
         ],
       },
@@ -204,7 +204,7 @@ export const deBlogB: EnPage[] = [
       { q: "Welcher Satz der Einfuhrumsatzsteuer gilt in Großbritannien?", a: "In der Regel gilt der britische Normalsatz der Umsatzsteuer auf den Warenwert einschließlich Zoll und Transportkosten bis UK. Für manche Waren gelten ermäßigte Sätze oder ein Nullsatz; die aktuellen Sätze nennt GOV.UK." },
       { q: "Wie wird der britische Zoll berechnet?", a: "Der Zoll wird auf den Zollwert erhoben, und der Satz ergibt sich aus der Warennummer des Produkts im britischen Zolltarif. Waren, die die Ursprungsregeln eines britischen Handelsabkommens erfüllen, können mit Ursprungsnachweis ermäßigt oder zollfrei sein." },
       { q: "Was bedeutet Postponed VAT Accounting?", a: "Mit dieser aufgeschobenen Verbuchung erfassen umsatzsteuerlich registrierte Importeure die Einfuhrumsatzsteuer in ihrer Umsatzsteuererklärung, statt sie an der Grenze zu zahlen. Das schont die Liquidität bei jeder Lieferung nach Großbritannien." },
-      { q: "Wie viel kommt durch das Lager in UK zu den Importkosten hinzu?", a: "Bei LondraDepo beginnt die Lagerung bei 3,50 £ zzgl. MwSt. pro Palette und Woche. Entladung, Wareneingang, Fulfillment und Zustellung kalkulieren wir separat nach Ihren Mengen und Produkten." },
+      { q: "Wie viel kommt durch das Lager in UK zu den Importkosten hinzu?", a: "Bei LondraDepo beginnt die Lagerung bei 4,50 £ zzgl. MwSt. pro Palette und Woche. Entladung, Wareneingang, Fulfillment und Zustellung kalkulieren wir separat nach Ihren Mengen und Produkten." },
       { q: "Werden Lager oder Zollagent zum Importeur meiner Ware?", a: "Nein. Zoll und Einfuhrumsatzsteuer trägt der Importeur (Importer of Record), nicht das Lager. Wenn Sie LondraDepo oder den Zollservice von Arca Trade Group nutzen, werden diese dadurch nicht zum Importeur Ihrer Ware." },
     ],
     related: ["/de/blog/import-nach-grossbritannien-leitfaden", "/de/import-nach-grossbritannien", "/de/zollabfertigung-uk", "/de/lagerkosten-grossbritannien"],
@@ -293,7 +293,7 @@ export const deBlogB: EnPage[] = [
       "Wholesale: gemischte Paletten, viele SKUs, Umkartons",
       "Online-Arbitrage: viele kleine Pakete aus dem Einzelhandel",
       "LondraDepo: Container-, Paletten- und Kartonmengen in Essex",
-      "Lagerung ab 3,50 £ zzgl. MwSt. pro Palette und Woche; keine feste Mindestmenge",
+      "Lagerung ab 4,50 £ zzgl. MwSt. pro Palette und Woche; keine feste Mindestmenge",
     ],
     sections: [
       {
@@ -313,7 +313,7 @@ export const deBlogB: EnPage[] = [
         h2: "Private Label: vom Container zu Amazon",
         paras: [
           "Eine Private-Label-Sendung kommt meist im Container in einem britischen Hafen an. Nach der Zollabfertigung wird sie zu unserem Lager in Rayleigh, Essex, gebracht, 13 bis 16 Meilen von London Gateway und Tilbury entfernt, dort entladen, mit der Packliste abgeglichen und im Mintsoft WMS erfasst.",
-          "Statt den ganzen Container an Amazon zu schicken, lagern viele Verkäufer den Rest bei uns, ab 3,50 £ zzgl. MwSt. pro Palette und Woche, und senden vorbereitete Chargen nach, wenn der Amazon-Bestand abverkauft wird. So fallen für langsam drehende Einheiten keine Amazon-Lagergebühren an, und derselbe Bestand kann weitere Kanäle bedienen.",
+          "Statt den ganzen Container an Amazon zu schicken, lagern viele Verkäufer den Rest bei uns, ab 4,50 £ zzgl. MwSt. pro Palette und Woche, und senden vorbereitete Chargen nach, wenn der Amazon-Bestand abverkauft wird. So fallen für langsam drehende Einheiten keine Amazon-Lagergebühren an, und derselbe Bestand kann weitere Kanäle bedienen.",
         ],
       },
       {
@@ -352,7 +352,7 @@ export const deBlogB: EnPage[] = [
     faqs: [
       { q: "Was unterscheidet Amazon Private Label von Wholesale?", a: "Private-Label-Verkäufer verkaufen ihre eigene Marke, die ein Hersteller auf Bestellung produziert, und importieren sie meist containerweise. Wholesale-Verkäufer kaufen bestehende Marken bei Distributoren und verkaufen sie auf Amazon weiter, meist auf gemischten Paletten mit vielen SKUs." },
       { q: "Brauchen Wholesale-Produkte FNSKU-Etiketten?", a: "Das hängt vom Listing ab. Manche Wholesale-Listings können den Herstellerbarcode nutzen, andere verlangen ein FNSKU-Etikett auf jeder Einheit; die Einstellung wird in Seller Central gewählt. LondraDepo etikettiert jede SKU nach Ihren Anweisungen." },
-      { q: "Kann ich einen Private-Label-Container in UK lagern und in Chargen an Amazon senden?", a: "Ja. LondraDepo entlädt Container in Rayleigh, Essex, lagert den Bestand ab 3,50 £ zzgl. MwSt. pro Palette und Woche und bereitet Chargen für Amazon vor, wenn Ihre Ware abverkauft wird, sodass langsam drehende Einheiten nicht bei Amazon liegen." },
+      { q: "Kann ich einen Private-Label-Container in UK lagern und in Chargen an Amazon senden?", a: "Ja. LondraDepo entlädt Container in Rayleigh, Essex, lagert den Bestand ab 4,50 £ zzgl. MwSt. pro Palette und Woche und bereitet Chargen für Amazon vor, wenn Ihre Ware abverkauft wird, sodass langsam drehende Einheiten nicht bei Amazon liegen." },
       { q: "Arbeitet LondraDepo mit Online-Arbitrage-Verkäufern?", a: "LondraDepo ist vor allem auf Container-, Paletten- und Kartonmengen ausgelegt, was am besten zu Private Label und Wholesale passt. Arbitrage-Ware kommt als viele kleine Pakete, nennen Sie uns daher zuerst Ihre wöchentliche Paketanzahl." },
       { q: "Welches Amazon-Modell passt zu einem Hersteller aus Deutschland oder der EU?", a: "Ein Hersteller, der seine eigene Marke auf Amazon UK verkauft, arbeitet im Private-Label-Modell: Er importiert eigene Markenware per Container oder Palette, verzollt sie in Großbritannien und hält den Bestand in einem Lager in UK wie LondraDepo, aus dem Chargen an Amazon und Aufträge anderer Kanäle gehen." },
     ],
@@ -506,7 +506,7 @@ export const deBlogB: EnPage[] = [
           "Arca Trade Group, der Betreiber von LondraDepo, oder Ihr eigener Zollagent gibt die Einfuhranmeldung ab und fertigt die Ware im Hafen ab.",
           "Wenn Sie umsatzsteuerlich registriert sind, können Sie in der Anmeldung die aufgeschobene Verbuchung wählen, statt die Einfuhrumsatzsteuer an der Grenze zu zahlen.",
           "Der verzollte Container oder die Paletten werden in unser Lager in Rayleigh, Essex, geliefert, 13 bis 16 Meilen von London Gateway und Tilbury entfernt.",
-          "Der Bestand wird im Mintsoft WMS erfasst und ab 3,50 £ zzgl. MwSt. pro Palette und Woche gelagert, danach versendet, an Amazon geliefert oder an Kunden in UK zugestellt.",
+          "Der Bestand wird im Mintsoft WMS erfasst und ab 4,50 £ zzgl. MwSt. pro Palette und Woche gelagert, danach versendet, an Amazon geliefert oder an Kunden in UK zugestellt.",
         ],
       },
       {
@@ -587,7 +587,7 @@ export const deBlogB: EnPage[] = [
         type: "text",
         h2: "Wie LondraDepo zu jeder Klausel passt",
         paras: [
-          "Bei EXW, FCA oder FOB kann Arca Trade Group, der Betreiber von LondraDepo, den Haupttransport, die britische Zollabfertigung und den Transport vom Hafen zu unserem Lager in Rayleigh, Essex, organisieren. Bei CIF oder DAP bringt der Spediteur Ihres Lieferanten die Ware bis zum britischen Hafen oder bis vor unsere Tür, und wir können trotzdem Abfertigung und Entladung übernehmen. Bei DDP nehmen wir die verzollte Ware an und lagern sie ab 3,50 £ zzgl. MwSt. pro Palette und Woche.",
+          "Bei EXW, FCA oder FOB kann Arca Trade Group, der Betreiber von LondraDepo, den Haupttransport, die britische Zollabfertigung und den Transport vom Hafen zu unserem Lager in Rayleigh, Essex, organisieren. Bei CIF oder DAP bringt der Spediteur Ihres Lieferanten die Ware bis zum britischen Hafen oder bis vor unsere Tür, und wir können trotzdem Abfertigung und Entladung übernehmen. Bei DDP nehmen wir die verzollte Ware an und lagern sie ab 4,50 £ zzgl. MwSt. pro Palette und Woche.",
         ],
       },
       {

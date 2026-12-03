@@ -15,13 +15,13 @@ import QuoteForm from "@/components/QuoteForm";
 const WHATSAPP = "https://wa.me/447554195190?text=Merhaba%2C%20depolama%20hizmeti%20hakkında%20bilgi%20almak%20istiyorum.";
 
 export const metadata: Metadata = {
-  title: "İngiltere Depolama: Palet & Koli, £3,50/Palet | LondraDepo",
+  title: "İngiltere Depolama: Palet & Koli, £4,50/Palet | LondraDepo",
   description:
-    "Essex'te palet ve koli depolama: mal kabul, FCL konteyner boşaltma, Mintsoft WMS ile anlık stok takibi, kısa ve uzun vadeli depo. Haftalık £3,50 + KDV'den.",
+    "Essex'te palet ve koli depolama: mal kabul, FCL konteyner boşaltma, Mintsoft WMS ile anlık stok takibi, kısa ve uzun vadeli depo. Haftalık £4,50 + KDV'den.",
   alternates: trAlternates("/depolama"),
   openGraph: {
     title: "İngiltere Depolama: Palet ve Koli Depolama",
-    description: "Essex'te palet ve koli depolama, Mintsoft WMS stok takibi, konteyner boşaltma. Haftalık £3,50 + KDV'den.",
+    description: "Essex'te palet ve koli depolama, Mintsoft WMS stok takibi, konteyner boşaltma. Haftalık £4,50 + KDV'den.",
     url: `${SITE_URL}/depolama`,
     siteName: "LondraDepo.com",
     ...ogLocale("tr"),
@@ -64,7 +64,7 @@ const features = [
 const faqs = [
   {
     q: "Kısa vadeli depolama mümkün mü?",
-    a: "Evet. Depolama haftalık palet başına £3,50 + KDV'den ücretlendirildiği için birkaç haftalık kısa süreli ve uzun süreli depolama mümkündür; doğrudan sevk edilecek ürünler için cross-dock da yapılabilir.",
+    a: "Evet. Depolama haftalık palet başına £4,50 + KDV'den ücretlendirildiği için birkaç haftalık kısa süreli ve uzun süreli depolama mümkündür; doğrudan sevk edilecek ürünler için cross-dock da yapılabilir.",
   },
   {
     q: "Palet depolama kabul ediyor musunuz?",
@@ -78,7 +78,7 @@ const faqs = [
     q: "Türkiye'den gelen ürünleri kabul ediyor musunuz?",
     a: "Evet. Türkiye veya herhangi bir ülkedeki tedarikçiden gelen ürünleri Rayleigh'deki depomuzda kabul ediyoruz. Nakliye ve UK gümrüklemesi Arca Trade Group üzerinden yapılabilir ya da kendi nakliyeciniz teslim edebilir.",
   },
-  { q: "Depolama nasıl ücretlendiriliyor?", a: "Standart palet depolama haftalık palet başına £3,50 + KDV'den başlar. Koli depolama, mal kabul, konteyner boşaltma ve elleçleme ürünlerinize ve hacminize göre ayrıca tekliflendirilir." },
+  { q: "Depolama nasıl ücretlendiriliyor?", a: "Standart palet depolama haftalık palet başına £4,50 + KDV'den başlar. Koli depolama, mal kabul, konteyner boşaltma ve elleçleme ürünlerinize ve hacminize göre ayrıca tekliflendirilir." },
 ];
 
 export default function DepolamaPage() {
@@ -152,7 +152,7 @@ export default function DepolamaPage() {
 
         <TrClusterNav path="/depolama" />
         <CtaCards />
-        <QuoteForm formId="tr_inline_quote" heading="Depolama Teklifi Alın" intro="Ürün türünüzü, yaklaşık palet veya koli sayınızı ve ihtiyacınız olan hizmetleri yazın; ekibimiz size özel teklif hazırlasın. Standart palet depolama haftalık £3,50 + KDV'den başlar." presetServices={["Depolama"]} />
+        <QuoteForm formId="tr_inline_quote" heading="Depolama Teklifi Alın" intro="Ürün türünüzü, yaklaşık palet veya koli sayınızı ve ihtiyacınız olan hizmetleri yazın; ekibimiz size özel teklif hazırlasın. Standart palet depolama haftalık £4,50 + KDV'den başlar." presetServices={["Depolama"]} />
       </main>
       <Footer />
       <StickyWhatsappCta />

@@ -9,7 +9,7 @@ import { quoteLink } from "@/lib/quote-params";
 /**
  * Container arrival planner. Produces a suggested planning timeline from the ETA.
  * Uses only published facts: road distances from SS6 7FY, the import steps in the UK
- * importing guide, the unloading process and the £3.50 + VAT pallet storage rate.
+ * importing guide, the unloading process and the £4.50 + VAT pallet storage rate.
  * Planning dates are suggestions, not operational commitments.
  */
 
@@ -27,7 +27,7 @@ const ROUTE: Record<Exclude<Port, "other">, { miles: number; km: number; mins: {
 
 /** Floor positions for standard UK pallets (1200 × 1000 mm), single-stacked: a common rule of thumb. */
 const DEFAULT_PALLETS: Record<Box, number> = { "20": 10, "40": 20, "40hc": 20, lcl: 4 };
-const RATE = 3.5;
+const RATE = 4.5;
 
 const QUOTE_PATH = { en: "/en/request-a-quote", pl: "/pl/zapytanie-ofertowe", de: "/de/angebot-anfordern", fr: "/fr/demande-de-devis" } as const;
 const FROM_PATH = { en: "/en/container-arrival-planner", pl: "/pl/planer-przyjecia-kontenera", de: "/de/container-ankunftsplaner", fr: "/fr/planificateur-arrivee-conteneur" } as const;
@@ -71,7 +71,7 @@ const T = {
       crossdock: "Sent on to your UK customers or to Amazon.",
       both: "Part stored, part sent straight on to customers or Amazon.",
     },
-    storage: (n: number, w: string) => `Storage for ${n} pallets starts from ${w} + VAT per week (£3.50 + VAT per pallet per week).`,
+    storage: (n: number, w: string) => `Storage for ${n} pallets starts from ${w} + VAT per week (£4.50 + VAT per pallet per week).`,
     note: "Suggested planning dates, not guaranteed timings. Port release, customs checks and haulage availability can change them.",
     quote: "Get an unloading quote with this plan", wa: "Send this plan on WhatsApp", print: "Print or save as PDF",
     locale: "en-GB",
@@ -106,7 +106,7 @@ const T = {
       crossdock: "UK müşterilerinize veya Amazon'a sevk edilir.",
       both: "Bir kısmı depolanır, bir kısmı doğrudan müşterilere veya Amazon'a sevk edilir.",
     },
-    storage: (n: number, w: string) => `${n} palet için depolama haftalık ${w} + KDV'den başlar (palet başına haftalık £3,50 + KDV).`,
+    storage: (n: number, w: string) => `${n} palet için depolama haftalık ${w} + KDV'den başlar (palet başına haftalık £4,50 + KDV).`,
     note: "Önerilen planlama tarihleridir, garanti edilen süreler değildir. Liman tahliyesi, gümrük kontrolleri ve taşıma müsaitliği bunları değiştirebilir.",
     quote: "Bu planla boşaltma teklifi iste", wa: "Planı WhatsApp'tan gönder", print: "Yazdır veya PDF olarak kaydet",
     locale: "tr-TR",
@@ -141,7 +141,7 @@ const T = {
       crossdock: "Wysyłka dalej do Twoich klientów w UK lub do Amazon.",
       both: "Część towaru jest składowana, a część wysyłana od razu do klientów lub do Amazon.",
     },
-    storage: (n: number, w: string) => `Składowanie ${n} palet zaczyna się od ${w} + VAT tygodniowo (3,50 £ + VAT za paletę tygodniowo).`,
+    storage: (n: number, w: string) => `Składowanie ${n} palet zaczyna się od ${w} + VAT tygodniowo (4,50 £ + VAT za paletę tygodniowo).`,
     note: "Proponowane daty planistyczne, nie gwarantowane terminy. Zwolnienie w porcie, kontrole celne i dostępność transportu mogą je zmienić.",
     quote: "Poproś o wycenę rozładunku z tym planem", wa: "Wyślij plan przez WhatsApp", print: "Drukuj lub zapisz jako PDF",
     locale: "pl-PL",
@@ -176,7 +176,7 @@ const T = {
       crossdock: "Weiterversand an Ihre Kunden in UK oder an Amazon.",
       both: "Teils eingelagert, teils direkt an Kunden oder Amazon weiterversendet.",
     },
-    storage: (n: number, w: string) => `Lagerung für ${n} Paletten beginnt bei ${w} zzgl. MwSt. pro Woche (3,50 £ zzgl. MwSt. pro Palette und Woche).`,
+    storage: (n: number, w: string) => `Lagerung für ${n} Paletten beginnt bei ${w} zzgl. MwSt. pro Woche (4,50 £ zzgl. MwSt. pro Palette und Woche).`,
     note: "Vorgeschlagene Planungsdaten, keine garantierten Zeiten. Hafenfreigabe, Zollkontrollen und Transportverfügbarkeit können sie verändern.",
     quote: "Angebot für die Entladung mit diesem Plan anfordern", wa: "Plan per WhatsApp senden", print: "Drucken oder als PDF speichern",
     locale: "de-DE",
@@ -211,7 +211,7 @@ const T = {
       crossdock: "Réexpédié vers vos clients au Royaume-Uni ou vers Amazon.",
       both: "Une partie stockée, une partie réexpédiée directement aux clients ou à Amazon.",
     },
-    storage: (n: number, w: string) => `Le stockage de ${n} palettes commence à ${w} HT par semaine (3,50 £ HT par palette et par semaine).`,
+    storage: (n: number, w: string) => `Le stockage de ${n} palettes commence à ${w} HT par semaine (4,50 £ HT par palette et par semaine).`,
     note: "Dates de planification suggérées, et non délais garantis. La mainlevée au port, les contrôles douaniers et la disponibilité du transport peuvent les modifier.",
     quote: "Demander un devis de déchargement avec ce plan", wa: "Envoyer ce plan sur WhatsApp", print: "Imprimer ou enregistrer en PDF",
     locale: "fr-FR",

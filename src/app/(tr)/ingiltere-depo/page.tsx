@@ -73,7 +73,7 @@ const jsonLd = {
         priceCurrency: "GBP",
         priceSpecification: {
           "@type": "UnitPriceSpecification",
-          price: 3.5,
+          price: 4.5,
           priceCurrency: "GBP",
           valueAddedTaxIncluded: false,
           unitText: "palet başına haftalık",
@@ -120,7 +120,7 @@ const faqs = [
   },
   {
     q: "İngiltere depo fiyatlarınız nedir?",
-    a: "Standart palet depolama haftalık palet başına £3,50 + KDV'den başlar. Elleçleme, yükleme-boşaltma, yeniden paletleme, gümrükleme ve dağıtım hizmetleri operasyon kapsamına göre ayrıca tekliflendirilir.",
+    a: "Standart palet depolama haftalık palet başına £4,50 + KDV'den başlar. Elleçleme, yükleme-boşaltma, yeniden paletleme, gümrükleme ve dağıtım hizmetleri operasyon kapsamına göre ayrıca tekliflendirilir.",
   },
   {
     q: "Sadece depolama mı yapıyorsunuz yoksa sipariş karşılama da var mı?",
@@ -128,7 +128,7 @@ const faqs = [
   },
   {
     q: "İngiltere'de kendi depomu mu kiralamalıyım, 3PL depo mu kullanmalıyım?",
-    a: "Hacim çok yüksek ve sabit değilse 3PL depo genellikle daha ekonomiktir: kira, personel ve ekipman yatırımı olmadan yalnızca kullandığınız palet kadar ödersiniz. LondraDepo'da sabit minimum yoktur, palet depolama haftalık £3,50 + KDV'den başlar ve 1 paletle başlanabilir.",
+    a: "Hacim çok yüksek ve sabit değilse 3PL depo genellikle daha ekonomiktir: kira, personel ve ekipman yatırımı olmadan yalnızca kullandığınız palet kadar ödersiniz. LondraDepo'da sabit minimum yoktur, palet depolama haftalık £4,50 + KDV'den başlar ve 1 paletle başlanabilir.",
   },
   {
     q: "İngiltere depo seçerken nelere dikkat etmeliyim?",
@@ -289,7 +289,7 @@ export default function IngiltereDepoPage() {
             <div>
               <h2 className="text-2xl font-extrabold text-[#0b2545] mb-3">İngiltere depo fiyatı ne kadar?</h2>
               <p className="text-slate-600 mb-4">
-                Standart palet depolama haftalık palet başına <strong>£3,50 + KDV</strong>&apos;den başlar. Mal kabul, elleçleme, pick &amp; pack,
+                Standart palet depolama haftalık palet başına <strong>£4,50 + KDV</strong>&apos;den başlar. Mal kabul, elleçleme, pick &amp; pack,
                 gümrükleme ve teslimat ürün ve sipariş yapınıza göre ayrıca fiyatlandırılır.
               </p>
               <div className="overflow-x-auto rounded-xl border border-slate-200">
@@ -299,9 +299,9 @@ export default function IngiltereDepoPage() {
                   </thead>
                   <tbody>
                     {[
-                      ["5 palet × 4 hafta", "£70"],
-                      ["10 palet × 4 hafta", "£140"],
-                      ["20 palet × 4 hafta", "£280"],
+                      ["5 palet × 4 hafta", "£90"],
+                      ["10 palet × 4 hafta", "£180"],
+                      ["20 palet × 4 hafta", "£360"],
                     ].map((r) => (
                       <tr key={r[0]} className="border-t border-slate-200">
                         <th scope="row" className="px-4 py-3 font-medium text-slate-800">{r[0]}</th>
@@ -338,7 +338,7 @@ export default function IngiltereDepoPage() {
                 <tbody>
                   {[
                     ["Başlangıç", "Kira sözleşmesi, personel, ekipman ve sigorta", "Sabit minimum yok; 1 paletle başlanabilir", "Depo gerekmez"],
-                    ["Maliyet yapısı", "Sabit; hacim düşükken pahalı", "Kullandığınız palet kadar: haftalık £3,50 + KDV'den", "Her koli için uluslararası kargo"],
+                    ["Maliyet yapısı", "Sabit; hacim düşükken pahalı", "Kullandığınız palet kadar: haftalık £4,50 + KDV'den", "Her koli için uluslararası kargo"],
                     ["Gümrük", "Toplu ithalat, bir kez", "Toplu ithalat, bir kez (Arca Trade Group ile)", "Her koli ayrı sınır geçer"],
                     ["Müşteriye teslimat", "UK içi", "UK içi, Essex'ten", "Uluslararası, daha uzun"],
                     ["İade", "Kendi ekibiniz", "Essex'e döner, stoğa alınır", "Türkiye'ye dönüş veya kayıp"],
@@ -519,7 +519,7 @@ export default function IngiltereDepoPage() {
           </div>
         </section>
         <TrClusterNav path="/ingiltere-depo" />
-        <QuoteForm formId="tr_inline_quote" heading="İngiltere Depo Teklifi Alın" intro="Ürün türünüzü, yaklaşık palet veya koli sayınızı ve ihtiyacınız olan hizmetleri yazın; ekibimiz size özel teklif hazırlasın. Standart palet depolama haftalık £3,50 + KDV'den başlar." presetServices={["Depolama"]} />
+        <QuoteForm formId="tr_inline_quote" heading="İngiltere Depo Teklifi Alın" intro="Ürün türünüzü, yaklaşık palet veya koli sayınızı ve ihtiyacınız olan hizmetleri yazın; ekibimiz size özel teklif hazırlasın. Standart palet depolama haftalık £4,50 + KDV'den başlar." presetServices={["Depolama"]} />
       </main>
       <Footer />
       <StickyWhatsappCta />

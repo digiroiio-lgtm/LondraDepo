@@ -67,7 +67,7 @@ export const plBlogB: EnPage[] = [
         h2: "Przepisy produktowe do sprawdzenia przed wysyłką",
         paras: [
           "Niektóre towary wymagają brytyjskiego oznakowania zgodności (UKCA lub CE, tam gdzie jest jeszcze akceptowane), etykiet zgodnych z przepisami UK albo licencji. Żywność, rośliny i produkty pochodzenia zwierzęcego mogą wymagać świadectw zdrowia i wcześniejszego zgłoszenia w systemie IPAFFS. Przed pierwszą wysyłką sprawdź przepisy dla swojej kategorii produktu na GOV.UK, bo towar niezgodny z wymogami może zostać zatrzymany na granicy.",
-          "Cło i VAT importowy to koszty odrębne od logistyki. Składowanie w LondraDepo zaczyna się od 3,50 £ + VAT za paletę tygodniowo, a transport i odprawę celną zapewnia nasza spółka macierzysta, Arca Trade Group.",
+          "Cło i VAT importowy to koszty odrębne od logistyki. Składowanie w LondraDepo zaczyna się od 4,50 £ + VAT za paletę tygodniowo, a transport i odprawę celną zapewnia nasza spółka macierzysta, Arca Trade Group.",
         ],
       },
     ],
@@ -120,7 +120,7 @@ export const plBlogB: EnPage[] = [
         h2: "Jak rzetelnie porównać oferty",
         paras: [
           "Wyślij każdemu operatorowi ten sam opis: rodzaj i wymiary produktów, liczbę SKU, liczbę palet lub kartonów w zapasie, miesięczną liczbę zamówień i średnią liczbę sztuk w zamówieniu, kanały sprzedaży, odsetek zwrotów i regiony dostaw. Następnie porównaj miesięczną sumę dla tego scenariusza, a nie pojedyncze stawki, bo niska cena składowania może zostać zrównoważona wyższymi opłatami za obsługę lub dostawę.",
-          "Na pierwsze oszacowanie samego składowania pomnóż liczbę palet przez liczbę tygodni i tygodniową stawkę za paletę. W LondraDepo 10 standardowych palet przez 4 tygodnie kosztuje od 140 £ + VAT.",
+          "Na pierwsze oszacowanie samego składowania pomnóż liczbę palet przez liczbę tygodni i tygodniową stawkę za paletę. W LondraDepo 10 standardowych palet przez 4 tygodnie kosztuje od 180 £ + VAT.",
         ],
       },
       {
@@ -129,7 +129,7 @@ export const plBlogB: EnPage[] = [
         head: ["Temat", "LondraDepo"],
         rows: [
           ["Lokalizacja", "Unit 19 Arterial Park, Rayleigh, Essex SS6 7FY: ok. 13 mil od London Gateway, ok. 16 mil od Tilbury, ok. 37 mil od centrum Londynu"],
-          ["Cena składowania", "Od 3,50 £ + VAT za paletę tygodniowo; pozostałe usługi wyceniane według Twoich wolumenów"],
+          ["Cena składowania", "Od 4,50 £ + VAT za paletę tygodniowo; pozostałe usługi wyceniane według Twoich wolumenów"],
           ["Wgląd w stany", "Stany i zamówienia prowadzone w systemie Mintsoft WMS"],
           ["Kanały", "Shopify, Amazon FBA prep i FBM, marketplace'y i hurtowe zamówienia paletowe z jednego zapasu"],
           ["Minima", "Bez stałego minimum; można zacząć od palety testowej"],
@@ -174,7 +174,7 @@ export const plBlogB: EnPage[] = [
           ["VAT importowy", "Zwykle 20% wartości z cłem i transportem do UK; dla niektórych towarów 5% lub 0%", "HMRC (lub odroczone rozliczenie VAT)"],
           ["Dowóz z portu do magazynu", "Odległość od portu i rozmiar kontenera", "Przewoźnik lub spedytor"],
           ["Rozładunek i przyjęcie towaru", "Rozmiar kontenera, towar na paletach lub luzem, liczba SKU", "Magazyn"],
-          ["Składowanie", "Liczba palet lub kartonów i czas składowania", "Magazyn (LondraDepo: od 3,50 £ + VAT za paletę tygodniowo)"],
+          ["Składowanie", "Liczba palet lub kartonów i czas składowania", "Magazyn (LondraDepo: od 4,50 £ + VAT za paletę tygodniowo)"],
           ["Fulfillment i dostawa", "Liczba zamówień, sztuk w zamówieniu, dostawa paczkowa lub paletowa", "Magazyn i przewoźnicy"],
         ],
       },
@@ -211,7 +211,7 @@ export const plBlogB: EnPage[] = [
       { q: "Jaka stawka VAT importowego obowiązuje w Wielkiej Brytanii?", a: "VAT importowy jest zwykle naliczany według stawki podstawowej 20% od wartości towaru powiększonej o cło i koszty transportu do UK. Niektóre towary objęte są stawką 5% lub 0%." },
       { q: "Jak oblicza się cło w Wielkiej Brytanii?", a: "Cło to procent wartości celnej, określony przez kod towarowy produktu w brytyjskiej taryfie. Towary spełniające reguły pochodzenia z umowy handlowej UK mogą korzystać z obniżonej lub zerowej stawki, jeśli importer ma dowód pochodzenia." },
       { q: "Na czym polega odroczone rozliczenie VAT (postponed VAT accounting)?", a: "Pozwala importerom zarejestrowanym do VAT rozliczyć VAT importowy w deklaracji VAT zamiast płacić go na granicy, co poprawia płynność finansową firmy przy każdej dostawie do Wielkiej Brytanii." },
-      { q: "Ile do kosztów importu dodaje magazyn w UK?", a: "W LondraDepo składowanie zaczyna się od 3,50 £ + VAT za paletę tygodniowo. Rozładunek, przyjęcie towaru, fulfillment i dostawę wyceniamy osobno, według Twoich wolumenów i produktów." },
+      { q: "Ile do kosztów importu dodaje magazyn w UK?", a: "W LondraDepo składowanie zaczyna się od 4,50 £ + VAT za paletę tygodniowo. Rozładunek, przyjęcie towaru, fulfillment i dostawę wyceniamy osobno, według Twoich wolumenów i produktów." },
       { q: "Czy magazyn lub agencja celna stają się importerem towaru?", a: "Nie. Cło płaci i VAT importowy rozlicza importer (importer of record), a nie magazyn. Korzystanie z LondraDepo lub usług celnych Arca Trade Group nie czyni ich importerem Twojego towaru." },
     ],
     related: ["/pl/blog/import-do-uk-przewodnik", "/pl/import-do-wielkiej-brytanii", "/pl/odprawa-celna-uk", "/pl/cennik-magazynowania"],
@@ -300,7 +300,7 @@ export const plBlogB: EnPage[] = [
       "Wholesale: mieszane palety, wiele SKU, opakowania zbiorcze",
       "Online arbitrage: wiele małych paczek ze sklepów detalicznych",
       "LondraDepo: wolumeny kontenerowe, paletowe i kartonowe w Essex",
-      "Składowanie od 3,50 £ + VAT za paletę tygodniowo; bez stałego minimum",
+      "Składowanie od 4,50 £ + VAT za paletę tygodniowo; bez stałego minimum",
     ],
     sections: [
       {
@@ -320,7 +320,7 @@ export const plBlogB: EnPage[] = [
         h2: "Private label: od kontenera do Amazon",
         paras: [
           "Przesyłka private label zwykle dociera do portu w UK w kontenerze. Po odprawie celnej trafia do naszego magazynu w Rayleigh w Essex, 13–16 mil od London Gateway i Tilbury, gdzie jest rozładowana, przeliczona według listy pakunkowej i zarejestrowana w Mintsoft WMS.",
-          "Zamiast wysyłać cały kontener do Amazon, wielu sprzedawców trzyma resztę zapasu u nas, od 3,50 £ + VAT za paletę tygodniowo, i wysyła przygotowane partie w miarę sprzedaży w Amazon. Dzięki temu wolno rotujący towar nie generuje opłat za składowanie w Amazon, a ten sam zapas może obsługiwać inne kanały.",
+          "Zamiast wysyłać cały kontener do Amazon, wielu sprzedawców trzyma resztę zapasu u nas, od 4,50 £ + VAT za paletę tygodniowo, i wysyła przygotowane partie w miarę sprzedaży w Amazon. Dzięki temu wolno rotujący towar nie generuje opłat za składowanie w Amazon, a ten sam zapas może obsługiwać inne kanały.",
         ],
       },
       {
@@ -359,7 +359,7 @@ export const plBlogB: EnPage[] = [
     faqs: [
       { q: "Czym różni się Amazon private label od wholesale?", a: "Sprzedawcy private label sprzedają własną markę, produkowaną na zamówienie przez producenta, i zwykle importują ją kontenerami. Sprzedawcy wholesale kupują istniejące marki od dystrybutorów i odsprzedają je w Amazon, zwykle otrzymując mieszane palety z wieloma SKU." },
       { q: "Czy produkty wholesale potrzebują etykiet FNSKU?", a: "To zależy od oferty. Niektóre oferty wholesale mogą korzystać z kodu kreskowego producenta, inne wymagają etykiety FNSKU na każdej sztuce; ustawienie wybiera się w Seller Central. LondraDepo etykietuje każde SKU według Twoich instrukcji." },
-      { q: "Czy mogę składować kontener private label w UK i wysyłać go do Amazon partiami?", a: "Tak. LondraDepo rozładowuje kontenery w Rayleigh w Essex, składuje zapas od 3,50 £ + VAT za paletę tygodniowo i przygotowuje partie do Amazon w miarę sprzedaży, więc wolno rotujący towar nie zalega w magazynach Amazon." },
+      { q: "Czy mogę składować kontener private label w UK i wysyłać go do Amazon partiami?", a: "Tak. LondraDepo rozładowuje kontenery w Rayleigh w Essex, składuje zapas od 4,50 £ + VAT za paletę tygodniowo i przygotowuje partie do Amazon w miarę sprzedaży, więc wolno rotujący towar nie zalega w magazynach Amazon." },
       { q: "Czy LondraDepo współpracuje ze sprzedawcami online arbitrage?", a: "LondraDepo jest przygotowane głównie na wolumeny kontenerowe, paletowe i kartonowe, co najlepiej pasuje do private label i wholesale. Towar z arbitrażu przychodzi jako wiele małych paczek, więc najpierw podaj tygodniową liczbę paczek, a potwierdzimy, czy to pasuje." },
       { q: "Który model Amazon pasuje do producenta z Polski lub innego kraju UE?", a: "Producent sprzedający własną markę w Amazon UK działa w modelu private label: importuje własne produkty kontenerami lub paletami, odprawia je w brytyjskim urzędzie celnym i trzyma zapas w magazynie w UK, takim jak LondraDepo, wysyłając partie do Amazon i obsługując inne kanały." },
     ],
@@ -513,7 +513,7 @@ export const plBlogB: EnPage[] = [
           "Arca Trade Group, operator LondraDepo, lub Twoja agencja celna składa zgłoszenie importowe i odprawia towar w porcie.",
           "Jeśli jesteś zarejestrowany do VAT, możesz wybrać w zgłoszeniu odroczone rozliczenie VAT zamiast płacić VAT importowy na granicy.",
           "Odprawiony kontener lub palety trafiają do naszego magazynu w Rayleigh w Essex, 13–16 mil od London Gateway i Tilbury.",
-          "Towar jest przyjmowany do Mintsoft WMS i składowany od 3,50 £ + VAT za paletę tygodniowo, a następnie wysyłany do klientów, do Amazon lub dostarczany odbiorcom w UK.",
+          "Towar jest przyjmowany do Mintsoft WMS i składowany od 4,50 £ + VAT za paletę tygodniowo, a następnie wysyłany do klientów, do Amazon lub dostarczany odbiorcom w UK.",
         ],
       },
       {
@@ -594,7 +594,7 @@ export const plBlogB: EnPage[] = [
         type: "text",
         h2: "Jak LondraDepo wpisuje się w każdą regułę",
         paras: [
-          "Przy EXW, FCA lub FOB Arca Trade Group, operator LondraDepo, może zorganizować główny transport, brytyjską odprawę celną i dowóz z portu do naszego magazynu w Rayleigh w Essex. Przy CIF lub DAP spedytor dostawcy dostarcza towar do portu w UK lub pod nasze drzwi, a my nadal możemy zająć się odprawą i rozładunkiem. Przy DDP przyjmujemy odprawiony towar i składujemy go od 3,50 £ + VAT za paletę tygodniowo.",
+          "Przy EXW, FCA lub FOB Arca Trade Group, operator LondraDepo, może zorganizować główny transport, brytyjską odprawę celną i dowóz z portu do naszego magazynu w Rayleigh w Essex. Przy CIF lub DAP spedytor dostawcy dostarcza towar do portu w UK lub pod nasze drzwi, a my nadal możemy zająć się odprawą i rozładunkiem. Przy DDP przyjmujemy odprawiony towar i składujemy go od 4,50 £ + VAT za paletę tygodniowo.",
         ],
       },
       {

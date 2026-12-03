@@ -310,7 +310,7 @@ export default function IngiltereETicaretLojistigi() {
           </div>
         </section>
         <TrClusterNav path="/ingiltere-e-ticaret-lojistigi" />
-        <QuoteForm formId="tr_inline_quote" heading="E-Ticaret Lojistiği Teklifi Alın" intro="Ürün türünüzü, yaklaşık palet veya koli sayınızı ve ihtiyacınız olan hizmetleri yazın; ekibimiz size özel teklif hazırlasın. Standart palet depolama haftalık £3,50 + KDV'den başlar." presetServices={["E-Ticaret Fulfillment", "Pick & Pack"]} />
+        <QuoteForm formId="tr_inline_quote" heading="E-Ticaret Lojistiği Teklifi Alın" intro="Ürün türünüzü, yaklaşık palet veya koli sayınızı ve ihtiyacınız olan hizmetleri yazın; ekibimiz size özel teklif hazırlasın. Standart palet depolama haftalık £4,50 + KDV'den başlar." presetServices={["E-Ticaret Fulfillment", "Pick & Pack"]} />
       </main>
       <Footer />
       <StickyWhatsappCta />

@@ -15,7 +15,7 @@ import { UI } from "@/i18n/ui";
 const PATH = "/fr/demande-de-devis";
 const TITLE = "Demande de devis : entrepôt au Royaume-Uni";
 const DESCRIPTION =
-  "Devis pour le stockage, le déchargement de conteneurs, le fulfillment, Amazon FBA ou la distribution au UK. Palettes dès 3,50 £ HT par semaine.";
+  "Devis pour le stockage, le déchargement de conteneurs, le fulfillment, Amazon FBA ou la distribution au UK. Palettes dès 4,50 £ HT par semaine.";
 
 export const metadata: Metadata = {
   title: `${TITLE} | LondraDepo`,
@@ -66,7 +66,7 @@ export default function DemandeDeDevisPage() {
             </nav>
             <h1 className="text-3xl sm:text-4xl font-extrabold text-[#0b2545] leading-tight mb-4 max-w-3xl">Demander un devis pour un entrepôt au Royaume-Uni</h1>
             <p className="text-lg text-slate-700 leading-relaxed max-w-3xl">
-              {"Décrivez ce que vous souhaitez stocker, expédier ou distribuer au Royaume-Uni. LondraDepo exploite un entrepôt à Unit 19 Arterial Park, Rayleigh, Essex. Le stockage d'une palette standard commence à 3,50 £ HT par semaine ; la réception, la manutention, le fulfillment et la livraison sont chiffrés selon votre activité."}
+              {"Décrivez ce que vous souhaitez stocker, expédier ou distribuer au Royaume-Uni. LondraDepo exploite un entrepôt à Unit 19 Arterial Park, Rayleigh, Essex. Le stockage d'une palette standard commence à 4,50 £ HT par semaine ; la réception, la manutention, le fulfillment et la livraison sont chiffrés selon votre activité."}
             </p>
           </div>
         </div>

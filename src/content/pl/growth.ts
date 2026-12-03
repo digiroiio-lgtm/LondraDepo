@@ -4,7 +4,7 @@ import { teamQuote } from "@/content/quotes";
 /**
  * Polish growth pages (wave 2), translated from src/content/en/growth.ts and rendered by EnPageView in Polish.
  * Facts are limited to what the EN pages state: the Rayleigh site, road distances from SS6 7FY (OSRM, 10.11.2026),
- * FCL/LCL and 40HC receiving, the £3.50 + VAT pallet rate, Mintsoft WMS, Arca Trade Group freight and customs,
+ * FCL/LCL and 40HC receiving, the £4.50 + VAT pallet rate, Mintsoft WMS, Arca Trade Group freight and customs,
  * case-study figures. Not a bonded warehouse, not at a port. The team speaks English and Turkish, so no page
  * promises Polish-language service. English-only widgets (calculator, planner, routemap, checklist) are omitted.
  * Team quotes stay in their original English wording.
@@ -30,7 +30,7 @@ export const plGrowth: EnPage[] = [
       "Rampa załadunkowa i szeroka brama dla ciężarówek i przewoźników kontenerów",
       "Liczenie, zdjęcia uszkodzeń i raporty rozbieżności",
       "Ponowna paletyzacja, etykietowanie i sortowanie według SKU",
-      "Składowanie od 3,50 £ + VAT za paletę tygodniowo lub cross-docking do dalszej dostawy",
+      "Składowanie od 4,50 £ + VAT za paletę tygodniowo lub cross-docking do dalszej dostawy",
     ],
     sections: [
       {
@@ -57,7 +57,7 @@ export const plGrowth: EnPage[] = [
           ["Uszkodzenia lub rozbieżności", "Dodatkowe zdjęcia, raporty i przepakowanie"],
           ["Kolejny krok", "Składowanie, cross-docking lub natychmiastowa dalsza dostawa"],
         ],
-        note: "Rozładunek wyceniamy dla każdej dostawy osobno. Składowanie zaczyna się od 3,50 £ + VAT za paletę tygodniowo.",
+        note: "Rozładunek wyceniamy dla każdej dostawy osobno. Składowanie zaczyna się od 4,50 £ + VAT za paletę tygodniowo.",
       },
       {
         type: "text",
@@ -95,7 +95,7 @@ export const plGrowth: EnPage[] = [
       "Działające operacje w UK: żywność, opakowania, motoryzacja, moda, towary gabarytowe i elektronika",
       "Składowanie na paletach, w kartonach i na regałach, stany w Mintsoft WMS",
       "Dystrybucja paletowa B2B i fulfillment paczek e-commerce z tego samego zapasu",
-      "Składowanie od 3,50 £ + VAT za paletę tygodniowo",
+      "Składowanie od 4,50 £ + VAT za paletę tygodniowo",
     ],
     sections: [
       {
@@ -104,7 +104,7 @@ export const plGrowth: EnPage[] = [
         items: [
           { value: "6", label: "branż z działającymi operacjami w UK" },
           { value: "7", label: "opublikowanych studiów przypadków" },
-          { value: "3,50 £", label: "+ VAT za paletę tygodniowo, stawka początkowa" },
+          { value: "4,50 £", label: "+ VAT za paletę tygodniowo, stawka początkowa" },
           { value: "EN + TR", label: "języki zespołu operacyjnego" },
         ],
       },
@@ -183,7 +183,7 @@ export const plGrowth: EnPage[] = [
     lead:
       "Pudełka na pizzę, pojemniki na wynos i jednorazowe artykuły gastronomiczne są duże objętościowo, mają niską wartość na paletę i są potrzebne w przewidywalnym rytmie. LondraDepo składuje je na paletach w Essex i realizuje stałe cotygodniowe lub comiesięczne dostawy do restauracji, sieci i hurtowni w całej Wielkiej Brytanii, tak jak robimy to dla producenta pudełek na pizzę wysyłającego towar z Turcji.",
     facts: [
-      "Składowanie na paletach od 3,50 £ + VAT za paletę tygodniowo",
+      "Składowanie na paletach od 4,50 £ + VAT za paletę tygodniowo",
       "Stałe cotygodniowe lub comiesięczne harmonogramy dostaw dla każdego klienta",
       "Ewidencja stanów na poziomie partii, gotowa na scenariusze wycofania",
       "Alerty niskiego stanu, zanim potrzebne będzie uzupełnienie",
@@ -305,7 +305,7 @@ export const plGrowth: EnPage[] = [
       "Aby sprzedawać w Wielkiej Brytanii, nie potrzebujesz własnego magazynu, personelu ani floty. Firmy z zagranicy mogą wysłać towar do LondraDepo w Essex, odprawić go i składować, a od pierwszego dnia zaopatrywać brytyjskich klientów hurtowych, kupujących online lub Amazon. Jeden z naszych klientów z branży spożywczej zaczął od jednej palety testowej, a dziś wysyła sześć kontenerów 40ft high-cube miesięcznie.",
     facts: [
       "Start od małego wolumenu: bez stałego minimum, wysyłki paletowe lub częściowe",
-      "Składowanie palet od 3,50 £ + VAT za paletę tygodniowo",
+      "Składowanie palet od 4,50 £ + VAT za paletę tygodniowo",
       "Transport i odprawa celna przez Arca Trade Group",
       "Klienci wysyłający towar z Turcji, Holandii i innych krajów",
       "Obsługa w języku angielskim i tureckim",
@@ -488,12 +488,12 @@ export const plGrowth: EnPage[] = [
     modified: MODIFIED,
     title: "Magazyn blisko London Gateway i Tilbury",
     description:
-      "Magazyn w Essex 13 mil od London Gateway i 16 mil od Tilbury: rozładunek kontenerów, palety od 3,50 £ + VAT tygodniowo, fulfillment i dystrybucja w UK.",
+      "Magazyn w Essex 13 mil od London Gateway i 16 mil od Tilbury: rozładunek kontenerów, palety od 4,50 £ + VAT tygodniowo, fulfillment i dystrybucja w UK.",
     label: "London Gateway i Tilbury",
     eyebrow: "Porty na Tamizie · ok. 20 minut drogą",
     h1: "Magazyn blisko portów London Gateway i Tilbury",
     lead:
-      "Magazyn LondraDepo w Rayleigh w Essex leży około 13 mil (21 km) drogą od DP World London Gateway i 16 mil (26 km) od portu Tilbury, czyli około 20 minut autem od każdego z nich. Kontenery przypływające do obu portów na Tamizie można odprawić, przewieźć na krótkim odcinku do naszego obiektu, rozładować, policzyć i zarejestrować w stanach, a następnie składować od 3,50 £ + VAT za paletę tygodniowo lub wysłać dalej do klientów w UK. Magazyn nie znajduje się w porcie i nie jest składem celnym: towar składujemy po odprawie celnej.",
+      "Magazyn LondraDepo w Rayleigh w Essex leży około 13 mil (21 km) drogą od DP World London Gateway i 16 mil (26 km) od portu Tilbury, czyli około 20 minut autem od każdego z nich. Kontenery przypływające do obu portów na Tamizie można odprawić, przewieźć na krótkim odcinku do naszego obiektu, rozładować, policzyć i zarejestrować w stanach, a następnie składować od 4,50 £ + VAT za paletę tygodniowo lub wysłać dalej do klientów w UK. Magazyn nie znajduje się w porcie i nie jest składem celnym: towar składujemy po odprawie celnej.",
     facts: [
       "DP World London Gateway (SS17): ok. 13 mil / 21 km, ok. 20 minut",
       "Port Tilbury (RM18): ok. 16 mil / 26 km, ok. 20 minut",
@@ -572,12 +572,12 @@ export const plGrowth: EnPage[] = [
     modified: MODIFIED,
     title: "Magazyn dla portu Felixstowe w Essex",
     description:
-      "Kontenery z Felixstowe: transport ok. 62 mil do magazynu w Essex, rozładunek, palety od 3,50 £ + VAT tygodniowo, fulfillment i dystrybucja w całym UK.",
+      "Kontenery z Felixstowe: transport ok. 62 mil do magazynu w Essex, rozładunek, palety od 4,50 £ + VAT tygodniowo, fulfillment i dystrybucja w całym UK.",
     label: "Magazyn dla portu Felixstowe",
     eyebrow: "Port Felixstowe · ok. 62 mile drogą",
     h1: "Magazyn dla kontenerów z portu Felixstowe w Essex",
     lead:
-      "Felixstowe to największy port kontenerowy w Wielkiej Brytanii, do którego zawija wiele serwisów oceanicznych z Azji. Magazyn LondraDepo nie znajduje się w porcie: leży w Rayleigh w Essex, około 62 mil (99 km) drogą, czyli około 1¼ godziny autem. Kontenery przypływające do Felixstowe można odprawić, przewieźć do naszego obiektu, rozładować i zarejestrować w stanach, a następnie składować od 3,50 £ + VAT za paletę tygodniowo, realizować z nich zamówienia lub dystrybuować w całej Wielkiej Brytanii; Londyn jest oddalony o około 37 mil. Nie jesteśmy składem celnym, więc towar składujemy po odprawie.",
+      "Felixstowe to największy port kontenerowy w Wielkiej Brytanii, do którego zawija wiele serwisów oceanicznych z Azji. Magazyn LondraDepo nie znajduje się w porcie: leży w Rayleigh w Essex, około 62 mil (99 km) drogą, czyli około 1¼ godziny autem. Kontenery przypływające do Felixstowe można odprawić, przewieźć do naszego obiektu, rozładować i zarejestrować w stanach, a następnie składować od 4,50 £ + VAT za paletę tygodniowo, realizować z nich zamówienia lub dystrybuować w całej Wielkiej Brytanii; Londyn jest oddalony o około 37 mil. Nie jesteśmy składem celnym, więc towar składujemy po odprawie.",
     facts: [
       "Port Felixstowe (IP11): ok. 62 mil / 99 km, ok. 1¼ godziny autem",
       "Centrum Londynu: ok. 37 mil od magazynu",
@@ -596,7 +596,7 @@ export const plGrowth: EnPage[] = [
           ["Transport", "Ok. 62 mile / 99 km drogą z Felixstowe do Rayleigh; zlecany przez Arca Trade Group lub Twojego spedytora"],
           ["Termin dostawy", "Uzgadniany z wyprzedzeniem z naszym magazynem po awizacji"],
           ["Rozładunek", "Liczenie według listy pakunkowej, zdjęcia uszkodzeń, w razie potrzeby paletyzacja luźnych kartonów"],
-          ["Kolejny krok", "Składowanie od 3,50 £ + VAT za paletę tygodniowo, fulfillment zamówień lub cross-docking do klientów w UK i do Amazon"],
+          ["Kolejny krok", "Składowanie od 4,50 £ + VAT za paletę tygodniowo, fulfillment zamówień lub cross-docking do klientów w UK i do Amazon"],
         ],
         note: "Odległość drogowa wyliczona routingiem z SS6 7FY do IP11 (10 listopada 2026). Czasy dotyczą samochodu osobowego przy płynnym ruchu; ciężarówki z kontenerami i kolejki w porcie wydłużają przejazd.",
       },
@@ -756,16 +756,16 @@ export const plGrowth: EnPage[] = [
     modified: MODIFIED,
     serviceType: "Zapas buforowy (call-off stock) i dostawy według harmonogramu",
     title: "Zapas buforowy w UK i dostawy według harmonogramu",
-    description: "Wyślij pełny kontener do UK, a my przechowamy towar jako zapas buforowy w Essex i dostarczymy go klientowi co tydzień lub na żądanie. Palety od 3,50 £ + VAT.",
+    description: "Wyślij pełny kontener do UK, a my przechowamy towar jako zapas buforowy w Essex i dostarczymy go klientowi co tydzień lub na żądanie. Palety od 4,50 £ + VAT.",
     label: "Zapas buforowy i dostawy",
     eyebrow: "Zapas buforowy i centrum dystrybucji w UK",
     h1: "Zapas buforowy w UK i dostawy według harmonogramu",
     lead:
-      "Wielu brytyjskich klientów zużywa jedną lub dwie palety tygodniowo, ale nie ma miejsca na przyjęcie całego kontenera. W modelu call-off stock producent wysyła towar hurtowo, LondraDepo przechowuje go jako zapas buforowy w Rayleigh w Essex, a my dostarczamy go klientowi w UK według stałego harmonogramu lub na jego wezwanie. Producent zachowuje efektywny eksport kontenerowy, a odbiorca dostaje tylko tyle, ile potrzebuje. Składowanie zaczyna się od 3,50 £ + VAT za paletę tygodniowo, bez stałego minimum.",
+      "Wielu brytyjskich klientów zużywa jedną lub dwie palety tygodniowo, ale nie ma miejsca na przyjęcie całego kontenera. W modelu call-off stock producent wysyła towar hurtowo, LondraDepo przechowuje go jako zapas buforowy w Rayleigh w Essex, a my dostarczamy go klientowi w UK według stałego harmonogramu lub na jego wezwanie. Producent zachowuje efektywny eksport kontenerowy, a odbiorca dostaje tylko tyle, ile potrzebuje. Składowanie zaczyna się od 4,50 £ + VAT za paletę tygodniowo, bez stałego minimum.",
     facts: [
       "Magazyn: Unit 19 Arterial Park, Rayleigh, Essex SS6 7FY",
       "13 mil od London Gateway, 16 mil od Tilbury, ok. 62 mile od Felixstowe",
-      "Składowanie palet od 3,50 £ + VAT tygodniowo, bez stałego minimum",
+      "Składowanie palet od 4,50 £ + VAT tygodniowo, bez stałego minimum",
       "Stany i każde wydanie towaru rejestrowane w Mintsoft WMS",
       "Transport i odprawa celna w UK przez Arca Trade Group, członka BIFA",
       "Dostawy w całej Wielkiej Brytanii: co tydzień, co dwa tygodnie lub na żądanie",
@@ -838,7 +838,7 @@ export const plGrowth: EnPage[] = [
       { q: "Czym jest call-off stock?", a: "Call-off stock to zapas przechowywany w magazynie blisko klienta i wydawany w uzgodnionych ilościach na jego wezwanie. LondraDepo przechowuje zapas w Essex i dostarcza go w całej Wielkiej Brytanii." },
       { q: "Czy LondraDepo kupuje lub sprzedaje towar?", a: "Nie. LondraDepo jest partnerem logistycznym: przyjmujemy, składujemy i dostarczamy towar. Warunki sprzedaży i płatności pozostają między producentem a odbiorcą w UK." },
       { q: "Kto płaci VAT importowy i cło w UK?", a: "Płaci je importer w UK. Może to być producent z własną rejestracją VAT w UK albo brytyjski odbiorca, a Arca Trade Group może zapewnić przedstawicielstwo celne. Ustala się to przed pierwszą wysyłką." },
-      { q: "Ile kosztuje składowanie zapasu buforowego?", a: "Składowanie palet zaczyna się od 3,50 £ + VAT za paletę tygodniowo, bez stałego minimum. Przyjęcie towaru, obsługa i każda dostawa są wyceniane osobno, zależnie od produktów, wolumenu i harmonogramu." },
+      { q: "Ile kosztuje składowanie zapasu buforowego?", a: "Składowanie palet zaczyna się od 4,50 £ + VAT za paletę tygodniowo, bez stałego minimum. Przyjęcie towaru, obsługa i każda dostawa są wyceniane osobno, zależnie od produktów, wolumenu i harmonogramu." },
       { q: "Czy dostawy mogą być cotygodniowe lub na żądanie?", a: "Tak. Dostawy mogą odbywać się według stałego planu tygodniowego lub dwutygodniowego albo być zlecane, gdy upoważniona osoba zgłosi zapotrzebowanie. Każde wydanie jest rejestrowane w Mintsoft WMS." },
       { q: "Czy zapas buforowy jest przechowywany w składzie celnym?", a: "Nie. LondraDepo to magazyn towaru oclonego, więc towar przechodzi odprawę celną w UK, zanim trafi do nas. Odprawę może przeprowadzić Arca Trade Group." },
     ],
@@ -851,16 +851,16 @@ export const plGrowth: EnPage[] = [
     modified: MODIFIED,
     serviceType: "Wysyłka zbiorcza do UK oraz dystrybucja paczek i palet w Wielkiej Brytanii",
     title: "Wysyłka zbiorcza do UK i dystrybucja paczek w UK",
-    description: "Jedna wysyłka zbiorcza do UK zamiast setek paczek. Odprawiamy, liczymy, etykietujemy i doręczamy do odbiorców B2B i B2C w UK. Palety od 3,50 £ + VAT.",
+    description: "Jedna wysyłka zbiorcza do UK zamiast setek paczek. Odprawiamy, liczymy, etykietujemy i doręczamy do odbiorców B2B i B2C w UK. Palety od 4,50 £ + VAT.",
     label: "Wysyłka zbiorcza i dystrybucja",
     eyebrow: "Jedna wysyłka zbiorcza, dostawy w całej Wielkiej Brytanii",
     h1: "Wysyłka zbiorcza do UK i dystrybucja w Wielkiej Brytanii",
     lead:
-      "Zamiast wysyłać setki osobnych paczek międzynarodowych z Polski, wysyłasz towar do UK raz, jako jedną przesyłkę zbiorczą na paletach lub w kartonach. Przesyłka przechodzi odprawę celną w UK, a LondraDepo przyjmuje ją i przelicza w magazynie w Rayleigh w Essex, a następnie kompletuje, pakuje i etykietuje zamówienia według Twojego pliku adresowego i przekazuje je krajowym przewoźnikom w UK lub dostarcza jako palety do odbiorców biznesowych. Otrzymujesz raport z doręczeń, a pozostały towar zostaje na stanie od 3,50 £ + VAT za paletę tygodniowo, bez stałego minimum.",
+      "Zamiast wysyłać setki osobnych paczek międzynarodowych z Polski, wysyłasz towar do UK raz, jako jedną przesyłkę zbiorczą na paletach lub w kartonach. Przesyłka przechodzi odprawę celną w UK, a LondraDepo przyjmuje ją i przelicza w magazynie w Rayleigh w Essex, a następnie kompletuje, pakuje i etykietuje zamówienia według Twojego pliku adresowego i przekazuje je krajowym przewoźnikom w UK lub dostarcza jako palety do odbiorców biznesowych. Otrzymujesz raport z doręczeń, a pozostały towar zostaje na stanie od 4,50 £ + VAT za paletę tygodniowo, bez stałego minimum.",
     facts: [
       "Magazyn: Unit 19 Arterial Park, Rayleigh, Essex SS6 7FY",
       "13 mil od London Gateway, 16 mil od Tilbury, ok. 62 mile od Felixstowe",
-      "Składowanie palet od 3,50 £ + VAT tygodniowo, bez stałego minimum",
+      "Składowanie palet od 4,50 £ + VAT tygodniowo, bez stałego minimum",
       "Przyjęcie towaru i każda wysyłka rejestrowane w Mintsoft WMS",
       "Transport i odprawa celna w UK przez Arca Trade Group, członka BIFA",
       "Paczki do odbiorców B2C i palety do odbiorców B2B w całej Wielkiej Brytanii",
@@ -931,7 +931,7 @@ export const plGrowth: EnPage[] = [
       { q: "Czy z jednej wysyłki zbiorczej można obsłużyć odbiorców biznesowych i konsumentów?", a: "Tak. Z tego samego zapasu wysyłamy paczki do konsumentów przez krajowych przewoźników w UK i dostarczamy palety do klientów biznesowych. Każda wysyłka jest rejestrowana w Mintsoft WMS." },
       { q: "W jakim formacie przygotować plik adresowy odbiorców?", a: "Najlepiej sprawdza się plik CSV lub Excel z jednym wierszem na odbiorcę: nazwa, pełny adres w UK i ilość dla danego odbiorcy. Przed etykietowaniem sprawdzamy plik razem z Tobą." },
       { q: "Kto odprawia wysyłkę zbiorczą w brytyjskim urzędzie celnym i płaci VAT importowy?", a: "Towar odprawia importer w UK, który rozlicza VAT importowy i cło. Może to być producent z rejestracją VAT w UK, brytyjski odbiorca lub przedstawicielstwo celne przez Arca Trade Group, ustalone przed pierwszą wysyłką." },
-      { q: "Co dzieje się z towarem, który zostanie po dystrybucji?", a: "Pozostały towar zostaje w naszym magazynie w Rayleigh, zarejestrowany w Mintsoft WMS i gotowy do kolejnych zamówień. Składowanie palet zaczyna się od 3,50 £ + VAT za paletę tygodniowo, bez stałego minimum." },
+      { q: "Co dzieje się z towarem, który zostanie po dystrybucji?", a: "Pozostały towar zostaje w naszym magazynie w Rayleigh, zarejestrowany w Mintsoft WMS i gotowy do kolejnych zamówień. Składowanie palet zaczyna się od 4,50 £ + VAT za paletę tygodniowo, bez stałego minimum." },
       { q: "Czy mogę przetestować rynek UK z małą pierwszą wysyłką zbiorczą?", a: "Tak. Turecki producent tortilli zaczął od jednej palety i doszedł do sześciu kontenerów 40HC miesięcznie. LondraDepo jest partnerem logistycznym i nie kupuje ani nie sprzedaje Twojego towaru." },
     ],
     related: ["/pl/dystrybucja-uk", "/pl/fulfillment-ecommerce", "/pl/zapasy-buforowe-i-dostawy-uk", "/pl/odprawa-celna-uk", "/pl/studia-przypadkow/dystrybucja-tortilli-uk", "/pl/dystrybucja-probek-uk", "/pl/fulfillment-prezentow-firmowych-uk", "/pl/partner-magazynowy-dla-spedytorow-uk"],
@@ -943,16 +943,16 @@ export const plGrowth: EnPage[] = [
     modified: MODIFIED,
     serviceType: "Dystrybucja próbek w UK (w tym wysyłki premierowe)",
     title: "Dystrybucja próbek w UK i wysyłki premierowe",
-    description: "Wyślij próbki do UK jedną wysyłką zbiorczą, a my spakujemy imienne paczki z Twojej listy adresowej i roześlemy je w UK. Palety od 3,50 £ + VAT.",
+    description: "Wyślij próbki do UK jedną wysyłką zbiorczą, a my spakujemy imienne paczki z Twojej listy adresowej i roześlemy je w UK. Palety od 4,50 £ + VAT.",
     label: "Dystrybucja próbek w UK",
     eyebrow: "Wysyłki próbek i premiery produktów w UK",
     h1: "Dystrybucja próbek w Wielkiej Brytanii",
     lead:
-      "Zamiast nadawać setki osobnych paczek międzynarodowych, wysyłasz próbki do UK jedną wysyłką zbiorczą, a LondraDepo pakuje je i rozsyła do każdego odbiorcy z Twojej listy adresowej. Towar przechodzi odprawę celną w UK, przyjmujemy go i liczymy w magazynie w Rayleigh w Essex, a następnie etykietujemy i pakujemy paczka po paczce i przekazujemy krajowym przewoźnikom w UK. Pozostałe próbki zostają na stanie na kolejne zapytania, a Ty otrzymujesz raport dostaw z całej wysyłki. Składowanie zaczyna się od 3,50 £ + VAT za paletę tygodniowo, bez stałego minimum.",
+      "Zamiast nadawać setki osobnych paczek międzynarodowych, wysyłasz próbki do UK jedną wysyłką zbiorczą, a LondraDepo pakuje je i rozsyła do każdego odbiorcy z Twojej listy adresowej. Towar przechodzi odprawę celną w UK, przyjmujemy go i liczymy w magazynie w Rayleigh w Essex, a następnie etykietujemy i pakujemy paczka po paczce i przekazujemy krajowym przewoźnikom w UK. Pozostałe próbki zostają na stanie na kolejne zapytania, a Ty otrzymujesz raport dostaw z całej wysyłki. Składowanie zaczyna się od 4,50 £ + VAT za paletę tygodniowo, bez stałego minimum.",
     facts: [
       "Magazyn: Unit 19 Arterial Park, Rayleigh, Essex SS6 7FY",
       "13 mil od London Gateway, 16 mil od Tilbury, ok. 37 mil od centrum Londynu",
-      "Składowanie palet od 3,50 £ + VAT tygodniowo, bez stałego minimum",
+      "Składowanie palet od 4,50 £ + VAT tygodniowo, bez stałego minimum",
       "Stany i każda wysłana paczka rejestrowane w Mintsoft WMS",
       "Transport i odprawa celna w UK przez Arca Trade Group, członka BIFA",
       "Pozostałe próbki zostają na stanie na kolejne zapytania",
@@ -1036,16 +1036,16 @@ export const plGrowth: EnPage[] = [
     modified: MODIFIED,
     serviceType: "Fulfillment prezentów firmowych i materiałów promocyjnych",
     title: "Fulfillment prezentów firmowych i gadżetów w UK",
-    description: "Wyślij prezenty firmowe do UK jedną partią, a my skompletujemy zestawy, dołożymy kartki i doręczymy je odbiorcom w UK z raportem. Palety od 3,50 £ + VAT.",
+    description: "Wyślij prezenty firmowe do UK jedną partią, a my skompletujemy zestawy, dołożymy kartki i doręczymy je odbiorcom w UK z raportem. Palety od 4,50 £ + VAT.",
     label: "Fulfillment prezentów firmowych",
     eyebrow: "Fulfillment prezentów i materiałów promocyjnych w UK",
     h1: "Fulfillment prezentów firmowych w Wielkiej Brytanii",
     lead:
-      "Zamiast setek osobnych paczek międzynarodowych wysyłasz prezenty i materiały promocyjne do UK jedną partią. LondraDepo przyjmuje je i przelicza w Rayleigh w Essex, kompletuje zestawy, dokłada dostarczone przez Ciebie kartki lub wkładki, pakuje każdą przesyłkę i wysyła ją na adresy z Twojej listy w UK, a na koniec przekazuje raport doręczeń. Z jednego zapasu obsłużysz biura, klientów, pracowników i uczestników wydarzeń, a nadwyżki zostają w magazynie. Składowanie zaczyna się od 3,50 £ + VAT za paletę tygodniowo, bez stałego minimum.",
+      "Zamiast setek osobnych paczek międzynarodowych wysyłasz prezenty i materiały promocyjne do UK jedną partią. LondraDepo przyjmuje je i przelicza w Rayleigh w Essex, kompletuje zestawy, dokłada dostarczone przez Ciebie kartki lub wkładki, pakuje każdą przesyłkę i wysyła ją na adresy z Twojej listy w UK, a na koniec przekazuje raport doręczeń. Z jednego zapasu obsłużysz biura, klientów, pracowników i uczestników wydarzeń, a nadwyżki zostają w magazynie. Składowanie zaczyna się od 4,50 £ + VAT za paletę tygodniowo, bez stałego minimum.",
     facts: [
       "Magazyn: Unit 19 Arterial Park, Rayleigh, Essex SS6 7FY",
       "Ok. 37 mil od centrum Londynu; 13 mil od London Gateway, 16 mil od Tilbury",
-      "Składowanie palet od 3,50 £ + VAT tygodniowo, bez stałego minimum",
+      "Składowanie palet od 4,50 £ + VAT tygodniowo, bez stałego minimum",
       "Każde przyjęcie i każda wysyłka rejestrowane w Mintsoft WMS",
       "Transport i odprawa celna w UK przez Arca Trade Group, członka BIFA",
       "Kompletacja zestawów, pakowanie i dystrybucja w całej Wielkiej Brytanii",
@@ -1118,7 +1118,7 @@ export const plGrowth: EnPage[] = [
       { q: "Czy gwarantujecie doręczenie przed konkretną datą, np. przed świętami?", a: "Nie obiecujemy doręczenia na sztywną datę. Harmonogram planujemy razem z Tobą, biorąc pod uwagę termin dostawy towaru, liczbę zestawów i lokalizację odbiorców." },
       { q: "Czy jedna kampania może obejmować adresy domowe i dostawy do biur?", a: "Tak. Pojedyncze prezenty wysyłamy jako paczki przez krajowych przewoźników w UK, a większe ilości do biur lub obiektów eventowych mogą jechać na paletach z tego samego zapasu." },
       { q: "Kto odprawia zbiorczą wysyłkę prezentów przez brytyjskie cło?", a: "Partię odprawia importer w UK, który rozlicza VAT importowy i cło. Może to być Twoja firma z rejestracją VAT w UK lub brytyjski odbiorca, a Arca Trade Group może zapewnić przedstawicielstwo celne." },
-      { q: "Co dzieje się z pozostałymi prezentami i materiałami promocyjnymi po kampanii?", a: "Nadwyżki i zapasowe zestawy zostają w naszym magazynie w Essex, zarejestrowane w Mintsoft WMS, gotowe na dodatkowe wysyłki lub kolejną kampanię. Składowanie palet od 3,50 £ + VAT tygodniowo." },
+      { q: "Co dzieje się z pozostałymi prezentami i materiałami promocyjnymi po kampanii?", a: "Nadwyżki i zapasowe zestawy zostają w naszym magazynie w Essex, zarejestrowane w Mintsoft WMS, gotowe na dodatkowe wysyłki lub kolejną kampanię. Składowanie palet od 4,50 £ + VAT tygodniowo." },
     ],
     related: ["/pl/wysylka-zbiorcza-i-dystrybucja-uk", "/pl/dystrybucja-probek-uk", "/pl/fulfillment-ecommerce", "/pl/dystrybucja-uk", "/pl/skladowanie-palet", "/pl/odprawa-celna-uk"],
     quote: { label: "Poproś o wycenę fulfillmentu prezentów", service: "fulfilment" },
@@ -1129,16 +1129,16 @@ export const plGrowth: EnPage[] = [
     modified: MODIFIED,
     serviceType: "Partner magazynowy w UK dla spedytorów i dystrybutorów z Europy",
     title: "Partner magazynowy w UK dla spedytorów",
-    description: "Partner magazynowy w Essex dla spedytorów i dystrybutorów z Europy: przyjęcie FCL, LCL i drobnicy, składowanie, cross-docking i dostawy w UK. Od 3,50 £ + VAT.",
+    description: "Partner magazynowy w Essex dla spedytorów i dystrybutorów z Europy: przyjęcie FCL, LCL i drobnicy, składowanie, cross-docking i dostawy w UK. Od 4,50 £ + VAT.",
     label: "Partner magazynowy dla spedytorów",
     eyebrow: "Jeden partner w UK dla towarów Twoich klientów",
     h1: "Partner magazynowy w Wielkiej Brytanii dla spedytorów i dystrybutorów z Europy",
     lead:
-      "Spedytorzy, operatorzy drobnicy (groupage) i dystrybutorzy z Europy, którzy przewożą towary do UK, np. z Rotterdamu lub Antwerpii, mogą korzystać z LondraDepo jako partnera magazynowego po stronie brytyjskiej, w Rayleigh w hrabstwie Essex. Przyjmujemy kontenery FCL, przesyłki LCL i drobnicę, rozładowujemy, liczymy i sprawdzamy towar, składujemy go krótko lub na stałe, wykonujemy cross-docking i przekazujemy towar do dostawy w UK, a stany rejestrujemy w Mintsoft WMS. To Ty pozostajesz głównym kontaktem dla swojego klienta, a my działamy według Twoich dyspozycji. Składowanie palet zaczyna się od 3,50 £ + VAT za paletę tygodniowo, bez stałego minimum.",
+      "Spedytorzy, operatorzy drobnicy (groupage) i dystrybutorzy z Europy, którzy przewożą towary do UK, np. z Rotterdamu lub Antwerpii, mogą korzystać z LondraDepo jako partnera magazynowego po stronie brytyjskiej, w Rayleigh w hrabstwie Essex. Przyjmujemy kontenery FCL, przesyłki LCL i drobnicę, rozładowujemy, liczymy i sprawdzamy towar, składujemy go krótko lub na stałe, wykonujemy cross-docking i przekazujemy towar do dostawy w UK, a stany rejestrujemy w Mintsoft WMS. To Ty pozostajesz głównym kontaktem dla swojego klienta, a my działamy według Twoich dyspozycji. Składowanie palet zaczyna się od 4,50 £ + VAT za paletę tygodniowo, bez stałego minimum.",
     facts: [
       "Magazyn: Unit 19 Arterial Park, Rayleigh, Essex SS6 7FY",
       "13 mil od London Gateway, 16 mil od Tilbury, ok. 62 mile od Felixstowe",
-      "Składowanie palet od 3,50 £ + VAT tygodniowo, bez stałego minimum",
+      "Składowanie palet od 4,50 £ + VAT tygodniowo, bez stałego minimum",
       "Przyjęcia, stany i każde wydanie rejestrowane w Mintsoft WMS",
       "Odprawa celna w UK przez Arca Trade Group, operatora LondraDepo i członka BIFA",
       "Stawki za obsługę i składowanie oraz poziom usług uzgadniane na piśmie przed pierwszą przesyłką",
@@ -1151,7 +1151,7 @@ export const plGrowth: EnPage[] = [
         items: [
           { title: "Przyjęcie FCL, LCL i drobnicy", text: "Pełne kontenery, ładunki częściowe i przesyłki drobnicowe przyjmowane w naszym magazynie w Essex po wcześniejszym awizowaniu." },
           { title: "Rozładunek, liczenie i kontrola", text: "Rozładowujemy towar, liczymy kartony i palety według listy pakunkowej i zgłaszamy Ci każdą rozbieżność lub widoczne uszkodzenie." },
-          { title: "Składowanie krótko- i długoterminowe", text: "Towar przetrzymany kilka dni przed dalszą dostawą lub składowany na stałe, od 3,50 £ + VAT za paletę tygodniowo." },
+          { title: "Składowanie krótko- i długoterminowe", text: "Towar przetrzymany kilka dni przed dalszą dostawą lub składowany na stałe, od 4,50 £ + VAT za paletę tygodniowo." },
           { title: "Cross-docking i przekazanie do dostawy w UK", text: "Dzielimy przesyłki, w razie potrzeby przepaletyzowujemy je i przekazujemy do dostawy wskazanym przez Ciebie odbiorcom w UK." },
           { title: "Wgląd w stany w Mintsoft WMS", text: "Przyjęcia, stany magazynowe i wydania są rejestrowane w Mintsoft WMS, więc możesz rzetelnie raportować klientowi." },
           { title: "Odprawa celna przez Arca Trade Group", text: "Arca Trade Group, operator LondraDepo i członek BIFA, może złożyć zgłoszenie celne w UK, na zasadzie współpracy spedytor–spedytor." },

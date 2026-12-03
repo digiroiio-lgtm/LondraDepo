@@ -3,7 +3,7 @@ import type { EnPage } from "../en/types";
 /**
  * French versions of the three free tools (CBM calculator, storage cost calculator, container arrival planner),
  * translated from the English pages in src/content/en/growth.ts. Facts are limited to what the EN pages state:
- * the £3.50 + VAT pallet rate, road distances from SS6 7FY, Mintsoft WMS, Arca Trade Group freight and customs.
+ * the £4.50 + VAT pallet rate, road distances from SS6 7FY, Mintsoft WMS, Arca Trade Group freight and customs.
  * Estimates only, never a quote. Not a bonded warehouse, not at a port.
  */
 const MODIFIED = "2026-12-02";
@@ -21,13 +21,13 @@ export const frTools: EnPage[] = [
     eyebrow: "Outil gratuit",
     h1: "Calculateur CBM : cartons, palettes et conteneurs",
     lead:
-      "Le CBM (mètre cube) se calcule : longueur × largeur × hauteur en mètres, multipliées par le nombre de cartons. Un carton de 60 × 40 × 40 cm fait 0,096 m³, donc 100 cartons font 9,6 m³. Le calculateur gratuit de LondraDepo, entrepôt de Rayleigh (Essex) exploité par Arca Trade Group, estime palettes, poids et remplissage d'un conteneur 20ft, 40ft ou 40ft High Cube. Le stockage démarre à 3,50 £ HT par palette et par semaine.",
+      "Le CBM (mètre cube) se calcule : longueur × largeur × hauteur en mètres, multipliées par le nombre de cartons. Un carton de 60 × 40 × 40 cm fait 0,096 m³, donc 100 cartons font 9,6 m³. Le calculateur gratuit de LondraDepo, entrepôt de Rayleigh (Essex) exploité par Arca Trade Group, estime palettes, poids et remplissage d'un conteneur 20ft, 40ft ou 40ft High Cube. Le stockage démarre à 4,50 £ HT par palette et par semaine.",
     facts: [
       "CBM = longueur × largeur × hauteur (m) × nombre de cartons",
       "Palette UK 1200 × 1000 mm ; palette Euro 1200 × 800 mm",
       "Volume intérieur type : 20ft env. 33 m³, 40ft env. 67 m³, 40ft HC env. 76 m³",
       "Les centres logistiques Amazon UK limitent souvent les palettes à 1,8 m et environ 1 000 kg",
-      "Stockage à partir de 3,50 £ HT par palette et par semaine",
+      "Stockage à partir de 4,50 £ HT par palette et par semaine",
     ],
     sections: [
       {
@@ -44,7 +44,7 @@ export const frTools: EnPage[] = [
           ["Palettes estimées", "CBM total ÷ volume utile par palette : surface de la palette × (hauteur maximale − 0,15 m de socle) × 85 % de remplissage"],
           ["Poids par palette", "Poids total ÷ palettes estimées ; alerte au-delà de la limite habituelle de 1 000 kg"],
           ["Remplissage du conteneur", "CBM total en part du volume intérieur type : 20ft env. 33 m³, 40ft env. 67 m³, 40ft HC env. 76 m³"],
-          ["Stockage par semaine", "Palettes estimées × 3,50 £ HT"],
+          ["Stockage par semaine", "Palettes estimées × 4,50 £ HT"],
         ],
         note: "Estimations de planification. Le nombre réel de palettes dépend de l'ajustement des cartons, de leur résistance à l'empilement et des limites de hauteur à destination.",
       },
@@ -60,9 +60,9 @@ export const frTools: EnPage[] = [
         type: "links",
         h2: "Prochaines étapes",
         items: [
-          { href: "/fr/calculateur-cout-stockage", title: "Calculateur de coût de stockage", text: "Palettes × semaines à 3,50 £ HT, avec la TVA affichée.", tag: "Outil gratuit" },
+          { href: "/fr/calculateur-cout-stockage", title: "Calculateur de coût de stockage", text: "Palettes × semaines à 4,50 £ HT, avec la TVA affichée.", tag: "Outil gratuit" },
           { href: "/fr/planificateur-arrivee-conteneur", title: "Planificateur d'arrivée de conteneur", text: "Une checklist datée du port britannique jusqu'à notre entrepôt.", tag: "Outil gratuit" },
-          { href: "/fr/stockage-palettes-royaume-uni", title: "Stockage de palettes au Royaume-Uni", text: "Stockage de palettes à Rayleigh, Essex, à partir de 3,50 £ HT par semaine.", tag: "Guide" },
+          { href: "/fr/stockage-palettes-royaume-uni", title: "Stockage de palettes au Royaume-Uni", text: "Stockage de palettes à Rayleigh, Essex, à partir de 4,50 £ HT par semaine.", tag: "Guide" },
           { href: "/fr/demande-de-devis", title: "Demande de devis", text: "Envoyez votre liste de colisage et recevez un chiffrage personnalisé.", tag: "Guide" },
         ],
       },
@@ -79,7 +79,7 @@ export const frTools: EnPage[] = [
       { q: "Combien de CBM tiennent dans un conteneur 20ft ou 40ft ?", a: "Un conteneur 20ft a un volume intérieur type d'environ 33 m³, un 40ft d'environ 67 m³ et un 40ft High Cube d'environ 76 m³. En pratique, on charge moins, car les cartons remplissent rarement tous les interstices." },
       { q: "Combien de cartons tiennent sur une palette UK ?", a: "Cela dépend de la taille des cartons et de la limite de hauteur. Une palette UK mesure 1200 × 1000 mm ; à 1,8 m palette comprise, le calculateur considère qu'environ 85 % de l'espace au-dessus du socle est utilisable. Saisissez les dimensions de vos cartons pour voir l'estimation." },
       { q: "Quelle est la différence entre une palette UK et une palette Euro ?", a: "La palette standard UK mesure 1200 × 1000 mm, la palette Euro 1200 × 800 mm. Selon les consignes d'Amazon Freight pour le Royaume-Uni, la plupart des centres logistiques Amazon acceptent les deux, et LondraDepo reçoit et stocke les deux dans l'Essex." },
-      { q: "Le résultat du calculateur est-il un devis ?", a: "Non, c'est une estimation de planification. LondraDepo établit un devis pour la réception, la palettisation, le stockage à partir de 3,50 £ HT par palette et par semaine, et la livraison, une fois que nous connaissons votre liste de colisage." },
+      { q: "Le résultat du calculateur est-il un devis ?", a: "Non, c'est une estimation de planification. LondraDepo établit un devis pour la réception, la palettisation, le stockage à partir de 4,50 £ HT par palette et par semaine, et la livraison, une fois que nous connaissons votre liste de colisage." },
     ],
     related: ["/fr/calculateur-cout-stockage", "/fr/planificateur-arrivee-conteneur", "/fr/stockage-palettes-royaume-uni", "/fr/entrepot-royaume-uni", "/fr/logistique-3pl-royaume-uni", "/fr/demande-de-devis"],
     cta: { h2: "Transformez votre CBM en devis", text: "Envoyez-nous votre liste de colisage et nous chiffrerons le déchargement, la palettisation, le stockage et la livraison." },
@@ -92,14 +92,14 @@ export const frTools: EnPage[] = [
     modified: MODIFIED,
     title: "Calculateur de stockage de palettes au Royaume-Uni",
     description:
-      "Calculateur de coût de stockage de palettes au Royaume-Uni : palettes × semaines à 3,50 £ HT, TVA affichée, puis demandez un devis complet.",
+      "Calculateur de coût de stockage de palettes au Royaume-Uni : palettes × semaines à 4,50 £ HT, TVA affichée, puis demandez un devis complet.",
     label: "Calculateur de coût de stockage",
     eyebrow: "Outil gratuit",
     h1: "Calculateur de coût de stockage de palettes au Royaume-Uni",
     lead:
-      "Saisissez le nombre de palettes standard et de semaines, et le calculateur affiche votre coût de stockage au Royaume-Uni au tarif de départ publié par LondraDepo, exploité par Arca Trade Group : 3,50 £ HT par palette et par semaine. Par exemple, 10 palettes stockées pendant 4 semaines coûtent à partir de 140,00 £ HT, soit 168,00 £ avec la TVA à 20 %.",
+      "Saisissez le nombre de palettes standard et de semaines, et le calculateur affiche votre coût de stockage au Royaume-Uni au tarif de départ publié par LondraDepo, exploité par Arca Trade Group : 4,50 £ HT par palette et par semaine. Par exemple, 10 palettes stockées pendant 4 semaines coûtent à partir de 180,00 £ HT, soit 216,00 £ avec la TVA à 20 %.",
     facts: [
-      "Tarif utilisé : 3,50 £ HT par palette standard et par semaine",
+      "Tarif utilisé : 4,50 £ HT par palette standard et par semaine",
       "TVA affichée au taux normal britannique de 20 %",
       "Réception, manutention, préparation de commandes, préparation Amazon et livraison sont chiffrées séparément",
       "Entrepôt : Unit 19 Arterial Park, Rayleigh, Essex SS6 7FY",
@@ -114,7 +114,7 @@ export const frTools: EnPage[] = [
         type: "text",
         h2: "Comment l'estimation du stockage est-elle calculée ?",
         paras: [
-          "Le calculateur multiplie le nombre de palettes standard par le nombre de semaines et par notre tarif de départ de 3,50 £ HT par palette et par semaine, puis ajoute la TVA à 20 %. Il ne reprend que notre tarif publié : le montant est donc un prix de départ et non un devis définitif.",
+          "Le calculateur multiplie le nombre de palettes standard par le nombre de semaines et par notre tarif de départ de 4,50 £ HT par palette et par semaine, puis ajoute la TVA à 20 %. Il ne reprend que notre tarif publié : le montant est donc un prix de départ et non un devis définitif.",
           "La taille, la hauteur et le poids des palettes, la nature des produits, les conditions de stockage et la fréquence des mouvements peuvent modifier le tarif. Les palettes hors gabarit ou lourdes, et les marchandises nécessitant une manipulation particulière, sont chiffrées après examen des détails.",
         ],
       },
@@ -123,10 +123,10 @@ export const frTools: EnPage[] = [
         h2: "Exemples de coûts de stockage",
         head: ["Palettes × semaines", "Stockage (HT)", "Avec TVA à 20 %"],
         rows: [
-          ["5 × 4 semaines", "70,00 £", "84,00 £"],
-          ["10 × 4 semaines", "140,00 £", "168,00 £"],
-          ["20 × 4 semaines", "280,00 £", "336,00 £"],
-          ["50 × 12 semaines", "2 100,00 £", "2 520,00 £"],
+          ["5 × 4 semaines", "90,00 £", "108,00 £"],
+          ["10 × 4 semaines", "180,00 £", "216,00 £"],
+          ["20 × 4 semaines", "360,00 £", "432,00 £"],
+          ["50 × 12 semaines", "2 700,00 £", "3 240,00 £"],
         ],
         note: "Exemples de tarifs de départ pour des palettes standard. Les autres prestations sont chiffrées séparément.",
       },
@@ -145,11 +145,11 @@ export const frTools: EnPage[] = [
       },
     ],
     faqs: [
-      { q: "Combien coûte le stockage d'une palette au Royaume-Uni ?", a: "Chez LondraDepo, le stockage d'une palette standard commence à 3,50 £ HT par palette et par semaine. Par exemple, 10 palettes pendant 4 semaines commencent à 140,00 £ HT, soit 168,00 £ avec la TVA." },
+      { q: "Combien coûte le stockage d'une palette au Royaume-Uni ?", a: "Chez LondraDepo, le stockage d'une palette standard commence à 4,50 £ HT par palette et par semaine. Par exemple, 10 palettes pendant 4 semaines commencent à 180,00 £ HT, soit 216,00 £ avec la TVA." },
       { q: "Le résultat du calculateur est-il un prix final ?", a: "Non. C'est une estimation du tarif de départ pour des palettes standard. La taille des palettes, la nature des produits, la durée de stockage et l'activité peuvent modifier le total, et les autres prestations sont chiffrées séparément." },
       { q: "L'estimation inclut-elle la manutention et la livraison ?", a: "Non. La réception, le déchargement, la préparation de commandes, la préparation Amazon et la livraison sont chiffrés séparément, une fois que nous connaissons vos produits et vos volumes." },
       { q: "Comment obtenir un devis complet ?", a: "Utilisez le bouton sous le calculateur. Le nombre de palettes est transmis au formulaire de demande : vous n'ajoutez que vos coordonnées, vos produits et les prestations souhaitées." },
-      { q: "Le calculateur inclut-il la TVA ?", a: "Oui. Il affiche le coût de stockage hors TVA, puis ajoute la TVA au taux normal britannique de 20 %, pour que vous voyiez les deux montants. Par exemple, 10 palettes pendant 4 semaines coûtent 140,00 £ HT, soit 168,00 £ TVA comprise." },
+      { q: "Le calculateur inclut-il la TVA ?", a: "Oui. Il affiche le coût de stockage hors TVA, puis ajoute la TVA au taux normal britannique de 20 %, pour que vous voyiez les deux montants. Par exemple, 10 palettes pendant 4 semaines coûtent 180,00 £ HT, soit 216,00 £ TVA comprise." },
     ],
     related: ["/fr/tarifs-entreposage-royaume-uni", "/fr/stockage-palettes-royaume-uni", "/fr/calculateur-cbm-palettes", "/fr/planificateur-arrivee-conteneur", "/fr/demande-de-devis"],
     cta: { h2: "Transformez votre estimation en devis", text: "Envoyez-nous le nombre de palettes, la nature des produits et les prestations souhaitées ; nous chiffrerons le stockage, la manutention et la livraison pour votre activité." },
@@ -172,7 +172,7 @@ export const frTools: EnPage[] = [
       "Distances routières depuis Rayleigh : London Gateway 13 miles, Tilbury 16 miles, Felixstowe 62 miles",
       "Conteneurs FCL 20ft, 40ft et 40ft High Cube, et livraisons LCL acceptés",
       "Fret, transport et dédouanement disponibles via Arca Trade Group",
-      "Stockage à partir de 3,50 £ HT par palette et par semaine, ou cross-dock pour une livraison ultérieure",
+      "Stockage à partir de 4,50 £ HT par palette et par semaine, ou cross-dock pour une livraison ultérieure",
     ],
     sections: [
       {

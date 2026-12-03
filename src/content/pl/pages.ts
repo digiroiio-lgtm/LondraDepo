@@ -2,7 +2,7 @@ import type { EnPage } from "../en/types";
 
 /**
  * Polish pages (wave 1), rendered by EnPageView in Polish. Facts are limited to what the site already states
- * in EN/TR: address, road distances from SS6 7FY, the £3.50 + VAT pallet rate, Mintsoft WMS, Arca Trade Group
+ * in EN/TR: address, road distances from SS6 7FY, the £4.50 + VAT pallet rate, Mintsoft WMS, Arca Trade Group
  * freight and customs, BIFA membership, no fixed minimum, not a bonded warehouse. The team speaks English and
  * Turkish, so no page promises Polish-language service.
  */
@@ -16,16 +16,16 @@ export const plPages: EnPage[] = [
     kind: "home",
     modified: MODIFIED,
     title: "Magazyn i fulfillment w Wielkiej Brytanii",
-    description: "Magazyn 3PL w Essex pod Londynem: palety od 3,50 £ + VAT tygodniowo, rozładunek kontenerów, fulfillment e-commerce, Amazon FBA prep i dystrybucja w UK.",
+    description: "Magazyn 3PL w Essex pod Londynem: palety od 4,50 £ + VAT tygodniowo, rozładunek kontenerów, fulfillment e-commerce, Amazon FBA prep i dystrybucja w UK.",
     label: "Strona główna",
     eyebrow: "Magazyn w Wielkiej Brytanii dla firm z Polski i UE",
     h1: "Magazyn, fulfillment i dystrybucja w Wielkiej Brytanii",
     lead:
-      "LondraDepo to magazyn 3PL w Rayleigh w hrabstwie Essex, 13 mil od portu London Gateway i ok. 37 mil od centrum Londynu. Przyjmujemy Twój towar w Wielkiej Brytanii, składujemy go na paletach lub półkach, realizujemy zamówienia e-commerce i B2B oraz dostarczamy je w całym kraju. Dzięki temu sprzedajesz klientom w UK z lokalnego zapasu, bez zakładania własnego magazynu. Składowanie palet zaczyna się od 3,50 £ + VAT za paletę tygodniowo, bez stałego minimum.",
+      "LondraDepo to magazyn 3PL w Rayleigh w hrabstwie Essex, 13 mil od portu London Gateway i ok. 37 mil od centrum Londynu. Przyjmujemy Twój towar w Wielkiej Brytanii, składujemy go na paletach lub półkach, realizujemy zamówienia e-commerce i B2B oraz dostarczamy je w całym kraju. Dzięki temu sprzedajesz klientom w UK z lokalnego zapasu, bez zakładania własnego magazynu. Składowanie palet zaczyna się od 4,50 £ + VAT za paletę tygodniowo, bez stałego minimum.",
     facts: [
       "Magazyn: Unit 19 Arterial Park, Rayleigh, Essex SS6 7FY",
       "13 mil od London Gateway, 16 mil od Tilbury, ok. 62 mile od Felixstowe",
-      "Składowanie palet od 3,50 £ + VAT za paletę tygodniowo",
+      "Składowanie palet od 4,50 £ + VAT za paletę tygodniowo",
       "Bez stałego minimum: można zacząć od jednej palety testowej",
       "System WMS Mintsoft: stany magazynowe i zamówienia na bieżąco",
       `Transport i odprawa celna przez ${ARCA}`,
@@ -67,7 +67,7 @@ export const plPages: EnPage[] = [
     ],
     faqs: [
       { q: "Gdzie znajduje się magazyn LondraDepo?", a: "Magazyn znajduje się pod adresem Unit 19 Arterial Park, Rayleigh, Essex SS6 7FY: 13 mil od portu London Gateway, 16 mil od Tilbury i około 37 mil od centrum Londynu." },
-      { q: "Ile kosztuje składowanie palety w Wielkiej Brytanii?", a: "Składowanie palety zaczyna się od 3,50 £ + VAT tygodniowo. Przyjęcie towaru, kompletacja, opakowania i dostawa są wyceniane osobno, w zależności od produktu i wolumenu." },
+      { q: "Ile kosztuje składowanie palety w Wielkiej Brytanii?", a: "Składowanie palety zaczyna się od 4,50 £ + VAT tygodniowo. Przyjęcie towaru, kompletacja, opakowania i dostawa są wyceniane osobno, w zależności od produktu i wolumenu." },
       { q: "Czy jest minimalny wolumen?", a: "Nie ma stałego minimum. Wielu klientów zaczyna od jednej palety testowej, aby sprawdzić rynek brytyjski, a potem przechodzi na regularne dostawy palet i kontenerów." },
       { q: "Czy pomagacie w imporcie z Polski do Wielkiej Brytanii?", a: "Tak. Arca Trade Group, operator LondraDepo, organizuje transport z UE oraz brytyjskie zgłoszenie celne. Możesz też korzystać z własnego przewoźnika i agencji celnej, a od nas tylko z magazynu." },
       { q: "W jakim języku prowadzona jest obsługa?", a: "Zespół w Wielkiej Brytanii pracuje w języku angielskim i tureckim. Zapytania można wysyłać przez formularz po polsku lub po angielsku, a ofertę przygotowujemy po angielsku." },
@@ -81,17 +81,17 @@ export const plPages: EnPage[] = [
     serviceType: "Magazynowanie",
     modified: MODIFIED,
     title: "Magazyn w Wielkiej Brytanii: Essex pod Londynem",
-    description: "Magazyn w Wielkiej Brytanii w Essex: przyjęcie towaru, składowanie palet i kartonów, WMS Mintsoft, realizacja zamówień i dostawy w UK. Palety od 3,50 £ + VAT.",
+    description: "Magazyn w Wielkiej Brytanii w Essex: przyjęcie towaru, składowanie palet i kartonów, WMS Mintsoft, realizacja zamówień i dostawy w UK. Palety od 4,50 £ + VAT.",
     label: "Magazyn w Wielkiej Brytanii",
     eyebrow: "Magazynowanie w UK dla firm z zagranicy",
     h1: "Magazyn w Wielkiej Brytanii: przyjęcie, składowanie i wysyłka z Essex",
     lead:
-      "Magazyn w Wielkiej Brytanii pozwala trzymać zapas blisko klientów w UK i dostarczać zamówienia w krajowych terminach, bez wysyłania każdej paczki z Polski. LondraDepo przyjmuje towar w Rayleigh w Essex, składuje go na paletach lub półkach, prowadzi stany w systemie Mintsoft WMS, realizuje zamówienia B2B i e-commerce oraz organizuje dostawy w całym kraju. Składowanie zaczyna się od 3,50 £ + VAT za paletę tygodniowo.",
+      "Magazyn w Wielkiej Brytanii pozwala trzymać zapas blisko klientów w UK i dostarczać zamówienia w krajowych terminach, bez wysyłania każdej paczki z Polski. LondraDepo przyjmuje towar w Rayleigh w Essex, składuje go na paletach lub półkach, prowadzi stany w systemie Mintsoft WMS, realizuje zamówienia B2B i e-commerce oraz organizuje dostawy w całym kraju. Składowanie zaczyna się od 4,50 £ + VAT za paletę tygodniowo.",
     facts: [
       "Przyjęcie kontenerów FCL i LCL, palet i kartonów",
       "Składowanie na paletach lub półkach, raporty stanów",
       "Mintsoft WMS: stany i zamówienia na bieżąco",
-      "Palety od 3,50 £ + VAT tygodniowo, bez stałego minimum",
+      "Palety od 4,50 £ + VAT tygodniowo, bez stałego minimum",
       "Nie jesteśmy składem celnym: składujemy towar po odprawie",
     ],
     sections: [
@@ -118,7 +118,7 @@ export const plPages: EnPage[] = [
       },
     ],
     faqs: [
-      { q: "Ile kosztuje magazyn w Wielkiej Brytanii?", a: "Składowanie palety zaczyna się od 3,50 £ + VAT tygodniowo. Pozostałe pozycje, takie jak przyjęcie towaru, kompletacja i dostawa, wyceniamy według produktu i wolumenu." },
+      { q: "Ile kosztuje magazyn w Wielkiej Brytanii?", a: "Składowanie palety zaczyna się od 4,50 £ + VAT tygodniowo. Pozostałe pozycje, takie jak przyjęcie towaru, kompletacja i dostawa, wyceniamy według produktu i wolumenu." },
       { q: "Czy mogę zacząć od jednej palety?", a: "Tak. Nie ma stałego minimum, więc można zacząć od jednej palety testowej i zwiększać wolumen wraz ze sprzedażą w Wielkiej Brytanii." },
       { q: "Czy widzę stany magazynowe na bieżąco?", a: "Tak. Stany i zamówienia są prowadzone w systemie Mintsoft WMS, a regularne raporty pokazują, ile towaru jest w magazynie i co zostało wysłane." },
       { q: "Czy towar może przyjechać bez odprawy celnej?", a: "Nie. Nie jesteśmy składem celnym, więc towar przyjmujemy po brytyjskiej odprawie celnej. Odprawę może wykonać Arca Trade Group lub Twoja agencja celna." },
@@ -133,15 +133,15 @@ export const plPages: EnPage[] = [
     serviceType: "Logistyka kontraktowa (3PL)",
     modified: MODIFIED,
     title: "Magazyn 3PL w Wielkiej Brytanii (Essex)",
-    description: "Operator 3PL w UK: przyjęcie towaru, składowanie palet od 3,50 £ + VAT, kompletacja zamówień, fulfillment e-commerce i B2B, Amazon FBA prep i dostawy.",
+    description: "Operator 3PL w UK: przyjęcie towaru, składowanie palet od 4,50 £ + VAT, kompletacja zamówień, fulfillment e-commerce i B2B, Amazon FBA prep i dostawy.",
     label: "3PL w Wielkiej Brytanii",
     eyebrow: "Logistyka zewnętrzna w UK",
     h1: "Magazyn 3PL w Wielkiej Brytanii, Essex pod Londynem",
     lead:
-      "Operator 3PL (third-party logistics) przyjmuje Twój towar do swojego magazynu w Wielkiej Brytanii, składuje go, realizuje zamówienia e-commerce i B2B oraz dostarcza je w całym kraju. Ty sprzedajesz w UK, nie prowadząc własnego magazynu. LondraDepo jest operatorem 3PL w Rayleigh w Essex, 13 mil od London Gateway, prowadzonym przez Arca Trade Group, członka BIFA, który zapewnia też transport międzynarodowy i odprawę celną. Składowanie palet od 3,50 £ + VAT tygodniowo, bez stałego minimum.",
+      "Operator 3PL (third-party logistics) przyjmuje Twój towar do swojego magazynu w Wielkiej Brytanii, składuje go, realizuje zamówienia e-commerce i B2B oraz dostarcza je w całym kraju. Ty sprzedajesz w UK, nie prowadząc własnego magazynu. LondraDepo jest operatorem 3PL w Rayleigh w Essex, 13 mil od London Gateway, prowadzonym przez Arca Trade Group, członka BIFA, który zapewnia też transport międzynarodowy i odprawę celną. Składowanie palet od 4,50 £ + VAT tygodniowo, bez stałego minimum.",
     facts: [
       "Przyjęcie towaru i rozładunek kontenerów",
-      "Składowanie palet od 3,50 £ + VAT tygodniowo",
+      "Składowanie palet od 4,50 £ + VAT tygodniowo",
       "Kompletacja i pakowanie wyceniane za zamówienie",
       "E-commerce (Shopify, Amazon FBM), zamówienia B2B i Amazon FBA prep",
       "Mintsoft WMS: stany i zamówienia na bieżąco",
@@ -153,7 +153,7 @@ export const plPages: EnPage[] = [
         intro: "Oferta 3PL to zestaw pozycji, a nie jedna cena. Te pozycje zobaczysz u nas i u większości brytyjskich operatorów.",
         head: ["Pozycja", "Co obejmuje", "LondraDepo"],
         rows: [
-          ["Składowanie", "Miejsce zajmowane przez towar", "Od 3,50 £ + VAT za paletę tygodniowo"],
+          ["Składowanie", "Miejsce zajmowane przez towar", "Od 4,50 £ + VAT za paletę tygodniowo"],
           ["Przyjęcie towaru", "Rozładunek, liczenie, kontrola, rejestracja w WMS", "Za kontener, paletę lub karton"],
           ["Kompletacja i pakowanie (pick and pack)", "Pobranie produktów z półki i spakowanie zamówienia", "Za zamówienie i dodatkową sztukę"],
           ["Opakowania", "Kartony, koperty, wypełniacze", "Według kosztu lub Twoje opakowania"],
@@ -174,7 +174,7 @@ export const plPages: EnPage[] = [
     ],
     faqs: [
       { q: "Czym jest 3PL w Wielkiej Brytanii?", a: "Operator 3PL to firma, która przechowuje Twój towar w swoim magazynie w Wielkiej Brytanii i w Twoim imieniu przyjmuje dostawy, realizuje zamówienia i organizuje dostawy. Towar pozostaje Twoją własnością." },
-      { q: "Ile kosztuje 3PL w UK?", a: "Koszt składa się ze składowania, przyjęcia towaru, kompletacji, opakowań i transportu. W LondraDepo składowanie palety zaczyna się od 3,50 £ + VAT tygodniowo, a resztę wyceniamy według produktu i wolumenu." },
+      { q: "Ile kosztuje 3PL w UK?", a: "Koszt składa się ze składowania, przyjęcia towaru, kompletacji, opakowań i transportu. W LondraDepo składowanie palety zaczyna się od 4,50 £ + VAT tygodniowo, a resztę wyceniamy według produktu i wolumenu." },
       { q: "Czy obsługujecie jednocześnie e-commerce i B2B?", a: "Tak. Zamówienia z Shopify i Amazon FBM wysyłamy jako paczki, a zamówienia paletowe i kartonowe dla sklepów, hurtowni i warsztatów przygotowujemy z tego samego zapasu." },
       { q: "Czy usługa 3PL ma minimalny wolumen?", a: "Nie ma stałego minimum. Wielu klientów zaczyna od jednej palety testowej, a po ustabilizowaniu sprzedaży przechodzi na regularne dostawy palet i kontenerów." },
       { q: "Czy możecie zorganizować transport z Polski?", a: "Tak. Arca Trade Group, operator LondraDepo, organizuje transport drogowy, morski, lotniczy i kolejowy oraz brytyjskie zgłoszenie celne. Możesz też korzystać z własnego przewoźnika." },
@@ -187,15 +187,15 @@ export const plPages: EnPage[] = [
     kind: "service",
     serviceType: "Składowanie palet",
     modified: MODIFIED,
-    title: "Składowanie palet w UK od 3,50 £ tygodniowo",
-    description: "Składowanie palet w Essex pod Londynem od 3,50 £ + VAT za paletę tygodniowo: przyjęcie kontenerów i dostaw, bezpieczne składowanie, raporty i wysyłki B2B.",
+    title: "Składowanie palet w UK od 4,50 £ tygodniowo",
+    description: "Składowanie palet w Essex pod Londynem od 4,50 £ + VAT za paletę tygodniowo: przyjęcie kontenerów i dostaw, bezpieczne składowanie, raporty i wysyłki B2B.",
     label: "Składowanie palet",
     eyebrow: "Palety w Wielkiej Brytanii",
-    h1: "Składowanie palet w UK od 3,50 £ + VAT tygodniowo",
+    h1: "Składowanie palet w UK od 4,50 £ + VAT tygodniowo",
     lead:
-      "Składowanie palet w Wielkiej Brytanii rozlicza się zwykle za paletę tygodniowo. W LondraDepo stawka za standardową paletę zaczyna się od 3,50 £ + VAT tygodniowo i obejmuje samo składowanie; przyjęcie towaru, obsługa i kompletacja są wyceniane osobno. Przyjmujemy kontenery i dostawy częściowe w Rayleigh w Essex, prowadzimy stany w WMS i przygotowujemy palety do wysyłki do klientów B2B w całym kraju.",
+      "Składowanie palet w Wielkiej Brytanii rozlicza się zwykle za paletę tygodniowo. W LondraDepo stawka za standardową paletę zaczyna się od 4,50 £ + VAT tygodniowo i obejmuje samo składowanie; przyjęcie towaru, obsługa i kompletacja są wyceniane osobno. Przyjmujemy kontenery i dostawy częściowe w Rayleigh w Essex, prowadzimy stany w WMS i przygotowujemy palety do wysyłki do klientów B2B w całym kraju.",
     facts: [
-      "Od 3,50 £ + VAT za standardową paletę tygodniowo",
+      "Od 4,50 £ + VAT za standardową paletę tygodniowo",
       "Przyjęcie kontenerów i dostaw częściowych",
       "Regularne raporty stanów (Mintsoft WMS)",
       "Wysyłki paletowe B2B w całej Wielkiej Brytanii",
@@ -205,12 +205,12 @@ export const plPages: EnPage[] = [
       {
         type: "table",
         h2: "Przykładowe koszty składowania (tylko składowanie)",
-        intro: "Obliczenia według stawki 3,50 £ + VAT za paletę tygodniowo, bez przyjęcia towaru, obsługi i transportu.",
+        intro: "Obliczenia według stawki 4,50 £ + VAT za paletę tygodniowo, bez przyjęcia towaru, obsługi i transportu.",
         head: ["Liczba palet", "Tygodniowo (netto)", "4 tygodnie (netto)"],
         rows: [
-          ["5 palet", "17,50 £", "70,00 £"],
-          ["10 palet", "35,00 £", "140,00 £"],
-          ["20 palet", "70,00 £", "280,00 £"],
+          ["5 palet", "22,50 £", "90,00 £"],
+          ["10 palet", "45,00 £", "180,00 £"],
+          ["20 palet", "90,00 £", "360,00 £"],
         ],
         note: "Do kwot doliczany jest brytyjski VAT (20%). Ostateczna cena zależy od wymiarów, wagi i rotacji palet.",
       },
@@ -221,8 +221,8 @@ export const plPages: EnPage[] = [
       },
     ],
     faqs: [
-      { q: "Ile kosztuje składowanie palety w UK?", a: "W LondraDepo standardowa paleta kosztuje od 3,50 £ + VAT tygodniowo. Stawka obejmuje tylko składowanie; przyjęcie towaru, obsługa i transport są wyceniane osobno." },
-      { q: "Jak liczony jest koszt składowania?", a: "Koszt to liczba palet pomnożona przez liczbę tygodni i stawkę tygodniową. Przykładowo 10 palet przez 4 tygodnie to 140 £ netto za samo składowanie." },
+      { q: "Ile kosztuje składowanie palety w UK?", a: "W LondraDepo standardowa paleta kosztuje od 4,50 £ + VAT tygodniowo. Stawka obejmuje tylko składowanie; przyjęcie towaru, obsługa i transport są wyceniane osobno." },
+      { q: "Jak liczony jest koszt składowania?", a: "Koszt to liczba palet pomnożona przez liczbę tygodni i stawkę tygodniową. Przykładowo 10 palet przez 4 tygodnie to 180 £ netto za samo składowanie." },
       { q: "Czy przyjmujecie kontenery z paletami?", a: "Tak. Przyjmujemy kontenery FCL i LCL oraz dostawy częściowe, liczymy towar, sprawdzamy widoczne uszkodzenia i rejestrujemy go w systemie WMS." },
       { q: "Czy mogę wysyłać palety do moich klientów w UK?", a: "Tak. Przygotowujemy palety i kartony do wysyłki do sklepów, hurtowni i warsztatów w całej Wielkiej Brytanii, z dokumentacją wydania." },
       { q: "Czy jest minimalna liczba palet?", a: "Nie ma stałego minimum. Można zacząć od jednej palety, a wolumen zwiększać lub zmniejszać zależnie od sprzedaży i sezonu." },
@@ -265,7 +265,7 @@ export const plPages: EnPage[] = [
     faqs: [
       { q: "Czym jest fulfillment e-commerce?", a: "To realizacja zamówień ze sklepu internetowego przez operatora logistycznego: przyjęcie zamówienia, kompletacja, pakowanie, wysyłka i obsługa zwrotów, z zapasu składowanego w jego magazynie." },
       { q: "Jakie platformy obsługujecie?", a: "Zamówienia z Shopify, Amazon FBM i innych kanałów trafiają do systemu Mintsoft WMS, z którego realizujemy wysyłki i odsyłamy status do sklepu." },
-      { q: "Ile kosztuje fulfillment w UK?", a: "Koszt składa się ze składowania (od 3,50 £ + VAT za paletę tygodniowo), opłaty za kompletację zamówienia, opakowań i transportu. Wycenę przygotowujemy według liczby zamówień i produktów." },
+      { q: "Ile kosztuje fulfillment w UK?", a: "Koszt składa się ze składowania (od 4,50 £ + VAT za paletę tygodniowo), opłaty za kompletację zamówienia, opakowań i transportu. Wycenę przygotowujemy według liczby zamówień i produktów." },
       { q: "Czy obsługujecie zwroty od klientów?", a: "Tak. Zwrócone produkty sprawdzamy, rejestrujemy w systemie i zgodnie z Twoimi zasadami przywracamy do sprzedaży lub odkładamy." },
       { q: "Czy mogę zacząć od małej liczby zamówień?", a: "Tak. Nie ma stałego minimum; wiele sklepów zaczyna od kilku palet zapasu i kilkudziesięciu zamówień miesięcznie, a potem zwiększa wolumen." },
     ],
@@ -308,7 +308,7 @@ export const plPages: EnPage[] = [
       { q: "Dlaczego trzymać zapas poza Amazon?", a: "Trzymając część zapasu w naszym magazynie, uzupełniasz stany w Amazon partiami, ograniczasz opłaty za długie składowanie w FBA i możesz obsługiwać inne kanały z tego samego towaru." },
       { q: "Jak daleko jest magazyn od centrów Amazon?", a: "Magazyn w Rayleigh jest około 16 mil od centrum Amazon LCY2 w Tilbury, a dostawy organizujemy do centrów wskazanych w planie wysyłki." },
       { q: "Czy realizujecie też zamówienia Amazon FBM?", a: "Tak. Zamówienia Amazon FBM możemy wysyłać bezpośrednio z naszego magazynu do klientów w Wielkiej Brytanii, obok przygotowania towaru do FBA." },
-      { q: "Ile kosztuje FBA prep?", a: "Koszt zależy od liczby sztuk, rodzaju etykietowania i pakowania. Składowanie zapasu zaczyna się od 3,50 £ + VAT za paletę tygodniowo; resztę wyceniamy według Twojego planu." },
+      { q: "Ile kosztuje FBA prep?", a: "Koszt zależy od liczby sztuk, rodzaju etykietowania i pakowania. Składowanie zapasu zaczyna się od 4,50 £ + VAT za paletę tygodniowo; resztę wyceniamy według Twojego planu." },
     ],
     related: ["/pl/fulfillment-ecommerce", "/pl/magazyn-w-wielkiej-brytanii", "/pl/zapytanie-ofertowe"],
     quote: { label: "Poproś o wycenę Amazon prep", service: "amazon-prep" },
@@ -318,15 +318,15 @@ export const plPages: EnPage[] = [
     kind: "service",
     serviceType: "Cennik magazynowania i fulfillmentu",
     modified: MODIFIED,
-    title: "Cennik magazynowania w UK 2026: palety od 3,50 £",
-    description: "Cennik magazynowania i fulfillmentu w Wielkiej Brytanii: składowanie palet od 3,50 £ + VAT tygodniowo, przykłady dla 5, 10 i 20 palet oraz pozycje oferty 3PL.",
+    title: "Cennik magazynowania w UK 2026: palety od 4,50 £",
+    description: "Cennik magazynowania i fulfillmentu w Wielkiej Brytanii: składowanie palet od 4,50 £ + VAT tygodniowo, przykłady dla 5, 10 i 20 palet oraz pozycje oferty 3PL.",
     label: "Cennik",
     eyebrow: "Ceny magazynowania w UK",
     h1: "Cennik magazynowania w Wielkiej Brytanii 2026",
     lead:
-      "Koszt magazynu w Wielkiej Brytanii składa się z kilku pozycji: składowania, przyjęcia towaru, kompletacji, opakowań i transportu. W LondraDepo publikujemy stawkę za składowanie: od 3,50 £ + VAT za standardową paletę tygodniowo, bez stałego minimum. Pozostałe pozycje wyceniamy według Twojego produktu i wolumenu, każdą osobno, aby oferta była przejrzysta.",
+      "Koszt magazynu w Wielkiej Brytanii składa się z kilku pozycji: składowania, przyjęcia towaru, kompletacji, opakowań i transportu. W LondraDepo publikujemy stawkę za składowanie: od 4,50 £ + VAT za standardową paletę tygodniowo, bez stałego minimum. Pozostałe pozycje wyceniamy według Twojego produktu i wolumenu, każdą osobno, aby oferta była przejrzysta.",
     facts: [
-      "Składowanie: od 3,50 £ + VAT za paletę tygodniowo",
+      "Składowanie: od 4,50 £ + VAT za paletę tygodniowo",
       "Bez stałego minimum",
       "Każda pozycja wyceniana osobno",
       "Do cen doliczany jest brytyjski VAT (20%)",
@@ -337,9 +337,9 @@ export const plPages: EnPage[] = [
         h2: "Przykłady: samo składowanie",
         head: ["Palety", "Tygodniowo (netto)", "Miesięcznie, 4 tygodnie (netto)"],
         rows: [
-          ["5", "17,50 £", "70,00 £"],
-          ["10", "35,00 £", "140,00 £"],
-          ["20", "70,00 £", "280,00 £"],
+          ["5", "22,50 £", "90,00 £"],
+          ["10", "45,00 £", "180,00 £"],
+          ["20", "90,00 £", "360,00 £"],
         ],
         note: "Bez przyjęcia towaru, obsługi i transportu. Ostateczna cena zależy od wymiarów, wagi i rotacji.",
       },
@@ -348,7 +348,7 @@ export const plPages: EnPage[] = [
         h2: "Pozycje w ofercie magazynu 3PL",
         head: ["Pozycja", "Jak jest wyceniana"],
         rows: [
-          ["Składowanie", "Za paletę tygodniowo (od 3,50 £ + VAT)"],
+          ["Składowanie", "Za paletę tygodniowo (od 4,50 £ + VAT)"],
           ["Przyjęcie towaru", "Za kontener, paletę lub karton"],
           ["Kompletacja (pick and pack)", "Za zamówienie i dodatkową sztukę"],
           ["Opakowania", "Według kosztu lub Twoje opakowania"],
@@ -358,7 +358,7 @@ export const plPages: EnPage[] = [
       },
     ],
     faqs: [
-      { q: "Ile kosztuje magazyn w Wielkiej Brytanii miesięcznie?", a: "Samo składowanie 10 palet przez 4 tygodnie kosztuje 140 £ netto przy stawce 3,50 £ + VAT za paletę tygodniowo. Do tego dochodzą przyjęcie towaru, obsługa i transport." },
+      { q: "Ile kosztuje magazyn w Wielkiej Brytanii miesięcznie?", a: "Samo składowanie 10 palet przez 4 tygodnie kosztuje 180 £ netto przy stawce 4,50 £ + VAT za paletę tygodniowo. Do tego dochodzą przyjęcie towaru, obsługa i transport." },
       { q: "Czy ceny zawierają VAT?", a: "Nie. Ceny podajemy netto, a do faktur doliczany jest brytyjski VAT w wysokości 20%, zgodnie z przepisami w Wielkiej Brytanii." },
       { q: "Dlaczego nie publikujecie wszystkich cen?", a: "Koszt przyjęcia towaru, kompletacji i transportu zależy od produktu, opakowania i wolumenu. Dlatego publikujemy stawkę składowania, a pozostałe pozycje wyceniamy indywidualnie." },
       { q: "Czy jest minimalna kwota zamówienia?", a: "Nie ma stałego minimum. Płacisz za faktycznie zajęte miejsce i wykonane usługi, więc możesz zacząć od jednej palety testowej." },
@@ -383,7 +383,7 @@ export const plPages: EnPage[] = [
       "Transport: drogowy (UK–Europa, drobnica i całe ładunki), morski, lotniczy, kolejowy",
       "Brytyjskie zgłoszenia celne przez zespół celny Arca Trade Group",
       "Przyjęcie kontenerów FCL i LCL w Rayleigh, SS6 7FY",
-      "Składowanie palet od 3,50 £ + VAT tygodniowo",
+      "Składowanie palet od 4,50 £ + VAT tygodniowo",
       "Nie jesteśmy składem celnym: składujemy po odprawie",
     ],
     sections: [
@@ -396,7 +396,7 @@ export const plPages: EnPage[] = [
           ["Brytyjskie zgłoszenie celne", "Zespół celny Arca Trade Group lub Twoja agencja", "Pomoc w kodach towarowych i pochodzeniu"],
           ["Importer, GB EORI, cło i VAT importowy", "Importer (zwykle Ty)", "LondraDepo nie staje się automatycznie importerem"],
           ["Zgodność produktu i oznakowanie", "Importer / właściciel marki", "Możemy doradzić operacyjnie"],
-          ["Rozładunek, składowanie, fulfillment, dystrybucja", "LondraDepo", "Składowanie od 3,50 £ + VAT za paletę tygodniowo"],
+          ["Rozładunek, składowanie, fulfillment, dystrybucja", "LondraDepo", "Składowanie od 4,50 £ + VAT za paletę tygodniowo"],
         ],
       },
       {
@@ -421,17 +421,17 @@ export const plPages: EnPage[] = [
     serviceType: "Magazynowanie dla firm z Polski",
     modified: MODIFIED,
     title: "Magazyn w UK dla polskich firm i producentów",
-    description: "Jak polskie firmy sprzedają w Wielkiej Brytanii po Brexicie: transport z Polski, odprawa, magazyn w Essex, fulfillment i dystrybucja. Palety od 3,50 £ + VAT.",
+    description: "Jak polskie firmy sprzedają w Wielkiej Brytanii po Brexicie: transport z Polski, odprawa, magazyn w Essex, fulfillment i dystrybucja. Palety od 4,50 £ + VAT.",
     label: "Dla firm z Polski",
     eyebrow: "Polscy producenci, eksporterzy i sklepy internetowe",
     h1: "Magazyn w Wielkiej Brytanii dla polskich firm",
     lead:
-      "Polskie firmy, które sprzedają do Wielkiej Brytanii, po Brexicie muszą liczyć się z odprawą celną każdej przesyłki. Zamiast wysyłać każde zamówienie z Polski, możesz raz przewieźć towar w większej partii, odprawić go i trzymać w magazynie w UK, a stamtąd dostarczać klientom w krajowych terminach. LondraDepo w Rayleigh w Essex przyjmuje dostawy z Polski i UE, składuje je od 3,50 £ + VAT za paletę tygodniowo i realizuje zamówienia B2B oraz e-commerce.",
+      "Polskie firmy, które sprzedają do Wielkiej Brytanii, po Brexicie muszą liczyć się z odprawą celną każdej przesyłki. Zamiast wysyłać każde zamówienie z Polski, możesz raz przewieźć towar w większej partii, odprawić go i trzymać w magazynie w UK, a stamtąd dostarczać klientom w krajowych terminach. LondraDepo w Rayleigh w Essex przyjmuje dostawy z Polski i UE, składuje je od 4,50 £ + VAT za paletę tygodniowo i realizuje zamówienia B2B oraz e-commerce.",
     facts: [
       "Jedna odprawa dla całej partii zamiast wielu małych przesyłek",
       "Transport drogowy UK–Europa (drobnica i całe ładunki) przez Arca Trade Group",
       "Magazyn 13 mil od London Gateway, ok. 37 mil od centrum Londynu",
-      "Palety od 3,50 £ + VAT tygodniowo, bez stałego minimum",
+      "Palety od 4,50 £ + VAT tygodniowo, bez stałego minimum",
       "Obsługa w języku angielskim i tureckim",
     ],
     sections: [
@@ -460,7 +460,7 @@ export const plPages: EnPage[] = [
       { q: "Dlaczego polskiej firmie opłaca się magazyn w UK?", a: "Po Brexicie każda przesyłka z Polski wymaga odprawy. Wysyłając większą partię i trzymając zapas w UK, odprawiasz towar raz, a klientom dostarczasz szybciej i taniej z lokalnego magazynu." },
       { q: "Czy muszę mieć firmę w Wielkiej Brytanii?", a: "Nie zawsze. Wiele firm z UE importuje do UK jako firma zagraniczna z numerem GB EORI. Szczegóły dotyczące VAT i roli importera warto sprawdzić z doradcą podatkowym." },
       { q: "Jak dostarczyć towar z Polski do magazynu?", a: "Arca Trade Group organizuje transport drogowy z Europy (drobnicę i całe ładunki) oraz odprawę celną. Możesz też korzystać z własnego przewoźnika." },
-      { q: "Ile kosztuje składowanie?", a: "Składowanie palety zaczyna się od 3,50 £ + VAT tygodniowo, bez stałego minimum. Przyjęcie towaru, kompletację i transport wyceniamy według Twojego produktu i wolumenu." },
+      { q: "Ile kosztuje składowanie?", a: "Składowanie palety zaczyna się od 4,50 £ + VAT tygodniowo, bez stałego minimum. Przyjęcie towaru, kompletację i transport wyceniamy według Twojego produktu i wolumenu." },
       { q: "Czy mogę napisać po polsku?", a: "Tak, formularz zapytania przyjmuje opis po polsku. Zespół w Wielkiej Brytanii pracuje w języku angielskim i tureckim, więc ofertę i dalszą komunikację prowadzimy po angielsku." },
     ],
     related: ["/pl/import-do-wielkiej-brytanii", "/pl/magazyn-w-wielkiej-brytanii", "/pl/fulfillment-ecommerce", "/pl/zapytanie-ofertowe"],

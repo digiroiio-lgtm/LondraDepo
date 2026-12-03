@@ -15,9 +15,9 @@ const WHATSAPP = "https://wa.me/447554195190?text=Merhaba%2C%20İngiltere%20depo
 const TEL = "tel:+447554195190";
 
 export const metadata: Metadata = {
-  title: "İngiltere Depo Fiyatları 2026 ve Teklif: Palet £3,50 | LondraDepo",
+  title: "İngiltere Depo Fiyatları 2026 ve Teklif: Palet £4,50 | LondraDepo",
   description:
-    "İngiltere'de standart palet depolama haftalık £3,50 + KDV'den başlar. Elleçleme, yükleme, yeniden paletleme, gümrükleme ve fulfillment için özel teklif alın.",
+    "İngiltere'de standart palet depolama haftalık £4,50 + KDV'den başlar. Elleçleme, yükleme, yeniden paletleme, gümrükleme ve fulfillment için özel teklif alın.",
   keywords: [
     "ingiltere depo fiyatları",
     "uk depo fiyatı",
@@ -33,8 +33,8 @@ export const metadata: Metadata = {
   ],
   alternates: trAlternates("/ingiltere-depo-fiyatlari"),
   openGraph: {
-    title: "İngiltere Depo Fiyatları 2026 ve Teklif: Palet £3,50 | LondraDepo",
-    description: "Palet depolama haftalık £3,50 + KDV'den. Mal kabul, pick & pack, ambalaj ve kargo kalem kalem nasıl fiyatlanır?",
+    title: "İngiltere Depo Fiyatları 2026 ve Teklif: Palet £4,50 | LondraDepo",
+    description: "Palet depolama haftalık £4,50 + KDV'den. Mal kabul, pick & pack, ambalaj ve kargo kalem kalem nasıl fiyatlanır?",
     url: `${SITE_URL}/ingiltere-depo-fiyatlari`,
     siteName: "LondraDepo.com",
     ...ogLocale("tr"),
@@ -182,11 +182,11 @@ const scenarios = [
 const faqs = [
   {
     q: "İngiltere depo fiyatları nasıl hesaplanır?",
-    a: "Standart palet depolama başlangıç ücretimiz palet başına haftalık £3,50 + KDV'dir. Palet ölçüsü, stok süresi, ürün türü ve ihtiyaç duyulan elleçleme, yükleme, yeniden paletleme, gümrükleme veya fulfillment hizmetleri toplam teklifi etkiler.",
+    a: "Standart palet depolama başlangıç ücretimiz palet başına haftalık £4,50 + KDV'dir. Palet ölçüsü, stok süresi, ürün türü ve ihtiyaç duyulan elleçleme, yükleme, yeniden paletleme, gümrükleme veya fulfillment hizmetleri toplam teklifi etkiler.",
   },
   {
     q: "Palet depolama İngiltere'de ne kadar?",
-    a: "Standart palet için başlangıç depolama fiyatı haftalık £3,50 + KDV'dir. Örneğin 10 standart paletin 4 haftalık yalnızca depolama başlangıç bedeli £140 + KDV olur. Ek işlemler ayrıca tekliflendirilir.",
+    a: "Standart palet için başlangıç depolama fiyatı haftalık £4,50 + KDV'dir. Örneğin 10 standart paletin 4 haftalık yalnızca depolama başlangıç bedeli £180 + KDV olur. Ek işlemler ayrıca tekliflendirilir.",
   },
   {
     q: "Pick & pack hizmeti İngiltere'de ne kadar tutar?",
@@ -225,11 +225,11 @@ export default function IngiltereDepoFiyatlari() {
               <span className="text-[#d62839]">2026</span>: Kalem Kalem Maliyet
             </h1>
             <p className="text-slate-300 text-lg leading-relaxed max-w-3xl mb-4">
-              Standart palet depolama haftalık £3,50 + KDV&apos;den başlar. Mal kabul, pick &amp; pack, ambalaj ve kargo ise
+              Standart palet depolama haftalık £4,50 + KDV&apos;den başlar. Mal kabul, pick &amp; pack, ambalaj ve kargo ise
               ürününüze ve hacminize göre ayrı fiyatlanır. Bu sayfa her kalemin neyi kapsadığını ve teklifin nasıl hesaplandığını gösterir.
             </p>
             <div className="bg-white/10 border border-white/20 rounded-xl p-4 mb-8 text-sm text-slate-300 max-w-2xl">
-              <strong className="text-white">Not:</strong> Standart palet depolama <strong className="text-white">£3,50 + KDV / palet / hafta</strong> başlangıç fiyatıyla sunulur.
+              <strong className="text-white">Not:</strong> Standart palet depolama <strong className="text-white">£4,50 + KDV / palet / hafta</strong> başlangıç fiyatıyla sunulur.
               Elleçleme, indirme-bindirme, yeniden paletleme, yük sıralaması değişikliği,
               gümrükleme ve diğer operasyonlar sevkiyata göre ayrıca fiyatlandırılır.
             </div>
@@ -349,9 +349,9 @@ export default function IngiltereDepoFiyatlari() {
           <div className="max-w-4xl mx-auto">
             <h2 className="text-2xl font-extrabold text-[#0b2545] mb-5">5, 10 ve 20 Palet İçin Örnek Depolama Hesabı</h2>
             <p className="text-slate-600 leading-relaxed mb-4">
-              Standart palet başına haftalık £3,50 + KDV başlangıç fiyatıyla dört haftalık
-              yalnızca depolama örneği: 5 palet £70 + KDV, 10 palet £140 + KDV,
-              20 palet £280 + KDV. Bunlar sabit nihai teklif değil, başlangıç fiyatıyla
+              Standart palet başına haftalık £4,50 + KDV başlangıç fiyatıyla dört haftalık
+              yalnızca depolama örneği: 5 palet £90 + KDV, 10 palet £180 + KDV,
+              20 palet £360 + KDV. Bunlar sabit nihai teklif değil, başlangıç fiyatıyla
               hesaplanan örneklerdir.
             </p>
             <p className="text-slate-600 leading-relaxed mb-4">
@@ -404,7 +404,7 @@ export default function IngiltereDepoFiyatlari() {
             </div>
           </div>
         </section>
-        <QuoteForm formId="tr_inline_quote" heading="Size Özel Depo Fiyatı Alın" intro="Ürün türünüzü, yaklaşık palet veya koli sayınızı ve ihtiyacınız olan hizmetleri yazın; ekibimiz size özel teklif hazırlasın. Standart palet depolama haftalık £3,50 + KDV'den başlar." presetServices={["Depolama"]} />
+        <QuoteForm formId="tr_inline_quote" heading="Size Özel Depo Fiyatı Alın" intro="Ürün türünüzü, yaklaşık palet veya koli sayınızı ve ihtiyacınız olan hizmetleri yazın; ekibimiz size özel teklif hazırlasın. Standart palet depolama haftalık £4,50 + KDV'den başlar." presetServices={["Depolama"]} />
       </main>
       <Footer />
       <StickyWhatsappCta />

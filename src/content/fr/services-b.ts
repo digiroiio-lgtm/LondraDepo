@@ -31,13 +31,13 @@ export const frServicesB: EnPage[] = [
     label: "Fulfillment Royaume-Uni",
     eyebrow: "Fulfillment · Entrepôt au Royaume-Uni",
     h1: "Fulfillment au Royaume-Uni pour marques importées",
-    lead: "Le fulfillment au Royaume-Uni consiste à stocker vos produits dans un entrepôt britannique, puis à faire prélever, emballer et expédier chaque commande client pour vous. LondraDepo, qui est exploité par Arca Trade Group, assure ce service depuis son entrepôt de Rayleigh, Essex, pour les marques qui importent au Royaume-Uni : picking, emballage, préparation Amazon FBA, commandes multicanaux et retours. Le stockage des palettes commence à 3,50 £ HT par palette et par semaine.",
+    lead: "Le fulfillment au Royaume-Uni consiste à stocker vos produits dans un entrepôt britannique, puis à faire prélever, emballer et expédier chaque commande client pour vous. LondraDepo, qui est exploité par Arca Trade Group, assure ce service depuis son entrepôt de Rayleigh, Essex, pour les marques qui importent au Royaume-Uni : picking, emballage, préparation Amazon FBA, commandes multicanaux et retours. Le stockage des palettes commence à 4,50 £ HT par palette et par semaine.",
     facts: [
       "Entrepôt : Unit 19 Arterial Park, Rayleigh, Essex SS6 7FY",
       "Commandes Shopify, Amazon FBM et autres canaux depuis le même stock",
       "Stock géré dans Mintsoft WMS",
       "Préparation Amazon FBA comme processus distinct",
-      "Stockage à partir de 3,50 £ HT par palette et par semaine",
+      "Stockage à partir de 4,50 £ HT par palette et par semaine",
       "Aucun minimum de stock fixe",
     ],
     sections: [
@@ -59,7 +59,7 @@ export const frServicesB: EnPage[] = [
       { q: "Qu'est-ce que le fulfillment au Royaume-Uni ?", a: "C'est le processus qui consiste à prélever, emballer et expédier les commandes clients depuis un entrepôt britannique. Nous stockons vos produits dans notre entrepôt de Rayleigh, Essex, préparons les commandes et les envoyons à vos clients." },
       { q: "Proposez-vous la préparation Amazon FBA ?", a: "Oui. Dans le cadre de notre service de préparation Amazon, nous rendons vos produits conformes aux exigences FBA, nous les étiquetons et nous les expédions vers le centre de traitement Amazon au Royaume-Uni. Le détail du service figure sur la page dédiée à la préparation Amazon FBA." },
       { q: "Existe-t-il un minimum de stock pour le fulfillment ?", a: "Non, il n'existe pas de minimum de stock fixe. Nous proposons des solutions flexibles, adaptées à vos besoins et à votre volume d'activité. Vous pouvez donc commencer avec une quantité limitée et développer votre activité au Royaume-Uni au fil de vos ventes." },
-      { q: "Combien coûte le fulfillment au Royaume-Uni ?", a: "Le stockage commence à 3,50 £ HT par palette et par semaine. La réception des marchandises, le picking et l'emballage, les matériaux, la livraison et les retours sont chiffrés selon vos produits, votre volume de commandes mensuel et le nombre moyen d'articles par commande." },
+      { q: "Combien coûte le fulfillment au Royaume-Uni ?", a: "Le stockage commence à 4,50 £ HT par palette et par semaine. La réception des marchandises, le picking et l'emballage, les matériaux, la livraison et les retours sont chiffrés selon vos produits, votre volume de commandes mensuel et le nombre moyen d'articles par commande." },
     ],
     related: ["/fr/preparation-de-commandes", "/fr/logistique-ecommerce-royaume-uni", "/fr/preparation-amazon-fba-royaume-uni", "/fr/stockage-palettes-royaume-uni", "/fr/tarifs-entreposage-royaume-uni", "/fr/entrepot-royaume-uni"],
     quote: { label: "Demander un devis fulfillment", service: "fulfilment" },
@@ -211,7 +211,7 @@ export const frServicesB: EnPage[] = [
         h2: "Comment nous gérons la partie Amazon depuis Essex",
         paras: [
           "Nous réceptionnons votre stock, le vérifions avec le plan d'expédition, apposons les étiquettes FNSKU et de cartons, et constituons les palettes aux limites de dimensions, de hauteur et de poids d'Amazon. Les cartons ou palettes préparés sont ensuite envoyés par transporteur colis ou palettes vers le centre de traitement attribué par Amazon, et nous assurons le suivi du check-in après l'expédition.",
-          "Tout votre stock ne doit pas partir chez Amazon en une seule fois. Vous pouvez conserver le solde dans notre entrepôt à partir de 3,50 £ HT par palette et par semaine, et envoyer les lots suivants au fur et à mesure de la vente de votre stock Amazon, ce qui permet de ne pas payer de frais de stockage Amazon sur les unités à faible rotation. Si Amazon répartit un plan d'expédition entre plusieurs centres, nous étiquetons et envoyons chaque partie séparément.",
+          "Tout votre stock ne doit pas partir chez Amazon en une seule fois. Vous pouvez conserver le solde dans notre entrepôt à partir de 4,50 £ HT par palette et par semaine, et envoyer les lots suivants au fur et à mesure de la vente de votre stock Amazon, ce qui permet de ne pas payer de frais de stockage Amazon sur les unités à faible rotation. Si Amazon répartit un plan d'expédition entre plusieurs centres, nous étiquetons et envoyons chaque partie séparément.",
         ],
       },
       {
@@ -231,7 +231,7 @@ export const frServicesB: EnPage[] = [
       { q: "Quelles places de marché Amazon desservez-vous ?", a: "Notre principal domaine d'intervention est la préparation et l'expédition pour Amazon UK (amazon.co.uk). Nous assurons aussi un accompagnement pour les marketplaces Amazon de l'Union européenne, depuis notre entrepôt d'Essex, et vous pouvez nous écrire en français ou en anglais." },
       { q: "Faites-vous l'étiquetage FNSKU ?", a: "Oui. L'étiquetage FNSKU et code-barres conforme aux exigences d'Amazon fait partie de notre service de préparation Amazon à Essex. Il s'accompagne de la couverture des anciens codes-barres, de l'emballage de protection et de la préparation des cartons avant la livraison à Amazon UK." },
       { q: "Quelles dimensions et quelle hauteur de palette Amazon UK accepte-t-il ?", a: "Les recommandations d'Amazon Freight pour le Royaume-Uni indiquent que la plupart des centres Amazon acceptent la palette britannique standard (1200 × 1000 mm) et la palette européenne (1200 × 800 mm). La hauteur est généralement limitée à 1,8 mètre, palette comprise, et le poids à environ 1 000 kg. Nous constituons nos palettes selon ces limites à Essex." },
-      { q: "Pouvez-vous conserver mon stock et l'envoyer à Amazon par petits lots ?", a: "Oui. Nous pouvons conserver le solde de votre stock à Essex, à partir de 3,50 £ HT par palette et par semaine, et préparer les lots suivants au fur et à mesure de vos ventes. Vos unités à faible rotation ne restent ainsi pas dans les entrepôts Amazon." },
+      { q: "Pouvez-vous conserver mon stock et l'envoyer à Amazon par petits lots ?", a: "Oui. Nous pouvons conserver le solde de votre stock à Essex, à partir de 4,50 £ HT par palette et par semaine, et préparer les lots suivants au fur et à mesure de vos ventes. Vos unités à faible rotation ne restent ainsi pas dans les entrepôts Amazon." },
       { q: "Dois-je envoyer mon stock à Amazon par colis ou par palette ?", a: "Cela dépend du volume. Quelques cartons partent généralement en small parcel delivery (SPD). Amazon Freight décrit le LTL comme un envoi de généralement une à six palettes ; des envois réguliers plus importants peuvent justifier un camion complet. Nous vous conseillons sur l'option adaptée à chaque plan d'expédition." },
     ],
     related: ["/fr/fulfillment-royaume-uni", "/fr/preparation-de-commandes", "/fr/stockage-palettes-royaume-uni", "/fr/entrepot-royaume-uni", "/fr/calculateur-cbm-palettes", "/fr/planificateur-arrivee-conteneur", "/fr/tarifs-entreposage-royaume-uni"],

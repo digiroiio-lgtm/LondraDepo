@@ -8,6 +8,8 @@ import { bookingUrl } from "@/lib/booking";
 import { clusterFor } from "@/content/en/clusters";
 import Icon, { iconFor } from "@/components/visual/Icon";
 import ProcessFlow from "@/components/visual/ProcessFlow";
+import ServiceImageCard from "@/components/visual/ServiceImageCard";
+import { cardImages, PHOTO_NOTE, type ServiceImageKey } from "@/lib/service-images";
 import RouteMap from "@/components/visual/RouteMap";
 import RoadDistances from "@/components/visual/RoadDistances";
 import HeroArt, { themeFor } from "@/components/visual/HeroArt";
@@ -181,7 +183,7 @@ function jsonLd(page: EnPage) {
   return { "@context": "https://schema.org", "@graph": graph };
 }
 
-function SectionView({ s, lang }: { s: Section; lang: ViewLocale }) {
+function SectionView({ s, lang, images }: { s: Section; lang: ViewLocale; images?: ServiceImageKey[] }) {
   const h2 = "h2" in s && s.h2 ? <h2 className="text-2xl font-bold text-[#0b2545] mb-4">{s.h2}</h2> : null;
   switch (s.type) {
     case "text":
@@ -196,6 +198,19 @@ function SectionView({ s, lang }: { s: Section; lang: ViewLocale }) {
         </section>
       );
     case "cards":
+      if (images)
+        return (
+          <section className="mb-12">
+            {h2}
+            {s.intro && <p className="text-slate-600 mb-5">{s.intro}</p>}
+            <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+              {s.items.map((c, i) => (
+                <ServiceImageCard key={c.title} img={images[i]} lang={lang} title={c.title} text={c.text} />
+              ))}
+            </div>
+            <p className="mt-3 text-xs text-slate-400">{PHOTO_NOTE[lang]}</p>
+          </section>
+        );
       return (
         <section className="mb-12">
           {h2}
@@ -484,7 +499,7 @@ export default function EnPageView({ page }: { page: EnPage }) {
 
           {page.sections.map((s, i) => (
             <div key={i}>
-              <SectionView s={s} lang={lang} />
+              <SectionView s={s} lang={lang} images={s.type === "cards" ? cardImages(page.slug, key, s.items.length) : undefined} />
               {i === 0 && cluster && (
                 <nav aria-labelledby="cluster-heading" className="mb-12 rounded-xl border border-slate-200 p-6">
                   <h2 id="cluster-heading" className="text-lg font-bold text-[#0b2545] mb-4">{cluster.h2}</h2>

@@ -1,1 +1,12 @@
-{"items":[],"updated_at":null}
+{
+ "items": [
+  {
+   "id": "g-001",
+   "task": "growth",
+   "title": "Deepen /en/pallet-storage & /en/uk-warehousing-pricing (pos 65-75, 1.2k impr)",
+   "status": "recommended",
+   "risk": "content-draft"
+  }
+ ],
+ "updated_at": "2026-12-03"
+}

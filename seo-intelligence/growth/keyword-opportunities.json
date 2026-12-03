@@ -1,0 +1,4 @@
+{"updated":"2026-12-03","opportunities":[
+{"id":"g-001","theme":"3PL/pallet storage cost UK (EN)","pages":["/en/pallet-storage","/en/uk-warehousing-pricing"],"evidence":"602+623 impressions, pos 65-75, 3 clicks","type":"pos 50+ , needs authority/content depth","commercial":"high","confidence":"low","effort":"medium","risk":"low","action":"recommend; revisit after 28-56d"},
+{id":"g-002","theme":"Amazon FBA prep / fulfilment centres UK","pages":["/en/amazon-uk-fulfilment-centres"],"evidence":"317 impr, pos 21.8, CTR 0.6%; many 'amazon fulfilment' queries are low-intent informational","commercial":"medium","confidence":"low","effort":"low","risk":"low","action":"watch; title/meta test only if pos<15"},
+{id":"g-003","theme":"Polish customs/UK (agencja celna UK)","evidence":"pos 9-27, 1 impr each","commercial":"medium","confidence":"low","action":"watch for PL demand"}]}

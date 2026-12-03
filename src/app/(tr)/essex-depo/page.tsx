@@ -66,7 +66,7 @@ const faqs = [
   { q: "Essex depo Londra'ya ne kadar uzak?", a: "Depo Londra merkezine karayoluyla yaklaşık 37 mil, A127 üzerinden Doğu Londra'ya yaklaşık 40 dakika uzaklıktadır. Londra'nın içinde değildir ama Londra ve Güneydoğu'ya hizmet vermek için iyi konumdadır." },
   { q: "Essex depoya en yakın limanlar hangileri?", a: "DP World London Gateway karayoluyla yaklaşık 13 mil, Tilbury Limanı yaklaşık 16 mil uzaklıktadır; ikisi de araçla yaklaşık 20 dakika. Felixstowe Limanı yaklaşık 62 mil uzaklıktadır." },
   { q: "Essex depo komple konteyner kabul ediyor mu?", a: "Evet. Depo 20ft, 40ft ve 40ft high-cube FCL konteynerlerin yanı sıra LCL ve paletli parsiyel yükleri kabul eder. Her teslimat sayılır, görünür hasar kontrol edilir ve Mintsoft WMS'e kaydedilir." },
-  { q: "Essex depoda depolama ne kadar tutar?", a: "Standart palet depolama haftalık palet başına £3,50 + KDV'den başlar; 10 palet 4 hafta için £140 + KDV. Mal kabul, elleçleme, fulfillment ve teslimat operasyonunuza göre tekliflendirilir." },
+  { q: "Essex depoda depolama ne kadar tutar?", a: "Standart palet depolama haftalık palet başına £4,50 + KDV'den başlar; 10 palet 4 hafta için £180 + KDV. Mal kabul, elleçleme, fulfillment ve teslimat operasyonunuza göre tekliflendirilir." },
 ];
 
 export default function EssexDepoPage() {
@@ -187,7 +187,7 @@ export default function EssexDepoPage() {
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
         <PageFaq title="Essex Depo: Sık Sorulan Sorular" faqs={faqs} />
-        <QuoteForm formId="tr_inline_quote" heading="Essex Depo Teklifi Alın" intro="Ürün türünüzü, yaklaşık palet veya koli sayınızı ve ihtiyacınız olan hizmetleri yazın; ekibimiz size özel teklif hazırlasın. Standart palet depolama haftalık £3,50 + KDV'den başlar." presetServices={["Depolama"]} />
+        <QuoteForm formId="tr_inline_quote" heading="Essex Depo Teklifi Alın" intro="Ürün türünüzü, yaklaşık palet veya koli sayınızı ve ihtiyacınız olan hizmetleri yazın; ekibimiz size özel teklif hazırlasın. Standart palet depolama haftalık £4,50 + KDV'den başlar." presetServices={["Depolama"]} />
       </main>
       <Footer />
       <StickyWhatsappCta />

@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: "İngiltere Palet Depolama: B2B Palet Deposu, Essex | LondraDepo",
   description:
-    "İthalatçı, toptancı ve üreticiler için İngiltere'de palet depolama: konteyner kabulü, paletleme, stok raporu ve B2B sevkiyat. Haftalık £3,50 + KDV'den.",
+    "İthalatçı, toptancı ve üreticiler için İngiltere'de palet depolama: konteyner kabulü, paletleme, stok raporu ve B2B sevkiyat. Haftalık £4,50 + KDV'den.",
   alternates: trAlternates("/palet-depolama"),
   openGraph: {
     title: "İngiltere Palet Depolama: B2B Palet Deposu | LondraDepo",
@@ -64,7 +64,7 @@ const faqs = [
   },
   {
     q: "İngiltere palet depolama ücreti nasıl hesaplanır?",
-    a: "Standart palet depolama başlangıç fiyatımız palet başına haftalık £3,50 + KDV'dir. Palet ölçüsü, ürün özellikleri ve depolama koşullarına göre teklif değişebilir. Elleçleme, yükleme, boşaltma, yeniden paletleme ve gümrükleme ayrıca değerlendirilir.",
+    a: "Standart palet depolama başlangıç fiyatımız palet başına haftalık £4,50 + KDV'dir. Palet ölçüsü, ürün özellikleri ve depolama koşullarına göre teklif değişebilir. Elleçleme, yükleme, boşaltma, yeniden paletleme ve gümrükleme ayrıca değerlendirilir.",
   },
   {
     q: "Minimum palet miktarı nedir?",
@@ -100,7 +100,7 @@ export default function PaletDepolamaPage() {
               İngiltere Palet Depolama: İthalatçı ve Toptancılar İçin B2B Palet Deposu
             </h1>
             <p className="text-lg text-slate-600 mb-8 leading-relaxed">
-              Bu sayfa paletli B2B stok içindir: konteynerle gelen ürünlerinizi palet olarak kabul eder, saklar ve bayilere, mağazalara palet veya koli olarak sevk ederiz. Standart palet depolama haftalık £3,50 + KDV'den başlar. Essex merkezli UK depolama altyapımız toptancı, ithalatçı ve üretici firmalar için uygun maliyetli çözümler sunuyor.
+              Bu sayfa paletli B2B stok içindir: konteynerle gelen ürünlerinizi palet olarak kabul eder, saklar ve bayilere, mağazalara palet veya koli olarak sevk ederiz. Standart palet depolama haftalık £4,50 + KDV'den başlar. Essex merkezli UK depolama altyapımız toptancı, ithalatçı ve üretici firmalar için uygun maliyetli çözümler sunuyor.
             </p>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
@@ -139,9 +139,9 @@ export default function PaletDepolamaPage() {
                 Palet Depolama Maliyeti, Kabul Koşulları ve B2B Sevkiyat Planı
               </h2>
               <p className="text-slate-600 leading-relaxed mb-4">
-                Standart palet depolama haftalık palet başına £3,50 + KDV'den başlar.
-                Dört haftalık yalnızca depolama örneği olarak 5 palet £70, 10 palet £140
-                ve 20 palet £280 + KDV tutar. Bunlar başlangıç fiyatına dayalı örneklerdir;
+                Standart palet depolama haftalık palet başına £4,50 + KDV'den başlar.
+                Dört haftalık yalnızca depolama örneği olarak 5 palet £90, 10 palet £180
+                ve 20 palet £360 + KDV tutar. Bunlar başlangıç fiyatına dayalı örneklerdir;
                 nihai teklif ürün ve operasyon koşullarına göre belirlenir.
               </p>
               <p className="text-slate-600 leading-relaxed mb-4">
@@ -213,7 +213,7 @@ export default function PaletDepolamaPage() {
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
         <TrClusterNav path="/palet-depolama" />
-        <QuoteForm formId="tr_inline_quote" heading="Palet Depolama Teklifi Alın" intro="Ürün türünüzü, yaklaşık palet veya koli sayınızı ve ihtiyacınız olan hizmetleri yazın; ekibimiz size özel teklif hazırlasın. Standart palet depolama haftalık £3,50 + KDV'den başlar." presetServices={["Depolama"]} />
+        <QuoteForm formId="tr_inline_quote" heading="Palet Depolama Teklifi Alın" intro="Ürün türünüzü, yaklaşık palet veya koli sayınızı ve ihtiyacınız olan hizmetleri yazın; ekibimiz size özel teklif hazırlasın. Standart palet depolama haftalık £4,50 + KDV'den başlar." presetServices={["Depolama"]} />
       </main>
       <Footer />
       <StickyWhatsappCta />

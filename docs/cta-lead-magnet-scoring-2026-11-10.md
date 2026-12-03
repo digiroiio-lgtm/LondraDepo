@@ -59,7 +59,7 @@ Weights: Buyer-intent fit 25 · Perceived value 20 · Ease of production 15 · C
 ### Notes
 
 - **Cost calculator:**
-  - Only storage (£3.50 + VAT per pallet per week) can be calculated exactly. Handling and fulfilment must be shown as "quoted", or the owner must supply indicative rates.
+  - Only storage (£4.50 + VAT per pallet per week) can be calculated exactly. Handling and fulfilment must be shown as "quoted", or the owner must supply indicative rates.
   - Capture the email before showing a detailed breakdown, not before the basic storage figure.
 - **Market-entry call:** A Calendly connector is available in this workspace, so a booking link can be added quickly once the owner chooses the event type.
 - **Import checklist:** Built from facts already published on `/en/blog/uk-importing-guide`. Gate the PDF version behind email; keep the HTML open for SEO and AEO.

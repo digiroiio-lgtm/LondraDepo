@@ -7,7 +7,7 @@ Rule for every step: use only verified facts.
 - Phones: +44 7554 195190 and +44 1268 203 283.
 - Hours: Monday to Friday, 07:45–17:30.
 - Company: Arca Trade Group Ltd, company no. 13247691, VAT GB353315322.
-- Price: storage from £3.50 + VAT per pallet per week.
+- Price: storage from £4.50 + VAT per pallet per week.
 
 Never claim to be an Amazon or Shopify partner, and never claim to be a bonded warehouse.
 
@@ -25,7 +25,7 @@ Never claim to be an Amazon or Shopify partner, and never claim to be a bonded w
 | Website | https://www.londradepo.com/en (or `/` for Turkish) |
 | Services | Pallet storage, container unloading, ecommerce fulfilment, Amazon FBA prep, UK distribution, customs clearance (via Arca Trade Group) |
 | Photos | The 7 warehouse photos on the site (exterior, inside, office, aerial) |
-| Description | "UK warehouse in Rayleigh, Essex, 13 miles from London Gateway: pallet storage from £3.50 + VAT a week, container unloading, ecommerce fulfilment, Amazon FBA prep and UK distribution. English and Turkish spoken." |
+| Description | "UK warehouse in Rayleigh, Essex, 13 miles from London Gateway: pallet storage from £4.50 + VAT a week, container unloading, ecommerce fulfilment, Amazon FBA prep and UK distribution. English and Turkish spoken." |
 
 After it is verified, post one update a month, such as a new guide or a container arrival.
 

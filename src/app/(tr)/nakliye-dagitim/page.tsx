@@ -150,7 +150,7 @@ export default function NakliyeDagitimPage() {
 
         <CtaCards />
         <RelatedLinks links={[{ href: "/palet-depolama", label: "Palet depolama" }, { href: "/limandan-depoya-lojistik", label: "Limandan depoya lojistik" }, { href: "/ambalaj-catering-depolama", label: "Ambalaj ve catering depolama" }, { href: "/case-studies/tasinabilir-sarj-istasyonu-ingiltere-operasyonu", label: "Vaka: taşınabilir şarj istasyonu" }, { href: "/case-studies/uk-walking-treadmill-distribution", label: "Vaka: koşu bandı dağıtımı" }, { href: "/teklif-al", label: "Teklif al", note: "Size özel fiyat ve plan" }]} />
-        <QuoteForm formId="tr_inline_quote" heading="Nakliye ve Dağıtım Teklifi Alın" intro="Ürün türünüzü, yaklaşık palet veya koli sayınızı ve ihtiyacınız olan hizmetleri yazın; ekibimiz size özel teklif hazırlasın. Standart palet depolama haftalık £3,50 + KDV'den başlar." presetServices={["Nakliye", "Dağıtım"]} />
+        <QuoteForm formId="tr_inline_quote" heading="Nakliye ve Dağıtım Teklifi Alın" intro="Ürün türünüzü, yaklaşık palet veya koli sayınızı ve ihtiyacınız olan hizmetleri yazın; ekibimiz size özel teklif hazırlasın. Standart palet depolama haftalık £4,50 + KDV'den başlar." presetServices={["Nakliye", "Dağıtım"]} />
       </main>
       <Footer />
       <StickyWhatsappCta />

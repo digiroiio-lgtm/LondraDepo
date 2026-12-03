@@ -287,7 +287,7 @@ export default function SiparisToplama() {
           </div>
         </section>
         <TrClusterNav path="/siparis-toplama-paketleme" />
-        <QuoteForm formId="tr_inline_quote" heading="Pick & Pack Teklifi Alın" intro="Ürün türünüzü, yaklaşık palet veya koli sayınızı ve ihtiyacınız olan hizmetleri yazın; ekibimiz size özel teklif hazırlasın. Standart palet depolama haftalık £3,50 + KDV'den başlar." presetServices={["Pick & Pack"]} />
+        <QuoteForm formId="tr_inline_quote" heading="Pick & Pack Teklifi Alın" intro="Ürün türünüzü, yaklaşık palet veya koli sayınızı ve ihtiyacınız olan hizmetleri yazın; ekibimiz size özel teklif hazırlasın. Standart palet depolama haftalık £4,50 + KDV'den başlar." presetServices={["Pick & Pack"]} />
       </main>
       <Footer />
       <StickyWhatsappCta />

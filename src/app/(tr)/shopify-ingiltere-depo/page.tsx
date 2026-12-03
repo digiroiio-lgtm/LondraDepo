@@ -17,7 +17,7 @@ const TEL = "tel:+447554195190";
 export const metadata: Metadata = {
   title: "Shopify İngiltere Depo ve Fulfillment | LondraDepo",
   description:
-    "Shopify için İngiltere fulfillment: stok Essex'te; siparişleri toplayıp paketliyor, UK müşterilerine gönderiyor, iadeleri işliyoruz. Palet £3,50 + KDV/hafta.",
+    "Shopify için İngiltere fulfillment: stok Essex'te; siparişleri toplayıp paketliyor, UK müşterilerine gönderiyor, iadeleri işliyoruz. Palet £4,50 + KDV/hafta.",
   keywords: [
     "ingiltere shopify depo",
     "shopify sipariş karşılama ingiltere",
@@ -97,7 +97,7 @@ const faqs = [
   },
   {
     q: "UK Shopify deposu ne kadar tutar?",
-    a: "Depolama palet başına haftalık £3,50 + KDV'den başlar. Mal kabul, pick & pack, kargo ve iade; ürün ölçünüze ve aylık sipariş hacminize göre ayrıca fiyatlandırılır.",
+    a: "Depolama palet başına haftalık £4,50 + KDV'den başlar. Mal kabul, pick & pack, kargo ve iade; ürün ölçünüze ve aylık sipariş hacminize göre ayrıca fiyatlandırılır.",
   },
   {
     q: "Shopify ve Amazon siparişlerini aynı stoktan karşılayabilir misiniz?",
@@ -138,7 +138,7 @@ export default function ShopifyIngiltereDepo() {
             <p className="text-slate-300 text-lg leading-relaxed max-w-3xl mb-4">
               Shopify için İngiltere fulfillment, stoğunuzun bir UK deposunda tutulup Shopify siparişlerinizin sizin yerinize
               gönderilmesidir. LondraDepo bunu Rayleigh, Essex&apos;ten yapar: ürünlerinizi teslim alıp depolar, her siparişi toplar,
-              paketler, UK müşterinize gönderir ve iadeleri işler. Depolama palet başına haftalık £3,50 + KDV&apos;den başlar.
+              paketler, UK müşterinize gönderir ve iadeleri işler. Depolama palet başına haftalık £4,50 + KDV&apos;den başlar.
             </p>
             <p className="text-slate-400 text-sm mb-8">
               Not: LondraDepo, Shopify&apos;ın resmi partneri değildir.
@@ -226,7 +226,7 @@ export default function ShopifyIngiltereDepo() {
                   </thead>
                   <tbody>
                     {[
-                      ["Depolama", "Palet başına haftalık £3,50 + KDV'den (10 palet 4 hafta: £140 + KDV)"],
+                      ["Depolama", "Palet başına haftalık £4,50 + KDV'den (10 palet 4 hafta: £180 + KDV)"],
                       ["Mal kabul", "Teslimat başına: palet, koli veya konteyner boşaltma"],
                       ["Pick & pack", "Sipariş ve ürün başına, ölçü ve ambalaja göre"],
                       ["UK kargo", "Paket ölçüsü, ağırlığı ve servis seviyesine göre"],
@@ -299,7 +299,7 @@ export default function ShopifyIngiltereDepo() {
               otomatik bağlantı veya belirli teslimat süresi taahhüdü verilmez.
             </p>
             <p className="text-slate-600 leading-relaxed">
-              Standart palet depolama haftalık £3,50 + KDV'den başlar; sipariş toplama, paketleme,
+              Standart palet depolama haftalık £4,50 + KDV'den başlar; sipariş toplama, paketleme,
               mal kabul, iade ve kargo ayrıca tekliflendirilir. Hacim bazlı teklif için aylık sipariş adedini,
               SKU sayısını ve ürün özelliklerini paylaşın.
             </p>

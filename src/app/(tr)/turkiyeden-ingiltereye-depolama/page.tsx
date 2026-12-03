@@ -101,7 +101,7 @@ const faqs = [
   },
   {
     q: "İngiltere'de kendi depomu kurmadan satış yapabilir miyim?",
-    a: "Evet. LondraDepo ile kira, personel ve yazılım yatırımı yapmadan UK depolama ve fulfillment altyapısını kullanırsınız; depolama haftalık palet başına £3,50 + KDV'den başlar.",
+    a: "Evet. LondraDepo ile kira, personel ve yazılım yatırımı yapmadan UK depolama ve fulfillment altyapısını kullanırsınız; depolama haftalık palet başına £4,50 + KDV'den başlar.",
   },
   {
     q: "Shopify ve Amazon üzerinden satış yapıyorum. Destek sağlıyor musunuz?",
@@ -312,7 +312,7 @@ export default function TurkiyeILandingPage() {
           </div>
         </section>
         <TrClusterNav path="/turkiyeden-ingiltereye-depolama" />
-        <QuoteForm formId="tr_inline_quote" heading="İngiltere Depolama Teklifi Alın" intro="Ürün türünüzü, yaklaşık palet veya koli sayınızı ve ihtiyacınız olan hizmetleri yazın; ekibimiz size özel teklif hazırlasın. Standart palet depolama haftalık £3,50 + KDV'den başlar." presetServices={["Depolama", "Nakliye"]} />
+        <QuoteForm formId="tr_inline_quote" heading="İngiltere Depolama Teklifi Alın" intro="Ürün türünüzü, yaklaşık palet veya koli sayınızı ve ihtiyacınız olan hizmetleri yazın; ekibimiz size özel teklif hazırlasın. Standart palet depolama haftalık £4,50 + KDV'den başlar." presetServices={["Depolama", "Nakliye"]} />
       </main>
       <Footer />
       <StickyWhatsappCta />

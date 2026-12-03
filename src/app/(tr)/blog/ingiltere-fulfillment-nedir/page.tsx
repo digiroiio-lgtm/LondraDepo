@@ -77,7 +77,7 @@ const faqs = [
   { q: "Fulfillment ile depolama arasındaki fark nedir?", a: "Depolama stoğun teslim alınıp saklanmasıdır. Fulfillment buna müşteri sipariş verdiğinde olanları ekler: toplama, paketleme, etiketleme, sevk ve iade. LondraDepo ikisini de aynı Essex deposundan yapar." },
   { q: "3PL fulfillment kimler için uygun?", a: "3PL fulfillment, İngiltere'de kendi deposu olmayan ve siparişlerini UK'den göndermek isteyen markalar için uygundur; özellikle Türk ihracatçılar kendi depo ve personel yatırımı yapmadan UK müşterilerine yurt içi teslimat sunabilir." },
   { q: "Amazon ve Shopify siparişleri aynı depodan karşılanabilir mi?", a: "Evet. Aynı UK stoğu Shopify ve diğer online mağaza siparişlerine, Amazon FBM siparişlerine ve Amazon FBA'ya gidecek hazırlanmış partilere hizmet verebilir; her kanal için ayrı stok gerekmez." },
-  { q: "İngiltere'de fulfillment maliyeti nasıl oluşur?", a: "Maliyet depolama, mal kabul, sipariş başına pick & pack, ambalaj, kargo ve iade kalemlerinden oluşur. LondraDepo'da depolama haftalık palet başına £3,50 + KDV'den başlar; diğer kalemler sipariş yapınıza göre tekliflendirilir." },
+  { q: "İngiltere'de fulfillment maliyeti nasıl oluşur?", a: "Maliyet depolama, mal kabul, sipariş başına pick & pack, ambalaj, kargo ve iade kalemlerinden oluşur. LondraDepo'da depolama haftalık palet başına £4,50 + KDV'den başlar; diğer kalemler sipariş yapınıza göre tekliflendirilir." },
 ];
 
 export default function FulfillmentNedirPage() {

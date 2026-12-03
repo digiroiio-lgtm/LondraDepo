@@ -77,7 +77,7 @@ const faqs = [
   { q: "Ara depo ile normal depo arasındaki fark nedir?", a: "Normal depoda ürünler uzun süre stoklanır ve siparişler geldikçe gönderilir. Ara depoda amaç stoklamak değil, gelen yükü hızla ayırıp sevk etmektir; ürünler genellikle kısa süre kalır." },
   { q: "Ara depo hangi firmalar için uygun?", a: "Büyük toplu gönderimlerle İngiltere'ye gelip daha küçük miktarlarda veya birden fazla adrese satan, ürünlerin stoklanmadan hızla dağıtılmasını isteyen firmalar için uygundur." },
   { q: "Ara depo ile Amazon prep birlikte yapılabilir mi?", a: "Evet. Ara depoya gelen yük ayrıştırılırken Amazon'a gidecek kısmı FNSKU etiketleme ve ambalaj kontrolüyle hazırlanıp atanan Amazon UK deposuna gönderilebilir, kalan kısım müşterilere sevk edilir." },
-  { q: "Ara depodaki ürünlerin bir kısmı depolanabilir mi?", a: "Evet. LondraDepo'da teslimatın bir kısmı doğrudan sevk edilirken kalanı haftalık palet başına £3,50 + KDV'den depolanıp siparişler geldikçe gönderilebilir." },
+  { q: "Ara depodaki ürünlerin bir kısmı depolanabilir mi?", a: "Evet. LondraDepo'da teslimatın bir kısmı doğrudan sevk edilirken kalanı haftalık palet başına £4,50 + KDV'den depolanıp siparişler geldikçe gönderilebilir." },
 ];
 
 export default function AraDepoNedirPage() {

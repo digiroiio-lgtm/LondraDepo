@@ -16,7 +16,7 @@ FACTS = [
     "Contact: WhatsApp +44 7554 195190; email support@londradepo.com; office +44 1268 203 283, Monday to Friday 07:45-17:30 UK time; Sales@arcatrade.co.uk. Team speaks English and Turkish.",
     "People: founded by Sertaç Yılmaz, co-founder of Arca Trade Group (18 years in logistics); warehouse operations led by Yusuf Barış, Operations Manager.",
     "Road distances from the warehouse: DP World London Gateway ~13 miles (~20 min), Port of Tilbury ~16 miles (~20 min), Port of Felixstowe ~62 miles (~1h15), central London ~37 miles, Amazon LCY2 Tilbury ~16 miles, Amazon LCY1 London ~32 miles.",
-    "Published price: standard pallet storage from £3.50 + VAT per pallet per week (10 pallets x 4 weeks = £140 + VAT). All other services are quoted per operation.",
+    "Published price: standard pallet storage from £4.50 + VAT per pallet per week (10 pallets x 4 weeks = £180 + VAT). All other services are quoted per operation.",
     "No fixed minimum volume; clients can start with a single trial pallet.",
     "Stock is managed in Mintsoft WMS (third-party software).",
     "Services: goods-in, pallet and carton storage, FCL/LCL container unloading, pick and pack, ecommerce fulfilment (Shopify, Amazon FBM, B2B), Amazon FBA prep, UK distribution. International freight and UK customs clearance are provided by Arca Trade Group.",

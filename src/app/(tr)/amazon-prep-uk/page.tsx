@@ -82,7 +82,7 @@ const faqs = [
   },
   {
     q: "Stoğumu depoda tutup Amazon'a parça parça gönderebilir miyim?",
-    a: "Evet. LondraDepo stoğunuzun kalanını Essex'te palet başına haftalık £3,50 + KDV'den depolar ve Amazon stokunuz eridikçe yeni partileri hazırlayıp gönderir; böylece yavaş satan ürünler Amazon depolama ücretine takılmaz.",
+    a: "Evet. LondraDepo stoğunuzun kalanını Essex'te palet başına haftalık £4,50 + KDV'den depolar ve Amazon stokunuz eridikçe yeni partileri hazırlayıp gönderir; böylece yavaş satan ürünler Amazon depolama ücretine takılmaz.",
   },
   {
     q: "Amazon'a koli olarak mı, palet olarak mı göndermeliyim?",

@@ -15,7 +15,7 @@ import { UI } from "@/i18n/ui";
 const PATH = "/pl/zapytanie-ofertowe";
 const TITLE = "Zapytanie ofertowe: magazyn w Wielkiej Brytanii";
 const DESCRIPTION =
-  "Poproś o wycenę magazynowania, składowania palet, rozładunku kontenerów, fulfillmentu, Amazon FBA prep lub dystrybucji w UK. Palety od 3,50 £ + VAT tygodniowo.";
+  "Poproś o wycenę magazynowania, składowania palet, rozładunku kontenerów, fulfillmentu, Amazon FBA prep lub dystrybucji w UK. Palety od 4,50 £ + VAT tygodniowo.";
 
 export const metadata: Metadata = {
   title: `${TITLE} | LondraDepo`,
@@ -77,7 +77,7 @@ export default function ZapytanieOfertowePage() {
             <h1 className="text-3xl sm:text-4xl font-extrabold text-[#0b2545] leading-tight mb-4 max-w-3xl">Poproś o wycenę magazynowania w Wielkiej Brytanii</h1>
             <p className="text-lg text-slate-700 leading-relaxed max-w-3xl">
               Opisz, co chcesz składować, realizować lub dystrybuować w Wielkiej Brytanii. LondraDepo prowadzi magazyn pod adresem Unit 19
-              Arterial Park, Rayleigh, Essex. Składowanie standardowej palety zaczyna się od 3,50 £ + VAT tygodniowo; przyjęcie towaru,
+              Arterial Park, Rayleigh, Essex. Składowanie standardowej palety zaczyna się od 4,50 £ + VAT tygodniowo; przyjęcie towaru,
               obsługę, fulfillment i dostawę wyceniamy dla Twojej operacji.
             </p>
           </div>

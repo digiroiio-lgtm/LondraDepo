@@ -3,7 +3,7 @@ import type { EnPage } from "../en/types";
 /**
  * German versions of the three free tools (CBM calculator, storage cost calculator, container arrival planner),
  * translated from the English pages in src/content/en/growth.ts. Facts are limited to what the EN pages state:
- * the £3.50 + VAT pallet rate, road distances from SS6 7FY, Mintsoft WMS, Arca Trade Group freight and customs.
+ * the £4.50 + VAT pallet rate, road distances from SS6 7FY, Mintsoft WMS, Arca Trade Group freight and customs.
  * Estimates only, never a quote. Not a bonded warehouse, not at a port.
  */
 const MODIFIED = "2026-12-02";
@@ -21,13 +21,13 @@ export const deTools: EnPage[] = [
     eyebrow: "Kostenloses Tool",
     h1: "CBM-Rechner: Kartons, Paletten und Container",
     lead:
-      "CBM (Kubikmeter) ist Länge × Breite × Höhe in Metern, multipliziert mit der Kartonanzahl: Ein Karton von 60 × 40 × 40 cm hat 0,096 m³, 100 davon ergeben also 9,6 m³. Geben Sie Kartonmaße, Menge und Gewicht ein, und der Rechner schätzt das Gesamtvolumen, die Zahl der UK- oder Europaletten bei Ihrer maximalen Palettenhöhe, das Gewicht pro Palette und den Anteil eines 20ft-, 40ft- oder 40ft-High-Cube-Containers, den die Ware füllt. Außerdem zeigt er die wöchentlichen Lagerkosten zum Startpreis von LondraDepo: 3,50 £ zzgl. MwSt. pro Palette.",
+      "CBM (Kubikmeter) ist Länge × Breite × Höhe in Metern, multipliziert mit der Kartonanzahl: Ein Karton von 60 × 40 × 40 cm hat 0,096 m³, 100 davon ergeben also 9,6 m³. Geben Sie Kartonmaße, Menge und Gewicht ein, und der Rechner schätzt das Gesamtvolumen, die Zahl der UK- oder Europaletten bei Ihrer maximalen Palettenhöhe, das Gewicht pro Palette und den Anteil eines 20ft-, 40ft- oder 40ft-High-Cube-Containers, den die Ware füllt. Außerdem zeigt er die wöchentlichen Lagerkosten zum Startpreis von LondraDepo: 4,50 £ zzgl. MwSt. pro Palette.",
     facts: [
       "CBM = Länge × Breite × Höhe (m) × Anzahl Kartons",
       "UK-Palette 1200 × 1000 mm; Europalette 1200 × 800 mm",
       "Typisches Innenvolumen: 20ft ca. 33 m³, 40ft ca. 67 m³, 40ft HC ca. 76 m³",
       "Amazon-Logistikzentren in UK begrenzen Paletten meist auf 1,8 m Höhe und ca. 1.000 kg",
-      "Lagerung ab 3,50 £ zzgl. MwSt. pro Palette und Woche",
+      "Lagerung ab 4,50 £ zzgl. MwSt. pro Palette und Woche",
     ],
     sections: [
       {
@@ -44,7 +44,7 @@ export const deTools: EnPage[] = [
           ["Geschätzte Paletten", "Gesamt-CBM ÷ nutzbares Palettenvolumen: Palettenfläche × (maximale Höhe − 0,15 m Palettenboden) × 85 % Füllgrad"],
           ["Gewicht pro Palette", "Gesamtgewicht ÷ geschätzte Paletten; Warnhinweis über der üblichen Grenze von 1.000 kg"],
           ["Containerauslastung", "Gesamt-CBM als Anteil des typischen Innenvolumens: 20ft ca. 33 m³, 40ft ca. 67 m³, 40ft HC ca. 76 m³"],
-          ["Lagerung pro Woche", "Geschätzte Paletten × 3,50 £ zzgl. MwSt."],
+          ["Lagerung pro Woche", "Geschätzte Paletten × 4,50 £ zzgl. MwSt."],
         ],
         note: "Planungsschätzungen. Die tatsächliche Palettenzahl hängt von Kartonmaßen, Stapelfestigkeit und den Höhenvorgaben am Zielort ab.",
       },
@@ -60,7 +60,7 @@ export const deTools: EnPage[] = [
         type: "links",
         h2: "Nächste Schritte",
         items: [
-          { href: "/de/lagerkosten-rechner", title: "Lagerkosten-Rechner", text: "Paletten × Wochen zu 3,50 £ zzgl. MwSt., mit ausgewiesener MwSt.", tag: "Kostenloses Tool" },
+          { href: "/de/lagerkosten-rechner", title: "Lagerkosten-Rechner", text: "Paletten × Wochen zu 4,50 £ zzgl. MwSt., mit ausgewiesener MwSt.", tag: "Kostenloses Tool" },
           { href: "/de/container-ankunftsplaner", title: "Container-Ankunftsplaner", text: "Eine Checkliste mit Terminen vom britischen Hafen bis zu unserem Lager.", tag: "Kostenloses Tool" },
           { href: "/de/blog/incoterms-fuer-uk-importe", title: "Incoterms für UK-Importe", text: "Wer Fracht, Zoll und MwSt. bei FOB, CIF, DAP und DDP trägt.", tag: "Ratgeber" },
           { href: "/de/containertypen", title: "Containertypen", text: "20ft, 40ft und 40ft HC im Vergleich sowie FCL gegenüber LCL.", tag: "Ratgeber" },
@@ -79,7 +79,7 @@ export const deTools: EnPage[] = [
       { q: "Wie viele CBM passen in einen 20ft- oder 40ft-Container?", a: "Ein 20ft-Container hat typischerweise ein Innenvolumen von etwa 33 m³, ein 40ft-Container etwa 67 m³ und ein 40ft-High-Cube etwa 76 m³. In der Praxis lässt sich weniger verladen, weil Kartons selten jede Lücke füllen." },
       { q: "Wie viele Kartons passen auf eine UK-Palette?", a: "Das hängt von Kartongröße und Höhengrenze ab. Eine UK-Palette misst 1200 × 1000 mm; bei 1,8 m inklusive Palette geht der Rechner von etwa 85 % nutzbarem Raum über dem Palettenboden aus. Geben Sie Ihre Kartonmaße ein, um die Schätzung zu sehen." },
       { q: "Was ist der Unterschied zwischen UK-Palette und Europalette?", a: "Die UK-Standardpalette misst 1200 × 1000 mm, die Europalette 1200 × 800 mm. Nach den UK-Hinweisen von Amazon Freight nehmen die meisten Amazon-Logistikzentren in Großbritannien beide an, und LondraDepo nimmt beide in Essex an und lagert sie ein." },
-      { q: "Ist das Ergebnis des Rechners ein Angebot?", a: "Nein. Es ist eine Planungsschätzung. LondraDepo kalkuliert Wareneingang, Palettierung, Lagerung ab 3,50 £ zzgl. MwSt. pro Palette und Woche sowie Zustellung, sobald wir Ihre Packliste kennen." },
+      { q: "Ist das Ergebnis des Rechners ein Angebot?", a: "Nein. Es ist eine Planungsschätzung. LondraDepo kalkuliert Wareneingang, Palettierung, Lagerung ab 4,50 £ zzgl. MwSt. pro Palette und Woche sowie Zustellung, sobald wir Ihre Packliste kennen." },
     ],
     related: ["/de/lagerkosten-rechner", "/de/container-ankunftsplaner", "/de/containerentladung", "/de/palettenlager-england", "/de/blog/incoterms-fuer-uk-importe", "/de/import-nach-grossbritannien"],
     cta: { h2: "Machen Sie aus Ihrem CBM ein Angebot", text: "Senden Sie uns Ihre Packliste, und wir kalkulieren Entladung, Palettierung, Lagerung und Zustellung." },
@@ -92,14 +92,14 @@ export const deTools: EnPage[] = [
     modified: MODIFIED,
     title: "Palettenlager-Kostenrechner für UK",
     description:
-      "Lagerkosten für Paletten in UK in Sekunden berechnen: Paletten × Wochen zu 3,50 £ zzgl. MwSt. pro Palette und Woche, danach ein vollständiges Angebot anfordern.",
+      "Lagerkosten für Paletten in UK in Sekunden berechnen: Paletten × Wochen zu 4,50 £ zzgl. MwSt. pro Palette und Woche, danach ein vollständiges Angebot anfordern.",
     label: "Lagerkosten-Rechner",
     eyebrow: "Kostenloses Tool",
     h1: "Palettenlager-Kostenrechner für UK",
     lead:
-      "Geben Sie die Zahl der Standardpaletten und die Wochen ein, und der Rechner zeigt Ihre Lagerkosten in UK zum veröffentlichten Startpreis von LondraDepo: 3,50 £ zzgl. MwSt. pro Palette und Woche. 10 Paletten über 4 Wochen kosten zum Beispiel ab 140 £ zzgl. MwSt. (168 £ inklusive 20 % MwSt.).",
+      "Geben Sie die Zahl der Standardpaletten und die Wochen ein, und der Rechner zeigt Ihre Lagerkosten in UK zum veröffentlichten Startpreis von LondraDepo: 4,50 £ zzgl. MwSt. pro Palette und Woche. 10 Paletten über 4 Wochen kosten zum Beispiel ab 180 £ zzgl. MwSt. (216 £ inklusive 20 % MwSt.).",
     facts: [
-      "Verwendeter Preis: 3,50 £ zzgl. MwSt. pro Standardpalette und Woche",
+      "Verwendeter Preis: 4,50 £ zzgl. MwSt. pro Standardpalette und Woche",
       "MwSt. nach dem britischen Regelsatz von 20 % ausgewiesen",
       "Wareneingang, Handling, Kommissionierung, Amazon Prep und Zustellung werden separat kalkuliert",
       "Lager: Unit 19 Arterial Park, Rayleigh, Essex SS6 7FY",
@@ -114,7 +114,7 @@ export const deTools: EnPage[] = [
         type: "text",
         h2: "Wie wird die Schätzung berechnet?",
         paras: [
-          "Der Rechner multipliziert die Zahl der Standardpaletten mit der Zahl der Wochen und mit unserem Startpreis von 3,50 £ zzgl. MwSt. pro Palette und Woche und addiert dann 20 % MwSt. Er verwendet nur unseren veröffentlichten Preis, die Summe ist also ein Startpreis und kein endgültiges Angebot.",
+          "Der Rechner multipliziert die Zahl der Standardpaletten mit der Zahl der Wochen und mit unserem Startpreis von 4,50 £ zzgl. MwSt. pro Palette und Woche und addiert dann 20 % MwSt. Er verwendet nur unseren veröffentlichten Preis, die Summe ist also ein Startpreis und kein endgültiges Angebot.",
           "Palettengröße, -höhe und -gewicht, Produktart, Lagerbedingungen und die Häufigkeit der Bewegungen können den Preis verändern. Übergroße oder schwere Paletten und Ware mit besonderem Handling kalkulieren wir, sobald wir die Details kennen.",
         ],
       },
@@ -123,10 +123,10 @@ export const deTools: EnPage[] = [
         h2: "Beispiele für Lagerkosten",
         head: ["Paletten × Wochen", "Lagerung (ohne MwSt.)", "Inkl. 20 % MwSt."],
         rows: [
-          ["5 × 4 Wochen", "70,00 £", "84,00 £"],
-          ["10 × 4 Wochen", "140,00 £", "168,00 £"],
-          ["20 × 4 Wochen", "280,00 £", "336,00 £"],
-          ["50 × 12 Wochen", "2.100,00 £", "2.520,00 £"],
+          ["5 × 4 Wochen", "90,00 £", "108,00 £"],
+          ["10 × 4 Wochen", "180,00 £", "216,00 £"],
+          ["20 × 4 Wochen", "360,00 £", "432,00 £"],
+          ["50 × 12 Wochen", "2.700,00 £", "3.240,00 £"],
         ],
         note: "Beispiele für Startpreise bei Standardpaletten. Weitere Leistungen werden separat kalkuliert.",
       },
@@ -145,11 +145,11 @@ export const deTools: EnPage[] = [
       },
     ],
     faqs: [
-      { q: "Was kostet die Lagerung einer Palette in UK?", a: "Bei LondraDepo beginnt die Lagerung einer Standardpalette ab 3,50 £ zzgl. MwSt. pro Palette und Woche. 10 Paletten über 4 Wochen kosten zum Beispiel ab 140 £ zzgl. MwSt., also 168 £ inklusive MwSt." },
+      { q: "Was kostet die Lagerung einer Palette in UK?", a: "Bei LondraDepo beginnt die Lagerung einer Standardpalette ab 4,50 £ zzgl. MwSt. pro Palette und Woche. 10 Paletten über 4 Wochen kosten zum Beispiel ab 180 £ zzgl. MwSt., also 216 £ inklusive MwSt." },
       { q: "Ist das Ergebnis des Rechners ein Endpreis?", a: "Nein. Es ist eine Schätzung des Startpreises für Standardpaletten. Palettengröße, Produktart, Lagerdauer und Aufwand können die Summe verändern, und weitere Leistungen werden separat kalkuliert." },
       { q: "Enthält die Schätzung Handling und Zustellung?", a: "Nein. Wareneingang, Entladung, Kommissionierung, Amazon Prep und Zustellung kalkulieren wir separat, sobald wir Ihre Produkte und Mengen kennen." },
       { q: "Wie erhalte ich ein vollständiges Angebot?", a: "Nutzen Sie die Schaltfläche unter dem Rechner. Ihre Palettenzahl wird an das Anfrageformular übergeben, Sie ergänzen nur Kontaktdaten, Produkt und Leistungen." },
-      { q: "Enthält der Rechner die MwSt.?", a: "Ja. Der Rechner zeigt die Lagerkosten ohne MwSt. und addiert die MwSt. nach dem britischen Regelsatz von 20 %, sodass Sie beide Beträge sehen. 10 Paletten über 4 Wochen kosten zum Beispiel 140 £ zzgl. MwSt., also 168 £ inklusive MwSt." },
+      { q: "Enthält der Rechner die MwSt.?", a: "Ja. Der Rechner zeigt die Lagerkosten ohne MwSt. und addiert die MwSt. nach dem britischen Regelsatz von 20 %, sodass Sie beide Beträge sehen. 10 Paletten über 4 Wochen kosten zum Beispiel 180 £ zzgl. MwSt., also 216 £ inklusive MwSt." },
     ],
     related: ["/de/lagerkosten-grossbritannien", "/de/palettenlager-england", "/de/blog/kosten-palettenlagerung-uk", "/de/containerentladung"],
     cta: { h2: "Machen Sie aus Ihrer Schätzung ein Angebot", text: "Senden Sie Palettenzahl, Produktart und Leistungen, und wir kalkulieren Lagerung, Handling und Zustellung für Ihren Betrieb." },
@@ -172,7 +172,7 @@ export const deTools: EnPage[] = [
       "Straßenentfernungen ab Rayleigh: London Gateway 13 Meilen, Tilbury 16 Meilen, Felixstowe 62 Meilen",
       "Wir nehmen FCL-Container mit 20ft, 40ft und 40ft High-Cube sowie LCL-Lieferungen an",
       "Fracht, Transport und Zollabfertigung über die Arca Trade Group verfügbar",
-      "Lagerung ab 3,50 £ zzgl. MwSt. pro Palette und Woche oder Cross-Dock zur Weiterlieferung",
+      "Lagerung ab 4,50 £ zzgl. MwSt. pro Palette und Woche oder Cross-Dock zur Weiterlieferung",
     ],
     sections: [
       {

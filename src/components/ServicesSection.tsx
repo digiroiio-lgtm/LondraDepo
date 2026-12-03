@@ -1,11 +1,12 @@
-import Emoji from "@/components/visual/Emoji";
+import Image from "next/image";
 import Link from "next/link";
+import { PHOTO_NOTE, SERVICE_IMAGES, type ServiceImageKey } from "@/lib/service-images";
 
 const WHATSAPP = "https://wa.me/447554195190?text=Merhaba%2C%20depo%20teklifi%20almak%20istiyorum.";
 
 const services = [
   {
-    icon: "🏢",
+    img: "aisle" as ServiceImageKey,
     title: "Depolama & Stoklama",
     desc: "İşletmenizin ihtiyacına göre kısa veya uzun vadeli depolama. Palet ve koli kabulü, ürün teslim alma, stok yönetimi ve izleme.",
     cta: "Depo Fiyatı Al",
@@ -13,7 +14,7 @@ const services = [
     href: "/depolama",
   },
   {
-    icon: "📋",
+    img: "containers" as ServiceImageKey,
     title: "Gümrükleme Desteği",
     desc: "UK ithalat beyannamesi ve GTİP danışmanlığı, çatı şirketimiz Arca Trade Group'un gümrükleme ekibi tarafından. Gümrükten depoya doğrudan teslim.",
     cta: "Gümrükleme Hakkında Bilgi Al",
@@ -21,7 +22,7 @@ const services = [
     href: "/gumrukleme",
   },
   {
-    icon: "🔄",
+    img: "reachTruck" as ServiceImageKey,
     title: "Yükleme, Boşaltma & Elleçleme",
     desc: "Araç boşaltma ve yükleme, palet ve koli elleçleme, ürün kabul, sıralama, yeniden paketleme, etiketleme ve sevkiyat hazırlama.",
     cta: "Elleçleme Fiyatı Al",
@@ -29,7 +30,7 @@ const services = [
     href: "/ellecleme",
   },
   {
-    icon: "🚚",
+    img: "distribution" as ServiceImageKey,
     title: "Nakliye & UK Dağıtım",
     desc: "Toplama hizmetleri, depo transferleri, yerel dağıtım ve İngiltere geneli teslimat koordinasyonu.",
     cta: "Dağıtım Teklifi Al",
@@ -37,7 +38,7 @@ const services = [
     href: "/nakliye-dagitim",
   },
   {
-    icon: "📬",
+    img: "fulfilment" as ServiceImageKey,
     title: "E-Ticaret Fulfillment",
     desc: "Sipariş yönetimi, stok takibi, pick & pack, kargo etiketleme, paketleme ve sevkiyat. Online mağazanızdan gelen siparişleri biz hazırlayalım.",
     cta: "Fulfillment Operasyonu Kur",
@@ -45,7 +46,7 @@ const services = [
     href: "/ingiltere-e-ticaret-lojistigi",
   },
   {
-    icon: "🛍️",
+    img: "parcel" as ServiceImageKey,
     title: "Shopify & Amazon Fulfillment",
     desc: "Shopify ve Amazon üzerinden satış yapan işletmeler için fulfillment desteği. Stok depomuzda, siparişler sistemde, teslimat bize kalıyor.",
     cta: "Platform Fulfillment Kur",
@@ -75,9 +76,19 @@ export default function ServicesSection() {
           {services.map((s) => (
             <div
               key={s.title}
-              className="border border-slate-200 rounded-2xl p-6 hover:shadow-lg transition flex flex-col"
+              className="group border border-slate-200 rounded-2xl overflow-hidden hover:shadow-lg transition flex flex-col"
             >
-              <div className="text-3xl mb-3"><Emoji e={s.icon} /></div>
+              <div className="relative aspect-[16/9] overflow-hidden bg-slate-100">
+                <Image
+                  src={SERVICE_IMAGES[s.img].src}
+                  alt={SERVICE_IMAGES[s.img].alt.tr}
+                  fill
+                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 380px"
+                  className="object-cover transition-transform duration-500 group-hover:scale-105"
+                  loading="lazy"
+                />
+              </div>
+              <div className="p-6 flex flex-col flex-1">
               <h3 className="font-bold text-[#0b2545] text-lg mb-2">{s.title}</h3>
               <p className="text-slate-600 text-sm leading-relaxed flex-1 mb-4">{s.desc}</p>
               <div className="flex flex-col gap-2">
@@ -96,9 +107,12 @@ export default function ServicesSection() {
                   Detaylı bilgi
                 </Link>
               </div>
+              </div>
             </div>
           ))}
         </div>
+
+        <p className="mt-3 text-xs text-slate-400">{PHOTO_NOTE.tr}</p>
 
         <div className="text-center mt-12">
           <a

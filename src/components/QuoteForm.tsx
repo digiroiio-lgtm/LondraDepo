@@ -1,5 +1,6 @@
 "use client";
 
+import { attributionFields } from "@/lib/attribution";
 import { useState, useEffect, useRef, FormEvent } from "react";
 import { useForm } from "@formspree/react";
 import { trackCtaClick } from "@/lib/gtag";
@@ -134,6 +135,7 @@ export default function QuoteForm({
       form: formId,
       page_lang: "tr",
       page_path: window.location.pathname,
+      ...attributionFields(),
       ...tracking,
       name: form.name,
       company: form.company,

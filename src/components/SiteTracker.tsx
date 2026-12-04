@@ -2,6 +2,7 @@
 
 import { useEffect } from "react";
 import { usePathname } from "next/navigation";
+import { recordTouch } from "@/lib/attribution";
 import { trackCtaClick, trackEvent, trackPhoneClick, trackWhatsappClick, waVariant } from "@/lib/gtag";
 
 /**
@@ -35,6 +36,11 @@ const label = (el: Element) => ((el as HTMLElement).innerText || el.getAttribute
 
 export default function SiteTracker() {
   const path = usePathname();
+
+  // First/last-touch attribution for lead forms (src/lib/attribution.ts).
+  useEffect(() => {
+    recordTouch();
+  }, [path]);
 
   // Clicks (delegated, capture so it runs before navigation).
   useEffect(() => {

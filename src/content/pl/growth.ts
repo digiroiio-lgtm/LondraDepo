@@ -343,6 +343,35 @@ export const plGrowth: EnPage[] = [
           { value: "7", label: "opublikowanych operacji w UK z różnych branż" },
         ],
       },
+      {
+        type: "links",
+        h2: "Branże, które już obsługujemy",
+        intro: "To działające operacje, a nie plany. Producenci mebli, artykułów wyposażenia wnętrz i wyrobów z tworzyw zwykle działają według tego samego schematu co opakowania: import na paletach i dostawy B2B. Opisz nam swój produkt i profil zamówień.",
+        items: [
+          { href: "/pl/magazyn-dla-polskich-firm", title: "Magazyn w UK dla polskich firm", text: "Transport, odprawa, składowanie i dystrybucja dla producentów i sprzedawców z Polski.", tag: "Polska" },
+          { href: "/pl/branze/zywnosc-i-opakowania", title: "Opakowania spożywcze i artykuły gastronomiczne", text: "Zapasy opakowań na paletach i planowe dostawy do restauracji i odbiorców hurtowych.", tag: "Opakowania" },
+          { href: "/pl/branze/czesci-samochodowe", title: "Części samochodowe", text: "Zapas na poziomie części, zamówienia B2B i dostawy w całej Wielkiej Brytanii.", tag: "Motoryzacja" },
+          { href: "/pl/studia-przypadkow/cruyff-fulfillment-uk", title: "Fulfillment mody", text: "Jak Cruyff przeniósł fulfillment dla UK z Holandii do Essex.", tag: "Moda" },
+        ],
+      },
+      { type: "distances", h2: "Gdzie byłby Twój towar" },
+      {
+        type: "text",
+        h2: "Co robi LondraDepo, a czego nie",
+        paras: [
+          "LondraDepo to magazyn towarów oclonych w Rayleigh w hrabstwie Essex: 870,5 m² powierzchni magazynowej i 10 m wysokości wewnętrznej. Zapasy i zamówienia prowadzimy w Mintsoft, zewnętrznym systemie WMS, który pokazuje stany i zamówienia na bieżąco. Składowanie palet zaczyna się od 4,50 £ + VAT za paletę tygodniowo; przyjęcie towaru, kompletacja, etykietowanie i dostawa są wyceniane osobno.",
+          "To nie jest skład celny: towar jest odprawiany i oclony przed składowaniem. Transport międzynarodowy i odprawę celną w UK organizuje osobno Arca Trade Group, członek BIFA i operator LondraDepo; możesz też korzystać z własnego spedytora.",
+        ],
+      },
+      {
+        type: "sources",
+        h2: "Oficjalne informacje rządu UK",
+        items: [
+          { label: "GOV.UK: numer EORI (po angielsku)", href: "https://www.gov.uk/eori" },
+          { label: "GOV.UK: import towarów do UK krok po kroku (po angielsku)", href: "https://www.gov.uk/import-goods-into-uk" },
+          { label: "GOV.UK: UK Trade Tariff, kody towarowe, cło i VAT (po angielsku)", href: "https://www.gov.uk/trade-tariff" },
+        ],
+      },
     ],
     faqs: [
       { q: "Czy do sprzedaży w UK potrzebuję brytyjskiej spółki?", a: "Niekoniecznie. Wiele firm z zagranicy sprzedaje w Wielkiej Brytanii z numerem GB EORI i zewnętrznym magazynem. Właściwa struktura zależy od modelu sprzedaży i sytuacji VAT, dlatego warto zasięgnąć porady specjalisty." },

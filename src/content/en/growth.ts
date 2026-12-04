@@ -212,6 +212,7 @@ export const growthPages: EnPage[] = [
   },
   {
     slug: "/en/uk-market-entry",
+    modified: "2026-12-04",
     tr: "/turkiyeden-ingiltereye-satis",
     kind: "service",
     serviceType: "UK market entry logistics",
@@ -244,6 +245,60 @@ export const growthPages: EnPage[] = [
         ],
       },
       {
+        type: "text",
+        h2: "Why international brands hold stock in the UK",
+        paras: [
+          "Since the UK left the EU customs union, every consignment moving from the EU or Türkiye into Great Britain needs an import customs declaration. Sending single parcels or small orders across the border one by one means a declaration, duty and VAT handling and a cross-border transit time on every order. Importing in bulk to a UK warehouse turns that into one import per shipment, after which UK orders move as domestic deliveries.",
+          "UK retailers, wholesalers and online shoppers also expect UK-based stock: retail buyers book deliveries into their own warehouses, and online customers compare you with next-day and two-day UK delivery. A local stock point lets you offer that without opening your own UK site, hiring staff or signing a lease.",
+        ],
+      },
+      {
+        type: "table",
+        h2: "Priority source markets: how goods usually reach the UK",
+        intro: "The route your goods take decides how you plan stock levels and receiving. These are the patterns we see most often; your forwarder confirms the exact option.",
+        head: ["Shipping from", "Typical route to the UK", "What to plan first"],
+        rows: [
+          ["Türkiye", "Sea containers (FCL or LCL) into London Gateway, Tilbury or Felixstowe, or road trailers via mainland Europe", "GB EORI, commodity codes, UK labelling, container unloading and pallet storage"],
+          ["Poland", "Road: full trailers or groupage via the Channel crossings", "Import declarations for each trailer, a UK stock point for wholesale and ecommerce orders"],
+          ["Germany", "Road via the Channel crossings or short-sea ferries", "Customs set-up for UK imports and local stock for UK B2B and online customers"],
+          ["Netherlands", "Road and ferry routes from Rotterdam and the Hook of Holland", "Moving UK fulfilment from an EU warehouse to UK stock"],
+          ["France", "Short Channel crossings by road", "Bulk imports instead of per-order cross-border shipping"],
+        ],
+      },
+      {
+        type: "links",
+        h2: "Start with your market",
+        items: [
+          { href: "/en/uk-warehousing-for-turkish-exporters", title: "UK warehousing for Turkish exporters", text: "Container receiving, storage and UK distribution for manufacturers shipping from Türkiye.", tag: "Türkiye" },
+          { href: "/pl/magazyn-dla-polskich-firm", title: "Magazyn w UK dla polskich firm (in Polish)", text: "UK warehousing for Polish manufacturers, wholesalers and online sellers, written in Polish.", tag: "Poland" },
+          { href: "/de/lager-fuer-deutsche-unternehmen", title: "Lager in UK für deutsche Unternehmen (in German)", text: "UK warehousing for German manufacturers and brands, written in German.", tag: "Germany" },
+          { href: "/fr/entrepot-pour-entreprises-francaises", title: "Entrepôt au Royaume-Uni pour entreprises françaises (in French)", text: "UK warehousing for French manufacturers and brands, written in French.", tag: "France" },
+          { href: "/en/case-studies/cruyff-uk-fulfilment", title: "From a Dutch warehouse to UK stock", text: "How Cruyff moved UK fulfilment from the Netherlands to Essex.", tag: "Netherlands" },
+        ],
+      },
+      {
+        type: "links",
+        h2: "Sectors we already handle",
+        intro: "These are live operations, not plans. Furniture, homeware and plastics producers usually follow the same palletised import and B2B delivery pattern as packaging; tell us your product and order profile.",
+        items: [
+          { href: "/en/industries/food-packaging", title: "Food packaging and catering supplies", text: "Palletised packaging stock with scheduled deliveries to restaurants and trade customers.", tag: "Packaging" },
+          { href: "/en/industries/automotive-parts", title: "Automotive parts", text: "Part-level stock, B2B orders and UK delivery for aftermarket suppliers.", tag: "Automotive" },
+          { href: "/en/case-studies/cruyff-uk-fulfilment", title: "Fashion ecommerce fulfilment", text: "Repacking, hang tags and next-day UK delivery for a fashion brand.", tag: "Fashion" },
+          { href: "/en/case-studies/tortilla-uk-distribution", title: "Food import and distribution", text: "From one trial pallet to six 40ft high-cube containers a month.", tag: "Food" },
+          { href: "/en/case-studies/uk-walking-treadmill-distribution", title: "Bulky consumer goods", text: "Storage and UK delivery of walking treadmills.", tag: "Consumer goods" },
+          { href: "/en/case-studies/portable-power-station-uk-operations", title: "Electronics", text: "UK operations for portable power stations.", tag: "Electronics" },
+        ],
+      },
+      { type: "distances", h2: "Where your stock would be" },
+      {
+        type: "text",
+        h2: "What LondraDepo does, and what it does not",
+        paras: [
+          "LondraDepo is a duty-paid warehouse in Rayleigh, Essex: 870.5 m² of warehouse space with a 10 m clear internal height. Stock and orders are managed in Mintsoft, a third-party warehouse management system that gives you live stock and order visibility. Pallet storage starts from £4.50 + VAT per pallet per week; goods-in, pick and pack, labelling and delivery are quoted separately.",
+          "It is not a bonded warehouse, so goods are cleared and duty is paid before they are stored. International freight (sea, air, road and rail) and UK customs clearance are arranged separately by Arca Trade Group, the BIFA-member company that operates LondraDepo; you are also welcome to use your own forwarder.",
+        ],
+      },
+      {
         type: "table",
         h2: "Which UK sales model fits you?",
         head: ["Model", "Typical customer", "What LondraDepo does"],
@@ -263,6 +318,15 @@ export const growthPages: EnPage[] = [
           { value: "7", label: "published UK operations across sectors" },
         ],
       },
+      {
+        type: "sources",
+        h2: "Official UK guidance",
+        items: [
+          { label: "GOV.UK: Get an EORI number", href: "https://www.gov.uk/eori" },
+          { label: "GOV.UK: Import goods into the UK, step by step", href: "https://www.gov.uk/import-goods-into-uk" },
+          { label: "GOV.UK: Look up commodity codes, duty and VAT rates (UK Trade Tariff)", href: "https://www.gov.uk/trade-tariff" },
+        ],
+      },
     ],
     faqs: [
       { q: "Do I need a UK company to sell in the UK?", a: "Not necessarily. Many overseas businesses sell into the UK with a GB EORI number and an outsourced warehouse. The right structure depends on your sales model and VAT position, so take professional advice." },
@@ -271,8 +335,8 @@ export const growthPages: EnPage[] = [
       { q: "Do you offer market entry consultancy?", a: "Yes. Support with an initial operating plan, warehouse and fulfilment model, marketplace set-up and UK distribution is available and quoted separately." },
       { q: "Can I test the UK market before committing to large volumes?", a: "Yes. There is no fixed minimum, so you can start with a single trial pallet. The tortilla producer in our case studies entered the UK this way and now ships six 40ft high-cube containers a month." },
     ],
-    related: ["/en/uk-import-logistics", "/en/uk-warehousing-for-turkish-exporters", "/en/blog/uk-importing-guide", "/en/uk-warehousing-benefits", "/en/case-studies/tortilla-uk-distribution", "/en/uk-warehousing-pricing"],
-    cta: { h2: "Plan your UK market entry", text: "Tell us what you sell, where you ship from and how you want to sell in the UK." },
+    related: ["/en/uk-import-logistics", "/en/uk-warehousing-for-turkish-exporters", "/en/industries", "/en/blog/uk-importing-guide", "/en/case-studies", "/en/uk-warehousing-pricing"],
+    cta: { h2: "Plan your UK market entry", text: "Tell us what you sell, where you ship from, your expected pallets or cartons and how you want to sell in the UK. We reply with a storage and handling quote." },
   },
   {
     slug: "/en/3pl-uk",

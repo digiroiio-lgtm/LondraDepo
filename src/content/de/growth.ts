@@ -336,6 +336,35 @@ export const deGrowth: EnPage[] = [
           { value: "4,50 £", label: "zzgl. MwSt. pro Palette und Woche, ohne feste Mindestmenge" },
         ],
       },
+      {
+        type: "links",
+        h2: "Branchen, die wir bereits betreuen",
+        intro: "Das sind laufende Operationen, keine Pläne. Hersteller von Möbeln, Wohnaccessoires und Kunststoffwaren folgen meist demselben Muster wie Verpackungen: palettierter Import und B2B-Belieferung. Nennen Sie uns Ihr Produkt und Ihr Auftragsprofil.",
+        items: [
+          { href: "/de/lager-fuer-deutsche-unternehmen", title: "Lager in UK für deutsche Unternehmen", text: "Transport, Zoll, Lager und Distribution für Hersteller und Marken aus Deutschland und Österreich.", tag: "Deutschland" },
+          { href: "/de/branchen/lebensmittel-und-verpackung", title: "Lebensmittelverpackungen und Gastronomiebedarf", text: "Palettierte Verpackungsbestände mit planbaren Lieferungen an Gastronomie und Handel.", tag: "Verpackung" },
+          { href: "/de/branchen/kfz-teile", title: "Kfz-Teile", text: "Bestände auf Teileebene, B2B-Aufträge und Zustellung in ganz UK.", tag: "Automotive" },
+          { href: "/de/fallstudien/cruyff-fulfillment-uk", title: "Mode-Fulfillment", text: "Wie Cruyff das UK-Fulfillment aus den Niederlanden nach Essex verlegt hat.", tag: "Mode" },
+        ],
+      },
+      { type: "distances", h2: "Wo Ihre Ware liegen würde" },
+      {
+        type: "text",
+        h2: "Was LondraDepo leistet und was nicht",
+        paras: [
+          "LondraDepo ist ein Lager für verzollte Ware in Rayleigh, Essex, mit 870,5 m² Lagerfläche und 10 m lichter Innenhöhe. Bestände und Aufträge werden in Mintsoft geführt, einem Lagerverwaltungssystem eines Drittanbieters mit Echtzeit-Einblick in Bestände und Aufträge. Palettenlagerung beginnt bei 4,50 £ zzgl. MwSt. pro Palette und Woche; Wareneingang, Kommissionierung, Etikettierung und Zustellung werden separat kalkuliert.",
+          "Es ist kein Zolllager: Die Ware wird vor der Einlagerung verzollt. Internationale Fracht und die Zollabfertigung in UK organisiert Arca Trade Group, das BIFA-Mitgliedsunternehmen hinter LondraDepo, als separate Leistung; Sie können auch Ihren eigenen Spediteur nutzen.",
+        ],
+      },
+      {
+        type: "sources",
+        h2: "Offizielle britische Informationen",
+        items: [
+          { label: "GOV.UK: EORI-Nummer beantragen (Englisch)", href: "https://www.gov.uk/eori" },
+          { label: "GOV.UK: Waren nach Großbritannien importieren (Englisch)", href: "https://www.gov.uk/import-goods-into-uk" },
+          { label: "GOV.UK: UK Trade Tariff, Zolltarifnummern und Abgaben (Englisch)", href: "https://www.gov.uk/trade-tariff" },
+        ],
+      },
     ],
     faqs: [
       { q: "Brauche ich eine britische Gesellschaft, um in UK zu verkaufen?", a: "Nicht unbedingt. Viele Unternehmen aus dem Ausland verkaufen in Großbritannien mit einer GB-EORI-Nummer und einem externen Lager. Die passende Struktur hängt von Vertriebsmodell und Umsatzsteuersituation ab, lassen Sie sich daher fachlich beraten." },

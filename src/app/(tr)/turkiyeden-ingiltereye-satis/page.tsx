@@ -60,7 +60,7 @@ const jsonLd = {
       publisher: { "@type": "Organization", name: "LondraDepo.com", url: SITE_URL },
       url: `${SITE_URL}/turkiyeden-ingiltereye-satis`,
       datePublished: "2026-01-01",
-      dateModified: "2026-09-28",
+      dateModified: "2026-12-04",
       image: {
         "@type": "ImageObject",
         url: `${SITE_URL}/logo.png`,
@@ -290,12 +290,36 @@ export default function TurkiyedenIngiltereye() {
                 Türkiye&apos;den UK pazarına giren işletmelerin dikkate alması gereken başlıca konular:
               </p>
               <ul className="space-y-2 text-sm text-slate-600">
-                <li>• <strong>UK vergi yükümlülükleri:</strong> Belirli bir satış eşiğini aşınca UK KDV kaydı gerekebilir. Bağımsız muhasebe danışmanından destek alın.</li>
+                <li>• <strong>UK vergi yükümlülükleri:</strong> UK&apos;de yerleşik olmayan şirketler için KDV kayıt eşiği uygulanmaz; UK&apos;de stok tutup satış yapan yabancı bir şirketin genellikle ilk satıştan itibaren UK KDV kaydı yaptırması gerekir. Bağımsız muhasebe danışmanından destek alın.</li>
                 <li>• <strong>Ürün uyumu:</strong> UK piyasasına giren ürünler UKCA veya CE işareti gerektirebilir.</li>
                 <li>• <strong>Gümrük tarifeleri:</strong> Ürün HS koduna göre UK ithalat vergisi farklılık gösterir.</li>
               </ul>
               <Link href="/turk-sirketleri-icin-ingiltere-depo" className="inline-block mt-3 text-[#d62839] text-sm font-semibold hover:underline">
                 Türk Şirketleri İçin İngiltere Depo →
+              </Link>
+            </section>
+
+            {/* Sektörler ve vaka çalışmaları */}
+            <section className="mb-12">
+              <h2 className="text-xl font-extrabold text-[#0b2545] mb-3">Hangi Sektörlerde Çalışıyoruz?</h2>
+              <p className="text-slate-600 text-sm leading-relaxed mb-4">
+                Aşağıdakiler plan değil, yürüyen operasyonlardır. Mobilya, ev tekstili ve plastik ürün üreticileri de genellikle ambalajla aynı modelle çalışır: paletli ithalat ve UK&apos;deki B2B müşterilere planlı teslimat. Ürününüzü ve sipariş profilinizi paylaşın, size uygun kurguyu çıkaralım.
+              </p>
+              <div className="grid gap-3 sm:grid-cols-2">
+                {[
+                  { href: "/ambalaj-catering-depolama", t: "Ambalaj ve catering malzemeleri", d: "Paletli ambalaj stoğu, restoran ve toptancılara planlı teslimat." },
+                  { href: "/otomotiv-yedek-parca-depolama", t: "Otomotiv yedek parça", d: "Parça bazında stok, B2B siparişler ve UK geneli teslimat." },
+                  { href: "/case-studies/cruyff-uk-fulfillment", t: "Moda e-ticaret fulfillment", d: "Hollanda'daki depodan Essex'e taşınan UK fulfillment operasyonu." },
+                  { href: "/case-studies/tortilla-uk-distribution", t: "Gıda ithalatı ve dağıtım", d: "Tek deneme paletinden ayda altı adet 40ft high-cube konteynere." },
+                ].map((c) => (
+                  <Link key={c.href} href={c.href} className="block rounded-xl border border-slate-200 bg-white p-4 hover:border-[#d62839] transition">
+                    <span className="block font-bold text-[#0b2545] text-sm">{c.t}</span>
+                    <span className="block text-slate-600 text-sm mt-1">{c.d}</span>
+                  </Link>
+                ))}
+              </div>
+              <Link href="/sektorler" className="inline-block mt-3 text-[#d62839] text-sm font-semibold hover:underline">
+                Tüm sektörler →
               </Link>
             </section>
 

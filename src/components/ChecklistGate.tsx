@@ -1,5 +1,6 @@
 "use client";
 
+import { attributionFields } from "@/lib/attribution";
 import Emoji from "@/components/visual/Emoji";
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import Link from "next/link";
@@ -113,6 +114,7 @@ export default function ChecklistGate({ lang, variant = "import" }: { lang: "en"
       company: f.company,
       email: f.email,
       consent: "Agreed to receive the checklist and be contacted (privacy policy shown)",
+      ...attributionFields(),
       ...tracking,
     });
   }

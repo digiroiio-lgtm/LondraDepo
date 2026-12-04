@@ -1,1 +1,31 @@
-{"issues":[{"id":"tech-001","severity":"minor","title":"4 pages exist in a single language only (intentional landing pages?)","status":"open","risk":"needs owner confirmation"},{"id":"tech-002","severity":"minor","title":"GSC connector has no sitemap-status/URL Inspection tool; indexation not verifiable","status":"blocked"}]}
+{
+ "issues": [
+  {
+   "id": "tech-001",
+   "severity": "minor",
+   "title": "4 pages exist in a single language only (intentional landing pages?)",
+   "status": "open",
+   "risk": "needs owner confirmation"
+  },
+  {
+   "id": "tech-002",
+   "severity": "minor",
+   "title": "GSC connector has no sitemap-status/URL Inspection tool; indexation not verifiable",
+   "status": "blocked"
+  },
+  {
+   "id": "tech-003",
+   "severity": "minor",
+   "title": "Non-www to www takes two redirects (http://londradepo.com -> https://londradepo.com -> https://www...)",
+   "status": "open",
+   "risk": "redirects are not low-risk; owner decision (Vercel domain setting)"
+  },
+  {
+   "id": "tech-004",
+   "severity": "minor",
+   "title": "French sitemap (sitemap-fr.xml) not yet submitted in Search Console; no /fr URL in GSC data yet",
+   "status": "owner-action",
+   "risk": "none"
+  }
+ ]
+}

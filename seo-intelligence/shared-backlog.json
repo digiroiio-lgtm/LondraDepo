@@ -6,7 +6,14 @@
    "title": "Deepen /en/pallet-storage & /en/uk-warehousing-pricing (pos 65-75, 1.2k impr)",
    "status": "recommended",
    "risk": "content-draft"
+  },
+  {
+   "id": "t-001",
+   "task": "technical",
+   "title": "Submit sitemap-fr.xml in Search Console; watch 20 /fr URLs for 28-56 days before wave 2",
+   "status": "owner-action",
+   "risk": "none"
   }
  ],
- "updated_at": "2026-12-03"
+ "updated_at": "2026-12-04"
 }

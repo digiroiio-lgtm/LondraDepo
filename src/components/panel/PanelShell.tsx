@@ -38,6 +38,7 @@ const NAV: [string, string, string][] = [
   ["/panel/sihirbaz", "Müşteri sihirbazı", "wand"],
   ["/panel/webcontact", "WebContact sihirbazı", "send"],
   ["/panel/posta", "E-posta", "mail"],
+  ["/panel/radar", "Prospect Radar", "pulse"],
   ["/panel/adaylar", "Adaylar", "users"],
   ["/panel/gorevler", "Görevler", "tasks"],
   ["/panel/linkler", "Linkler", "link"],

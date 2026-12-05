@@ -180,3 +180,28 @@ export async function setStatus(domain: string, status: Status, note?: string) {
   p.updated_at = new Date().toISOString();
   await kv("SET", PKEY(domain), JSON.stringify(p));
 }
+
+export const MAX_ITEMS = 50;
+
+/** Validate and store one batch ({ run, prospects }), shared by the API endpoint and the panel import form. */
+export async function ingest(body: unknown): Promise<{ run: string; added: number; updated: number; rejected: string[] }> {
+  const b = (body ?? {}) as { run?: unknown; prospects?: unknown };
+  if (!Array.isArray(b.prospects)) throw new Error("prospects dizisi yok");
+  if (b.prospects.length > MAX_ITEMS) throw new Error(`En fazla ${MAX_ITEMS} kayıt`);
+  const run = typeof b.run === "string" && b.run ? b.run.slice(0, 60) : new Date().toISOString().slice(0, 10);
+  const ok: Parameters<typeof upsert>[0] = [];
+  const rejected: string[] = [];
+  const seen = new Set<string>();
+  for (const raw of b.prospects) {
+    const v = validate({ ...(raw as object), run });
+    if (!v.ok) rejected.push(v.error);
+    else if (seen.has(v.value.domain)) rejected.push(`${v.value.company}: aynı çağrıda tekrar`);
+    else {
+      seen.add(v.value.domain);
+      ok.push(v.value);
+    }
+  }
+  const res = ok.length ? await upsert(ok) : { added: 0, updated: 0 };
+  await logRun({ run, received: b.prospects.length, ...res, rejected });
+  return { run, ...res, rejected };
+}

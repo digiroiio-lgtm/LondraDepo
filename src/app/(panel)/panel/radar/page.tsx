@@ -2,7 +2,7 @@ import PanelShell, { Card, ErrorBox, NotConnected, Stat } from "@/components/pan
 import { kvConfigured } from "@/lib/panel/kv";
 import { band, listProspects, listRuns, SCORE_LABELS, SCORE_WEIGHTS, STATUS_LABELS, STATUSES, total, type Prospect, type ScoreKey } from "@/lib/panel/radar";
 import { fmtDate, safe } from "@/lib/panel/safe";
-import { updateProspect } from "./actions";
+import { importProspects, updateProspect } from "./actions";
 
 export const dynamic = "force-dynamic";
 
@@ -34,7 +34,7 @@ export default async function RadarPage({ searchParams }: { searchParams: Promis
 
   return (
     <PanelShell active="/panel/radar" title="Prospect Radar">
-      {q.m && (q.m === "ok" ? <p role="status" className="mb-4 rounded-2xl bg-[var(--pnl-success-soft)] border border-[#b2f2bb] text-[#1b6b3a] text-sm p-3">Kaydedildi.</p> : <ErrorBox message={q.m} />)}
+      {q.m && (q.m === "ok" || q.m.startsWith("ok:") || q.m.startsWith("İçe aktarıldı") ? <p role="status" className="mb-4 rounded-2xl bg-[var(--pnl-success-soft)] border border-[#b2f2bb] text-[#1b6b3a] text-sm p-3">{q.m === "ok" ? "Kaydedildi." : q.m.replace(/^ok:/, "İçe aktarıldı: ")}</p> : <ErrorBox message={q.m} />)}
       {!res.ok && <ErrorBox message={res.error} />}
       <p className="text-sm text-[var(--pnl-muted)] mb-5 max-w-3xl">
         UK&apos;de depo, fulfillment veya dağıtım ihtiyacı olabilecek şirketler. Her kayıt açık bir kaynağa dayanır; puanlar iç önceliklendirmedir, dönüşüm olasılığı değildir.
@@ -47,6 +47,16 @@ export default async function RadarPage({ searchParams }: { searchParams: Promis
         <Stat label="Toplam aktif kayıt" value={all.filter((p) => p.status !== "rejected").length} hint={runs.ok && runs.data[0] ? `Son tarama: ${fmtDate(runs.data[0].at)}` : undefined} />
       </div>
 
+      <details className="pnl-card p-5 sm:p-6 mb-6" open={!all.length}>
+        <summary className="pnl-card-title cursor-pointer">JSON içe aktar</summary>
+        <p className="text-sm text-[var(--pnl-muted)] mt-3 mb-3">Claude&apos;un hazırladığı araştırma dosyasını (.json) seçin veya içeriğini yapıştırın. Aynı web sitesine sahip kayıtlar güncellenir; durum ve notlarınız korunur. Kaynağı veya puan gerekçesi olmayan kayıtlar reddedilir.</p>
+        <form action={importProspects} className="grid gap-3">
+          <label className="text-sm">Dosya<input type="file" name="file" accept="application/json,.json" className="pnl-input" /></label>
+          <label className="text-sm">veya JSON yapıştırın<textarea name="json" rows={4} className="pnl-input font-mono text-xs" placeholder='{"run": "…", "prospects": [ … ]}' /></label>
+          <div><button className="pnl-btn-primary">İçe aktar</button></div>
+        </form>
+      </details>
+
       <Card title="Filtre">
         <form className="grid gap-3 sm:grid-cols-5 items-end">
           <label className="text-sm">Ülke<select name="country" defaultValue={q.country ?? ""} className="pnl-input"><option value="">Tümü</option>{countries.map((c) => <option key={c}>{c}</option>)}</select></label>
@@ -57,7 +67,7 @@ export default async function RadarPage({ searchParams }: { searchParams: Promis
         </form>
       </Card>
 
-      {!list.length && <Card><p className="text-sm text-[var(--pnl-muted)]">Kayıt yok. Araştırma çalışmaları Claude tarafından /api/panel/radar adresine yazılır.</p></Card>}
+      {!list.length && <Card><p className="text-sm text-[var(--pnl-muted)]">Kayıt yok. Claude&apos;un hazırladığı araştırma dosyasını yukarıdaki &quot;JSON içe aktar&quot; kutusuyla yükleyin.</p></Card>}
 
       {list.map((p) => {
         const sc = total(p);

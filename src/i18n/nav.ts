@@ -70,6 +70,7 @@ export const NAV: Record<ViewLocale, NavConfig> = {
         ["/en/industries", "Industries"],
         ["/en/industries/food-packaging", "Packaging & Catering Supplies"],
         ["/en/industries/automotive-parts", "Automotive Parts"],
+        ["/en/industries/furniture-homeware", "Furniture & Homeware"],
         ["/en/uk-warehousing-for-turkish-exporters", "For Turkish Exporters"],
         ["/en/locations/port-to-warehouse-logistics", "Port-to-Warehouse Logistics"],
         ["/en/london-gateway-tilbury-warehousing", "London Gateway & Tilbury"],

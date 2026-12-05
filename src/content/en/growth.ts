@@ -211,6 +211,96 @@ export const growthPages: EnPage[] = [
     cta: { h2: "Discuss your packaging storage requirements", text: "Share your product range, expected pallets and customer delivery pattern." },
   },
   {
+    slug: "/en/industries/furniture-homeware",
+    parent: "/en/industries",
+    kind: "service",
+    modified: "2026-12-05",
+    serviceType: "Furniture and homeware warehousing and distribution",
+    title: "Furniture & Homeware Warehousing UK",
+    description:
+      "UK warehousing for furniture, homeware and bulky goods made abroad: pallet storage in Essex, online order fulfilment and pallet deliveries to UK retailers.",
+    label: "Furniture & Homeware",
+    eyebrow: "Industry · furniture, homeware and bulky goods",
+    h1: "UK Warehousing and Distribution for Furniture and Homeware Brands",
+    lead:
+      "Furniture and homeware are bulky, easy to damage and sold through very different channels: retailers want pallets, online shoppers want one boxed item. LondraDepo stores this kind of stock by the pallet in Rayleigh, Essex, picks online orders for courier dispatch and sends bulk pallet deliveries to UK retail chains from the same stock, as we already do for a walking treadmill brand.",
+    facts: [
+      "Pallet storage from £4.50 + VAT per pallet per week",
+      "Online orders and retail pallet deliveries from one UK stock",
+      "Counting, damage checks and SKU checks on every inbound delivery",
+      "Freight and UK customs clearance through Arca Trade Group",
+      "Essex warehouse near London Gateway, Tilbury and Felixstowe",
+    ],
+    sections: [
+      {
+        type: "stats",
+        h2: "The UK furniture import market",
+        items: [
+          { value: "£694.6m", label: "UK furniture imports in September 2026, up 9% year on year" },
+          { value: "£321.7m", label: "of it from the EU in the same month" },
+          { value: "£59.2m", label: "imports from Poland, September 2026" },
+          { value: "£247.4m", label: "imports from China, September 2026" },
+        ],
+      },
+      {
+        type: "list",
+        h2: "Why furniture and homeware brands hold stock in the UK",
+        items: [
+          "Shipping one sofa, table or boxed set from the factory per order is slow and expensive, and damage claims rise with every extra handling",
+          "UK retailers and marketplaces expect short lead times that a cross-border shipment per order cannot meet",
+          "One container into a UK warehouse costs far less per item than dozens of separate cross-border pallet or parcel shipments",
+          "Returns and replacement parts can be handled inside the UK instead of travelling back to the factory",
+        ],
+      },
+      {
+        type: "cards",
+        h2: "What we do for furniture and homeware stock",
+        items: [
+          { title: "Container unloading", text: "Loose-loaded or palletised containers unloaded at our Essex warehouse, counted and checked for damage." },
+          { title: "Pallet storage", text: "Boxed furniture and homeware stored on pallets, recorded by SKU in Mintsoft WMS." },
+          { title: "Online order fulfilment", text: "Single boxed items picked and handed to UK couriers for delivery to the customer." },
+          { title: "Retail and trade deliveries", text: "Full or part pallets sent to retail chains, stores and trade customers across the UK." },
+          { title: "Relabelling and repacking", text: "Barcode labels, retailer labels or repacking before dispatch." },
+          { title: "Stock reports", text: "Stock levels, low-stock alerts and periodic reports so you know when to ship the next container." },
+        ],
+      },
+      {
+        type: "text",
+        h2: "What to check before shipping upholstered furniture to the UK",
+        paras: [
+          "New domestic upholstered furniture sold in the UK must meet the Furniture and Furnishings (Fire) (Safety) Regulations 1988. In short, fillings and covers must pass the fire tests in the regulations, and furniture must carry the permanent label and, where it is offered for retail sale, the display label the regulations specify.",
+          "Labelling and compliance stay the responsibility of the manufacturer or importer. LondraDepo can check that labels are present on inbound goods and apply retailer or barcode labels, but we do not test or certify furniture. Confirm compliance with your supplier and a UK testing house before the goods ship.",
+        ],
+      },
+      {
+        type: "links",
+        h2: "Related case studies",
+        items: [
+          { href: "/en/case-studies/uk-walking-treadmill-distribution", title: "Walking treadmills: bulky goods", text: "Online orders by courier and bulk pallet shipments to discount and retail chains from one Essex stock.", tag: "Bulky goods" },
+          { href: "/en/case-studies/car-seat-cover-uk-warehousing", title: "Seat covers and faux leather", text: "Upholstery materials stored and dispatched to online buyers and workshops.", tag: "Upholstery materials" },
+        ],
+      },
+      { type: "distances", h2: "Distance from the ports" },
+      {
+        type: "sources",
+        h2: "Sources",
+        items: [
+          { label: "Big Furniture Group: Furniture imports up in September 2026 (analysis of UK trade data)", href: "https://www.bigfurnituregroup.com/furniture-imports-up-in-september-2026-exports-also-rise" },
+          { label: "legislation.gov.uk: The Furniture and Furnishings (Fire) (Safety) Regulations 1988, explanatory note", href: "https://www.legislation.gov.uk/uksi/1988/1324/note" },
+        ],
+      },
+    ],
+    faqs: [
+      { q: "Can you store bulky furniture and homeware?", a: "Yes. Boxed furniture and homeware are stored on pallets in our Essex warehouse, recorded by SKU, from £4.50 + VAT per pallet per week. Tell us the box sizes and weights so we can confirm space and handling." },
+      { q: "Can the same stock serve online customers and retailers?", a: "Yes. Online orders are picked and handed to UK couriers, and retail or trade orders go out as full or part pallets, all from the same UK stock." },
+      { q: "Do you deliver furniture to consumers' homes?", a: "Orders that a courier can carry are dispatched to the customer by UK courier. For very large or heavy items, tell us the dimensions and the delivery service your customers expect, and we will confirm what we can arrange before quoting." },
+      { q: "Can you import furniture made in Poland, Turkey or elsewhere?", a: "Yes. Arca Trade Group, which operates LondraDepo, can arrange freight and UK customs clearance, or your own forwarder can deliver to our warehouse." },
+      { q: "Do you check fire safety labels?", a: "We can check that labels are present when goods arrive and report missing ones, but compliance with the UK furniture fire safety regulations is the responsibility of the manufacturer or importer. We do not test or certify furniture." },
+    ],
+    related: ["/en/industries", "/en/case-studies/uk-walking-treadmill-distribution", "/en/pallet-storage", "/en/container-unloading", "/en/ecommerce-fulfilment", "/en/uk-distribution", "/en/uk-market-entry"],
+    cta: { h2: "Discuss your furniture and homeware storage", text: "Share your product range, box sizes and weights, expected pallets and how you sell: online, retail or both." },
+  },
+  {
     slug: "/en/uk-market-entry",
     modified: "2026-12-04",
     tr: "/turkiyeden-ingiltereye-satis",
@@ -1661,7 +1751,7 @@ export const industryHub: EnPage = {
   slug: "/en/industries",
   tr: "/sektorler",
   kind: "hub",
-  modified: "2026-11-10",
+  modified: "2026-12-05",
   title: "UK Warehousing by Industry",
   description:
     "UK warehousing and fulfilment by industry: food and FMCG, packaging, automotive parts, fashion and ecommerce, bulky goods and electronics, with case studies.",
@@ -1724,6 +1814,7 @@ export const industryHub: EnPage = {
       items: [
         { href: "/en/case-studies/uk-walking-treadmill-distribution", title: "Walking treadmill brand", text: "Bulky goods storage, online sales and retail distribution across the UK.", tag: "Case study" },
         { href: "/en/case-studies/portable-power-station-uk-operations", title: "Portable power station supplier", text: "Storage, SIM activation, charge checks and end-customer dispatch.", tag: "Case study" },
+        { href: "/en/industries/furniture-homeware", title: "Furniture and homeware warehousing", text: "Pallet storage, online orders and retail pallet deliveries for bulky goods.", tag: "Industry" },
         { href: "/en/cargo-handling", title: "Cargo handling", text: "Repacking, relabelling and product preparation in Essex.", tag: "Service" },
       ],
     },

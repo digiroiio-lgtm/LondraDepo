@@ -4,6 +4,7 @@
   "devCommand": "npm run dev",
   "installCommand": "npm install",
   "regions": ["lhr1"],
+  "crons": [{ "path": "/api/cron/tavily-scan", "schedule": "17 5 * * 1" }],
   "headers": [
     {
       "source": "/(.*)",

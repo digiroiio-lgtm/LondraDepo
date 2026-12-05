@@ -23,8 +23,8 @@ is extended. Source: `src/lib/i18n-pairs.ts`, the five language sitemaps and the
 |---|---|---|
 | Automotive parts | `/en/industries/automotive-parts` (+ TR/PL/DE) + case study | Exists |
 | Packaging / food packaging | `/en/industries/food-packaging` (+ TR/PL/DE) + pizza-box case | Exists |
-| Furniture & homeware | none | **Candidate new page** (Wave 1); needs real operational evidence before publishing |
-| Plastics | none | Candidate; may merge with packaging page instead of a thin new page |
+| Furniture & homeware | `/en/industries/furniture-homeware` (EN, 2026-12-05) | Built on the treadmill bulky-goods and upholstery-materials cases; GSC shows "homeware fulfilment" demand. PL/DE next |
+| Plastics | none | Deferred: no GSC impressions for plastics queries (Sep–Dec 2026) |
 | Fashion & textiles | Cruyff case study, `/en/uk-fulfilment` | Covered by case; new page only with demand evidence |
 | Cosmetics, building materials | none | Deferred (Wave 2) |
 

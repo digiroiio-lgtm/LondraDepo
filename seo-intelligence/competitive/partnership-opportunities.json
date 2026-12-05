@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-05",
+ "recommendations_only": true,
+ "items": [
+  {
+   "type": "chamber/association",
+   "target": "Turkish-British Chamber of Commerce & Industry; Turkish exporter associations (TIM, sector bodies)",
+   "why": "Turkey is the strongest market"
+  },
+  {
+   "type": "chamber",
+   "target": "Polish-British Chamber of Commerce; PAIH",
+   "why": "PL demand and PAIH appears in SERP"
+  },
+  {
+   "type": "chamber",
+   "target": "German-British Chamber (AHK UK); IHK/GTAI trade guides",
+   "why": "IHK/GTAI dominate DE queries; resource/listing opportunity"
+  },
+  {
+   "type": "forwarders",
+   "target": "Freight forwarders at Felixstowe/London Gateway without own warehouse; BIFA network",
+   "why": "overflow storage / devanning"
+  }
+ ],
+ "note": "No outreach performed or sent; names unverified suggestions"
+}

@@ -1,0 +1,68 @@
+{
+ "updated": "2026-12-05",
+ "method": "Weights: trade 20, industry mix 20, warehouse suitability 20, logistics/geography 15, search demand & competition 15, commercial accessibility 10. Components lacking data set to neutral 50 and flagged. PROVISIONAL ranking, not a forecast.",
+ "confidence": "low",
+ "scores": [
+  {
+   "country": "Turkey",
+   "score": 66,
+   "evidence": "GSC 28d: 352 impr, 16 clicks, pos 9.0 (best-performing market); TR site strongest; SERP competition thin (no dedicated TR-exporter UK warehouse found; ShipBob and directories only). Trade value not found.",
+   "gaps": [
+    "UK imports from TR not retrieved",
+    "industry mix unverified"
+   ]
+  },
+  {
+   "country": "Germany",
+   "score": 60,
+   "evidence": "Largest UK import source £76.6bn (12m to Sep 2026, +5.1%); GSC 504 impr, 3 clicks, pos 38; DE site exists; SERP for DE queries led by IHK/GTAI guidance (thin provider competition)",
+   "gaps": [
+    "product mix unverified"
+   ]
+  },
+  {
+   "country": "Poland",
+   "score": 55,
+   "evidence": "GSC 349 impr, 2 clicks, pos 36; PL site; customs-agency queries pos 5-38; SERP thin on sender-side providers. Trade value not found.",
+   "gaps": [
+    "UK imports from PL not retrieved"
+   ]
+  },
+  {
+   "country": "Netherlands",
+   "score": 52,
+   "evidence": "£55.6bn (+8.9%) strong, but transit/re-export heavy and no NL language/demand in GSC",
+   "gaps": [
+    "re-export share"
+   ]
+  },
+  {
+   "country": "France",
+   "score": 50,
+   "evidence": "£37.9bn (+7.6%); FR site wave 1 live since Dec 2026 (28-56d window)",
+   "gaps": [
+    "no GSC demand yet"
+   ]
+  },
+  {
+   "country": "Belgium",
+   "score": 45,
+   "evidence": "£32.2bn (+3.7%); GSC 56 impr pos 13.5",
+   "gaps": [
+    "no BE-language page"
+   ]
+  },
+  {
+   "country": "Italy",
+   "score": 38,
+   "evidence": "£23.4bn, -4.7%",
+   "gaps": []
+  }
+ ],
+ "unscored_no_data": [
+  "Czechia",
+  "Romania",
+  "Hungary",
+  "Slovakia"
+ ]
+}

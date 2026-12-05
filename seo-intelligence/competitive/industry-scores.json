@@ -1,0 +1,9 @@
+{
+ "updated": "2026-12-05",
+ "status": "not scored - product-by-country trade data and competitor site evidence unavailable this run",
+ "note": "Do not infer. Next run: retrieve HMRC commodity tables for TR/PL/DE and score packaging, furniture, homeware, textiles, consumer goods, e-commerce, industrial, automotive components.",
+ "qualitative_signals": [
+  "GSC demand is dominated by 3PL/pallet-storage cost and Amazon FBA prep queries (UK searchers), not industry-specific queries",
+  "Amazon FBA prep UK: crowded directory layer (amzprep, Trustpilot, Fulfill.com)"
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "updated": "2026-12-05",
+ "gaps": [
+  {
+   "id": "c-001",
+   "gap": "Dedicated 'UK warehouse for Turkish exporters' landing/guide (EN + TR)",
+   "evidence": "SERP: no dedicated provider; TR is best GSC market (pos 9)",
+   "risk": "content-draft",
+   "priority": 1
+  },
+  {
+   "id": "c-002",
+   "gap": "Same for Polish and German exporters (PL/DE)",
+   "evidence": "SERP led by gov/IHK/GTAI guidance and carriers; 349/504 impr",
+   "risk": "content-draft",
+   "priority": 2
+  },
+  {
+   "id": "c-003",
+   "gap": "London Gateway / Tilbury container unloading & warehouse page (EN)",
+   "evidence": "SERP dominated by DP World corporate; few warehouse operators; warehouse is 13 mi from LG (site fact)",
+   "risk": "content-draft",
+   "priority": 3
+  },
+  {
+   "id": "c-004",
+   "gap": "Pallet storage cost transparency page already exists (/en/uk-warehousing-pricing); SERP cost guides conflict and lack authoritative prices - strengthen with published rate (£3.50+VAT/pallet/week, existing site fact) and calculator",
+   "evidence": "SERP + g-001 pos 65-75",
+   "risk": "content-draft",
+   "priority": 4
+  },
+  {
+   "id": "c-005",
+   "gap": "3PL calculator / assessment tool (competitor AMZ Prep has one); LondraDepo already has CBM, storage cost, container planner tools",
+   "evidence": "competitor snippets",
+   "risk": "none",
+   "priority": 5
+  }
+ ],
+ "excluded": "No capability claims beyond verified site facts (not bonded, no Amazon partner status)"
+}

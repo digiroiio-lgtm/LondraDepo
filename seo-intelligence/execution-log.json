@@ -37,6 +37,23 @@
    ],
    "outcome": "healthy; French language verified live; no code change",
    "prs": []
+  },
+  {
+   "date": "2026-12-05",
+   "task": "competitive",
+   "model": "sonnet",
+   "subagents": [
+    "competitor-collector",
+    "trade-stats-collector",
+    "serp-observer"
+   ],
+   "sources": [
+    "GSC MCP",
+    "WebSearch (snippets)",
+    "gov.uk DBT/HMRC/DfT"
+   ],
+   "outcome": "partial: competitor sites, ONS/Eurostat, Semrush unreachable; baseline created",
+   "prs": []
   }
  ]
 }

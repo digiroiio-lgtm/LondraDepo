@@ -1,0 +1,108 @@
+{
+ "updated": "2026-12-05",
+ "coverage": "PARTIAL: search snippets only; all competitor domains failed DNS in session; Semrush call denied",
+ "priority_set_this_run": [
+  "blue30.co.uk",
+  "amzprep.com",
+  "prep4fba.co.uk",
+  "uniserve.co.uk",
+  "transmecgroup.com",
+  "shipbob.com/uk",
+  "epicsourcing.co.uk",
+  "magnum-logistics(domain n/f)"
+ ],
+ "reference_only": [
+  "dpworld.com London Gateway",
+  "P&O Ferrymasters (London Gateway)"
+ ],
+ "competitors": [
+  {
+   "name": "Blue30",
+   "domain": "blue30.co.uk",
+   "class": "direct",
+   "group": "Essex FBA prep/3PL",
+   "location": "Rochford or Canvey Island, Essex (sources conflict)",
+   "services": [
+    "FBA prep",
+    "3PL storage",
+    "inbound"
+   ],
+   "pricing": "quote-only on site; third-party directory shows from £0.25/unit (unverified)",
+   "note": "closest local rival; verify"
+  },
+  {
+   "name": "AMZ Prep",
+   "domain": "amzprep.com",
+   "class": "direct",
+   "group": "FBA prep",
+   "location": "Southend-on-Sea (snippet)",
+   "services": [
+    "FBA prep",
+    "3PL"
+   ],
+   "pricing": "third-party: from USD 0.40/unit, min 300 orders/mo",
+   "note": "has UK 3PL cost calculator + assessment tool; leads SERP for 'Amazon FBA prep UK' and 'pallet storage cost per week UK'"
+  },
+  {
+   "name": "Prep4FBA",
+   "domain": "prep4fba.co.uk",
+   "class": "direct",
+   "services": [
+    "FBA prep",
+    "3PL"
+   ],
+   "pricing": "consultation-led"
+  },
+  {
+   "name": "Uniserve",
+   "domain": "uniserve.co.uk",
+   "class": "direct",
+   "location": "Tilbury, Essex",
+   "services": [
+    "warehousing",
+    "3PL/4PL"
+   ],
+   "note": "large-scale (vendor figure >300k sq ft); different size class"
+  },
+  {
+   "name": "Transmec",
+   "domain": "transmecgroup.com",
+   "class": "direct",
+   "location": "London Gateway",
+   "services": [
+    "storage",
+    "devanning",
+    "cross-dock",
+    "bonded area"
+   ],
+   "note": "large-scale; has /en/london-gateway-warehouse page"
+  },
+  {
+   "name": "Magnum Logistics",
+   "class": "direct",
+   "location": "London Gateway",
+   "note": "8,000-pallet racking (trade press)"
+  },
+  {
+   "name": "ShipBob",
+   "domain": "shipbob.com/uk",
+   "class": "large-logistics",
+   "note": "has dedicated Turkey-merchant UK landing pages; leads overseas-seller and TR 3PL SERPs"
+  },
+  {
+   "name": "Epic Sourcing",
+   "domain": "epicsourcing.co.uk",
+   "class": "direct",
+   "note": "importer guide to warehousing/3PL"
+  }
+ ],
+ "candidates_to_verify": [
+  "Send2Hub",
+  "Denholm Good/Felixstowe Warehousing",
+  "Bleckmann",
+  "Green Fulfilment",
+  "Zunapro (appears in TR/PL/DE queries)"
+ ],
+ "changes_since_last": "first run - baseline only",
+ "next_run": "re-run site-level audit once hosts are allowed"
+}

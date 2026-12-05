@@ -1,0 +1,57 @@
+{
+ "updated": "2026-12-05",
+ "status": "partial",
+ "imports_goods_gbp_bn": {
+  "Germany": {
+   "cy2025": 73.7,
+   "yoy2025": "+2.3%",
+   "12m_to_sep2026": 76.6,
+   "yoy": "+5.1%"
+  },
+  "Netherlands": {
+   "cy2025": 51.5,
+   "12m_to_sep2026": 55.6,
+   "yoy": "+8.9%"
+  },
+  "France": {
+   "cy2025": 36.4,
+   "12m_to_sep2026": 37.9,
+   "yoy": "+7.6%"
+  },
+  "Belgium": {
+   "cy2025": 30.4,
+   "12m_to_sep2026": 32.2,
+   "yoy": "+3.7%"
+  },
+  "Italy": {
+   "cy2025": 23.9,
+   "12m_to_sep2026": 23.4,
+   "yoy": "-4.7%"
+  }
+ },
+ "not_found": [
+  "Turkey",
+  "Poland",
+  "Czechia",
+  "Romania",
+  "Hungary",
+  "Slovakia"
+ ],
+ "product_groups": "unavailable (ODS tables / ons.gov.uk / uktradeinfo / Eurostat unreachable)",
+ "sources": [
+  "DBT Trade and investment core statistics book (updated 19 Nov 2026), Tables 15a/15b",
+  "HMRC UK overseas trade in goods June 2026 (13 Aug 2026)",
+  "HMRC August 2026 release exists (15 Oct 2026) - tables not retrieved"
+ ],
+ "ports": {
+  "London_container_group_2025": "19.6 Mt, +38% (DfT annual 2025)",
+  "London_container_Q2_2026": "6.0 Mt record, +19% yoy, units +24% (DfT, 10 Sep 2026)",
+  "Felixstowe_2025_container": "19.3 Mt (snippet only, unverified)",
+  "Felixstowe_Q1_2026": "-17% yoy (snippet only)",
+  "Dover": "Ro-Ro 18.5 Mt 2025, -3%",
+  "teu": "not published by DfT in these tables"
+ },
+ "warehouse_distances_site_published": "SS6 7FY: London Gateway 13 mi/~20 min, Tilbury 16 mi/~20 min, Central London 37 mi, Felixstowe 62 mi/~1.25h",
+ "regulatory": "UK-EU SPS agreement applies from 1 Mar 2028; BTOM unchanged until then (gov.uk 20 Nov 2026). CBAM/ETS2/customs: not verified",
+ "reuse_rule": "reuse until new HMRC/ONS release (next ~mid-Jan 2027)"
+}

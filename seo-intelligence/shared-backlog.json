@@ -13,7 +13,42 @@
    "title": "Submit sitemap-fr.xml in Search Console; watch 20 /fr URLs for 28-56 days before wave 2",
    "status": "owner-action",
    "risk": "none"
+  },
+  {
+   "id": "c-001",
+   "task": "competitive",
+   "title": "Landing/guide: UK warehouse for Turkish exporters (EN+TR) - best GSC market, thin SERP competition",
+   "status": "recommended",
+   "risk": "content-draft"
+  },
+  {
+   "id": "c-002",
+   "task": "competitive",
+   "title": "PL/DE equivalents for Polish and German exporters",
+   "status": "recommended",
+   "risk": "content-draft"
+  },
+  {
+   "id": "c-003",
+   "task": "competitive",
+   "title": "London Gateway / Tilbury container unloading + warehouse page (EN)",
+   "status": "recommended",
+   "risk": "content-draft"
+  },
+  {
+   "id": "c-004",
+   "task": "competitive",
+   "title": "Strengthen /en/uk-warehousing-pricing with published rate + calculator (with g-001)",
+   "status": "recommended",
+   "risk": "content-draft"
+  },
+  {
+   "id": "c-005",
+   "task": "competitive",
+   "title": "Owner: allow hosts (ons.gov.uk, uktradeinfo.com, ec.europa.eu, assets.publishing.service.gov.uk, competitor domains) + Semrush access for next competitive run",
+   "status": "owner-action",
+   "risk": "none"
   }
  ],
- "updated_at": "2026-12-04"
+ "updated_at": "2026-12-05"
 }

@@ -7,7 +7,12 @@
   "growth": {
    "score": 40,
    "date": "2026-12-03"
+  },
+  "competitive": {
+   "score": 40,
+   "date": "2026-12-05",
+   "confidence": "low"
   }
  },
- "updated_at": "2026-12-04"
+ "updated_at": "2026-12-05"
 }

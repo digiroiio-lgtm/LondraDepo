@@ -36,10 +36,10 @@ export const COMPANY = {
   bifa: "https://bifa.org/members/arca-trade-group-ltd/",
 } as const;
 
-export type FactLang = "tr" | "en" | "pl" | "de" | "fr";
+export type FactLang = "tr" | "en" | "pl" | "de" | "fr" | "it";
 
 const sqft = (m2: number) => Math.round(m2 * 10.7639).toLocaleString("en-GB");
-const num = (n: number, lang: FactLang) => n.toLocaleString({ tr: "tr-TR", en: "en-GB", pl: "pl-PL", de: "de-DE", fr: "fr-FR" }[lang], { maximumFractionDigits: 2 });
+const num = (n: number, lang: FactLang) => n.toLocaleString({ tr: "tr-TR", en: "en-GB", pl: "pl-PL", de: "de-DE", fr: "fr-FR", it: "it-IT" }[lang], { maximumFractionDigits: 2 });
 const area = (m2: number, lang: FactLang) => `${num(m2, lang)} m² (${sqft(m2)} sq ft)`;
 
 const LABELS: Record<FactLang, Record<keyof typeof WAREHOUSE, string>> = {
@@ -48,12 +48,13 @@ const LABELS: Record<FactLang, Record<keyof typeof WAREHOUSE, string>> = {
   pl: { totalM2: "Łączna powierzchnia wewnętrzna", warehouseM2: "Powierzchnia magazynowa", officeM2: "Powierzchnia biurowa", eavesM: "Wysokość wewnętrzna", floorKnM2: "Nośność posadzki", powerKva: "Moc przyłącza", loadingDoors: "Brama załadunkowa", parking: "Miejsca parkingowe", yardM: "Głębokość placu manewrowego", completed: "Ukończenie budynku" },
   de: { totalM2: "Gesamte Innenfläche", warehouseM2: "Lagerfläche", officeM2: "Bürofläche", eavesM: "Lichte Innenhöhe", floorKnM2: "Bodenbelastbarkeit", powerKva: "Stromanschluss", loadingDoors: "Ladetor", parking: "Pkw-Stellplätze", yardM: "Tiefe der Hoffläche", completed: "Fertigstellung des Gebäudes" },
   fr: { totalM2: "Surface intérieure totale", warehouseM2: "Surface d'entrepôt", officeM2: "Surface de bureaux", eavesM: "Hauteur libre intérieure", floorKnM2: "Charge admissible au sol", powerKva: "Alimentation électrique", loadingDoors: "Porte de chargement", parking: "Places de parking", yardM: "Profondeur de la cour", completed: "Achèvement du bâtiment" },
+  it: { totalM2: "Superficie interna totale", warehouseM2: "Superficie del magazzino", officeM2: "Superficie uffici", eavesM: "Altezza libera interna", floorKnM2: "Portata del pavimento", powerKva: "Potenza elettrica", loadingDoors: "Portone di carico", parking: "Posti auto", yardM: "Profondità del piazzale", completed: "Completamento dell'edificio" },
 };
 
-const DOOR: Record<FactLang, string> = { tr: "1 adet, zemin seviyesinde", en: "1 level-access door", pl: "1 brama na poziomie posadzki", de: "1 ebenerdiges Tor", fr: "1 porte de plain-pied" };
-const SPACES: Record<FactLang, (n: number) => string> = { tr: (n) => `${n} araç`, en: (n) => `${n} spaces`, pl: (n) => `${n} miejsc`, de: (n) => `${n} Stellplätze`, fr: (n) => `${n} places` };
-const DONE: Record<FactLang, string> = { tr: "Ocak 2025 (Grade A yeni bina)", en: "January 2025 (new Grade A building)", pl: "Styczeń 2025 (nowy budynek klasy A)", de: "Januar 2025 (neues Grade-A-Gebäude)", fr: "Janvier 2025 (nouveau bâtiment de grade A)" };
-const APPROX: Record<FactLang, string> = { tr: "yaklaşık", en: "approx.", pl: "ok.", de: "ca.", fr: "env." };
+const DOOR: Record<FactLang, string> = { tr: "1 adet, zemin seviyesinde", en: "1 level-access door", pl: "1 brama na poziomie posadzki", de: "1 ebenerdiges Tor", fr: "1 porte de plain-pied", it: "1 portone a livello del suolo" };
+const SPACES: Record<FactLang, (n: number) => string> = { tr: (n) => `${n} araç`, en: (n) => `${n} spaces`, pl: (n) => `${n} miejsc`, de: (n) => `${n} Stellplätze`, fr: (n) => `${n} places`, it: (n) => `${n} posti` };
+const DONE: Record<FactLang, string> = { tr: "Ocak 2025 (Grade A yeni bina)", en: "January 2025 (new Grade A building)", pl: "Styczeń 2025 (nowy budynek klasy A)", de: "Januar 2025 (neues Grade-A-Gebäude)", fr: "Janvier 2025 (nouveau bâtiment de grade A)", it: "Gennaio 2025 (nuovo edificio di classe A)" };
+const APPROX: Record<FactLang, string> = { tr: "yaklaşık", en: "approx.", pl: "ok.", de: "ca.", fr: "env.", it: "circa" };
 
 /** Rows [label, value] of the warehouse specification in one language. */
 export function warehouseRows(lang: FactLang): [string, string][] {

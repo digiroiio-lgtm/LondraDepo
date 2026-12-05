@@ -2,7 +2,7 @@ import type { EnPage } from "./en/types";
 import { COMPANY, warehouseRows, type FactLang } from "@/lib/warehouse";
 
 /** Imprint (Impressum / Künye / Dane firmy): who runs the site, how to reach them, and the warehouse specification. */
-export const IMPRINT_PATHS: Record<FactLang, string> = { tr: "/kunye", en: "/en/imprint", pl: "/pl/dane-firmy", de: "/de/impressum", fr: "/fr/mentions-legales" };
+export const IMPRINT_PATHS: Record<FactLang, string> = { tr: "/kunye", en: "/en/imprint", pl: "/pl/dane-firmy", de: "/de/impressum", fr: "/fr/mentions-legales", it: "/it/note-legali" };
 
 const MODIFIED = "2026-11-28";
 
@@ -61,6 +61,17 @@ const T = {
     registered: "Angleterre et Pays de Galles", incorporated: "5 mars 2021", hours: "Du lundi au vendredi, 07h45–17h30 (heure du Royaume-Uni)", member: "Membre de la BIFA (British International Freight Association)",
     head: ["Information", "Détail"], updated: "28 novembre 2026",
     ch: "Fiche Companies House (13247691)", bifa: "Fiche de membre BIFA",
+  },
+  it: {
+    title: "Note legali: Arca Trade Group Ltd", h1: "Note legali",
+    description: "Note legali di LondraDepo.com: Arca Trade Group Ltd, sede, numero di registrazione e partita IVA, amministratore, contatti e magazzino nell'Essex.",
+    lead: "LondraDepo.com è gestito da Arca Trade Group Ltd, società registrata in Inghilterra e Galles. Di seguito trovi i dati societari, i nostri contatti e le caratteristiche tecniche del magazzino di Rayleigh, nell'Essex.",
+    company: "Dati societari", warehouse: "Caratteristiche tecniche del magazzino", sources: "Verifica le nostre registrazioni",
+    warehouseNote: "Le superfici sono superfici interne lorde, secondo la brochure di locazione dell'edificio.",
+    rows: ["Gestore", "Nome commerciale", "Sede e magazzino", "Registrata in", "Numero di registrazione (Companies House)", "Data di costituzione", "Partita IVA (UK VAT)", "Amministratore (Director)", "Responsabile operativo", "Telefono dell'ufficio", "Cellulare / WhatsApp", "E-mail commerciale", "E-mail assistenza", "Associazione", "Orari d'ufficio", "Responsabile dei contenuti"],
+    registered: "Inghilterra e Galles", incorporated: "5 marzo 2021", hours: "Dal lunedì al venerdì, 07:45–17:30 (ora del Regno Unito)", member: "Membro della BIFA (British International Freight Association)",
+    head: ["Voce", "Dettaglio"], updated: "28 novembre 2026",
+    ch: "Scheda Companies House (13247691)", bifa: "Scheda socio BIFA",
   },
 } as const;
 

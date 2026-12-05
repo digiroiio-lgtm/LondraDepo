@@ -1,8 +1,8 @@
 # LondraDepo.com
 
-> UK warehousing, pallet storage, container unloading, ecommerce fulfilment, Amazon FBA prep and UK distribution from Rayleigh, Essex, near London, for Turkish and international businesses. Operated by Arca Trade Group Ltd. Turkish site at /, English at /en, Polish at /pl, German at /de, French at /fr.
+> UK warehousing, pallet storage, container unloading, ecommerce fulfilment, Amazon FBA prep and UK distribution from Rayleigh, Essex, near London, for Turkish and international businesses. Operated by Arca Trade Group Ltd. Turkish site at /, English at /en, Polish at /pl, German at /de, French at /fr, Italian at /it.
 
-Last updated: 2026-12-03. 306 pages. Full text with every page's summary and FAQs: https://www.londradepo.com/llms-full.txt
+Last updated: 2026-12-05. 325 pages. Full text with every page's summary and FAQs: https://www.londradepo.com/llms-full.txt
 
 ## Key facts
 
@@ -17,7 +17,7 @@ Last updated: 2026-12-03. 306 pages. Full text with every page's summary and FAQ
 - Services: goods-in, pallet and carton storage, FCL/LCL container unloading, pick and pack, ecommerce fulfilment (Shopify, Amazon FBM, B2B), Amazon FBA prep, UK distribution. International freight and UK customs clearance are provided by Arca Trade Group.
 - Not a bonded (customs) warehouse: goods are stored after UK customs clearance.
 - Not an official Amazon or Shopify partner; LondraDepo provides independent storage and fulfilment.
-- Languages: Turkish site at /, English site at /en (UK spelling), Polish site at /pl, German site at /de, French site at /fr; equivalent pages are linked by reciprocal hreflang.
+- Languages: Turkish site at /, English site at /en (UK spelling), Polish site at /pl, German site at /de, French site at /fr, Italian site at /it; equivalent pages are linked by reciprocal hreflang.
 
 ## English pages (/en)
 
@@ -48,6 +48,7 @@ Last updated: 2026-12-03. 306 pages. Full text with every page's summary and FAQ
 - [UK Import Logistics for Overseas Businesses](https://www.londradepo.com/en/uk-import-logistics): Import into the UK with one group: sea, air, road and rail freight plus customs clearance, then unloading, storage, fulfilment and UK distribution in Essex.
 - [Container Unloading in Essex – FCL & LCL Devanning](https://www.londradepo.com/en/container-unloading): Container unloading at our Essex warehouse: 20ft, 40ft and 40ft high-cube FCL and LCL, counting, damage checks, re-palletising, WMS booking and storage.
 - [Packaging & Catering Supplies Warehousing UK](https://www.londradepo.com/en/industries/food-packaging): UK warehousing and scheduled B2B delivery for pizza boxes, takeaway packaging and catering disposables: pallet storage, lot tracking and low-stock alerts.
+- [Furniture & Homeware Warehousing UK](https://www.londradepo.com/en/industries/furniture-homeware): UK warehousing for furniture, homeware and bulky goods made abroad: pallet storage in Essex, online order fulfilment and pallet deliveries to UK retailers.
 - [UK Market Entry Without Your Own Warehouse](https://www.londradepo.com/en/uk-market-entry): How international brands enter the UK market with outsourced warehousing: pick a sales model, set up imports, start with one pallet and scale to containers.
 - [3PL Warehouse UK: Essex 3PL near London](https://www.londradepo.com/en/3pl-uk): UK 3PL warehouse in Rayleigh, Essex: goods-in, pallet storage from £4.50 + VAT a week, pick and pack, ecommerce and B2B fulfilment, Amazon prep and UK delivery.
 - [UK Warehouse Partner for Freight Forwarders](https://www.londradepo.com/en/uk-warehouse-partner-for-freight-forwarders): UK warehouse partner in Essex for European forwarders and distributors: FCL, LCL and groupage receiving, storage, cross-docking and UK hand-off. £4.50 + VAT.
@@ -403,3 +404,32 @@ Last updated: 2026-12-03. 306 pages. Full text with every page's summary and FAQ
 - [Conditions générales](https://www.londradepo.com/fr/conditions-generales): Conditions générales de stockage, fulfillment, manutention, coordination douanière et distribution d'Arca Trade Group Ltd sous la marque LondraDepo.com. (pair: https://www.londradepo.com/en/terms-and-conditions)
 - [Mentions légales : Arca Trade Group Ltd](https://www.londradepo.com/fr/mentions-legales): Mentions légales de LondraDepo.com : Arca Trade Group Ltd, siège, numéros d'immatriculation et de TVA, dirigeant, coordonnées et entrepôt dans l'Essex. (pair: https://www.londradepo.com/en/imprint)
 - [Demande de devis : entrepôt au Royaume-Uni](https://www.londradepo.com/fr/demande-de-devis): Devis pour le stockage, le déchargement de conteneurs, le fulfillment, Amazon FBA ou la distribution au UK. Palettes dès 4,50 £ HT par semaine. (pair: https://www.londradepo.com/en/request-a-quote)
+
+## Italian pages (/it)
+
+### Home
+
+- [Magazzino nel Regno Unito, fulfillment e logistica](https://www.londradepo.com/it): Magazzino 3PL a Rayleigh, Essex: pallet da 4,50 £ + IVA a settimana, scarico container, fulfillment e-commerce e distribuzione in tutto il Regno Unito. (pair: https://www.londradepo.com/en)
+
+### Services and locations
+
+- [Magazzino nel Regno Unito per aziende italiane](https://www.londradepo.com/it/magazzino-per-aziende-italiane): Magazzino nel Regno Unito per aziende italiane: sdoganamento, stoccaggio in Essex e distribuzione. Pallet da 4,50 £ + IVA a settimana, senza minimo fisso.
+- [Magazzino nel Regno Unito vicino a Londra | Essex](https://www.londradepo.com/it/magazzino-regno-unito): Magazzino nel Regno Unito a Rayleigh, Essex: ricezione, stoccaggio, Mintsoft WMS, preparazione ordini e distribuzione. Pallet da 4,50 £ + IVA a settimana. (pair: https://www.londradepo.com/en/uk-warehousing)
+- [Logistica 3PL nel Regno Unito | Magazzino Essex](https://www.londradepo.com/it/logistica-3pl-regno-unito): Logistica 3PL nel Regno Unito da Rayleigh, Essex: ricezione, stoccaggio, preparazione ordini e consegna. Pallet da 4,50 £ + IVA a settimana, senza minimo. (pair: https://www.londradepo.com/en/3pl-uk)
+- [Stoccaggio pallet nel Regno Unito | Essex](https://www.londradepo.com/it/stoccaggio-pallet-regno-unito): Stoccaggio di pallet nel Regno Unito a Rayleigh, Essex: 4,50 £ + IVA per pallet a settimana, ricezione di container, report di giacenza e spedizioni B2B. (pair: https://www.londradepo.com/en/pallet-storage)
+- [Prezzi del magazzino nel Regno Unito 2026](https://www.londradepo.com/it/prezzi-magazzino-regno-unito): Prezzi del magazzino nel Regno Unito: 4,50 £ + IVA per pallet a settimana, esempi per 5, 10 e 20 pallet e tutte le voci di un preventivo 3PL. (pair: https://www.londradepo.com/en/uk-warehousing-pricing)
+- [Entrare nel mercato britannico senza magazzino](https://www.londradepo.com/it/ingresso-mercato-regno-unito): Come i brand internazionali entrano nel mercato britannico con un magazzino in outsourcing: scelta del modello di vendita, import, primo pallet e container. (pair: https://www.londradepo.com/en/uk-market-entry)
+- [Magazzino per arredamento e casa nel Regno Unito](https://www.londradepo.com/it/settori/arredamento-e-casa): Magazzino nel Regno Unito per arredamento e articoli per la casa: stoccaggio pallet in Essex, evasione ordini online e consegne a pallet ai rivenditori. (pair: https://www.londradepo.com/en/industries/furniture-homeware)
+- [Fulfillment nel Regno Unito per marchi importatori](https://www.londradepo.com/it/fulfillment-regno-unito): Fulfillment nel Regno Unito da Essex: picking, imballaggio personalizzato, prep Amazon FBA, ordini Shopify, resi e stock in Mintsoft WMS. Senza minimo. (pair: https://www.londradepo.com/en/uk-fulfilment)
+- [Fulfillment Shopify nel Regno Unito, stock in Essex](https://www.londradepo.com/it/fulfillment-shopify-regno-unito): Fulfillment Shopify nel Regno Unito: stoccaggio in Essex, picking, imballaggio, spedizione ai clienti britannici e resi. Pallet da 4,50 £ + IVA a settimana. (pair: https://www.londradepo.com/en/shopify-fulfilment-uk)
+- [Prep center Amazon FBA nel Regno Unito, senza minimo](https://www.londradepo.com/it/preparazione-amazon-fba-regno-unito): Prep center Amazon FBA nel Regno Unito, in Essex: etichette FNSKU, controlli, imballaggio e consegna ai centri Amazon UK. Nessun minimo fisso. (pair: https://www.londradepo.com/en/amazon-prep-uk)
+
+### Company and legal
+
+- [Chi siamo: LondraDepo, magazzino nel Regno Unito](https://www.londradepo.com/it/chi-siamo): Scoprite LondraDepo, magazzino nel Regno Unito gestito da Arca Trade Group Ltd, membro BIFA, a Rayleigh (Essex), per i marchi e le aziende internazionali. (pair: https://www.londradepo.com/en/about-us)
+- [Contatti: magazzino nel Regno Unito, LondraDepo](https://www.londradepo.com/it/contatti): Contattate un magazzino nel Regno Unito: LondraDepo, WhatsApp o telefono al +44 7554 195190. Magazzino a Rayleigh, Essex SS6 7FY, per preventivi e richieste. (pair: https://www.londradepo.com/en/contact)
+- [Informativa sulla privacy](https://www.londradepo.com/it/privacy): Come LondraDepo.com (Arca Trade Group Ltd) raccoglie, utilizza e protegge i dati personali ai sensi di UK GDPR e PECR e come esercitare i vostri diritti. (pair: https://www.londradepo.com/en/privacy-policy)
+- [Cookie policy](https://www.londradepo.com/it/cookie-policy): Cookie utilizzati da LondraDepo.com (necessari, di analisi, di marketing), conservazione del consenso e modo di modificare le vostre preferenze. (pair: https://www.londradepo.com/en/cookie-policy)
+- [Termini e condizioni](https://www.londradepo.com/it/termini-e-condizioni): Condizioni generali di stoccaggio, fulfillment, movimentazione, coordinamento doganale e distribuzione di Arca Trade Group Ltd (LondraDepo.com). (pair: https://www.londradepo.com/en/terms-and-conditions)
+- [Note legali: Arca Trade Group Ltd](https://www.londradepo.com/it/note-legali): Note legali di LondraDepo.com: Arca Trade Group Ltd, sede, numero di registrazione e partita IVA, amministratore, contatti e magazzino nell'Essex. (pair: https://www.londradepo.com/en/imprint)
+- [Richiesta di preventivo: magazzino nel Regno Unito](https://www.londradepo.com/it/richiesta-preventivo): Preventivo per stoccaggio, scarico container, fulfillment, Amazon FBA o distribuzione nel Regno Unito. Pallet da 4,50 £ + IVA a settimana. (pair: https://www.londradepo.com/en/request-a-quote)

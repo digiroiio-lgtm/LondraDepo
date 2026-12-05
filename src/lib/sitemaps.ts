@@ -2,6 +2,7 @@ import { EN_PAGES } from "@/content/en";
 import { PL_PAGES } from "@/content/pl";
 import { DE_PAGES } from "@/content/de";
 import { FR_PAGES } from "@/content/fr";
+import { IT_PAGES } from "@/content/it";
 import type { PageKind } from "@/content/en/types";
 import { enAlternates, localeAlternates, trAlternates, type Alternates } from "@/lib/i18n";
 import { SITE_URL } from "@/lib/site";
@@ -162,6 +163,17 @@ export function frEntries(): Entry[] {
   ];
 }
 
+/** Italian pages plus the standalone quote page. */
+export function itEntries(): Entry[] {
+  return [
+    ...IT_PAGES.map((p) => {
+      const [changefreq, priority] = EN_PRIORITY[p.kind];
+      return { path: p.slug, changefreq, priority, alternates: localeAlternates(p.slug), lastmod: p.modified };
+    }),
+    { path: "/it/richiesta-preventivo", changefreq: "monthly" as Freq, priority: 0.8, alternates: localeAlternates("/it/richiesta-preventivo"), lastmod: "2026-12-05" },
+  ];
+}
+
 /** Content date of the German quote page (src/app/(de)/de/angebot-anfordern). */
 const DE_QUOTE_MODIFIED = "2026-11-28";
 
@@ -186,8 +198,8 @@ export function urlset(entries: Entry[]): string {
   ].join("\n");
 }
 
-export const CHILD_SITEMAPS = ["/sitemap-tr.xml", "/sitemap-en.xml", "/sitemap-pl.xml", "/sitemap-de.xml", "/sitemap-fr.xml"];
-const CHILD_ENTRIES: Record<string, () => Entry[]> = { "/sitemap-tr.xml": trEntries, "/sitemap-en.xml": enEntries, "/sitemap-pl.xml": plEntries, "/sitemap-de.xml": deEntries, "/sitemap-fr.xml": frEntries };
+export const CHILD_SITEMAPS = ["/sitemap-tr.xml", "/sitemap-en.xml", "/sitemap-pl.xml", "/sitemap-de.xml", "/sitemap-fr.xml", "/sitemap-it.xml"];
+const CHILD_ENTRIES: Record<string, () => Entry[]> = { "/sitemap-tr.xml": trEntries, "/sitemap-en.xml": enEntries, "/sitemap-pl.xml": plEntries, "/sitemap-de.xml": deEntries, "/sitemap-fr.xml": frEntries, "/sitemap-it.xml": itEntries };
 
 export function sitemapIndex(): string {
   return [

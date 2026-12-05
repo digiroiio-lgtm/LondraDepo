@@ -24,7 +24,7 @@ const HERO_BOOKING = new Set([
 ]);
 
 /** Pages that show the warehouse photo gallery besides the home pages (EN slugs; PL/DE equivalents follow via enKey). */
-const GALLERY = new Set(["/en/about-us", "/pl/magazyn-dla-polskich-firm", "/de/lager-fuer-deutsche-unternehmen", "/fr/entrepot-pour-entreprises-francaises"]);
+const GALLERY = new Set(["/en/about-us", "/pl/magazyn-dla-polskich-firm", "/de/lager-fuer-deutsche-unternehmen", "/fr/entrepot-pour-entreprises-francaises", "/it/magazzino-per-aziende-italiane"]);
 
 /** Pages that state the published pallet rate get it as Offer markup on their Service node. */
 const PALLET_OFFER = new Set([
@@ -38,7 +38,7 @@ const INLINE_FORM = new Set([
   "/en/amazon-fulfilment-uk", "/en/amazon-seller-warehousing-uk", "/en/amazon-prep-uk", "/en/amazon-uk-fulfilment-centres", "/en/uk-distribution",
   "/en/london-gateway-tilbury-warehousing", "/en/felixstowe-port-warehousing", "/en/uk-warehousing-for-turkish-exporters",
   "/en/case-studies", "/en/industries", "/en/blog", "/en/call-off-stock-uk", "/en/bulk-shipping-uk-distribution", "/en/uk-sample-distribution", "/en/corporate-gift-fulfilment-uk", "/en/uk-warehouse-partner-for-freight-forwarders",
-  "/pl/magazyn-dla-polskich-firm", "/de/lager-fuer-deutsche-unternehmen", "/fr/entrepot-pour-entreprises-francaises",
+  "/pl/magazyn-dla-polskich-firm", "/de/lager-fuer-deutsche-unternehmen", "/fr/entrepot-pour-entreprises-francaises", "/it/magazzino-per-aziende-italiane",
 ]);
 import HeaderEn from "@/components/HeaderEn";
 import FooterEn from "@/components/FooterEn";
@@ -48,6 +48,7 @@ import { getEnPage } from "@/content/en";
 import { getPlPage } from "@/content/pl";
 import { getDePage } from "@/content/de";
 import { getFrPage } from "@/content/fr";
+import { getItPage } from "@/content/it";
 import { VIEW, type ViewLocale } from "@/i18n/view";
 import { UI } from "@/i18n/ui";
 import { LOCALES, localeOf } from "@/lib/locales";
@@ -84,7 +85,7 @@ function enKey(slug: string): string {
 
 /** Any template-language page by slug (parents and related links stay within the site's languages). */
 function getPage(slug: string): EnPage | undefined {
-  return getEnPage(slug) ?? getPlPage(slug) ?? getDePage(slug) ?? getFrPage(slug);
+  return getEnPage(slug) ?? getPlPage(slug) ?? getDePage(slug) ?? getFrPage(slug) ?? getItPage(slug);
 }
 
 function formatDate(iso: string, lang: ViewLocale = "en"): string {
@@ -297,7 +298,7 @@ function SectionView({ s, lang }: { s: Section; lang: ViewLocale }) {
         <section className="mb-12" id="calculator">
           {h2}
           {s.intro && <p className="text-slate-600 mb-5">{s.intro}</p>}
-          <CbmCalculator lang={lang} />
+          <CbmCalculator lang={lang === "it" ? "en" : lang} />
         </section>
       );
     case "calculator":
@@ -305,7 +306,7 @@ function SectionView({ s, lang }: { s: Section; lang: ViewLocale }) {
         <section className="mb-12" id="calculator">
           {h2}
           {s.intro && <p className="text-slate-600 mb-5">{s.intro}</p>}
-          <CostCalculator lang={lang} />
+          <CostCalculator lang={lang === "it" ? "en" : lang} />
         </section>
       );
     case "distances":
@@ -322,7 +323,7 @@ function SectionView({ s, lang }: { s: Section; lang: ViewLocale }) {
         <section className="mb-12" id="planner">
           {h2}
           {s.intro && <p className="text-slate-600 mb-5">{s.intro}</p>}
-          <ContainerPlanner lang={lang} />
+          <ContainerPlanner lang={lang === "it" ? "en" : lang} />
         </section>
       );
     case "checklist":

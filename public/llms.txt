@@ -2,7 +2,7 @@
 
 > UK warehousing, pallet storage, container unloading, ecommerce fulfilment, Amazon FBA prep and UK distribution from Rayleigh, Essex, near London, for Turkish and international businesses. Operated by Arca Trade Group Ltd. Turkish site at /, English at /en, Polish at /pl, German at /de, French at /fr, Italian at /it.
 
-Last updated: 2026-12-05. 325 pages. Full text with every page's summary and FAQs: https://www.londradepo.com/llms-full.txt
+Last updated: 2026-12-07. 328 pages. Full text with every page's summary and FAQs: https://www.londradepo.com/llms-full.txt
 
 ## Key facts
 
@@ -59,6 +59,8 @@ Last updated: 2026-12-05. 325 pages. Full text with every page's summary and FAQ
 - [Automotive Parts Warehousing & Distribution UK](https://www.londradepo.com/en/industries/automotive-parts): UK warehousing for OEM and aftermarket car parts: storage by SKU, photo-documented damage checks, protective packing and next-day delivery to dealers.
 - [UK Warehousing & Fulfilment for Turkish Exporters](https://www.londradepo.com/en/uk-warehousing-for-turkish-exporters): UK warehousing, fulfilment and distribution for Turkish manufacturers: Turkish-speaking team, Turkey–UK freight and customs, and an Essex warehouse.
 - [UK Port to Warehouse Logistics: Felixstowe & Tilbury](https://www.londradepo.com/en/locations/port-to-warehouse-logistics): Port-to-warehouse logistics from Felixstowe, London Gateway and Tilbury: distances to our Essex warehouse, customs, haulage, unloading and distribution.
+- [Switch UK Fulfilment Provider: How the Move Works](https://www.londradepo.com/en/switch-fulfilment-provider): Unhappy with your UK 3PL? Move your stock to LondraDepo in Essex: help with the transfer, Mintsoft WMS, no fixed minimum and no long-term contract.
+- [UK Fulfilment for Small Businesses: No Fixed Minimum](https://www.londradepo.com/en/fulfilment-for-small-businesses): UK fulfilment for small online brands: no fixed minimum volume, no long-term contract, Shopify and Amazon orders from Essex. Pallets from £4.50 + VAT.
 - [Warehouse near London Gateway & Tilbury](https://www.londradepo.com/en/london-gateway-tilbury-warehousing): Essex warehouse 13 miles from London Gateway and 16 from Tilbury: container unloading, pallet storage from £4.50 + VAT a week, fulfilment and UK distribution.
 - [Felixstowe Port Warehousing: Essex Warehouse](https://www.londradepo.com/en/felixstowe-port-warehousing): Containers landing at Felixstowe: haulage about 62 miles to our Essex warehouse, unloading, pallets from £4.50 + VAT a week, fulfilment and distribution.
 - [UK Warehousing by Industry](https://www.londradepo.com/en/industries): UK warehousing and fulfilment by industry: food and FMCG, packaging, automotive parts, fashion and ecommerce, bulky goods and electronics, with case studies.
@@ -89,6 +91,7 @@ Last updated: 2026-12-05. 325 pages. Full text with every page's summary and FAQ
 - [UK Import Documents: Invoice, Packing List, B/L](https://www.londradepo.com/en/blog/uk-import-documents): Documents to import goods into the UK: commercial invoice, packing list, bill of lading or air waybill and proof of origin, plus a free packing list template.
 - [Bonded Warehouse UK: Meaning and Duty-Paid Option](https://www.londradepo.com/en/blog/bonded-warehouse-vs-duty-paid-storage): What a bonded warehouse in the UK is, when duty and import VAT are suspended, and why duty-paid storage with postponed VAT is often simpler for importers.
 - [Incoterms for UK Imports: EXW, FOB, CIF, DAP, DDP](https://www.londradepo.com/en/blog/incoterms-for-uk-imports): Incoterms 2020 explained for goods shipped to the UK: who pays freight, insurance, customs, duty and import VAT under EXW, FCA, FOB, CIF, DAP and DDP.
+- [UK Fulfilment Hidden Fees: 12 Charges to Check](https://www.londradepo.com/en/blog/uk-fulfilment-hidden-fees): Why is your 3PL invoice higher than the quote? 12 UK fulfilment charges to check: minimums, goods-in, storage, picking, packaging, returns and exit fees.
 
 ### Case studies
 

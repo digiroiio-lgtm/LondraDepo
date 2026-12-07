@@ -579,9 +579,10 @@ export const blogPages: EnPage[] = [
       { q: "What should I send a 3PL to get an accurate quote?", a: "Your product type and sizes, number of SKUs, pallets or cartons in stock, monthly orders and average items per order, sales channels, expected return rate and delivery regions." },
       { q: "Is the cheapest storage rate the best deal?", a: "Not necessarily. Storage, goods-in, pick and pack, packaging, delivery and returns are usually priced separately, so compare the monthly total for your real volumes." },
       { q: "Should I visit a 3PL warehouse before choosing?", a: "Yes, if you can. A visit or video walk-through shows racking, cleanliness and security, and lets you meet the team who will handle your stock day to day." },
+      { q: "How do I move my stock if I switch 3PL?", a: "Check the notice period and stock release terms in your current contract, agree a release date, then arrange collection to the new warehouse, where every unit should be counted in before orders restart. LondraDepo helps arrange the transfer for clients moving to Essex." },
       { q: "What contract terms should I check with a 3PL?", a: "Check the contract length, the notice period and how stock is released if you leave, as well as any minimum monthly charges and what insurance applies to your goods." },
     ],
-    related: ["/en/3pl-uk", "/en/shopify-fulfilment-uk", "/en/uk-warehousing", "/en/uk-fulfilment", "/en/uk-warehousing-pricing", "/en/uk-storage-cost-calculator", "/en/industries"],
+    related: ["/en/3pl-uk", "/en/switch-fulfilment-provider", "/en/blog/uk-fulfilment-hidden-fees", "/en/shopify-fulfilment-uk", "/en/uk-warehousing", "/en/uk-fulfilment", "/en/uk-warehousing-pricing", "/en/uk-storage-cost-calculator"],
   },
   {
     slug: "/en/blog/uk-import-costs",
@@ -1047,6 +1048,70 @@ export const blogPages: EnPage[] = [
     ],
     related: ["/en/blog/uk-import-documents", "/en/blog/uk-importing-guide", "/en/blog/uk-import-costs", "/en/blog/bonded-warehouse-vs-duty-paid-storage", "/en/uk-customs-clearance", "/en/uk-import-logistics", "/en/cbm-pallet-calculator"],
   },
+  {
+    slug: "/en/blog/uk-fulfilment-hidden-fees",
+    modified: "2026-12-07",
+    serviceBox: { href: "/en/switch-fulfilment-provider", title: "Invoices higher than your quote?", text: "Send us your recent invoices and we will compare the same volume at LondraDepo, line by line.", cta: "Request a fulfilment review" },
+    kind: "article",
+    parent: "/en/blog",
+    article: { published: "2026-12-07", modified: "2026-12-07", readMins: 6, section: "Choosing a partner" },
+    title: "UK Fulfilment Hidden Fees: 12 Charges to Check",
+    description: "Why is your 3PL invoice higher than the quote? 12 UK fulfilment charges to check: minimums, goods-in, storage, picking, packaging, returns and exit fees.",
+    label: "UK Fulfilment Hidden Fees",
+    h1: "UK Fulfilment Hidden Fees: 12 Charges to Check Before You Sign",
+    lead:
+      "A fulfilment invoice is usually higher than the headline rate because a 3PL charges many small lines on top of storage and picking: account or onboarding fees, monthly minimums, goods-in by the hour, extra items per order, packaging, labels, returns, stock counts, peak surcharges and fees for releasing stock when you leave. None of these is unusual on its own. The problem is finding them after you have moved. Ask every provider to price each line below for your real volumes, then compare the monthly total.",
+    sections: [
+      {
+        type: "table",
+        h2: "The 12 charges to ask about",
+        head: ["Charge", "What to ask"],
+        rows: [
+          ["1. Set-up or onboarding fee", "Is there a one-off fee to open the account or connect your store?"],
+          ["2. Monthly minimum", "Is there a minimum monthly charge, and what happens if your orders fall below it?"],
+          ["3. Goods-in", "Is receiving charged per pallet, per carton, per unit or per hour, and is loose-loaded container unloading extra?"],
+          ["4. Storage unit and period", "Is storage charged per pallet, shelf or bin, weekly or monthly, and on peak stock or the average?"],
+          ["5. Long-term storage surcharge", "Do rates rise for slow-moving stock after a set number of weeks?"],
+          ["6. Pick fee structure", "Is there a fee per order plus a fee per extra item, and how are multi-item orders priced?"],
+          ["7. Packaging materials", "Are boxes, mailers, void fill and tape included or charged per order?"],
+          ["8. Labelling and inserts", "Are carrier labels, barcode labels, inserts and gift notes charged separately?"],
+          ["9. Returns", "Is each returned item charged, and does that include inspection and restocking?"],
+          ["10. Stock counts and adjustments", "Are cycle counts, stocktakes or investigations of missing stock charged?"],
+          ["11. Peak and carrier surcharges", "Do fees rise in Q4, and are carrier fuel or size surcharges passed on?"],
+          ["12. Exit and stock release", "What does it cost to release and load out your stock if you leave, and what notice is required?"],
+        ],
+      },
+      {
+        type: "text",
+        h2: "How to compare quotes without surprises",
+        paras: [
+          "Give every provider the same scenario: pallets or cartons in stock, deliveries per month, orders per month, items per order, packaging type, return rate and channels. Ask for a monthly total for that scenario as well as the rate card, because a low storage price can be offset by higher handling charges.",
+          "Then read the contract for minimums, notice periods and exit charges. Sellers who move provider often say the cost of leaving was the charge they had not checked.",
+        ],
+      },
+      {
+        type: "table",
+        h2: "How LondraDepo prices these lines",
+        head: ["Line", "LondraDepo"],
+        rows: [
+          ["Storage", "From £4.50 + VAT per pallet per week"],
+          ["Minimums", "No fixed minimum volume"],
+          ["Contract", "No long-term contract"],
+          ["Goods-in, pick and pack, packaging, delivery", "Quoted for your volumes before you send stock"],
+          ["Returns", "Quoted per returned item"],
+          ["Stock visibility", "Stock and orders in Mintsoft WMS"],
+        ],
+      },
+    ],
+    faqs: [
+      { q: "Why is my fulfilment invoice higher than the quote?", a: "Usually because lines outside storage and picking were not in the quote you compared: goods-in, extra items per order, packaging, labels, returns, stock counts, peak surcharges or a monthly minimum. Ask your provider for an itemised invoice and match each line to the rate card." },
+      { q: "What is a 3PL monthly minimum charge?", a: "It is the lowest amount a provider bills each month regardless of your actual activity. If your orders fall below it, you pay the minimum anyway, which makes a small start expensive." },
+      { q: "Are exit fees common when leaving a fulfilment provider?", a: "Some providers charge to pick, pack and load out your stock when you leave, and contracts usually set a notice period. Check both before you sign, and again before you plan a move." },
+      { q: "Should a fulfilment quote include packaging and labels?", a: "Ask for them to be priced explicitly. Boxes, mailers, void fill, carrier labels and inserts are often charged per order, and leaving them out makes one quote look cheaper than another." },
+      { q: "How can I estimate my monthly UK fulfilment cost?", a: "Add storage (pallets × weeks × weekly rate), goods-in for your deliveries, pick and pack for your orders and items per order, packaging, delivery and returns. LondraDepo's storage cost calculator covers the storage line." },
+    ],
+    related: ["/en/switch-fulfilment-provider", "/en/blog/how-to-choose-a-uk-3pl", "/en/uk-warehousing-pricing", "/en/blog/uk-pallet-storage-costs", "/en/uk-storage-cost-calculator", "/en/fulfilment-for-small-businesses"],
+  },
 ];
 
 const guide = (slug: string) => {
@@ -1089,7 +1154,7 @@ export const blogHub: EnPage = {
     {
       type: "links",
       h2: "Fulfilment and choosing a partner",
-      items: [guide("/en/blog/what-is-uk-fulfilment"), guide("/en/blog/how-to-choose-a-uk-3pl"), guide("/en/blog/amazon-fba-vs-uk-fulfilment")],
+      items: [guide("/en/blog/what-is-uk-fulfilment"), guide("/en/blog/how-to-choose-a-uk-3pl"), guide("/en/blog/uk-fulfilment-hidden-fees"), guide("/en/blog/amazon-fba-vs-uk-fulfilment")],
     },
     {
       type: "links",

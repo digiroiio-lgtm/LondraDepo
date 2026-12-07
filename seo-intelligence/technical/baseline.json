@@ -1,13 +1,14 @@
 {
- "date": "2026-12-04",
- "commit": "062a4e3",
- "urls": 306,
+ "date": "2026-12-07",
+ "commit": "d565c54",
+ "urls": 325,
  "languages": [
   "tr",
   "en",
   "pl",
   "de",
-  "fr"
+  "fr",
+  "it"
  ],
  "sitemap_tr_routes": 73,
  "faq_questions": 1391,
@@ -16,14 +17,16 @@
   "/pl/magazyn-dla-polskich-firm",
   "/turkiye-ingiltere-lojistik",
   "/turkiyeden-ingiltereye-depolama",
-  "/fr/entrepot-pour-entreprises-francaises"
+  "/fr/entrepot-pour-entreprises-francaises",
+  "/it/magazzino-per-aziende-italiane"
  ],
  "gsc_28d": {
-  "clicks": 31,
-  "impressions": 18614,
-  "avg_position": 44.2,
-  "prev_clicks": 9,
-  "prev_impressions": 685
+  "clicks": 45,
+  "impressions": 22615,
+  "avg_position": 43.5,
+  "prev_clicks": 11,
+  "prev_impressions": 759
  },
- "fr_urls": 20
+ "fr_urls": 20,
+ "it_urls": 18
 }

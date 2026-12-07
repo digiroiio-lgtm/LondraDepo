@@ -40,6 +40,28 @@
     "seo:smoke": "[] ok (production)"
    },
    "note": "French (fr) launched and verified live: 20 URLs, sitemap-fr in index. Not yet visible in GSC."
+  },
+  {
+   "date": "2026-12-07",
+   "commit": "d565c54",
+   "score": 95,
+   "critical": 0,
+   "major": 0,
+   "minor": 3,
+   "checks": {
+    "lint": "pass",
+    "tsc": "pass",
+    "build": "pass",
+    "seo:verify": "[] ok (325 URLs)",
+    "seo:meta": "ok",
+    "seo:faq": "ok",
+    "seo:sitemap": "73/73",
+    "seo:hreflang": "OK (6 languages)",
+    "seo:llms": "0 problems",
+    "seo:smoke": "[] ok (production)",
+    "private_endpoints": "/api/cron, /api/panel/*, /api/indexnow, /panel all 401/307 unauthenticated; /panel noindex + robots disallow"
+   },
+   "note": "Owner added Italian (18 URLs, #79) and panel/radar features; all live and healthy. First French impressions appear in GSC."
   }
  ]
 }

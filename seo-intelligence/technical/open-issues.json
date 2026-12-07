@@ -3,7 +3,7 @@
   {
    "id": "tech-001",
    "severity": "minor",
-   "title": "4 pages exist in a single language only (intentional landing pages?)",
+   "title": "6 pages exist in a single language only (DE, PL, FR, IT market pages and 2 TR pages; intentional?)",
    "status": "open",
    "risk": "needs owner confirmation"
   },
@@ -23,7 +23,7 @@
   {
    "id": "tech-004",
    "severity": "minor",
-   "title": "French sitemap (sitemap-fr.xml) not yet submitted in Search Console; no /fr URL in GSC data yet",
+   "title": "sitemap-fr.xml and sitemap-it.xml not yet submitted in Search Console (French URLs already appear in GSC data; Italian not yet)",
    "status": "owner-action",
    "risk": "none"
   }

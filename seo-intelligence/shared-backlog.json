@@ -10,7 +10,7 @@
   {
    "id": "t-001",
    "task": "technical",
-   "title": "Submit sitemap-fr.xml in Search Console; watch 20 /fr URLs for 28-56 days before wave 2",
+   "title": "Submit sitemap-fr.xml and sitemap-it.xml in Search Console; watch FR (20) and IT (18) URLs 28-56 days before more language waves",
    "status": "owner-action",
    "risk": "none"
   },
@@ -50,5 +50,5 @@
    "risk": "none"
   }
  ],
- "updated_at": "2026-12-05"
+ "updated_at": "2026-12-07"
 }

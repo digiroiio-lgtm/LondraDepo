@@ -1,6 +1,6 @@
 # LondraDepo.com — full reference for AI assistants
 
-Last updated: 2026-12-05. Generated from the live page content: every page in the sitemaps with its summary and its FAQs (the same text shown on the page). Index: https://www.londradepo.com/llms.txt
+Last updated: 2026-12-07. Generated from the live page content: every page in the sitemaps with its summary and its FAQs (the same text shown on the page). Index: https://www.londradepo.com/llms.txt
 
 ## Key facts (verified)
 
@@ -554,6 +554,38 @@ A: No. Unloading takes place at our Rayleigh warehouse, where goods can be store
 Q: Who books the delivery slot at the warehouse?
 A: The haulier or forwarder books a delivery slot with our warehouse after pre-advice. Send the container number, ETA, packing list and carton counts per SKU so unloading can be planned in advance.
 
+## Switch UK Fulfilment Provider: How the Move Works
+URL: https://www.londradepo.com/en/switch-fulfilment-provider
+Summary: Unhappy with your UK 3PL? Move your stock to LondraDepo in Essex: help with the transfer, Mintsoft WMS, no fixed minimum and no long-term contract.
+Short answer: If your current UK fulfilment provider sends invoices you cannot reconcile, dispatches late, loses track of stock or stops answering, you can move to another 3PL without stopping sales. LondraDepo helps you plan the switch: we review your current costs, organise the move of your stock from your old warehouse to ours in Rayleigh, Essex, count every unit into Mintsoft WMS and reconnect your Shopify or Amazon orders. There is no fixed minimum volume and no long-term contract, and pallet storage starts from £4.50 + VAT per pallet per week.
+Q: Can I switch fulfilment provider without stopping sales?
+A: Usually yes. The move is planned around your stock release date, and you can keep some stock with your old provider until the new stock has been counted in, so there is only a short gap in which orders are paused or rerouted.
+Q: Can LondraDepo collect my stock from my current 3PL?
+A: Yes. We organise the collection of your pallets or cartons from your current warehouse and their delivery to our Essex site, once your current provider has released the stock under the terms of your contract.
+Q: How much does it cost to move stock from another warehouse to LondraDepo?
+A: There is no fixed price, because every move is different. The quote depends on how much stock you have, the distance between the two warehouses, the vehicles needed, loading and unloading time, the size of the crew and whether forklifts or pallet trucks are used. Send us your stock list and both addresses and we quote the move before it is booked.
+Q: What should I send for a fulfilment review?
+A: Your last two or three invoices, your SKU list with sizes, current stock levels, monthly orders and items per order, sales channels and return rate. We compare the same volume line by line.
+Q: Is there a minimum contract when I move my fulfilment to LondraDepo?
+A: No. There is no long-term contract and no fixed minimum volume. Pallet storage starts from £4.50 + VAT per pallet per week and other services are quoted for your volumes.
+Q: How do you make sure my stock count is right after the move?
+A: Every carton and unit is counted when it arrives and recorded in Mintsoft WMS. Differences against your old provider's figures are reported to you before orders start.
+
+## UK Fulfilment for Small Businesses: No Fixed Minimum
+URL: https://www.londradepo.com/en/fulfilment-for-small-businesses
+Summary: UK fulfilment for small online brands: no fixed minimum volume, no long-term contract, Shopify and Amazon orders from Essex. Pallets from £4.50 + VAT.
+Short answer: Many 3PLs turn down small online brands or ask for monthly minimums that only make sense at high volume. LondraDepo works with small and growing businesses from its warehouse in Rayleigh, Essex: there is no fixed minimum volume and no long-term contract, you can start with a single trial pallet, and your Shopify, Amazon FBM and marketplace orders are picked, packed and dispatched from one stock recorded in Mintsoft WMS. Pallet storage starts from £4.50 + VAT per pallet per week.
+Q: Is there a minimum order volume for small business fulfilment?
+A: No. There is no fixed minimum volume, so a small online brand can start with a trial pallet or a few cartons and grow from there.
+Q: Do I have to sign a long-term contract to use LondraDepo fulfilment?
+A: No. There is no long-term contract. Each cost line is quoted for your products and volumes before you send stock.
+Q: Which sales channels can a small brand connect?
+A: Shopify orders, Amazon FBM orders, marketplaces and wholesale pallet orders can all be fulfilled from the same stock in our Essex warehouse, recorded in Mintsoft WMS.
+Q: How much does fulfilment cost for a small online shop?
+A: It depends on your stock, orders and items per order. Pallet storage starts from £4.50 + VAT per pallet per week, and goods-in, pick and pack, packaging, delivery and returns are quoted for your volumes before you start.
+Q: Can I keep packing some orders myself while LondraDepo handles the rest?
+A: Yes. Some sellers keep a small stock at home for special orders and send the bulk to us; tell us how you want orders split when we quote.
+
 ## Warehouse near London Gateway & Tilbury
 URL: https://www.londradepo.com/en/london-gateway-tilbury-warehousing
 Summary: Essex warehouse 13 miles from London Gateway and 16 from Tilbury: container unloading, pallet storage from £4.50 + VAT a week, fulfilment and UK distribution.
@@ -827,6 +859,8 @@ Q: Is the cheapest storage rate the best deal?
 A: Not necessarily. Storage, goods-in, pick and pack, packaging, delivery and returns are usually priced separately, so compare the monthly total for your real volumes.
 Q: Should I visit a 3PL warehouse before choosing?
 A: Yes, if you can. A visit or video walk-through shows racking, cleanliness and security, and lets you meet the team who will handle your stock day to day.
+Q: How do I move my stock if I switch 3PL?
+A: Check the notice period and stock release terms in your current contract, agree a release date, then arrange collection to the new warehouse, where every unit should be counted in before orders restart. LondraDepo organises the transfer for clients moving to Essex, quoted per move.
 Q: What contract terms should I check with a 3PL?
 A: Check the contract length, the notice period and how stock is released if you leave, as well as any minimum monthly charges and what insurance applies to your goods.
 
@@ -919,6 +953,21 @@ Q: Which Incoterm is best for importing into the UK?
 A: Many UK importers prefer FOB for sea freight or FCA for containers handed over at a terminal, because they control the main freight, the arrival port and the customs broker. LondraDepo's operator Arca Trade Group can arrange freight and clearance on those terms.
 Q: Can I use FOB for air freight or road freight?
 A: No. Under the ICC's Incoterms 2020, FOB, FAS, CFR and CIF are for sea and inland waterway transport only. For air or road freight, use a term such as FCA, CPT, CIP, DAP or DDP.
+
+## UK Fulfilment Hidden Fees: 12 Charges to Check
+URL: https://www.londradepo.com/en/blog/uk-fulfilment-hidden-fees
+Summary: Why is your 3PL invoice higher than the quote? 12 UK fulfilment charges to check: minimums, goods-in, storage, picking, packaging, returns and exit fees.
+Short answer: A fulfilment invoice is usually higher than the headline rate because a 3PL charges many small lines on top of storage and picking: account or onboarding fees, monthly minimums, goods-in by the hour, extra items per order, packaging, labels, returns, stock counts, peak surcharges and fees for releasing stock when you leave.
+Q: Why is my fulfilment invoice higher than the quote?
+A: Usually because lines outside storage and picking were not in the quote you compared: goods-in, extra items per order, packaging, labels, returns, stock counts, peak surcharges or a monthly minimum. Ask your provider for an itemised invoice and match each line to the rate card.
+Q: What is a 3PL monthly minimum charge?
+A: It is the lowest amount a provider bills each month regardless of your actual activity. If your orders fall below it, you pay the minimum anyway, which makes a small start expensive.
+Q: Are exit fees common when leaving a fulfilment provider?
+A: Some providers charge to pick, pack and load out your stock when you leave, and contracts usually set a notice period. Check both before you sign, and again before you plan a move.
+Q: Should a fulfilment quote include packaging and labels?
+A: Ask for them to be priced explicitly. Boxes, mailers, void fill, carrier labels and inserts are often charged per order, and leaving them out makes one quote look cheaper than another.
+Q: How can I estimate my monthly UK fulfilment cost?
+A: Add storage (pallets × weeks × weekly rate), goods-in for your deliveries, pick and pack for your orders and items per order, packaging, delivery and returns. LondraDepo's storage cost calculator covers the storage line.
 
 ## UK Warehouse & Fulfilment Case Studies
 URL: https://www.londradepo.com/en/case-studies
@@ -5055,7 +5104,7 @@ A: WhatsApp al +44 7554 195190 è in genere il modo più rapido per raggiungere 
 Q: Quali sono i vostri orari di apertura?
 A: L'ufficio è aperto dalle 07:45 alle 17:30, ora del Regno Unito. I messaggi e le richieste di preventivo inviati fuori orario vengono gestiti dal team alla riapertura dell'ufficio, secondo l'orario indicato sopra.
 Q: Il team parla italiano?
-A: No. Il team LondraDepo lavora in inglese e in turco. Potete scriverci in italiano o in inglese, ma rispondiamo in inglese; offerta e comunicazioni successive avvengono quindi in inglese.
+A: No. Il team LondraDepo lavora in inglese e in turco. Può scriverci in italiano o in inglese, ma rispondiamo in inglese; offerta e comunicazioni successive avvengono quindi in inglese.
 Q: Posso visitare il magazzino prima di inviare la merce?
 A: Chiedete al team una visita o una presentazione in video del magazzino a Unit 19 Arterial Park, Arterial Road, Rayleigh, Essex SS6 7FY. Potete anche prenotare una chiamata di 15 minuti per presentare in anticipo la vostra attività.
 Q: Quali informazioni servono per ottenere un preventivo preciso?

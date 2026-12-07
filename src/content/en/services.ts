@@ -497,7 +497,7 @@ export const servicePages: EnPage[] = [
       { q: "Is there a minimum stock level for fulfilment?", a: "There is no fixed minimum stock requirement. We offer flexible solutions based on your needs." },
       { q: "How is UK fulfilment priced?", a: "Storage starts from £4.50 + VAT per pallet per week. Goods-in, pick and pack, packaging, delivery and returns are quoted for your products, monthly orders and average items per order." },
     ],
-    related: ["/en/3pl-uk", "/en/shopify-fulfilment-uk", "/en/blog/how-to-choose-a-uk-3pl", "/en/pallet-storage", "/en/amazon-prep-uk", "/en/uk-warehousing-benefits", "/en/blog/what-is-uk-fulfilment", "/en/corporate-gift-fulfilment-uk"],
+    related: ["/en/3pl-uk", "/en/shopify-fulfilment-uk", "/en/blog/how-to-choose-a-uk-3pl", "/en/pallet-storage", "/en/amazon-prep-uk", "/en/uk-warehousing-benefits", "/en/blog/what-is-uk-fulfilment", "/en/corporate-gift-fulfilment-uk", "/en/switch-fulfilment-provider", "/en/fulfilment-for-small-businesses"],
   },
   {
     slug: "/en/pallet-storage",
@@ -549,7 +549,7 @@ export const servicePages: EnPage[] = [
       { q: "Can you store pallets short term?", a: "Yes. Pallet storage is charged weekly from £4.50 + VAT per pallet, so you can store for a few weeks or long term. Short stays such as cross-dock before delivery are also possible." },
       { q: "What does the weekly pallet storage price include?", a: "The rate from £4.50 + VAT per standard pallet per week covers storage only. Goods-in, container unloading, handling, pick and pack and delivery are quoted separately, based on your products and volumes." },
     ],
-    related: ["/en/uk-warehousing-pricing", "/en/container-unloading", "/en/blog/uk-pallet-storage-costs", "/en/uk-fulfilment", "/en/essex-warehouse", "/en/industries/food-packaging", "/en/blog/uk-warehousing-guide", "/en/call-off-stock-uk"],
+    related: ["/en/uk-warehousing-pricing", "/en/container-unloading", "/en/blog/uk-pallet-storage-costs", "/en/uk-fulfilment", "/en/essex-warehouse", "/en/industries/food-packaging", "/en/blog/uk-warehousing-guide", "/en/call-off-stock-uk", "/en/fulfilment-for-small-businesses"],
   },
   {
     slug: "/en/amazon-prep-uk",
@@ -806,7 +806,7 @@ export const servicePages: EnPage[] = [
       { q: "How much does ecommerce fulfilment cost?", a: "Storage starts from £4.50 + VAT per pallet per week. Pick and pack, packaging, delivery and returns are quoted per order and item, based on your products and monthly order volume." },
       { q: "Do I need my own UK company for ecommerce fulfilment?", a: "Not necessarily. Many overseas sellers hold stock in a UK warehouse and sell to UK customers with their existing company and a GB EORI number. Take tax advice on the right structure for your business." },
     ],
-    related: ["/en/3pl-uk", "/en/pick-and-pack", "/en/uk-ecommerce-logistics", "/en/shopify-fulfilment-uk", "/en/uk-warehousing-pricing", "/en/blog/how-to-choose-a-uk-3pl", "/en/bulk-shipping-uk-distribution", "/en/uk-sample-distribution"],
+    related: ["/en/3pl-uk", "/en/pick-and-pack", "/en/uk-ecommerce-logistics", "/en/shopify-fulfilment-uk", "/en/uk-warehousing-pricing", "/en/blog/how-to-choose-a-uk-3pl", "/en/bulk-shipping-uk-distribution", "/en/uk-sample-distribution", "/en/switch-fulfilment-provider", "/en/fulfilment-for-small-businesses"],
   },
   {
     slug: "/en/amazon-fulfilment-uk",

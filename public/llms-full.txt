@@ -557,11 +557,13 @@ A: The haulier or forwarder books a delivery slot with our warehouse after pre-a
 ## Switch UK Fulfilment Provider: How the Move Works
 URL: https://www.londradepo.com/en/switch-fulfilment-provider
 Summary: Unhappy with your UK 3PL? Move your stock to LondraDepo in Essex: help with the transfer, Mintsoft WMS, no fixed minimum and no long-term contract.
-Short answer: If your current UK fulfilment provider sends invoices you cannot reconcile, dispatches late, loses track of stock or stops answering, you can move to another 3PL without stopping sales. LondraDepo helps you plan the switch: we review your current costs, help arrange the move of your stock from your old warehouse to ours in Rayleigh, Essex, count every unit into Mintsoft WMS and reconnect your Shopify or Amazon orders. There is no fixed minimum volume and no long-term contract, and pallet storage starts from £4.50 + VAT per pallet per week.
+Short answer: If your current UK fulfilment provider sends invoices you cannot reconcile, dispatches late, loses track of stock or stops answering, you can move to another 3PL without stopping sales. LondraDepo helps you plan the switch: we review your current costs, organise the move of your stock from your old warehouse to ours in Rayleigh, Essex, count every unit into Mintsoft WMS and reconnect your Shopify or Amazon orders. There is no fixed minimum volume and no long-term contract, and pallet storage starts from £4.50 + VAT per pallet per week.
 Q: Can I switch fulfilment provider without stopping sales?
 A: Usually yes. The move is planned around your stock release date, and you can keep some stock with your old provider until the new stock has been counted in, so there is only a short gap in which orders are paused or rerouted.
 Q: Can LondraDepo collect my stock from my current 3PL?
-A: We help arrange the collection of your pallets or cartons from your current warehouse and their delivery to our Essex site. Your current provider must first release the stock under the terms of your contract.
+A: Yes. We organise the collection of your pallets or cartons from your current warehouse and their delivery to our Essex site, once your current provider has released the stock under the terms of your contract.
+Q: How much does it cost to move stock from another warehouse to LondraDepo?
+A: There is no fixed price, because every move is different. The quote depends on how much stock you have, the distance between the two warehouses, the vehicles needed, loading and unloading time, the size of the crew and whether forklifts or pallet trucks are used. Send us your stock list and both addresses and we quote the move before it is booked.
 Q: What should I send for a fulfilment review?
 A: Your last two or three invoices, your SKU list with sizes, current stock levels, monthly orders and items per order, sales channels and return rate. We compare the same volume line by line.
 Q: Is there a minimum contract when I move my fulfilment to LondraDepo?
@@ -858,7 +860,7 @@ A: Not necessarily. Storage, goods-in, pick and pack, packaging, delivery and re
 Q: Should I visit a 3PL warehouse before choosing?
 A: Yes, if you can. A visit or video walk-through shows racking, cleanliness and security, and lets you meet the team who will handle your stock day to day.
 Q: How do I move my stock if I switch 3PL?
-A: Check the notice period and stock release terms in your current contract, agree a release date, then arrange collection to the new warehouse, where every unit should be counted in before orders restart. LondraDepo helps arrange the transfer for clients moving to Essex.
+A: Check the notice period and stock release terms in your current contract, agree a release date, then arrange collection to the new warehouse, where every unit should be counted in before orders restart. LondraDepo organises the transfer for clients moving to Essex, quoted per move.
 Q: What contract terms should I check with a 3PL?
 A: Check the contract length, the notice period and how stock is released if you leave, as well as any minimum monthly charges and what insurance applies to your goods.
 

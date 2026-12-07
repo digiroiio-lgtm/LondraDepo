@@ -1190,10 +1190,10 @@ export const growthPagesP2: EnPage[] = [
     eyebrow: "Changing 3PL in the UK",
     h1: "Ready to Switch Your UK Fulfilment Provider?",
     lead:
-      "If your current UK fulfilment provider sends invoices you cannot reconcile, dispatches late, loses track of stock or stops answering, you can move to another 3PL without stopping sales. LondraDepo helps you plan the switch: we review your current costs, help arrange the move of your stock from your old warehouse to ours in Rayleigh, Essex, count every unit into Mintsoft WMS and reconnect your Shopify or Amazon orders. There is no fixed minimum volume and no long-term contract, and pallet storage starts from £4.50 + VAT per pallet per week.",
+      "If your current UK fulfilment provider sends invoices you cannot reconcile, dispatches late, loses track of stock or stops answering, you can move to another 3PL without stopping sales. LondraDepo helps you plan the switch: we review your current costs, organise the move of your stock from your old warehouse to ours in Rayleigh, Essex, count every unit into Mintsoft WMS and reconnect your Shopify or Amazon orders. There is no fixed minimum volume and no long-term contract, and pallet storage starts from £4.50 + VAT per pallet per week.",
     facts: [
       "Warehouse: Unit 19 Arterial Park, Rayleigh, Essex SS6 7FY",
-      "Help arranging the move of your stock from your current provider",
+      "We organise the move of your stock from your current provider, quoted per move",
       "Every unit counted in and tracked in Mintsoft WMS",
       "No fixed minimum volume and no long-term contract",
       "Pallet storage from £4.50 + VAT per pallet per week",
@@ -1222,11 +1222,28 @@ export const growthPagesP2: EnPage[] = [
         items: [
           { title: "Fulfilment review", text: "Send us your recent invoices, SKU list, stock levels and monthly orders. We show what the same volume would cost with us, line by line." },
           { title: "Exit plan", text: "Check the notice terms in your current contract and agree a date to release your stock; we plan the move around it." },
-          { title: "Stock transfer", text: "We help arrange collection of your pallets or cartons from your current warehouse and their delivery to Essex." },
+          { title: "Stock transfer", text: "We organise the collection of your pallets or cartons from your current warehouse, the loading crew and equipment, and the delivery to Essex." },
           { title: "Goods-in and count", text: "Every carton and unit is counted and recorded in Mintsoft WMS, so you start with a verified stock figure." },
           { title: "Channels reconnected", text: "Your Shopify store, Amazon FBM orders or other channels are connected so orders flow to our warehouse." },
           { title: "First orders shipped", text: "Orders are picked, packed and dispatched from Rayleigh, and returns come back to us." },
         ],
+      },
+      {
+        type: "table",
+        h2: "What the stock transfer price depends on",
+        intro: "We organise the whole move, but every move is different, so it is quoted individually once we know the details below.",
+        head: ["Factor", "Why it changes the price"],
+        rows: [
+          ["Volume of stock", "Number of pallets, cartons or loose units decides how many vehicles and trips are needed"],
+          ["Distance and route", "Miles between your current warehouse and Rayleigh, Essex, and any access restrictions at either site"],
+          ["Vehicle type", "Curtain-sider, box van or smaller vehicle, depending on volume and whether goods are palletised"],
+          ["Loading time", "How long loading takes at the old warehouse, and whether their team or ours loads the goods"],
+          ["Crew size", "How many people are needed to load, unload and check the goods"],
+          ["Handling equipment", "Whether forklifts or pallet trucks can be used, or whether loose cartons are handled by hand"],
+          ["Unloading and count", "Time to unload, count every unit and record it in Mintsoft WMS on arrival"],
+          ["Palletising or repacking", "Whether loose stock must be palletised, wrapped or relabelled before or after the move"],
+        ],
+        note: "Send us your stock list, both addresses and your preferred moving date for a move quote. Prices vary with these factors, so we do not publish a fixed rate.",
       },
       {
         type: "table",
@@ -1255,7 +1272,8 @@ export const growthPagesP2: EnPage[] = [
     ],
     faqs: [
       { q: "Can I switch fulfilment provider without stopping sales?", a: "Usually yes. The move is planned around your stock release date, and you can keep some stock with your old provider until the new stock has been counted in, so there is only a short gap in which orders are paused or rerouted." },
-      { q: "Can LondraDepo collect my stock from my current 3PL?", a: "We help arrange the collection of your pallets or cartons from your current warehouse and their delivery to our Essex site. Your current provider must first release the stock under the terms of your contract." },
+      { q: "Can LondraDepo collect my stock from my current 3PL?", a: "Yes. We organise the collection of your pallets or cartons from your current warehouse and their delivery to our Essex site, once your current provider has released the stock under the terms of your contract." },
+      { q: "How much does it cost to move stock from another warehouse to LondraDepo?", a: "There is no fixed price, because every move is different. The quote depends on how much stock you have, the distance between the two warehouses, the vehicles needed, loading and unloading time, the size of the crew and whether forklifts or pallet trucks are used. Send us your stock list and both addresses and we quote the move before it is booked." },
       { q: "What should I send for a fulfilment review?", a: "Your last two or three invoices, your SKU list with sizes, current stock levels, monthly orders and items per order, sales channels and return rate. We compare the same volume line by line." },
       { q: "Is there a minimum contract when I move my fulfilment to LondraDepo?", a: "No. There is no long-term contract and no fixed minimum volume. Pallet storage starts from £4.50 + VAT per pallet per week and other services are quoted for your volumes." },
       { q: "How do you make sure my stock count is right after the move?", a: "Every carton and unit is counted when it arrives and recorded in Mintsoft WMS. Differences against your old provider's figures are reported to you before orders start." },

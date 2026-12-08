@@ -52,14 +52,22 @@ const link = (href: string, text: string) =>
 
 const msgOf = (c: Contact) => c.message || contactTemplate(segmentById(c.segment)?.group, c.language === "tr" ? "tr" : "en");
 
+const MAIN_PHONES = ["+44 7554 195190", "+447554195190", "07554 195190"];
+
 function PhoneChips() {
   return (
     <div className="mt-3">
-      <div className="text-xs font-semibold text-[var(--pnl-muted)] mb-1.5">Telefon formatları (form kabul etmezse sırayla deneyin; tıklayınca kopyalanır)</div>
+      <div className="text-xs font-semibold text-[var(--pnl-muted)] mb-1.5">Telefon (tıklayınca kopyalanır)</div>
       <div className="flex flex-wrap gap-1.5">
-        {PHONE_FORMATS.map((f) => <CopyButton key={f.value} value={f.value} label={f.value} variant="chip" title={f.when} />)}
+        {PHONE_FORMATS.filter((f) => MAIN_PHONES.includes(f.value)).map((f) => <CopyButton key={f.value} value={f.value} label={f.value} variant="chip" title={f.when} />)}
       </div>
-      <p className="text-xs text-[var(--pnl-muted)] mt-1.5">Ülke kodu ayrı seçiliyorsa: United Kingdom (+44) seçin, numaraya 7554195190 yazın. Yalnız Türkiye numarası kabul eden zorunlu alanlarda numara uydurmayın.</p>
+      <details className="mt-1.5 text-xs">
+        <summary className="cursor-pointer text-[var(--pnl-muted)]">Diğer formatlar</summary>
+        <div className="flex flex-wrap gap-1.5 mt-1.5">
+          {PHONE_FORMATS.filter((f) => !MAIN_PHONES.includes(f.value)).map((f) => <CopyButton key={f.value} value={f.value} label={f.value} variant="chip" title={f.when} />)}
+        </div>
+      </details>
+      <p className="text-xs text-[var(--pnl-muted)] mt-1.5">Ülke kodu ayrıysa United Kingdom (+44) + 7554195190.</p>
     </div>
   );
 }
@@ -615,59 +623,61 @@ function RunTab({ go, n, ap, t, db, candidates, blocked, runs, known, touched, e
   }
   return (
     <>
-      <Card title="1a. Müşteri sihirbazı listesinden (önerilen)">
-        <p className="text-sm text-[var(--pnl-muted)] mb-3">
-          Araştırması yapılmış, henüz temas edilmemiş A ve B öncelikli şirketler, en değerliden başlayarak. Şu an <strong>{candidates.length}</strong> uygun şirket var.
-        </p>
-        <form method="get" className="grid gap-4">
-          <input type="hidden" name="tab" value="calistir" />
-          <input type="hidden" name="go" value="a" />
-          <SettingsFields n={n} ap={ap} />
-          <div><button className="pnl-btn-primary" disabled={!candidates.length}>Görev metnini oluştur</button></div>
-        </form>
-        {!candidates.length && db && (
-          <div className="pnl-callout mt-3 flex flex-wrap items-center justify-between gap-3 !py-3">
-            <span className="text-sm">Temas edilmemiş uygun aday kalmadı.</span>
-            <a href="/panel/sihirbaz" className="rounded-full bg-white/20 px-3 py-1 text-sm font-semibold">Aday bul →</a>
-          </div>
-        )}
-        {candidates.length > 0 && (
-          <div className="mt-4">
-            <h3 className="text-sm font-semibold mb-2">Önizleme: sıradaki {Math.min(n, candidates.length)} şirket ve kanal</h3>
-            <Table
-              head={["Şirket", "UK satış sinyali", "Önerilen hizmet", "Alıcı ve kanal"]}
-              rows={(chosen.length ? chosen : candidates.slice(0, n)).map((l) => {
-                const sig = ukSignal(l);
-                const svc = recommendService(l, segmentById(l.segment)?.group);
-                return [
-                  <div key="c" className="min-w-[9rem] text-sm"><div className="font-semibold">{l.company}</div><div className="text-xs text-[var(--pnl-muted)]">{l.tier} · {l.priority} · {l.country}</div></div>,
-                  <div key="s" className="min-w-[10rem] text-xs">{sig ? <>{sig.signal}{sig.source && <> · <a href={sig.source} target="_blank" rel="noopener noreferrer" className="underline">kaynak ↗</a></>}</> : <span className="text-amber-800">Sinyal yok · önce doğrulayın</span>}</div>,
-                  <div key="h" className="min-w-[10rem] text-xs"><strong>{svc.service}</strong>{svc.note && <div className="text-[var(--pnl-muted)]">{svc.note}</div>}</div>,
-                  <div key="k" className="min-w-[10rem] text-xs">{channelPlan(l)}</div>,
-                ];
-              })}
-            />
-            <p className="text-xs text-[var(--pnl-muted)] mt-2">Ajan ilk iki onayda her şirket için kullandığı kanalı ve formun satışa uygun olup olmadığını gösterir; vergi numarası, üyelik veya yalnız destek isteyen formları göndermez.</p>
-          </div>
-        )}
-      </Card>
-
-      <Card title="1c. Karışık form görevi (shuffle)">
-        <div id="karisik" />
-        <p className="text-sm text-[var(--pnl-muted)] mb-3">Ajan, rastgele ama mantıklı seçilmiş ülke ve segmentlerde yeni şirket bulur, doğrular ve formlarını doldurur. Seçim her seferinde değişir: 6 P1 + 3 P2 + 1 P3 ülke ve 2 segment; yüksek skorlu ve şimdiye kadar az aranan ülke/segmentler daha sık gelir. Listede olan şirketler otomatik hariç tutulur.</p>
-        <div className="grid sm:grid-cols-2 gap-3 text-sm mb-3">
-          <div><div className="text-xs font-semibold text-[var(--pnl-muted)] mb-1">Ülkeler</div><div className="flex flex-wrap gap-1.5">{shuffle.countries.map((c) => <span key={c} className="pnl-chip">{countryInfo(c)?.flag} {c}</span>)}</div></div>
-          <div><div className="text-xs font-semibold text-[var(--pnl-muted)] mb-1">Segmentler</div><div className="flex flex-wrap gap-1.5">{shuffle.segments.map((s) => <span key={s} className="pnl-chip">{segmentById(s)?.label ?? s}</span>)}</div></div>
-        </div>
-        <div className="flex flex-wrap gap-2">
-          <a href={shuffleHref} className="pnl-btn-primary">Bu karışımla görev metni oluştur ({n} şirket)</a>
-          <a href={`/panel/webcontact?tab=calistir&n=${n}&ap=${ap}&r=${Date.now().toString(36)}#karisik`} className="pnl-btn">Yeniden karıştır 🎲</a>
-        </div>
-      </Card>
-
-      <Card title="1b. Yeni araştırma + form">
+      <Card title="1. Görev oluştur">
+        {(() => {
+          const fromList = (
+            <div key="list" className="border-b border-[var(--pnl-line)] pb-4 mb-4">
+              <h3 className="text-sm font-semibold mb-1">Müşteri listesinden</h3>
+              {candidates.length > 0 ? (
+                <>
+                  <p className="text-sm text-[var(--pnl-muted)] mb-3"><strong>{candidates.length}</strong> hazır şirket (A/B öncelikli, henüz temas yok).</p>
+                  <form method="get" className="grid gap-3">
+                    <input type="hidden" name="tab" value="calistir" />
+                    <input type="hidden" name="go" value="a" />
+                    <SettingsFields n={n} ap={ap} />
+                    <div><button className="pnl-btn-primary">Görev metnini oluştur</button></div>
+                  </form>
+                  <details className="mt-3">
+                    <summary className="cursor-pointer text-sm">Önizleme: sıradaki {Math.min(n, candidates.length)} şirket</summary>
+                    <div className="mt-2">
+                    <Table
+                      head={["Şirket", "UK satış sinyali", "Önerilen hizmet", "Alıcı ve kanal"]}
+                      rows={(chosen.length ? chosen : candidates.slice(0, n)).map((l) => {
+                        const sig = ukSignal(l);
+                        const svc = recommendService(l, segmentById(l.segment)?.group);
+                        return [
+                          <div key="c" className="min-w-[9rem] text-sm"><div className="font-semibold">{l.company}</div><div className="text-xs text-[var(--pnl-muted)]">{l.tier} · {l.priority} · {l.country}</div></div>,
+                          <div key="s" className="min-w-[10rem] text-xs">{sig ? <>{sig.signal}{sig.source && <> · <a href={sig.source} target="_blank" rel="noopener noreferrer" className="underline">kaynak ↗</a></>}</> : <span className="text-amber-800">Sinyal yok · önce doğrulayın</span>}</div>,
+                          <div key="h" className="min-w-[10rem] text-xs"><strong>{svc.service}</strong>{svc.note && <div className="text-[var(--pnl-muted)]">{svc.note}</div>}</div>,
+                          <div key="k" className="min-w-[10rem] text-xs">{channelPlan(l)}</div>,
+                        ];
+                      })}
+                    />
+                    </div>
+                  </details>
+                </>
+              ) : (
+                <p className="text-sm text-[var(--pnl-muted)]">Hazır aday yok.{db && <> <a href="/panel/sihirbaz" className="underline font-semibold">Aday bul →</a></>}</p>
+              )}
+            </div>
+          );
+          const mixed = (
+            <div key="mix" className="border-b border-[var(--pnl-line)] pb-4 mb-4">
+              <div id="karisik" />
+              <h3 className="text-sm font-semibold mb-1">Karışık yeni araştırma</h3>
+              <p className="text-xs text-[var(--pnl-muted)] mb-2">Rastgele ama skorlu ülke/segment seçimi; listedeki şirketler hariç.</p>
+              <div className="flex flex-wrap gap-1.5 mb-2">{shuffle.countries.map((c) => <span key={c} className="pnl-chip">{countryInfo(c)?.flag} {c}</span>)}</div>
+              <div className="flex flex-wrap gap-1.5 mb-3">{shuffle.segments.map((s) => <span key={s} className="pnl-chip">{segmentById(s)?.label ?? s}</span>)}</div>
+              <div className="flex flex-wrap gap-2">
+                <a href={shuffleHref} className="pnl-btn-primary">Görev metni oluştur ({n})</a>
+                <a href={`/panel/webcontact?tab=calistir&n=${n}&ap=${ap}&r=${Date.now().toString(36)}#karisik`} className="pnl-btn">Yeniden karıştır 🎲</a>
+              </div>
+            </div>
+          );
+          return candidates.length > 0 ? [fromList, mixed] : [mixed, fromList];
+        })()}
         <details>
-          <summary className="cursor-pointer text-sm font-semibold">Hedef seçimini aç</summary>
+          <summary className="cursor-pointer text-sm font-semibold">Hedefi kendim seçeyim</summary>
           <div className="mt-4">
             <TargetForm t={t} hidden={<><input type="hidden" name="tab" value="calistir" /><input type="hidden" name="go" value="b" /></>} count={<SettingsFields n={n} ap={ap} />} />
           </div>
@@ -685,12 +695,7 @@ function RunTab({ go, n, ap, t, db, candidates, blocked, runs, known, touched, e
           )}
           {prompt ? (
             <>
-              <ol className="list-decimal pl-5 text-sm mb-4 space-y-1">
-                <li>Metni <strong>Kopyala</strong> ile kopyalayın.</li>
-                <li>ChatGPT&apos;de yeni sohbet açın, <strong>Agent</strong> modunu seçin, metni yapıştırıp gönderin.</li>
-                <li>Ajan ilk formları göstermeden önce onayınızı isteyecek; mesajı kontrol edip onaylayın.</li>
-                <li>Bitince verdiği CSV kaydının tamamını 3. adıma yapıştırın.</li>
-              </ol>
+              <p className="text-sm text-[var(--pnl-muted)] mb-3">Kopyala → ChatGPT <strong>Agent</strong>&apos;a yapıştır → ilk formları onayla → CSV&apos;yi 3. adıma yapıştır.</p>
               <textarea id="prompt" readOnly value={prompt} rows={16} className="pnl-input font-mono text-xs" aria-label="Görev metni" />
               <div className="mt-3"><CopyButton target="prompt" label="Görev metnini kopyala" /></div>
             </>
@@ -713,14 +718,16 @@ function RunTab({ go, n, ap, t, db, candidates, blocked, runs, known, touched, e
               </>
             )}
             <ImportPreview existing={existing} leadStatus={leadStatus} />
-            <p className="text-xs text-[var(--pnl-muted)]">İçe aktarınca her şirket İş listesinde sıradaki işine göre yerini alır ve geçmişine işlenir. Herhangi bir kanaldan (form, e-posta, yanıt) zaten ulaşılmış şirketlerin kaydı değişmez; Müşteri sihirbazı, WebContact ve E-posta aynı şirket kaydını kullanır.</p>
+            <p className="text-xs text-[var(--pnl-muted)]">Zaten ulaşılmış şirketlerin kaydı değişmez.</p>
             <div><button className="pnl-btn-primary">İçeri al</button></div>
           </form>
         ) : <p className="text-sm text-[var(--pnl-muted)]">Önce veritabanını bağlayın.</p>}
       </Card>
 
-      <Card title="Örnek form mesajları ve imza">
-        <p className="text-sm text-[var(--pnl-muted)] mb-3">Ajan bu yapıyı her şirkete göre kişiselleştirir. Elle gönderirken de kullanabilirsiniz.</p>
+      <Card>
+        <details>
+        <summary className="cursor-pointer text-sm font-semibold">Örnek mesajlar, imza, telefon formatları</summary>
+        <div className="mt-3">
         <pre className="text-xs bg-[var(--pnl-main)] rounded-2xl p-4 mb-3 whitespace-pre-wrap">{SIGNATURE}</pre>
         <PhoneChips />
         <div className="mb-3" />
@@ -738,6 +745,8 @@ function RunTab({ go, n, ap, t, db, candidates, blocked, runs, known, touched, e
             </div>
           </details>
         ))}
+        </div>
+        </details>
       </Card>
 
       {runs.length > 0 && (

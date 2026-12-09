@@ -11,7 +11,7 @@ export const blogPages: EnPage[] = [
     kind: "article",
     parent: "/en/blog",
     article: { ...DATE, readMins: 6, section: "Warehousing" },
-    title: "UK Warehousing Services Guide: How It Works",
+    title: "UK Warehousing and Distribution: How It Works",
     description:
       "UK warehousing and logistics for overseas sellers: what warehousing services include, who needs them, how it works step by step and how to choose a partner.",
     label: "UK Warehousing Guide",
@@ -63,6 +63,7 @@ export const blogPages: EnPage[] = [
       },
     ],
     faqs: [
+      { q: "What is warehousing and distribution?", a: "Warehousing and distribution means a provider receives your goods, stores them and then sends them on to customers, shops or marketplaces. In the UK this usually covers goods-in, pallet or carton storage, order picking and packing, and parcel or pallet delivery from the same warehouse." },
       { q: "Who is a UK warehouse service suitable for?", a: "Exporting brands, ecommerce sellers, wholesalers, food producers and importers that need stock in the UK." },
       { q: "Do you accept palletised goods?", a: "Yes. LondraDepo provides pallet storage for businesses that need it, starting from £4.50 + VAT per pallet per week." },
       { q: "Do you only store goods, or distribute them too?", a: "Both. Alongside storage, LondraDepo provides order picking and packing, ecommerce fulfilment, Amazon FBA prep and UK distribution by parcel or pallet, all from the same warehouse in Rayleigh, Essex." },
@@ -325,11 +326,11 @@ export const blogPages: EnPage[] = [
     kind: "article",
     parent: "/en/blog",
     article: { ...DATE, readMins: 5, section: "Warehousing" },
-    title: "Pallet Storage UK: Costs per Pallet in 2026",
+    title: "UK Pallet Storage Costs 2026: Price per Pallet",
     description:
       "Pallet storage costs in the UK for 2026: from £4.50 + VAT per pallet per week, what changes the price, a 10-pallet worked example and ways to cut your bill.",
     label: "UK Pallet Storage Costs",
-    h1: "Pallet Storage UK: Costs per Pallet in 2026",
+    h1: "How Much Does Pallet Storage Cost in the UK in 2026?",
     lead:
       "UK pallet storage is usually charged per pallet per week. At LondraDepo, the starting rate for a standard pallet is £4.50 + VAT per week, which covers storage only; goods-in, handling and pick and pack are charged separately. Pallet size and weight, product type, duration and access frequency all affect the final price.",
     sections: [
@@ -895,11 +896,11 @@ export const blogPages: EnPage[] = [
     kind: "article",
     parent: "/en/blog",
     article: { published: "2026-11-11", modified: "2026-11-11", readMins: 6, section: "Importing" },
-    title: "Bonded Warehouse UK: Meaning and Duty-Paid Option",
+    title: "Bonded Warehousing UK: Meaning and Duty-Paid Option",
     description:
       "What a bonded warehouse in the UK is, when duty and import VAT are suspended, and why duty-paid storage with postponed VAT is often simpler for importers.",
     label: "Bonded Warehouse vs Duty-Paid Storage",
-    h1: "Bonded Warehouse Meaning: Customs Warehouse or Duty-Paid Storage?",
+    h1: "Bonded Warehousing in the UK: Bonded Storage or Duty-Paid Storage?",
     lead:
       "A bonded warehouse, which HMRC calls a customs warehouse, is an HMRC-authorised site where imported goods can be stored with customs duty and import VAT suspended; the charges fall due only when the goods are released into free circulation in the UK, and goods re-exported from the warehouse may never pay them. A duty-paid (cleared) warehouse such as LondraDepo stores goods after the import declaration, once duty and import VAT have been paid or accounted for. For VAT-registered importers, postponed VAT accounting already removes the import VAT cash outlay, so a bonded warehouse mainly pays off when duty is high or goods may leave the UK again.",
     facts: [
@@ -961,6 +962,7 @@ export const blogPages: EnPage[] = [
       },
     ],
     faqs: [
+      { q: "What is bonded warehousing?", a: "Bonded warehousing is storing imported goods in a customs-approved warehouse with import duty and import VAT suspended until the goods leave for the UK market or are re-exported. LondraDepo is not a bonded warehouse; we store duty-paid goods, usually cleared with postponed VAT accounting." },
       { q: "What does bonded warehouse mean?", a: "A bonded warehouse, called a customs warehouse by HMRC, is an authorised site where imported goods are stored with customs duty and import VAT suspended. The charges become due when the goods are released into free circulation in the UK, and are not due if the goods are re-exported." },
       { q: "Is a bonded warehouse the same as a customs warehouse?", a: "Yes, in UK usage. HMRC's term is customs warehousing, a special procedure run by warehousekeepers it authorises and supervises. Bonded warehouse is the common trade name for the same thing, also used for excise goods such as alcohol." },
       { q: "Does LondraDepo offer bonded storage?", a: "No. LondraDepo in Rayleigh, Essex is a duty-paid warehouse: goods are cleared through UK customs before we store them. Arca Trade Group, which operates LondraDepo, can handle the import declaration and port collection." },

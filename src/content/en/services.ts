@@ -53,7 +53,7 @@ export const servicePages: EnPage[] = [
     tr: "/ingiltere-depo",
     kind: "service",
     serviceType: "Warehousing",
-    title: "UK Warehousing Services near London | Essex 3PL",
+    title: "UK Warehouse near London: Storage and Fulfilment",
     description:
       "UK warehousing from Essex: goods-in, pallet and carton storage, Mintsoft WMS stock control, fulfilment and UK distribution. Pallets from £4.50 + VAT a week.",
     label: "UK Warehousing",
@@ -197,7 +197,7 @@ export const servicePages: EnPage[] = [
     tr: "/siparis-toplama-paketleme",
     kind: "service",
     serviceType: "Pick and pack",
-    title: "Pick and Pack Services UK: Priced per Order",
+    title: "Pick and Pack Fulfilment Centre UK: Per Order",
     description:
       "Pick and pack services from our Essex 3PL warehouse: picking, packing, shipping labels, order checks, returns and Mintsoft stock sync, priced per order.",
     label: "Pick and Pack",
@@ -776,7 +776,7 @@ export const servicePages: EnPage[] = [
     modified: "2026-11-10",
     kind: "service",
     serviceType: "Ecommerce fulfilment",
-    title: "Ecommerce Fulfilment UK: Essex 3PL near London",
+    title: "Ecommerce Fulfilment Services UK: Essex 3PL",
     description:
       "Ecommerce fulfilment services in the UK from our Essex 3PL warehouse: Mintsoft WMS, pick and pack, packing, shipping labels, UK dispatch and returns handling.",
     label: "Ecommerce Fulfilment",

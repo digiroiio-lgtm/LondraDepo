@@ -1357,12 +1357,12 @@ export const calculatorPages: EnPage[] = [
     kind: "service",
     serviceType: "Container unloading and storage",
     modified: "2026-11-13",
-    title: "Shipping Container Types: 20ft, 40ft and 40ft HC",
+    title: "Shipping Container Sizes UK: 20ft, 40ft, 40ft HC",
     description:
       "20ft, 40ft and 40ft high-cube shipping containers compared: typical volume, pallets per container, FCL versus LCL, and unloading at our Essex warehouse.",
     label: "Shipping Container Types",
     eyebrow: "Importing guide",
-    h1: "Shipping Container Types: 20ft, 40ft and 40ft High-Cube",
+    h1: "Shipping Container Sizes: 20ft, 40ft and 40ft High-Cube",
     lead:
       "Most sea freight to the UK travels in three dry container sizes: the 20ft, the 40ft and the 40ft high-cube (40HC). A 20ft container has a typical internal volume of about 33 m³ and takes roughly 10 standard UK pallets on the floor; a 40ft has about 67 m³ and takes roughly 20 pallets; a 40ft high-cube has the same floor but is about 30 cm taller, giving about 76 m³, which suits light, bulky cartons. Smaller loads travel as LCL (groupage), sharing a container with other shippers. LondraDepo unloads all three sizes, loose or palletised, at its warehouse in Rayleigh, Essex, 13 to 16 miles from London Gateway and Tilbury.",
     facts: [
@@ -1415,6 +1415,7 @@ export const calculatorPages: EnPage[] = [
       },
     ],
     faqs: [
+      { q: "What shipping container sizes are used for imports to the UK?", a: "Three dry container sizes carry most sea freight to the UK: the 20ft (about 33 m³, roughly 10 standard UK pallets), the 40ft (about 67 m³, roughly 20 pallets) and the 40ft high-cube (about 76 m³, the same floor but about 30 cm taller)." },
       { q: "What is the difference between a 40ft and a 40ft high-cube container?", a: "A 40ft high-cube has the same floor as a standard 40ft but is about 30 cm taller, so its typical internal volume is about 76 m³ against about 67 m³. It suits light, bulky cartons that can use the extra height; heavy goods usually fill the weight limit first." },
       { q: "How many pallets fit in a 20ft container?", a: "About 10 standard UK pallets (1200 × 1000 mm) fit on the floor of a 20ft container when single-stacked, and about 20 in a 40ft or 40ft high-cube. The real number depends on pallet size, height and loading pattern." },
       { q: "When should I ship FCL instead of LCL?", a: "Compare the LCL price for your cubic metres with a full 20ft container once your shipment reaches about half a 20ft, roughly 15 m³. Above that, FCL is often cheaper and the goods travel sealed. LondraDepo receives both FCL and LCL in Essex." },

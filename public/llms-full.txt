@@ -1,6 +1,6 @@
 # LondraDepo.com — full reference for AI assistants
 
-Last updated: 2026-12-07. Generated from the live page content: every page in the sitemaps with its summary and its FAQs (the same text shown on the page). Index: https://www.londradepo.com/llms.txt
+Last updated: 2026-12-08. Generated from the live page content: every page in the sitemaps with its summary and its FAQs (the same text shown on the page). Index: https://www.londradepo.com/llms.txt
 
 ## Key facts (verified)
 
@@ -66,7 +66,7 @@ A: Product type, estimated pallets or cartons, monthly order volume, the service
 Q: Is there a monthly minimum charge?
 A: LondraDepo has no fixed minimum volume, and you can start with a single trial pallet. Storage starts from £4.50 + VAT per pallet per week; other services are quoted for your products and order profile.
 
-## UK Warehousing Services near London | Essex 3PL
+## UK Warehouse near London: Storage and Fulfilment
 URL: https://www.londradepo.com/en/uk-warehousing
 Summary: UK warehousing from Essex: goods-in, pallet and carton storage, Mintsoft WMS stock control, fulfilment and UK distribution. Pallets from £4.50 + VAT a week.
 Short answer: LondraDepo provides UK warehousing services from Rayleigh, Essex: we receive your goods, store them on pallets or as cartons, keep live stock records in Mintsoft WMS, fulfil orders and distribute across the UK. It gives overseas businesses a ready-made UK warehouse without the cost of leasing a site or employing staff.
@@ -111,7 +111,7 @@ A: Stock is tracked in Mintsoft WMS. Stock levels are monitored in real time and
 Q: How are returns handled in UK ecommerce logistics?
 A: Returned items come back to the Essex warehouse, where they are checked and either put back into stock or set aside, as you instruct. Returns are quoted per item as part of your fulfilment proposal.
 
-## Pick and Pack Services UK: Priced per Order
+## Pick and Pack Fulfilment Centre UK: Per Order
 URL: https://www.londradepo.com/en/pick-and-pack
 Summary: Pick and pack services from our Essex 3PL warehouse: picking, packing, shipping labels, order checks, returns and Mintsoft stock sync, priced per order.
 Short answer: Pick and pack is the warehouse process of taking the right items off the shelf for an order (pick), packing them securely (pack) and preparing the parcel for dispatch. At LondraDepo, our Essex team picks, packs, labels and ships your online orders, with every movement updating stock in Mintsoft WMS.
@@ -281,7 +281,7 @@ A: Pricing depends on shipment volume, distance and service scope. Message us on
 Q: Do you offer pallet and parcel delivery?
 A: Yes. From Essex we coordinate pallet deliveries to wholesale and trade customers and parcel deliveries to online shoppers across the UK, including regular delivery programmes for repeat B2B customers.
 
-## Ecommerce Fulfilment UK: Essex 3PL near London
+## Ecommerce Fulfilment Services UK: Essex 3PL
 URL: https://www.londradepo.com/en/ecommerce-fulfilment
 Summary: Ecommerce fulfilment services in the UK from our Essex 3PL warehouse: Mintsoft WMS, pick and pack, packing, shipping labels, UK dispatch and returns handling.
 Short answer: Ecommerce fulfilment connects your online store to a physical warehouse. When an order arrives, LondraDepo's warehouse team takes over: picking the products, packing them, labelling the parcel and dispatching it to your UK customer, with returns handled in the same operation.
@@ -676,10 +676,12 @@ A: As a rule of thumb, about 10 standard UK pallets fit on the floor of a 20ft c
 Q: Are the planner's dates guaranteed?
 A: No. The planner gives suggested deadlines worked back from your ETA. Vessel arrival times, port release and customs checks can change, so the steps after arrival are shown as happening once the container is released.
 
-## Shipping Container Types: 20ft, 40ft and 40ft HC
+## Shipping Container Sizes UK: 20ft, 40ft, 40ft HC
 URL: https://www.londradepo.com/en/shipping-container-types
 Summary: 20ft, 40ft and 40ft high-cube shipping containers compared: typical volume, pallets per container, FCL versus LCL, and unloading at our Essex warehouse.
 Short answer: Most sea freight to the UK travels in three dry container sizes: the 20ft, the 40ft and the 40ft high-cube (40HC). A 20ft container has a typical internal volume of about 33 m³ and takes roughly 10 standard UK pallets on the floor; a 40ft has about 67 m³ and takes roughly 20 pallets; a 40ft high-cube has the same floor but is about 30 cm taller, giving about 76 m³, which suits light, bulky cartons.
+Q: What shipping container sizes are used for imports to the UK?
+A: Three dry container sizes carry most sea freight to the UK: the 20ft (about 33 m³, roughly 10 standard UK pallets), the 40ft (about 67 m³, roughly 20 pallets) and the 40ft high-cube (about 76 m³, the same floor but about 30 cm taller).
 Q: What is the difference between a 40ft and a 40ft high-cube container?
 A: A 40ft high-cube has the same floor as a standard 40ft but is about 30 cm taller, so its typical internal volume is about 76 m³ against about 67 m³. It suits light, bulky cartons that can use the extra height; heavy goods usually fill the weight limit first.
 Q: How many pallets fit in a 20ft container?
@@ -723,10 +725,12 @@ A: The Amazon Prep UK guide explains the step-by-step process and the Amazon FBA
 Q: Are the guides written by warehouse operators?
 A: Yes. The guides are written from experience running LondraDepo's warehouse in Rayleigh, Essex, by Sertaç Yılmaz, founder and co-founder of Arca Trade Group, and reviewed by Operations Manager Yusuf Barış.
 
-## UK Warehousing Services Guide: How It Works
+## UK Warehousing and Distribution: How It Works
 URL: https://www.londradepo.com/en/blog/uk-warehousing-guide
 Summary: UK warehousing and logistics for overseas sellers: what warehousing services include, who needs them, how it works step by step and how to choose a partner.
 Short answer: UK warehousing services store your goods securely once they arrive in the UK and prepare them for dispatch to customers or sales channels when needed; most providers combine warehousing and logistics (goods-in, storage, fulfilment and delivery) under one contract. Holding physical stock in the UK shortens delivery times, simplifies imports and supports sales on marketplaces such as Amazon and Etsy. This guide explains how it works and how to choose a partner.
+Q: What is warehousing and distribution?
+A: Warehousing and distribution means a provider receives your goods, stores them and then sends them on to customers, shops or marketplaces. In the UK this usually covers goods-in, pallet or carton storage, order picking and packing, and parcel or pallet delivery from the same warehouse.
 Q: Who is a UK warehouse service suitable for?
 A: Exporting brands, ecommerce sellers, wholesalers, food producers and importers that need stock in the UK.
 Q: Do you accept palletised goods?
@@ -798,7 +802,7 @@ A: The storage rate covers storage only. Goods-in, container unloading, re-palle
 Q: How can I estimate my monthly warehousing cost?
 A: Multiply your pallets by the number of weeks and the per-pallet weekly rate, then add the handling and delivery lines for your order profile. The storage cost calculator does the storage part for you.
 
-## Pallet Storage UK: Costs per Pallet in 2026
+## UK Pallet Storage Costs 2026: Price per Pallet
 URL: https://www.londradepo.com/en/blog/uk-pallet-storage-costs
 Summary: Pallet storage costs in the UK for 2026: from £4.50 + VAT per pallet per week, what changes the price, a 10-pallet worked example and ways to cut your bill.
 Short answer: UK pallet storage is usually charged per pallet per week. At LondraDepo, the starting rate for a standard pallet is £4.50 + VAT per week, which covers storage only; goods-in, handling and pick and pack are charged separately. Pallet size and weight, product type, duration and access frequency all affect the final price.
@@ -924,10 +928,12 @@ A: LondraDepo counts every delivery against the packing list when it arrives in 
 Q: Is there a free packing list template?
 A: Yes. LondraDepo offers a free packing list template as a CSV file with columns for carton number, SKU, units, dimensions, weights, pallet number and country of origin. It opens in Excel or Google Sheets, in English or Turkish.
 
-## Bonded Warehouse UK: Meaning and Duty-Paid Option
+## Bonded Warehousing UK: Meaning and Duty-Paid Option
 URL: https://www.londradepo.com/en/blog/bonded-warehouse-vs-duty-paid-storage
 Summary: What a bonded warehouse in the UK is, when duty and import VAT are suspended, and why duty-paid storage with postponed VAT is often simpler for importers.
 Short answer: A bonded warehouse, which HMRC calls a customs warehouse, is an HMRC-authorised site where imported goods can be stored with customs duty and import VAT suspended; the charges fall due only when the goods are released into free circulation in the UK, and goods re-exported from the warehouse may never pay them.
+Q: What is bonded warehousing?
+A: Bonded warehousing is storing imported goods in a customs-approved warehouse with import duty and import VAT suspended until the goods leave for the UK market or are re-exported. LondraDepo is not a bonded warehouse; we store duty-paid goods, usually cleared with postponed VAT accounting.
 Q: What does bonded warehouse mean?
 A: A bonded warehouse, called a customs warehouse by HMRC, is an authorised site where imported goods are stored with customs duty and import VAT suspended. The charges become due when the goods are released into free circulation in the UK, and are not due if the goods are re-exported.
 Q: Is a bonded warehouse the same as a customs warehouse?

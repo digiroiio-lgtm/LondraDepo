@@ -1,9 +1,38 @@
 {
  "items": [
   {
+   "id": "g-002",
+   "pr": 83,
+   "status": "merged by owner request 2026-12-10",
+   "page": "/en/uk-warehousing-for-turkish-exporters",
+   "baseline": {
+    "impr": 92,
+    "pos": 53.8,
+    "clicks": 0
+   },
+   "window_end": "2027-01-07..2027-02-04"
+  },
+  {
    "id": "g-001",
-   "status": "not started",
-   "note": "no change implemented; owner decision pending; baseline pos 60.9 (pricing) / 74.2 (pallet) on 2026-12-10"
+   "pr": 84,
+   "status": "draft PR awaiting owner review",
+   "pages": [
+    "/en/uk-warehousing-pricing",
+    "/en/pallet-storage"
+   ],
+   "baseline": {
+    "pricing": {
+     "impr": 959,
+     "pos": 60.9,
+     "clicks": 4
+    },
+    "pallet": {
+     "impr": 1010,
+     "pos": 74.2,
+     "clicks": 1
+    }
+   },
+   "window": "28-56 days from merge"
   }
  ]
 }

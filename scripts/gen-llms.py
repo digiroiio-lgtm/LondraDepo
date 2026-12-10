@@ -11,7 +11,7 @@ SITE = "https://www.londradepo.com"
 TODAY = datetime.date.today().isoformat()
 
 FACTS = [
-    "Brand: LondraDepo.com, the warehousing brand of Arca Trade Group Ltd (Companies House 13247691, VAT GB353315322, founded 2021, BIFA member).",
+    "Brand: LondraDepo.com, the warehousing brand of Arca Trade Group Ltd (Companies House 13247691, VAT GB3533153**, founded 2021, BIFA member).",
     "Warehouse: Unit 19 Arterial Park, Arterial Road, Rayleigh, Essex SS6 7FY, United Kingdom.",
     "Contact: WhatsApp +44 7554 195190; email support@londradepo.com; office +44 1268 203 283, Monday to Friday 07:45-17:30 UK time; Sales@arcatrade.co.uk. Team speaks English and Turkish.",
     "People: founded by Sertaç Yılmaz, co-founder of Arca Trade Group (18 years in logistics); warehouse operations led by Yusuf Barış, Operations Manager.",

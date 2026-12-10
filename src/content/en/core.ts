@@ -182,7 +182,7 @@ export const corePages: EnPage[] = [
     lead:
       "LondraDepo.com is the UK warehousing and fulfilment brand of Arca Trade Group Ltd, a company registered in England and Wales (No. 13247691) and operating since 2021. We run a physical warehouse in Rayleigh, Essex, handling everything from container receiving to UK delivery for brands that sell into the UK from abroad.",
     facts: [
-      "Legal entity: Arca Trade Group Ltd · Company No. 13247691 · VAT GB353315322",
+      "Legal entity: Arca Trade Group Ltd · Company No. 13247691 · VAT GB3533153**",
       "Registered BIFA (British International Freight Association) member",
       "Warehouse: Unit 19 Arterial Park, Arterial Road, Rayleigh, Essex SS6 7FY",
       "Languages: English and Turkish",

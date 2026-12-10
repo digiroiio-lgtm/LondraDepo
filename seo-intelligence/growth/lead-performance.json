@@ -1,1 +1,27 @@
-{"history":[{"date":"2026-12-03","source":"GA4 events only","generate_lead":7,"form_start":17,"form_submit_attempt":5,"form_abandon":3,"whatsapp_click":7,"phone_call":1,"crm":"not accessed (HubSpot connector not used this run); qualification unknown"}]}
+{
+ "history": [
+  {
+   "date": "2026-12-03",
+   "source": "GA4 events only",
+   "generate_lead": 7,
+   "form_start": 17,
+   "form_submit_attempt": 5,
+   "form_abandon": 3,
+   "whatsapp_click": 7,
+   "phone_call": 1,
+   "crm": "not accessed (HubSpot connector not used this run); qualification unknown"
+  },
+  {
+   "date": "2026-12-10",
+   "source": "GA4 events only",
+   "generate_lead": 6,
+   "form_start": 18,
+   "form_submit_attempt": 6,
+   "form_abandon": 4,
+   "whatsapp_click": 9,
+   "phone_call": 2,
+   "booking_click": 1,
+   "crm": "not accessed; qualification unknown"
+  }
+ ]
+}

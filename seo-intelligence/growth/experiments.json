@@ -1,1 +1,9 @@
-{"items":[]}
+{
+ "items": [
+  {
+   "id": "g-001",
+   "status": "not started",
+   "note": "no change implemented; owner decision pending; baseline pos 60.9 (pricing) / 74.2 (pallet) on 2026-12-10"
+  }
+ ]
+}

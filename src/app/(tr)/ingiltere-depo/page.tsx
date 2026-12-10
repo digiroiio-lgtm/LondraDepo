@@ -1,3 +1,5 @@
+import ServiceImageCard from "@/components/visual/ServiceImageCard";
+import { PHOTO_NOTE } from "@/lib/service-images";
 import Emoji from "@/components/visual/Emoji";
 import { ogLocale } from "@/lib/locales";
 import FaqJsonLd from "@/components/FaqJsonLd";
@@ -84,12 +86,12 @@ const jsonLd = {
 };
 
 const services = [
-  { icon: "📦", title: "Mal Kabul", desc: "Ürünleriniz depoya geldiğinde sayılır, kontrol edilir ve sisteme dahil edilir." },
-  { icon: "🏢", title: "Palet Depolama", desc: "Paletli ürünler için kısa ve uzun vadeli depolama. Stok düzeyleri anlık takip edilir." },
-  { icon: "📋", title: "Koli Depolama", desc: "Kolili ürünler için güvenli depolama. Ürün bazlı stok yönetimi sağlanır." },
-  { icon: "📊", title: "Stok Yönetimi", desc: "Mintsoft WMS ile stok seviyeleri anlık takip edilir. Düşük stok uyarıları yapılabilir." },
-  { icon: "🔍", title: "Sipariş Karşılama", desc: "Sipariş geldiğinde ürün toplanır, paketlenir, etiketlenir ve müşteriye gönderilir." },
-  { icon: "🚚", title: "UK Dağıtım", desc: "Essex depomuzdaki ürünler tüm İngiltere'ye teslimat koordinasyonu ile sevk edilir." },
+  { icon: "📦", img: "reachTruck" as const, title: "Mal Kabul", desc: "Ürünleriniz depoya geldiğinde sayılır, kontrol edilir ve sisteme dahil edilir." },
+  { icon: "🏢", img: "pallets" as const, title: "Palet Depolama", desc: "Paletli ürünler için kısa ve uzun vadeli depolama. Stok düzeyleri anlık takip edilir." },
+  { icon: "📋", img: "cartons" as const, title: "Koli Depolama", desc: "Kolili ürünler için güvenli depolama. Ürün bazlı stok yönetimi sağlanır." },
+  { icon: "📊", img: "stock" as const, title: "Stok Yönetimi", desc: "Mintsoft WMS ile stok seviyeleri anlık takip edilir. Düşük stok uyarıları yapılabilir." },
+  { icon: "🔍", img: "fulfilment" as const, title: "Sipariş Karşılama", desc: "Sipariş geldiğinde ürün toplanır, paketlenir, etiketlenir ve müşteriye gönderilir." },
+  { icon: "🚚", img: "distribution" as const, title: "UK Dağıtım", desc: "Essex depomuzdaki ürünler tüm İngiltere'ye teslimat koordinasyonu ile sevk edilir." },
 ];
 
 const whoWeServe = [
@@ -241,13 +243,10 @@ export default function IngiltereDepoPage() {
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
               {services.map((s) => (
-                <div key={s.title} className="border border-slate-200 rounded-2xl p-6">
-                  <div className="text-3xl mb-3"><Emoji e={s.icon} /></div>
-                  <h3 className="font-bold text-[#0b2545] text-lg mb-2">{s.title}</h3>
-                  <p className="text-slate-600 text-sm leading-relaxed">{s.desc}</p>
-                </div>
+                <ServiceImageCard key={s.title} img={s.img} lang="tr" title={s.title} text={s.desc} />
               ))}
             </div>
+            <p className="mt-3 text-xs text-slate-400">{PHOTO_NOTE.tr}</p>
           </div>
         </section>
 

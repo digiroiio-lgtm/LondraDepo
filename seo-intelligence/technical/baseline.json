@@ -1,7 +1,7 @@
 {
- "date": "2026-12-07",
- "commit": "d565c54",
- "urls": 325,
+ "date": "2026-12-10",
+ "commit": "2ee1624",
+ "urls": 328,
  "languages": [
   "tr",
   "en",
@@ -21,11 +21,11 @@
   "/it/magazzino-per-aziende-italiane"
  ],
  "gsc_28d": {
-  "clicks": 45,
-  "impressions": 22615,
-  "avg_position": 43.5,
+  "clicks": 49,
+  "impressions": 24643,
+  "avg_position": 43.2,
   "prev_clicks": 11,
-  "prev_impressions": 759
+  "prev_impressions": 772
  },
  "fr_urls": 20,
  "it_urls": 18

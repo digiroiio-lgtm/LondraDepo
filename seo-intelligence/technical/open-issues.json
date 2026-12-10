@@ -23,7 +23,7 @@
   {
    "id": "tech-004",
    "severity": "minor",
-   "title": "sitemap-fr.xml and sitemap-it.xml not yet submitted in Search Console (French URLs already appear in GSC data; Italian not yet)",
+   "title": "sitemap-fr.xml and sitemap-it.xml submission in Search Console unconfirmed (FR and IT URLs already show impressions in GSC)",
    "status": "owner-action",
    "risk": "none"
   }

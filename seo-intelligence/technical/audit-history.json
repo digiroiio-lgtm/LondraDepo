@@ -62,6 +62,28 @@
     "private_endpoints": "/api/cron, /api/panel/*, /api/indexnow, /panel all 401/307 unauthenticated; /panel noindex + robots disallow"
    },
    "note": "Owner added Italian (18 URLs, #79) and panel/radar features; all live and healthy. First French impressions appear in GSC."
+  },
+  {
+   "date": "2026-12-10",
+   "commit": "2ee1624",
+   "score": 95,
+   "critical": 0,
+   "major": 0,
+   "minor": 3,
+   "checks": {
+    "lint": "pass",
+    "tsc": "pass",
+    "build": "pass",
+    "seo:verify": "[] ok (328 URLs)",
+    "seo:meta": "ok",
+    "seo:faq": "ok",
+    "seo:sitemap": "73/73",
+    "seo:hreflang": "OK (6 languages)",
+    "seo:llms": "0 problems",
+    "seo:smoke": "[] ok (production)",
+    "private_endpoints": "401/307 unauthenticated"
+   },
+   "note": "3 new EN pages (#80 switching hub, small-business, hidden-fees guide) + 7 EN keyword alignments (#82) verified. FR and IT URLs now appear in GSC."
   }
  ]
 }

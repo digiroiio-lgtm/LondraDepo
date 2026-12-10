@@ -1039,14 +1039,14 @@ export const growthPagesP2: EnPage[] = [
     slug: "/en/uk-warehousing-for-turkish-exporters",
     tr: "/turk-sirketleri-icin-ingiltere-depo",
     kind: "service",
-    modified: "2026-11-10",
+    modified: "2026-12-10",
     serviceType: "UK warehousing for Turkish exporters",
-    title: "UK Warehousing & Fulfilment for Turkish Exporters",
+    title: "Turkey to UK Warehousing & Fulfilment for Exporters",
     description:
-      "UK warehousing, fulfilment and distribution for Turkish manufacturers: Turkish-speaking team, Turkey–UK freight and customs, and an Essex warehouse.",
+      "Shipping from Turkey to the UK? Store, fulfil and distribute from Essex, with Turkey–UK freight, customs and a Turkish-speaking team. Pallets from £4.50 + VAT/week.",
     label: "For Turkish Exporters",
     eyebrow: "Turkey → United Kingdom",
-    h1: "UK Warehousing and Fulfilment for Turkish Exporters",
+    h1: "Turkey to UK Warehousing and Fulfilment for Turkish Exporters",
     lead:
       "Turkish manufacturers and brands can sell in the UK without setting up a UK company, leasing a warehouse or hiring staff. Arca Trade Group, which operates LondraDepo, specialises in the Turkey–UK & Ireland trade lane: it arranges freight and customs clearance, and LondraDepo stores, fulfils and distributes your goods from Essex, with a team that works in Turkish and English.",
     facts: [
@@ -1069,6 +1069,7 @@ export const growthPagesP2: EnPage[] = [
           { title: "Stock visibility", text: "Stock and orders are tracked in Mintsoft WMS." },
         ],
       },
+      { type: "distances", h2: "Where your containers arrive and how far the warehouse is" },
       teamQuote("sertacExporters"),
       {
         type: "table",
@@ -1116,6 +1117,7 @@ export const growthPagesP2: EnPage[] = [
       },
     ],
     faqs: [
+      { q: "Which UK ports do goods from Turkey arrive at, and how far is your warehouse?", a: "Sea freight can arrive at UK ports such as London Gateway, Tilbury or Felixstowe. Our Essex warehouse is about 13 miles from London Gateway, 16 miles from Tilbury and 62 miles from Felixstowe. The distance table on this page and our container arrival planner show the routes." },
       { q: "Can I sell in the UK without setting up a UK company?", a: "Yes, it is possible. You can store products in our UK warehouse and sell through platforms such as Shopify or Amazon or to wholesale buyers. We recommend independent advice on tax and company law." },
       { q: "Can I ship goods from Turkey and store them in the UK?", a: "Yes. Freight from Turkey and UK customs clearance can be handled by our parent company Arca Trade Group, and goods are stored in our warehouse once cleared. You can also use your own forwarder and customs broker." },
       { q: "What does it cost to set up a UK operation this way?", a: "Working through LondraDepo means much lower fixed costs than setting up your own warehouse and team. Pallet storage starts from £4.50 + VAT per pallet per week; contact us for a tailored quote." },
@@ -1124,7 +1126,7 @@ export const growthPagesP2: EnPage[] = [
       { q: "Is there a free trade agreement between Turkey and the UK?", a: "Yes. The UK–Turkey trade agreement removes or reduces customs duty on many goods. To use it, the goods need proof of Turkish origin; import VAT is still paid or accounted for separately." },
       { q: "Should I use Amazon FBA or FBM?", a: "LondraDepo supports Amazon FBM, where stock stays in our warehouse and we fulfil Amazon orders from Essex, and also prepares stock for FBA. See our Amazon prep page for FBA." },
     ],
-    related: ["/en/uk-market-entry", "/en/uk-import-logistics", "/en/uk-customs-clearance", "/en/uk-warehousing", "/en/uk-warehousing-pricing"],
+    related: ["/en/uk-market-entry", "/en/uk-import-logistics", "/en/uk-customs-clearance", "/en/container-unloading", "/en/london-gateway-tilbury-warehousing", "/en/uk-warehousing-pricing"],
     cta: { h2: "Start your UK operation", text: "All you need to begin is your product and a message. Tell us what you sell and where it ships from." },
   },
   {

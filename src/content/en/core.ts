@@ -337,6 +337,7 @@ export const corePages: EnPage[] = [
     slug: "/en/uk-warehousing-pricing",
     tr: "/ingiltere-depo-fiyatlari",
     kind: "service",
+    modified: "2026-12-10",
     serviceType: "Warehousing and fulfilment pricing",
     title: "UK Warehousing Pricing 2026: Pallets from £4.50",
     description:
@@ -364,6 +365,11 @@ export const corePages: EnPage[] = [
         note: "These are starting-price examples, not a final quote. Pallet size, product type, duration and activity levels affect the total.",
       },
       {
+        type: "calculator",
+        h2: "Estimate your pallet storage cost",
+        intro: "Enter pallets and weeks to see the storage-only cost at £4.50 + VAT per pallet per week. Handling, pick and pack and delivery are quoted separately.",
+      },
+      {
         type: "cards",
         h2: "What makes up a UK 3PL quote",
         items: [
@@ -387,11 +393,27 @@ export const corePages: EnPage[] = [
           ["Mid-sized business", "50–100+ pallets, 500+ orders a month", "Goods-in, pallet and carton storage, pick and pack, labelling, returns, delivery coordination"],
         ],
       },
+      {
+        type: "list",
+        h2: "Questions to ask any UK warehouse before comparing quotes",
+        intro: "Two quotes only compare fairly when they cover the same scope.",
+        items: [
+          "Is the storage rate per pallet per week or per month, and is VAT included?",
+          "What is the pallet size and height the rate assumes?",
+          "Are goods-in, unloading and re-palletising included or charged per pallet or per container?",
+          "Is picking charged per order, per item, or both, and what is the fee for additional items?",
+          "How are returns, labelling and special packing charged?",
+          "Is delivery passed on at cost or marked up?",
+          "Is there a minimum monthly charge or contract length?",
+        ],
+      },
     ],
     faqs: [
       { q: "How are UK warehouse prices calculated?", a: "Our standard pallet storage starts from £4.50 + VAT per pallet per week. Pallet size, storage duration, product type and any handling, loading, re-palletising, customs coordination or fulfilment services affect the total quote." },
       { q: "How much does pallet storage cost in the UK?", a: "Standard pallet storage starts from £4.50 + VAT per week. For example, 10 standard pallets for 4 weeks costs from £180 + VAT for storage only. Other services are quoted separately." },
       { q: "How much does pick and pack cost in the UK?", a: "Pick and pack is charged per order and depends on the product, the number of items per order and the packaging. Share your monthly order volume for a tailored quote." },
+      { q: "How much does it cost to store one pallet in the UK for a month?", a: "At our standard rate of £4.50 + VAT per pallet per week, one standard pallet for four weeks starts from £18 + VAT for storage only. Goods-in, handling and delivery are quoted separately." },
+      { q: "Is VAT included in the storage price?", a: "No. The rates on this page are shown ex VAT, so VAT is added to the storage charge. Check this when you compare quotes from other providers." },
       { q: "What information do you need for a quote?", a: "Product type, estimated pallets or cartons, monthly order volume, the services you need and your sales channels such as Shopify, Amazon or wholesale." },
       { q: "Is there a monthly minimum charge?", a: "LondraDepo has no fixed minimum volume, and you can start with a single trial pallet. Storage starts from £4.50 + VAT per pallet per week; other services are quoted for your products and order profile." },
     ],

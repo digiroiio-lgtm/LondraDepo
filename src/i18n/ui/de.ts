@@ -6,7 +6,7 @@ export const de: UiStrings = {
   sticky: { href: "https://wa.me/447554195190?text=Guten%20Tag%2C%20ich%20h%C3%A4tte%20gerne%20ein%20Angebot%20f%C3%BCr%20Lagerung%20in%20Gro%C3%9Fbritannien.", aria: "Schreiben Sie uns auf WhatsApp", label: "WhatsApp" },
   footer: {
     rights: "Alle Rechte vorbehalten.",
-    companyLine: "Arca Trade Group Ltd · Eingetragen in England und Wales (Registered in England & Wales) · Company No.: 13247691 · USt-IdNr.: GB353315322",
+    companyLine: "Arca Trade Group Ltd · Eingetragen in England und Wales (Registered in England & Wales) · Company No.: 13247691 · USt-IdNr.: GB3533153**",
     registeredOffice: "Sitz und Lager: Unit 19 Arterial Park, Arterial Road, Rayleigh, Essex SS6 7FY, Vereinigtes Königreich",
     legal: [
       { href: "/de/datenschutz", label: "Datenschutz" },

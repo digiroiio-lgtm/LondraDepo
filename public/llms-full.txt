@@ -1,10 +1,10 @@
 # LondraDepo.com — full reference for AI assistants
 
-Last updated: 2026-12-08. Generated from the live page content: every page in the sitemaps with its summary and its FAQs (the same text shown on the page). Index: https://www.londradepo.com/llms.txt
+Last updated: 2026-12-10. Generated from the live page content: every page in the sitemaps with its summary and its FAQs (the same text shown on the page). Index: https://www.londradepo.com/llms.txt
 
 ## Key facts (verified)
 
-- Brand: LondraDepo.com, the warehousing brand of Arca Trade Group Ltd (Companies House 13247691, VAT GB353315322, founded 2021, BIFA member).
+- Brand: LondraDepo.com, the warehousing brand of Arca Trade Group Ltd (Companies House 13247691, VAT GB3533153**, founded 2021, BIFA member).
 - Warehouse: Unit 19 Arterial Park, Arterial Road, Rayleigh, Essex SS6 7FY, United Kingdom.
 - Contact: WhatsApp +44 7554 195190; email support@londradepo.com; office +44 1268 203 283, Monday to Friday 07:45-17:30 UK time; Sales@arcatrade.co.uk. Team speaks English and Turkish.
 - People: founded by Sertaç Yılmaz, co-founder of Arca Trade Group (18 years in logistics); warehouse operations led by Yusuf Barış, Operations Manager.
@@ -520,10 +520,12 @@ A: Yes. Arca Trade Group, which operates LondraDepo, can arrange freight and cus
 Q: Can you keep OEM and aftermarket parts separate?
 A: Yes. Parts are stored by SKU on pallets and shelving, with OEM and aftermarket stock kept separate, so the right part number is picked for each dealer, workshop or online order.
 
-## UK Warehousing & Fulfilment for Turkish Exporters
+## Turkey to UK Warehousing & Fulfilment for Exporters
 URL: https://www.londradepo.com/en/uk-warehousing-for-turkish-exporters
-Summary: UK warehousing, fulfilment and distribution for Turkish manufacturers: Turkish-speaking team, Turkey–UK freight and customs, and an Essex warehouse.
+Summary: Shipping from Turkey to the UK? Store, fulfil and distribute from Essex, with Turkey–UK freight, customs and a Turkish-speaking team. Pallets from £4.50 + VAT/week.
 Short answer: Turkish manufacturers and brands can sell in the UK without setting up a UK company, leasing a warehouse or hiring staff. Arca Trade Group, which operates LondraDepo, specialises in the Turkey–UK & Ireland trade lane: it arranges freight and customs clearance, and LondraDepo stores, fulfils and distributes your goods from Essex, with a team that works in Turkish and English.
+Q: Which UK ports do goods from Turkey arrive at, and how far is your warehouse?
+A: Sea freight can arrive at UK ports such as London Gateway, Tilbury or Felixstowe. Our Essex warehouse is about 13 miles from London Gateway, 16 miles from Tilbury and 62 miles from Felixstowe. The distance table on this page and our container arrival planner show the routes.
 Q: Can I sell in the UK without setting up a UK company?
 A: Yes, it is possible. You can store products in our UK warehouse and sell through platforms such as Shopify or Amazon or to wholesale buyers. We recommend independent advice on tax and company law.
 Q: Can I ship goods from Turkey and store them in the UK?
@@ -1110,7 +1112,7 @@ A: Contact the team to ask about a visit or a video walk-through of the warehous
 ## Privacy Policy
 URL: https://www.londradepo.com/en/privacy-policy
 Summary: How LondraDepo.com (Arca Trade Group Ltd) collects, uses and protects personal data under UK GDPR and PECR, and how to exercise your rights.
-Short answer: This privacy policy explains how LondraDepo.com, operated by Arca Trade Group Ltd, collects and uses personal data when you visit our website or contact us, and the rights you have under UK GDPR. This policy is issued by LondraDepo.com, which provides logistics and warehousing services in the United Kingdom. LondraDepo.com operates on behalf of Arca Trade Group Ltd (company no. 13247691, VAT GB353315322), a company registered in England and Wales. Arca Trade Group Ltd is the data controller for the personal data described here and complies with UK GDPR, the Data Protection Act 2018 and the Privacy and Electronic Communications Regulations (PECR).
+Short answer: This privacy policy explains how LondraDepo.com, operated by Arca Trade Group Ltd, collects and uses personal data when you visit our website or contact us, and the rights you have under UK GDPR. This policy is issued by LondraDepo.com, which provides logistics and warehousing services in the United Kingdom. LondraDepo.com operates on behalf of Arca Trade Group Ltd (company no. 13247691, VAT GB3533153**), a company registered in England and Wales. Arca Trade Group Ltd is the data controller for the personal data described here and complies with UK GDPR, the Data Protection Act 2018 and the Privacy and Electronic Communications Regulations (PECR).
 
 ## Cookie Policy
 URL: https://www.londradepo.com/en/cookie-policy
@@ -1120,7 +1122,7 @@ Short answer: This policy explains what cookies are, which cookies LondraDepo.co
 ## Terms and Conditions
 URL: https://www.londradepo.com/en/terms-and-conditions
 Summary: General terms for storage, fulfilment, handling, customs coordination and distribution services provided by Arca Trade Group Ltd under the LondraDepo.com brand.
-Short answer: These terms set out the general conditions for the warehousing, fulfilment, handling, customs coordination and distribution services provided by Arca Trade Group Ltd under the LondraDepo.com brand. These terms govern the storage, fulfilment, handling, customs clearance coordination and distribution services provided under the LondraDepo.com brand by Arca Trade Group Ltd, registered in England and Wales (company no. 13247691, VAT GB353315322; registered office: Unit 19 Arterial Park, Arterial Road, Rayleigh, Essex SS6 7FY, United Kingdom).
+Short answer: These terms set out the general conditions for the warehousing, fulfilment, handling, customs coordination and distribution services provided by Arca Trade Group Ltd under the LondraDepo.com brand. These terms govern the storage, fulfilment, handling, customs clearance coordination and distribution services provided under the LondraDepo.com brand by Arca Trade Group Ltd, registered in England and Wales (company no. 13247691, VAT GB3533153**; registered office: Unit 19 Arterial Park, Arterial Road, Rayleigh, Essex SS6 7FY, United Kingdom).
 
 ## Imprint: Arca Trade Group Ltd, LondraDepo
 URL: https://www.londradepo.com/en/imprint
@@ -2294,7 +2296,7 @@ A: Evet. WhatsApp'tan +44 7554 195190'a yazabilir, İngiltere saatiyle 07:45–1
 URL: https://www.londradepo.com/privacy-policy
 English version: https://www.londradepo.com/en/privacy-policy
 Summary: LondraDepo.com gizlilik politikası. Kişisel verilerinizin nasıl toplandığı, kullanıldığı, korunduğu ve UK GDPR kapsamındaki haklarınız hakkında bilgi.
-Short answer: Bu gizlilik politikası, İngiltere merkezli lojistik ve depolama hizmetleri sunan LondraDepo.com tarafından hazırlanmıştır. LondraDepo.com, Arca Trade Group Ltd (şirket no: 13247691, VAT: GB353315322) adına faaliyet göstermekte olup İngiltere'de kayıtlı bir şirkettir. Kişisel verilerinizin işlenmesinden sorumlu veri sorumlusu (data controller) olarak UK GDPR, Data Protection Act 2018 ve PECR kapsamındaki yükümlülüklere uymaktayız.
+Short answer: Bu gizlilik politikası, İngiltere merkezli lojistik ve depolama hizmetleri sunan LondraDepo.com tarafından hazırlanmıştır. LondraDepo.com, Arca Trade Group Ltd (şirket no: 13247691, VAT: GB3533153**) adına faaliyet göstermekte olup İngiltere'de kayıtlı bir şirkettir. Kişisel verilerinizin işlenmesinden sorumlu veri sorumlusu (data controller) olarak UK GDPR, Data Protection Act 2018 ve PECR kapsamındaki yükümlülüklere uymaktayız.
 
 ## Çerez Politikası
 URL: https://www.londradepo.com/cookie-policy
@@ -2306,7 +2308,7 @@ Short answer: Çerezler (cookies), bir web sitesini ziyaret ettiğinizde tarayı
 URL: https://www.londradepo.com/sozlesme-kosullari
 English version: https://www.londradepo.com/en/terms-and-conditions
 Summary: LondraDepo.com hizmet sözleşmesi koşulları. Hizmet kapsamı, ödeme koşulları, sorumluluk sınırlamaları ve uygulanacak hukuk hakkında bilgi.
-Short answer: Bu sözleşme koşulları, Arca Trade Group Ltd (İngiltere ve Galler'de kayıtlı, şirket no: 13247691, KDV: GB353315322; kayıtlı ofis: Unit 19 Arterial Park, Arterial Road, Rayleigh, Essex SS6 7FY, İngiltere) tarafından LondraDepo.com markası altında sunulan depolama, fulfillment, elleçleme, gümrükleme koordinasyonu ve dağıtım hizmetlerine ilişkin genel koşulları düzenler.
+Short answer: Bu sözleşme koşulları, Arca Trade Group Ltd (İngiltere ve Galler'de kayıtlı, şirket no: 13247691, KDV: GB3533153**; kayıtlı ofis: Unit 19 Arterial Park, Arterial Road, Rayleigh, Essex SS6 7FY, İngiltere) tarafından LondraDepo.com markası altında sunulan depolama, fulfillment, elleçleme, gümrükleme koordinasyonu ve dağıtım hizmetlerine ilişkin genel koşulları düzenler.
 
 ## Künye: Arca Trade Group Ltd ve LondraDepo
 URL: https://www.londradepo.com/kunye
@@ -3401,7 +3403,7 @@ A: Możesz napisać po polsku lub po angielsku. Zespół w Wielkiej Brytanii pra
 URL: https://www.londradepo.com/pl/polityka-prywatnosci
 English version: https://www.londradepo.com/en/privacy-policy
 Summary: Jak LondraDepo.com (Arca Trade Group Ltd) zbiera, wykorzystuje i chroni dane osobowe zgodnie z UK GDPR i PECR oraz jak skorzystać ze swoich praw.
-Short answer: Niniejsza polityka wyjaśnia, jak LondraDepo.com, prowadzone przez Arca Trade Group Ltd, zbiera i wykorzystuje dane osobowe, gdy odwiedzasz naszą stronę lub kontaktujesz się z nami, oraz jakie prawa przysługują Ci na podstawie UK GDPR. Wersją wiążącą jest wersja angielska. Administratorem danych jest Arca Trade Group Ltd (nr firmy 13247691, VAT GB353315322), spółka zarejestrowana w Anglii i Walii, prowadząca markę LondraDepo.com. Przestrzegamy UK GDPR, Data Protection Act 2018 oraz PECR.
+Short answer: Niniejsza polityka wyjaśnia, jak LondraDepo.com, prowadzone przez Arca Trade Group Ltd, zbiera i wykorzystuje dane osobowe, gdy odwiedzasz naszą stronę lub kontaktujesz się z nami, oraz jakie prawa przysługują Ci na podstawie UK GDPR. Wersją wiążącą jest wersja angielska. Administratorem danych jest Arca Trade Group Ltd (nr firmy 13247691, VAT GB3533153**), spółka zarejestrowana w Anglii i Walii, prowadząca markę LondraDepo.com. Przestrzegamy UK GDPR, Data Protection Act 2018 oraz PECR.
 
 ## Polityka cookies
 URL: https://www.londradepo.com/pl/polityka-cookies
@@ -3413,7 +3415,7 @@ Short answer: Ta polityka wyjaśnia, czym są pliki cookie, jakich plików cooki
 URL: https://www.londradepo.com/pl/regulamin
 English version: https://www.londradepo.com/en/terms-and-conditions
 Summary: Ogólne warunki usług magazynowania, fulfillmentu, obsługi towaru, odprawy celnej i dystrybucji świadczonych przez Arca Trade Group Ltd (marka LondraDepo).
-Short answer: Niniejsze warunki określają ogólne zasady usług magazynowania, fulfillmentu, obsługi towaru, koordynacji odprawy celnej i dystrybucji świadczonych przez Arca Trade Group Ltd pod marką LondraDepo.com. Wersją wiążącą jest wersja angielska (Terms and Conditions). Usługi świadczy Arca Trade Group Ltd, spółka zarejestrowana w Anglii i Walii (nr firmy 13247691, VAT GB353315322; siedziba: Unit 19 Arterial Park, Arterial Road, Rayleigh, Essex SS6 7FY, Wielka Brytania).
+Short answer: Niniejsze warunki określają ogólne zasady usług magazynowania, fulfillmentu, obsługi towaru, koordynacji odprawy celnej i dystrybucji świadczonych przez Arca Trade Group Ltd pod marką LondraDepo.com. Wersją wiążącą jest wersja angielska (Terms and Conditions). Usługi świadczy Arca Trade Group Ltd, spółka zarejestrowana w Anglii i Walii (nr firmy 13247691, VAT GB3533153**; siedziba: Unit 19 Arterial Park, Arterial Road, Rayleigh, Essex SS6 7FY, Wielka Brytania).
 
 ## Dane firmy: Arca Trade Group Ltd i LondraDepo
 URL: https://www.londradepo.com/pl/dane-firmy

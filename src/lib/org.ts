@@ -4,7 +4,7 @@ import { warehouseProperties } from "@/lib/warehouse";
 /**
  * Single source for the Organization / LocalBusiness node, used by both the TR and EN layouts so the
  * same @id always carries the same facts. Only verified facts: Companies House 13247691, VAT
- * GB353315322, office hours Monday–Friday 07:45–17:30 UK time (owner-confirmed), coordinates of
+ * GB3533153**, office hours Monday–Friday 07:45–17:30 UK time (owner-confirmed), coordinates of
  * SS6 7FY from postcodes.io.
  */
 export const ORG_ID = `${SITE_URL}/#organization`;
@@ -48,7 +48,6 @@ export function orgNode(lang: "en" | "tr") {
     ],
     telephone: "+447554195190",
     email: "support@londradepo.com",
-    vatID: "GB353315322",
     // Building facts from the Unit 19 letting brochure (see src/lib/warehouse.ts).
     additionalProperty: warehouseProperties(),
     knowsAbout: ["UK warehousing", "Ecommerce fulfilment", "Pallet storage", "Container unloading", "Amazon FBA prep", "UK distribution", "Customs clearance coordination"],

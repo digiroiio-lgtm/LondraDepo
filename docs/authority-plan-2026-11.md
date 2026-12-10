@@ -6,7 +6,7 @@ Rule for every step: use only verified facts.
 - Address: Unit 19 Arterial Park, Arterial Road, Rayleigh, Essex SS6 7FY.
 - Phones: +44 7554 195190 and +44 1268 203 283.
 - Hours: Monday to Friday, 07:45–17:30.
-- Company: Arca Trade Group Ltd, company no. 13247691, VAT GB353315322.
+- Company: Arca Trade Group Ltd, company no. 13247691, VAT GB3533153**.
 - Price: storage from £4.50 + VAT per pallet per week.
 
 Never claim to be an Amazon or Shopify partner, and never claim to be a bonded warehouse.

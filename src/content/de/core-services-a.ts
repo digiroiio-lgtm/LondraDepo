@@ -16,7 +16,7 @@ export const deCoreServicesA: EnPage[] = [
     lead:
       "LondraDepo.com ist die Lager- und Fulfillment-Marke der Arca Trade Group Ltd, einer in England und Wales eingetragenen Gesellschaft (Company No. 13247691) und Mitglied der BIFA. Wir betreiben ein eigenes Lager in Rayleigh in der Grafschaft Essex und übernehmen für Marken, die aus dem Ausland nach Großbritannien verkaufen, den gesamten Ablauf vom Containerempfang bis zur Zustellung in UK.",
     facts: [
-      "Gesellschaft: Arca Trade Group Ltd · Company No. 13247691 · USt-IdNr. GB353315322",
+      "Gesellschaft: Arca Trade Group Ltd · Company No. 13247691 · USt-IdNr. GB3533153**",
       "Tätig seit 2021: gegründet im März 2021 in Basildon, Essex, heute in Rayleigh",
       "Gründer Sertaç Yılmaz: 18 Jahre Erfahrung in der Logistik",
       "Eingetragenes Mitglied der BIFA (British International Freight Association)",

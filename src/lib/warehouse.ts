@@ -24,7 +24,7 @@ export const COMPANY = {
   brand: "LondraDepo.com",
   companyNo: "13247691",
   incorporated: "2021-03-05",
-  vat: "GB353315322",
+  vat: "GB3533153**",
   director: "Sertaç Yılmaz",
   operationsManager: "Yusuf Barış",
   address: "Unit 19 Arterial Park, Arterial Road, Rayleigh, Essex SS6 7FY, United Kingdom",

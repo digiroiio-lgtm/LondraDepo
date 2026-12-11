@@ -7,5 +7,11 @@ export async function safe<T>(fn: () => Promise<T>): Promise<{ ok: true; data: T
   }
 }
 
-export const fmtDate = (iso?: string) =>
-  iso ? new Intl.DateTimeFormat("tr-TR", { day: "2-digit", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit", timeZone: "Europe/London" }).format(new Date(iso)) : "";
+export const fmtDate = (iso?: string) => {
+  if (!iso) return "";
+  const d = new Date(iso);
+  const opts: Intl.DateTimeFormatOptions = { day: "2-digit", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit", timeZone: "Europe/London" };
+  const full = new Intl.DateTimeFormat("tr-TR", opts).format(d);
+  // A date stored without a time (shown as 00:00) reads as just the day.
+  return / 00:00$/.test(full) ? new Intl.DateTimeFormat("tr-TR", { day: "2-digit", month: "short", year: "numeric", timeZone: "Europe/London" }).format(d) : full;
+};

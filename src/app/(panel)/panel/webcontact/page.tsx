@@ -159,7 +159,7 @@ function History({ c }: { c: Contact }) {
   const facts: [string, string][] = [
     ["Kanal", d.key === "none" ? "" : c.channel === "email" ? "e-posta" : "form"],
     ["Teyit", d.source],
-    ["Sayfadaki teyit metni", c.confirmation_text ?? ""],
+    ["Sayfadaki teyit metni", c.confirmation_text && !d.source.includes(c.confirmation_text.slice(0, 80)) ? c.confirmation_text : ""],
     ["Telefon", c.phone_used ?? ""],
     ["Takip tarihi", a.due ? fmtDate(a.due) : ""],
     ["Ajan notu (ilk deneme)", c.notes ?? ""],
@@ -258,7 +258,7 @@ export default async function WebContactPage({ searchParams }: { searchParams: P
           <Stat label="Açık iş" value={openCount} hint="yapılması gereken" />
           <Stat label="Doğrulama engeli" value={blocked.length} hint="CAPTCHA / güvenlik kodu" />
           {groups.email.length > 0 && <Stat label="E-posta bekleyen" value={groups.email.length} hint="form yok, adres kayıtlı" />}
-          <Stat label="Yanıt geldi" value={contacts.filter((c) => c.reply === "yanit" || c.reply === "olumlu").length} hint={`olumlu: ${contacts.filter((c) => c.reply === "olumlu").length}`} />
+          <Stat label="Yanıt geldi" value={contacts.filter((c) => c.reply !== "yok").length} hint={`olumlu: ${contacts.filter((c) => ["olumlu", "gorusme", "teklif"].includes(c.reply)).length}`} />
         </div>
         </>
       )}

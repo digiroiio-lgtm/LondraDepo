@@ -1,0 +1,37 @@
+{
+ "history": [
+  {
+   "date": "2026-12-13",
+   "funnel": {
+    "impressions": 26764,
+    "organic_clicks": 58,
+    "sessions_all": 128,
+    "form_start": 18,
+    "generate_lead": 6,
+    "whatsapp_click": 13,
+    "phone_call": 2,
+    "qualified_leads": "unavailable",
+    "quotations": "unavailable",
+    "contracts": "unavailable",
+    "recurring_revenue": "unavailable"
+   },
+   "lead_by_channel": {
+    "organic": 4,
+    "direct": 1,
+    "referral": 1
+   },
+   "lead_by_country": {
+    "TR": 3,
+    "UK": 1,
+    "PL": 1,
+    "ZA": 1
+   },
+   "ai_assistant": {
+    "sessions": 29,
+    "whatsapp": 5,
+    "leads": 0
+   },
+   "limitation": "panel CRM (#88) not exposed to AOGE in aggregated form; vercel.com referral = internal noise"
+  }
+ ]
+}

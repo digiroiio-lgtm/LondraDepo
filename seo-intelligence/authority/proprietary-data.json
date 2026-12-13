@@ -1,0 +1,26 @@
+{
+ "updated": "2026-12-13",
+ "products": [
+  {
+   "name": "UK Pallet Storage Price Benchmark",
+   "readiness": "methodology only; needs public competitor published rates (competitive task host access)",
+   "priority": 1
+  },
+  {
+   "name": "Fulfilment Cost Benchmark",
+   "readiness": "insufficient data",
+   "priority": 2
+  },
+  {
+   "name": "Port-to-Warehouse Intelligence",
+   "readiness": "partial: distances on site; port volumes from DfT in competitive memory",
+   "priority": 3
+  },
+  {
+   "name": "Warehousing Cost Index / Demand by Country",
+   "readiness": "not ready - no aggregated CRM data",
+   "priority": 4
+  }
+ ],
+ "rule": "no customer identities, confidential prices or operational security data"
+}

@@ -48,6 +48,34 @@
    "title": "Owner: allow hosts (ons.gov.uk, uktradeinfo.com, ec.europa.eu, assets.publishing.service.gov.uk, competitor domains) + Semrush access for next competitive run",
    "status": "owner-action",
    "risk": "none"
+  },
+  {
+   "id": "a-001",
+   "task": "authority",
+   "title": "Owner-led authority foundation: GBP, BIFA directory, TR-UK chamber listing (no paid links)",
+   "status": "owner-action",
+   "risk": "none"
+  },
+  {
+   "id": "a-002",
+   "task": "authority",
+   "title": "Anonymised monthly CRM aggregate export for revenue attribution",
+   "status": "recommended",
+   "risk": "major (issue #89)"
+  },
+  {
+   "id": "a-003",
+   "task": "authority",
+   "title": "UK Pallet Storage Price Benchmark (linkable data asset)",
+   "status": "recommended",
+   "risk": "content-draft"
+  },
+  {
+   "id": "a-004",
+   "task": "authority",
+   "title": "GA4: exclude vercel.com/preview referrals",
+   "status": "owner-action",
+   "risk": "analytics"
   }
  ],
  "updated_at": "2026-12-07"

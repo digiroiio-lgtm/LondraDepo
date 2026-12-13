@@ -1,0 +1,21 @@
+{
+ "updated": "2026-12-13",
+ "on_site": {
+  "companies_house": "13247691 (on site, all languages)",
+  "vat": "masked GB3533153**",
+  "bifa_member": "claimed on site (verify directory listing)",
+  "address": "Unit 19 Arterial Park, Rayleigh SS6 7FY",
+  "named_people": true,
+  "case_studies": "present (/case-studies, /en/case-studies)",
+  "reviews_schema": "none (correct: no verified review source)",
+  "llms_txt": true
+ },
+ "off_site": {
+  "semrush_authority_score": 2,
+  "referring_domains": 221,
+  "quality": "top 30 by authority almost all auto-generated/SEO-spam patterns",
+  "third_party_mentions_found": 0,
+  "gbp": "unknown - owner to verify"
+ },
+ "score": 40
+}

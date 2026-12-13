@@ -1,0 +1,22 @@
+{
+ "updated": "2026-12-13",
+ "backlinks": {
+  "source": "Semrush backlinks_overview + refdomains top30",
+  "authority_score": 2,
+  "backlinks": 257,
+  "referring_domains": 221,
+  "follow": 213,
+  "nofollow": 44,
+  "spam_pattern_in_top30": 23
+ },
+ "decision": "no disavow unless manual action; no outreach without owner authorisation",
+ "targets_recommended": [
+  "BIFA member directory",
+  "Turkish-British Chamber of Commerce directory",
+  "Google Business Profile",
+  "Polish-British Chamber (later)",
+  "AHK UK / GTAI guides (later)",
+  "UK 3PL directories (genuine listings only)"
+ ],
+ "semrush_units_left": 1490
+}

@@ -1,0 +1,44 @@
+{
+ "updated": "2026-12-13",
+ "rows": [
+  {
+   "c": "TR",
+   "gsc": "24 clicks/614 impr pos 9.6",
+   "ga4_leads": 3,
+   "decision": "Scale"
+  },
+  {
+   "c": "UK(demand)",
+   "gsc": "18/22054 pos 45.8",
+   "ga4_leads": 1,
+   "decision": "Optimise via authority, not more pages"
+  },
+  {
+   "c": "DE",
+   "gsc": "3/1072 pos 37.3",
+   "decision": "Optimise"
+  },
+  {
+   "c": "PL",
+   "gsc": "2/529 pos 35.4",
+   "ga4_leads": 1,
+   "decision": "Continue"
+  },
+  {
+   "c": "FR",
+   "decision": "Continue (measurement window to Jan-Feb 2027)"
+  },
+  {
+   "c": "IT",
+   "decision": "Continue (window)"
+  },
+  {
+   "c": "NL",
+   "decision": "Deprioritise (no language/demand)"
+  },
+  {
+   "c": "BE",
+   "decision": "Deprioritise"
+  }
+ ]
+}

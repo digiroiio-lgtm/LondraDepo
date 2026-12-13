@@ -1,6 +1,6 @@
 # LondraDepo.com — full reference for AI assistants
 
-Last updated: 2026-12-10. Generated from the live page content: every page in the sitemaps with its summary and its FAQs (the same text shown on the page). Index: https://www.londradepo.com/llms.txt
+Last updated: 2026-12-13. Generated from the live page content: every page in the sitemaps with its summary and its FAQs (the same text shown on the page). Index: https://www.londradepo.com/llms.txt
 
 ## Key facts (verified)
 
@@ -818,6 +818,21 @@ Q: How much do 10 pallets cost to store for a month?
 A: At LondraDepo, 10 standard pallets for 4 weeks start at £180 + VAT, or £216 including 20% VAT, based on the published rate of £4.50 + VAT per pallet per week.
 Q: Is VAT charged on pallet storage?
 A: Yes. Prices are quoted excluding VAT, and VAT is added at the UK standard rate of 20%. VAT-registered businesses can usually reclaim it.
+
+## UK Pallet Storage Price Benchmark 2026
+URL: https://www.londradepo.com/en/blog/uk-pallet-storage-price-benchmark
+Summary: UK pallet storage prices published by providers and cost indexes, collected December 2026: £1.49 to £6.50 per pallet per week, with methodology.
+Short answer: Published UK pallet storage rates we found in December 2026 run from £1.49 + VAT per pallet per week, for customers storing more than 3,000 pallets in the Midlands, to about £6.50 per week for low volumes or short-term space in the South East. Two published cost indexes put mid-market storage at about £3 to £5 per pallet per week. Most providers publish a starting rate only and quote handling separately, so compare the monthly total for your own volumes, not the headline rate.
+Q: How much does pallet storage cost per week in the UK?
+A: Published UK rates collected in December 2026 run from £1.49 + VAT per pallet per week for very large volumes to about £6.50 for low volumes or South East short-term space. Published cost indexes put mid-market storage at about £3 to £5 per pallet per week.
+Q: Why do pallet storage prices vary so much?
+A: Mainly volume, region and what the rate includes. The lowest published rates need thousands of pallets, South East space costs more, and most rates exclude goods-in, handling and dispatch.
+Q: Is pallet storage cheaper outside London?
+A: Published indexes describe South East and short-term overflow space as the most expensive. The lowest rate we found was in the Midlands and needed more than 3,000 pallets.
+Q: What else should I budget for besides storage?
+A: Handling in and out, which one published index puts at £1.30 to £3.50 per pallet, plus pick and pack per order if you ship to consumers, packaging, delivery and any monthly minimum.
+Q: How was this benchmark compiled?
+A: We collected weekly per-pallet prices in pounds from public UK provider pages and published cost indexes on 13 December 2026, kept only figures with a named source and a link, and report them as published, without averaging.
 
 ## Amazon FBA vs UK 3PL Fulfilment: Which Is Better?
 URL: https://www.londradepo.com/en/blog/amazon-fba-vs-uk-fulfilment

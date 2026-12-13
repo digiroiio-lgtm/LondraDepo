@@ -3,7 +3,7 @@
  "products": [
   {
    "name": "UK Pallet Storage Price Benchmark",
-   "readiness": "methodology only; needs public competitor published rates (competitive task host access)",
+   "readiness": "draft PR #90 2026-12-13: 4 provider rates + 2 indexes; only AMZ Prep page-read, rest search-listing; owner verification required",
    "priority": 1
   },
   {

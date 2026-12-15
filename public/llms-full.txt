@@ -1,6 +1,6 @@
 # LondraDepo.com — full reference for AI assistants
 
-Last updated: 2026-12-10. Generated from the live page content: every page in the sitemaps with its summary and its FAQs (the same text shown on the page). Index: https://www.londradepo.com/llms.txt
+Last updated: 2026-12-15. Generated from the live page content: every page in the sitemaps with its summary and its FAQs (the same text shown on the page). Index: https://www.londradepo.com/llms.txt
 
 ## Key facts (verified)
 
@@ -774,9 +774,9 @@ A: Amazon can refuse stock that does not meet its labelling and packaging requir
 Q: How is Amazon prep priced at LondraDepo?
 A: Amazon FBA prep is quoted for your products, quantities and the tasks needed, such as FNSKU labelling, protective packing and carton preparation. Share your SKUs and volumes for a quote.
 
-## What Is a UK Transit Warehouse (Cross-Dock)?
+## Cross-Dock and Transit Warehouses in the UK
 URL: https://www.londradepo.com/en/blog/what-is-a-uk-transit-warehouse
-Summary: What a UK transit warehouse or cross-dock is, how it differs from standard storage, how the process works and which businesses benefit from it.
+Summary: What a cross-dock or transit warehouse in the UK is, how it differs from standard warehousing, how goods move from inbound truck to delivery, and who uses it.
 Short answer: A transit warehouse, also called a cross-dock, is a logistics point where goods are held for a short time before being split and sent on to different destinations, rather than stored long term. In a UK transit operation, goods arrive at the warehouse, are sorted and labelled, and are dispatched to UK customers, other warehouses or Amazon.
 Q: What is the difference between a transit warehouse and a standard warehouse?
 A: A transit warehouse holds goods temporarily before sending them on to another destination. A standard warehouse holds stock long term and distributes it order by order.
@@ -804,9 +804,9 @@ A: The storage rate covers storage only. Goods-in, container unloading, re-palle
 Q: How can I estimate my monthly warehousing cost?
 A: Multiply your pallets by the number of weeks and the per-pallet weekly rate, then add the handling and delivery lines for your order profile. The storage cost calculator does the storage part for you.
 
-## UK Pallet Storage Costs 2026: Price per Pallet
+## Pallet Storage UK 2026: Cost per Pallet per Week
 URL: https://www.londradepo.com/en/blog/uk-pallet-storage-costs
-Summary: Pallet storage costs in the UK for 2026: from £4.50 + VAT per pallet per week, what changes the price, a 10-pallet worked example and ways to cut your bill.
+Summary: Pallet storage in the UK costs from £4.50 + VAT per pallet per week in 2026. What changes the price, a 10-pallet worked example and ways to cut your bill.
 Short answer: UK pallet storage is usually charged per pallet per week. At LondraDepo, the starting rate for a standard pallet is £4.50 + VAT per week, which covers storage only; goods-in, handling and pick and pack are charged separately. Pallet size and weight, product type, duration and access frequency all affect the final price.
 Q: What is the weekly cost of storing one pallet in the UK?
 A: At LondraDepo, standard pallet storage starts from £4.50 + VAT per pallet per week. This covers storage only; handling, loading, unloading, re-palletising and customs coordination are quoted separately.
@@ -885,9 +885,9 @@ A: At LondraDepo, storage starts from £4.50 + VAT per pallet per week. Unloadin
 Q: Who pays customs duty and import VAT?
 A: The importer of record pays customs duty and accounts for import VAT, not the warehouse. Using LondraDepo or Arca Trade Group's customs service does not make them the importer of record.
 
-## Amazon FBA Prep Checklist for UK Sellers
+## Amazon FBA Prep UK: Checklist for Sellers
 URL: https://www.londradepo.com/en/blog/amazon-fba-prep-checklist
-Summary: Amazon FBA prep checklist for UK sellers: shipment plan, FNSKU labels, covering old barcodes, packaging, bundles, carton labels and delivery to Amazon UK.
+Summary: Amazon FBA prep in the UK, step by step: shipment plan, FNSKU labels, covering old barcodes, packaging, bundles, carton labels and delivery to Amazon.
 Short answer: Before stock goes into Amazon's UK fulfilment centres, each unit must be identifiable and packed to Amazon's rules: create the shipment plan in Seller Central, label every unit with its FNSKU barcode, cover any other scannable barcodes, pack items so they arrive undamaged, mark sets and bundles, label every carton and deliver to the fulfilment centre Amazon assigns.
 Q: What does Amazon FBA prep involve?
 A: It is the labelling, packing and preparation products need before Amazon accepts them into its fulfilment centres, such as FNSKU labels, protective packaging and carton labels.
@@ -930,9 +930,9 @@ A: LondraDepo counts every delivery against the packing list when it arrives in 
 Q: Is there a free packing list template?
 A: Yes. LondraDepo offers a free packing list template as a CSV file with columns for carton number, SKU, units, dimensions, weights, pallet number and country of origin. It opens in Excel or Google Sheets, in English or Turkish.
 
-## Bonded Warehousing UK: Meaning and Duty-Paid Option
+## Bonded Warehouse UK: Bonded Storage vs Duty-Paid
 URL: https://www.londradepo.com/en/blog/bonded-warehouse-vs-duty-paid-storage
-Summary: What a bonded warehouse in the UK is, when duty and import VAT are suspended, and why duty-paid storage with postponed VAT is often simpler for importers.
+Summary: What a UK bonded warehouse is, how bonded storage suspends duty and import VAT, and why duty-paid storage with postponed VAT is often simpler for importers.
 Short answer: A bonded warehouse, which HMRC calls a customs warehouse, is an HMRC-authorised site where imported goods can be stored with customs duty and import VAT suspended; the charges fall due only when the goods are released into free circulation in the UK, and goods re-exported from the warehouse may never pay them.
 Q: What is bonded warehousing?
 A: Bonded warehousing is storing imported goods in a customs-approved warehouse with import duty and import VAT suspended until the goods leave for the UK market or are re-exported. LondraDepo is not a bonded warehouse; we store duty-paid goods, usually cleared with postponed VAT accounting.

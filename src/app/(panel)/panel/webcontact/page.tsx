@@ -4,7 +4,7 @@ import ImportPreview from "@/components/panel/ImportPreview";
 import TargetForm from "@/components/panel/TargetForm";
 import { kvConfigured } from "@/lib/panel/kv";
 import {
-  ACTIONS, ACTION_ORDER, PERIODS, REPORT_METRICS, backlogLines, buildReport, funnel, deliveryOf, eventLabel, eventsOf, groupByAction, lastTouchAt, mailtoFor, nextAction, reachedAt, reportSummary, sortByPriority, statusLine, today,
+  ACTIONS, ACTION_ORDER, DELIVERY, PERIODS, REPORT_METRICS, backlogLines, buildReport, funnel, deliveryOf, eventLabel, eventsOf, groupByAction, lastTouchAt, mailtoFor, nextAction, reachedAt, reportSummary, sortByPriority, statusLine, today,
   type ActionKey, type Period,
 } from "@/lib/panel/outreach";
 import { fmtDate, safe } from "@/lib/panel/safe";
@@ -92,10 +92,23 @@ function Company({ c }: { c: Contact }) {
 }
 
 /** Where the company stands: one status line, then last contact, channel, confirmation source and follow-up date. */
-function Where({ c, notes = false }: { c: Contact; notes?: boolean }) {
+function Where({ c, notes = false, compact = false }: { c: Contact; notes?: boolean; compact?: boolean }) {
   const d = deliveryOf(c);
   const a = nextAction(c);
   const touch = lastTouchAt(c);
+  if (compact) {
+    const head = d.key === "none" || c.reply !== "yok" ? statusLine(c) : DELIVERY[d.key];
+    return (
+      <div className="min-w-[11rem] text-xs">
+        <div className="font-semibold text-sm">{head}</div>
+        <div className="mt-0.5 text-[var(--pnl-muted)]">{touch ? `Son temas: ${fmtDate(touch)}` : "Henüz temas yok"}</div>
+        {a.due && a.key === "wait" && <div className="mt-0.5">Takip tarihi: {fmtDate(a.due)}</div>}
+        {a.reason && a.key !== "verify" && <div className="mt-0.5 text-amber-800">{a.reason}</div>}
+        {d.key === "none" && a.key !== "closed" && <div className="mt-1"><span className={`inline-block rounded-full px-2 py-0.5 ${STATUS_CLASS[c.form_status]}`}>Form: {FORM_STATUSES[c.form_status]}</span></div>}
+        {notes && c.notes && <div className="mt-0.5 text-amber-800">{c.notes}</div>}
+      </div>
+    );
+  }
   return (
     <div className="min-w-[12rem] text-xs">
       <div className="font-semibold text-sm">{statusLine(c)}</div>
@@ -138,12 +151,25 @@ function CloseForm({ c, ret }: { c: Contact; ret: string }) {
   );
 }
 
+/** Every detail of one company, folded: channel, confirmation, phone, follow-up date, agent note, then the timeline. */
 function History({ c }: { c: Contact }) {
   const ev = eventsOf(c);
+  const d = deliveryOf(c);
+  const a = nextAction(c);
+  const facts: [string, string][] = [
+    ["Kanal", d.key === "none" ? "" : c.channel === "email" ? "e-posta" : "form"],
+    ["Teyit", d.source],
+    ["Sayfadaki teyit metni", c.confirmation_text && !d.source.includes(c.confirmation_text.slice(0, 80)) ? c.confirmation_text : ""],
+    ["Telefon", c.phone_used ?? ""],
+    ["Takip tarihi", a.due ? fmtDate(a.due) : ""],
+    ["Ajan notu (ilk deneme)", c.notes ?? ""],
+  ];
   return (
     <details className="text-xs min-w-[12rem]">
-      <summary className="cursor-pointer">Geçmiş ({ev.length})</summary>
-      {c.notes && <p className="mt-2 text-[var(--pnl-muted)]"><strong>Ajan notu (ilk deneme):</strong> {c.notes}</p>}
+      <summary className="cursor-pointer">Ayrıntı ve geçmiş ({ev.length})</summary>
+      <dl className="mt-2 grid gap-0.5 text-[var(--pnl-muted)]">
+        {facts.filter(([, v]) => v).map(([k, v]) => <div key={k}><dt className="inline font-semibold">{k}:</dt> <dd className="inline">{v}</dd></div>)}
+      </dl>
       <ol className="mt-2 space-y-1 border-l-2 border-[var(--pnl-line-strong)] pl-3">
         {ev.map((e, i) => (
           <li key={i}><span className="text-[var(--pnl-muted)]">{fmtDate(e.at)}</span> · <strong>{eventLabel(e.type)}</strong>{e.note ? ` · ${e.note}` : ""}</li>
@@ -221,18 +247,18 @@ export default async function WebContactPage({ searchParams }: { searchParams: P
       {m && (m.startsWith("ok:") ? <p role="status" className="mb-4 rounded-2xl bg-[var(--pnl-success-soft)] border border-[#b2f2bb] text-[#1b6b3a] text-sm p-3">{m.slice(3)}</p> : <ErrorBox message={m} />)}
 
       <p className="text-sm text-[var(--pnl-muted)] mb-5 max-w-3xl">
-        Ajan, şirketlerin iletişim formunu <strong>{SENDER.name}</strong> adına şirkete özel bir mesajla doldurur; yanıtlar <strong>{SENDER.email}</strong> adresine gelir. Her şirketin ne durumda olduğu, sıradaki işi ve geçmişi burada tutulur.
+        Ajan formları <strong>{SENDER.name}</strong> adına doldurur; yanıtlar <strong>{SENDER.email}</strong> adresine gelir.
       </p>
 
       {db && contactsR?.ok && (
         <>
         <p className="text-xs uppercase tracking-wide text-[var(--pnl-muted)] mb-2">Tüm kayıtlar · {contacts.length} şirket</p>
-        <div className="grid grid-cols-2 lg:grid-cols-5 gap-4 mb-6">
+        <div className={`grid grid-cols-2 ${groups.email.length ? "lg:grid-cols-5" : "lg:grid-cols-4"} gap-4 mb-6`}>
           <Stat label="Ulaşılan şirket" value={reachedCount} hint={`teyitli ${contacts.filter((c) => deliveryOf(c).key === "confirmed").length} · bildirilen ${contacts.filter((c) => deliveryOf(c).key === "user_reported").length} · e-posta ${contacts.filter((c) => deliveryOf(c).key === "email_sent").length} · belirsiz ${groups.verify.length}`} />
           <Stat label="Açık iş" value={openCount} hint="yapılması gereken" />
           <Stat label="Doğrulama engeli" value={blocked.length} hint="CAPTCHA / güvenlik kodu" />
-          <Stat label="E-posta bekleyen" value={groups.email.length} hint="form yok, adres kayıtlı" />
-          <Stat label="Yanıt geldi" value={contacts.filter((c) => c.reply === "yanit" || c.reply === "olumlu").length} hint={`olumlu: ${contacts.filter((c) => c.reply === "olumlu").length}`} />
+          {groups.email.length > 0 && <Stat label="E-posta bekleyen" value={groups.email.length} hint="form yok, adres kayıtlı" />}
+          <Stat label="Yanıt geldi" value={contacts.filter((c) => c.reply !== "yok").length} hint={`olumlu: ${contacts.filter((c) => ["olumlu", "gorusme", "teklif"].includes(c.reply)).length}`} />
         </div>
         </>
       )}
@@ -412,26 +438,42 @@ function EmailList({ list, ret }: { list: Contact[]; ret: string }) {
 }
 
 function FollowList({ list, ret }: { list: Contact[]; ret: string }) {
+  const withMail = list.filter((c) => c.email_fallback || c.thread_id);
+  const noMail = list.filter((c) => !(c.email_fallback || c.thread_id));
   return (
     <>
-      <p className="text-sm text-[var(--pnl-muted)] mb-3">Mesaj en az 5 iş günü önce ulaştı, yanıt yok. Adresi kayıtlı şirketlere &quot;Takip e-postası hazırla&quot; ile kısa, kişiselleştirilmiş bir takip (görüşme linkiyle) panelden gider ve geçmişe işlenir. Adres yoksa Apollo&apos;da takip görevi açın ya da telefonla takip edip not düşün.</p>
+      <p className="text-sm text-[var(--pnl-muted)] mb-4">Mesaj en az 5 iş günü önce ulaştı, yanıt yok. Adresi olanlara panelden kısa bir takip e-postası gider; adresi olmayanları Apollo&apos;da ya da telefonla takip edin.</p>
+      <h3 className="text-sm font-semibold mb-2">E-postayla takip ({withMail.length})</h3>
       <Table
-        head={["Şirket", "Ulaşıldı", "Yedek e-posta", "Not / yanıt"]}
-        rows={list.slice(0, 50).map((c) => [
+        head={["Şirket", "Durum", "İşlem"]}
+        rows={withMail.map((c) => [
           <Company key="c" c={c} />,
-          <Where key="w" c={c} />,
-          <div key="e" className="text-xs min-w-[9rem]">{c.email_fallback || "—"}<div className="mt-1"><History c={c} /></div></div>,
+          <div key="w"><Where c={c} compact /><div className="mt-1"><History c={c} /></div></div>,
           <div key="n" className="min-w-[12rem]">
-            {c.email_fallback || c.thread_id ? <a href={`/panel/posta?d=${encodeURIComponent(c.domain)}&t=followup#yaz`} className="pnl-btn-primary !py-1.5 !px-3 text-xs inline-block mb-2">Takip e-postası hazırla</a> : <span className="text-xs text-[var(--pnl-muted)] block mb-2">E-posta adresi yok</span>}
+            <a href={`/panel/posta?d=${encodeURIComponent(c.domain)}&t=followup#yaz`} className="pnl-btn-primary !py-1.5 !px-3 text-xs inline-block">Takip e-postası hazırla</a>
+            {c.email_fallback && <div className="mt-1 text-xs font-mono break-all text-[var(--pnl-muted)]">{c.email_fallback}</div>}
             <More c={c} ret={ret} />
           </div>,
         ])}
+        empty="Adresi kayıtlı şirket yok."
       />
-      <form action={followUp} className="mt-3">
-        {list.slice(0, 25).map((c) => <input key={c.domain} type="hidden" name="d" value={c.domain} />)}
-        <input type="hidden" name="ret" value={ret} />
-        <button className="pnl-btn-primary">Bu {Math.min(list.length, 25)} şirket için Apollo takip görevi aç</button>
-      </form>
+      <h3 className="text-sm font-semibold mt-6 mb-2">Adresi olmayanlar ({noMail.length})</h3>
+      <Table
+        head={["Şirket", "Durum", "İşlem"]}
+        rows={noMail.map((c) => [
+          <Company key="c" c={c} />,
+          <div key="w"><Where c={c} compact /><div className="mt-1"><History c={c} /></div></div>,
+          <div key="n" className="min-w-[10rem]"><More c={c} ret={ret} /></div>,
+        ])}
+        empty="Adresi olmayan şirket yok."
+      />
+      {noMail.length > 0 && (
+        <form action={followUp} className="mt-3">
+          {noMail.slice(0, 25).map((c) => <input key={c.domain} type="hidden" name="d" value={c.domain} />)}
+          <input type="hidden" name="ret" value={ret} />
+          <button className="pnl-btn-primary">Bu {Math.min(noMail.length, 25)} şirket için Apollo takip görevi aç</button>
+        </form>
+      )}
     </>
   );
 }
@@ -446,7 +488,7 @@ function ReplyList({ list, ret }: { list: Contact[]; ret: string }) {
           const lastReply = [...eventsOf(c)].reverse().find((e) => e.type === "reply");
           return [
             <Company key="c" c={c} />,
-            <Where key="w" c={c} />,
+            <Where key="w" c={c} compact />,
             <div key="h" className="min-w-[14rem] text-xs">{lastReply?.note && <p className="mb-2 whitespace-pre-line">{lastReply.note}</p>}<History c={c} /></div>,
             <div key="r" className="min-w-[14rem]"><StageButtons c={c} ret={ret} /><CloseForm c={c} ret={ret} /><More c={c} ret={ret} /></div>,
           ];
@@ -486,7 +528,7 @@ function GenericList({ list, ret }: { list: Contact[]; ret: string }) {
       head={["Şirket", "Durum", "Geçmiş", "Yanıt / not"]}
       rows={list.slice(0, 200).map((c) => [
         <Company key="c" c={c} />,
-        <Where key="w" c={c} notes={nextAction(c).key === "channel"} />,
+        <Where key="w" c={c} compact notes={nextAction(c).key === "channel"} />,
         <History key="h" c={c} />,
         <div key="r"><StageButtons c={c} ret={ret} />{["meeting", "quote"].includes(nextAction(c).key) && <CloseForm c={c} ret={ret} />}<More c={c} ret={ret} /></div>,
       ])}
@@ -532,8 +574,6 @@ function AllContacts({ contacts, sp }: { contacts: Contact[]; sp: SP }) {
               <details>
                 <summary className="cursor-pointer">{c.subject || (c.message ? `${c.message.slice(0, 60)}…` : "Mesaj yok")}</summary>
                 <p className="whitespace-pre-line mt-2">{c.message}</p>
-                {c.confirmation_text && <p className="mt-2 text-green-800">✓ {c.confirmation_text}</p>}
-                {c.phone_used && <p className="mt-1 text-[var(--pnl-muted)]">Tel: <span className="font-mono">{c.phone_used}</span></p>}
               </details>
               <div className="mt-1"><History c={c} /></div>
             </div>,

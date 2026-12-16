@@ -73,7 +73,7 @@ export default function ChecklistGate({ lang, variant = "import" }: { lang: "en"
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
     const tr: Record<string, string> = {};
-    for (const k of ["utm_source", "utm_medium", "utm_campaign", "gclid"]) {
+    for (const k of ["utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content", "gclid"]) {
       const v = params.get(k);
       if (v) tr[k] = v.slice(0, 200);
     }

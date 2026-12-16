@@ -1,6 +1,6 @@
 # LondraDepo.com — full reference for AI assistants
 
-Last updated: 2026-12-10. Generated from the live page content: every page in the sitemaps with its summary and its FAQs (the same text shown on the page). Index: https://www.londradepo.com/llms.txt
+Last updated: 2026-12-16. Generated from the live page content: every page in the sitemaps with its summary and its FAQs (the same text shown on the page). Index: https://www.londradepo.com/llms.txt
 
 ## Key facts (verified)
 
@@ -4754,6 +4754,22 @@ Q: Pouvez-vous conserver mon stock et l'envoyer à Amazon par petits lots ?
 A: Oui. Nous pouvons conserver le solde de votre stock à Essex, à partir de 4,50 £ HT par palette et par semaine, et préparer les lots suivants au fur et à mesure de vos ventes. Vos unités à faible rotation ne restent ainsi pas dans les entrepôts Amazon.
 Q: Dois-je envoyer mon stock à Amazon par colis ou par palette ?
 A: Cela dépend du volume. Quelques cartons partent généralement en small parcel delivery (SPD). Amazon Freight décrit le LTL comme un envoi de généralement une à six palettes ; des envois réguliers plus importants peuvent justifier un camion complet. Nous vous conseillons sur l'option adaptée à chaque plan d'expédition.
+
+## Fulfillment Amazon UK : FBA ou FBM depuis Essex
+URL: https://www.londradepo.com/fr/fulfillment-amazon-royaume-uni
+English version: https://www.londradepo.com/en/amazon-fulfilment-uk
+Summary: Fulfillment Amazon au Royaume-Uni : préparation FBA, expédition FBM, stockage dès 4,50 £ HT par palette et par semaine, Mintsoft WMS. Sans minimum fixe.
+Short answer: Les vendeurs Amazon au Royaume-Uni utilisent l'un de deux modèles : Fulfilled by Amazon (FBA), où Amazon stocke et expédie votre stock, ou Fulfilled by Merchant (FBM), où vous ou votre entrepôt expédiez chaque commande. LondraDepo accompagne les vendeurs Amazon avec le stockage, la gestion des commandes, la préparation, l'étiquetage et la livraison au Royaume-Uni depuis Essex. LondraDepo n'est pas un partenaire Amazon officiel. Nous assurons un stockage et un fulfillment indépendants pour les entreprises qui vendent sur Amazon.
+Q: LondraDepo est-il un partenaire Amazon officiel ?
+A: Non. LondraDepo n'est pas un partenaire Amazon officiel. Nous assurons le stockage du stock et un accompagnement de fulfillment, de manière indépendante, pour les entreprises qui vendent sur Amazon.
+Q: Proposez-vous aussi la préparation Amazon FBA ?
+A: Oui. Notre service de préparation Amazon FBA est décrit en détail sur la page dédiée : étiquetage FNSKU, contrôles, emballage et préparation des palettes avant l'envoi vers les centres Amazon UK.
+Q: Quelle est la différence entre Amazon FBA et FBM ?
+A: Avec FBA, Amazon stocke votre stock et expédie les commandes ; les produits doivent donc être préparés selon ses règles au préalable. Avec FBM, vous ou votre entrepôt expédiez chaque commande. LondraDepo prend en charge les deux : préparation FBA à Essex et fulfillment FBM.
+Q: Pouvez-vous envoyer du stock préparé dans les centres Amazon UK ?
+A: Oui. LondraDepo étiquette et emballe votre stock selon les exigences d'Amazon à Essex, puis le livre au centre de traitement Amazon UK indiqué dans votre plan d'expédition.
+Q: Puis-je utiliser FBA et FBM en même temps ?
+A: Oui. Vous pouvez conserver une partie de votre stock chez LondraDepo pour le FBM et d'autres canaux, et envoyer des lots préparés vers Amazon FBA. Vous ne dépendez ainsi pas d'un seul modèle de fulfillment.
 
 ## Calculateur CBM : cartons, palettes et conteneurs
 URL: https://www.londradepo.com/fr/calculateur-cbm-palettes

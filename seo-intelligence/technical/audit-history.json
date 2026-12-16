@@ -106,6 +106,28 @@
     "private_endpoints": "/panel/talepler 307; /api/panel/radar, /api/cron 401"
    },
    "note": "VAT number masked (GB3533153**) consistently in all 6 languages (#85). Panel CRM (#88) private. GSC impressions up."
+  },
+  {
+   "date": "2026-12-16",
+   "commit": "ec1521c",
+   "score": 95,
+   "critical": 0,
+   "major": 0,
+   "minor": 3,
+   "checks": {
+    "lint": "pass",
+    "tsc": "pass",
+    "build": "pass",
+    "seo:verify": "[] ok (328 URLs)",
+    "seo:meta": "ok",
+    "seo:faq": "ok",
+    "seo:sitemap": "73/73",
+    "seo:hreflang": "OK (6 languages)",
+    "seo:llms": "0 problems",
+    "seo:smoke": "[] ok (production)",
+    "private_endpoints": "panel 307; api 401"
+   },
+   "note": "Only a private panel change since the last audit (#87). No public change."
   }
  ]
 }

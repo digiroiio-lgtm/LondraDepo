@@ -501,7 +501,7 @@ export const servicePages: EnPage[] = [
   },
   {
     slug: "/en/pallet-storage",
-    modified: "2026-11-28",
+    modified: "2026-12-10",
     tr: "/palet-depolama",
     kind: "service",
     serviceType: "Pallet storage",
@@ -532,6 +532,11 @@ export const servicePages: EnPage[] = [
         ],
       },
       {
+        type: "calculator",
+        h2: "Pallet storage cost calculator",
+        intro: "Enter pallets and weeks to see the storage-only cost at £4.50 + VAT per pallet per week. Pallet size, handling and delivery can change the final quote.",
+      },
+      {
         type: "text",
         h2: "Costs, acceptance and B2B dispatch",
         paras: [
@@ -544,12 +549,13 @@ export const servicePages: EnPage[] = [
     faqs: [
       { q: "How do I get a quote for 10 pallets in the UK?", a: "Share the number of pallets, pallet dimensions and approximate weights, product type, storage duration, delivery location and any goods-in or distribution services you need. Pricing is set according to the scope of the operation." },
       { q: "How is UK pallet storage priced?", a: "Our standard pallet storage starts from £4.50 + VAT per pallet per week. Quotes may vary with pallet size, product characteristics and storage conditions. Handling, loading, unloading, re-palletising and customs coordination are assessed separately." },
+      { q: "How much does it cost to store one pallet for a month in the UK?", a: "One standard pallet for four weeks starts from £18 + VAT for storage only, at £4.50 + VAT per pallet per week. Pallet size, product type, goods-in and delivery are assessed and quoted separately." },
       { q: "What is the minimum number of pallets?", a: "There is no fixed minimum. We work with everyone from small businesses to large-volume importers." },
       { q: "How are pallets kept secure?", a: "The warehouse is locked with controlled access. Every pallet is numbered and tracked in the stock system." },
       { q: "Can you store pallets short term?", a: "Yes. Pallet storage is charged weekly from £4.50 + VAT per pallet, so you can store for a few weeks or long term. Short stays such as cross-dock before delivery are also possible." },
       { q: "What does the weekly pallet storage price include?", a: "The rate from £4.50 + VAT per standard pallet per week covers storage only. Goods-in, container unloading, handling, pick and pack and delivery are quoted separately, based on your products and volumes." },
     ],
-    related: ["/en/uk-warehousing-pricing", "/en/container-unloading", "/en/blog/uk-pallet-storage-costs", "/en/uk-fulfilment", "/en/essex-warehouse", "/en/industries/food-packaging", "/en/blog/uk-warehousing-guide", "/en/call-off-stock-uk", "/en/fulfilment-for-small-businesses"],
+    related: ["/en/uk-warehousing-pricing", "/en/container-unloading", "/en/blog/uk-pallet-storage-costs", "/en/uk-fulfilment", "/en/essex-warehouse", "/en/industries/food-packaging", "/en/blog/uk-warehousing-guide", "/en/call-off-stock-uk", "/en/fulfilment-for-small-businesses", "/en/uk-storage-cost-calculator", "/en/cbm-pallet-calculator"],
   },
   {
     slug: "/en/amazon-prep-uk",

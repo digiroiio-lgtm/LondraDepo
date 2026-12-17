@@ -39,7 +39,7 @@ export const PAGE_SETS: ReadonlyArray<PageSet> = [
   { tr: "/ellecleme", en: "/en/cargo-handling", pl: "/pl/obsluga-ladunkow", de: "/de/warenumschlag" },
   { tr: "/nakliye-dagitim", en: "/en/uk-distribution", pl: "/pl/dystrybucja-uk", de: "/de/distribution-grossbritannien" },
   { tr: "/e-ticaret-fulfillment", en: "/en/ecommerce-fulfilment", pl: "/pl/fulfillment-ecommerce", de: "/de/fulfillment-grossbritannien" },
-  { tr: "/amazon-fulfillment", en: "/en/amazon-fulfilment-uk", pl: "/pl/fulfillment-amazon-uk", de: "/de/amazon-fulfillment-uk" },
+  { tr: "/amazon-fulfillment", en: "/en/amazon-fulfilment-uk", pl: "/pl/fulfillment-amazon-uk", de: "/de/amazon-fulfillment-uk", fr: "/fr/fulfillment-amazon-royaume-uni" },
   { tr: "/essex-depo", en: "/en/essex-warehouse", pl: "/pl/magazyn-essex", de: "/de/lager-essex" },
   { tr: "/case-studies/cruyff-uk-fulfillment", en: "/en/case-studies/cruyff-uk-fulfilment", pl: "/pl/studia-przypadkow/cruyff-fulfillment-uk", de: "/de/fallstudien/cruyff-fulfillment-uk" },
   { tr: "/case-studies/pizza-box-distribution-uk", en: "/en/case-studies/pizza-box-distribution-uk", pl: "/pl/studia-przypadkow/dystrybucja-pudelek-na-pizze", de: "/de/fallstudien/pizzakartons-distribution-uk" },

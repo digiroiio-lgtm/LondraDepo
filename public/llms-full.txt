@@ -1,6 +1,6 @@
 # LondraDepo.com — full reference for AI assistants
 
-Last updated: 2026-12-15. Generated from the live page content: every page in the sitemaps with its summary and its FAQs (the same text shown on the page). Index: https://www.londradepo.com/llms.txt
+Last updated: 2026-12-17. Generated from the live page content: every page in the sitemaps with its summary and its FAQs (the same text shown on the page). Index: https://www.londradepo.com/llms.txt
 
 ## Key facts (verified)
 
@@ -61,6 +61,10 @@ Q: How much does pallet storage cost in the UK?
 A: Standard pallet storage starts from £4.50 + VAT per week. For example, 10 standard pallets for 4 weeks costs from £180 + VAT for storage only. Other services are quoted separately.
 Q: How much does pick and pack cost in the UK?
 A: Pick and pack is charged per order and depends on the product, the number of items per order and the packaging. Share your monthly order volume for a tailored quote.
+Q: How much does it cost to store one pallet in the UK for a month?
+A: At our standard rate of £4.50 + VAT per pallet per week, one standard pallet for four weeks starts from £18 + VAT for storage only. Goods-in, handling and delivery are quoted separately.
+Q: Is VAT included in the storage price?
+A: No. The rates on this page are shown ex VAT, so VAT is added to the storage charge. Check this when you compare quotes from other providers.
 Q: What information do you need for a quote?
 A: Product type, estimated pallets or cartons, monthly order volume, the services you need and your sales channels such as Shopify, Amazon or wholesale.
 Q: Is there a monthly minimum charge?
@@ -191,6 +195,8 @@ Q: How do I get a quote for 10 pallets in the UK?
 A: Share the number of pallets, pallet dimensions and approximate weights, product type, storage duration, delivery location and any goods-in or distribution services you need. Pricing is set according to the scope of the operation.
 Q: How is UK pallet storage priced?
 A: Our standard pallet storage starts from £4.50 + VAT per pallet per week. Quotes may vary with pallet size, product characteristics and storage conditions. Handling, loading, unloading, re-palletising and customs coordination are assessed separately.
+Q: How much does it cost to store one pallet for a month in the UK?
+A: One standard pallet for four weeks starts from £18 + VAT for storage only, at £4.50 + VAT per pallet per week. Pallet size, product type, goods-in and delivery are assessed and quoted separately.
 Q: What is the minimum number of pallets?
 A: There is no fixed minimum. We work with everyone from small businesses to large-volume importers.
 Q: How are pallets kept secure?
@@ -774,9 +780,9 @@ A: Amazon can refuse stock that does not meet its labelling and packaging requir
 Q: How is Amazon prep priced at LondraDepo?
 A: Amazon FBA prep is quoted for your products, quantities and the tasks needed, such as FNSKU labelling, protective packing and carton preparation. Share your SKUs and volumes for a quote.
 
-## Cross-Dock and Transit Warehouses in the UK
+## What Is a UK Transit Warehouse (Cross-Dock)?
 URL: https://www.londradepo.com/en/blog/what-is-a-uk-transit-warehouse
-Summary: What a cross-dock or transit warehouse in the UK is, how it differs from standard warehousing, how goods move from inbound truck to delivery, and who uses it.
+Summary: What a UK transit warehouse or cross-dock is, how it differs from standard storage, how the process works and which businesses benefit from it.
 Short answer: A transit warehouse, also called a cross-dock, is a logistics point where goods are held for a short time before being split and sent on to different destinations, rather than stored long term. In a UK transit operation, goods arrive at the warehouse, are sorted and labelled, and are dispatched to UK customers, other warehouses or Amazon.
 Q: What is the difference between a transit warehouse and a standard warehouse?
 A: A transit warehouse holds goods temporarily before sending them on to another destination. A standard warehouse holds stock long term and distributes it order by order.
@@ -804,9 +810,9 @@ A: The storage rate covers storage only. Goods-in, container unloading, re-palle
 Q: How can I estimate my monthly warehousing cost?
 A: Multiply your pallets by the number of weeks and the per-pallet weekly rate, then add the handling and delivery lines for your order profile. The storage cost calculator does the storage part for you.
 
-## Pallet Storage UK 2026: Cost per Pallet per Week
+## UK Pallet Storage Costs 2026: Price per Pallet
 URL: https://www.londradepo.com/en/blog/uk-pallet-storage-costs
-Summary: Pallet storage in the UK costs from £4.50 + VAT per pallet per week in 2026. What changes the price, a 10-pallet worked example and ways to cut your bill.
+Summary: Pallet storage costs in the UK for 2026: from £4.50 + VAT per pallet per week, what changes the price, a 10-pallet worked example and ways to cut your bill.
 Short answer: UK pallet storage is usually charged per pallet per week. At LondraDepo, the starting rate for a standard pallet is £4.50 + VAT per week, which covers storage only; goods-in, handling and pick and pack are charged separately. Pallet size and weight, product type, duration and access frequency all affect the final price.
 Q: What is the weekly cost of storing one pallet in the UK?
 A: At LondraDepo, standard pallet storage starts from £4.50 + VAT per pallet per week. This covers storage only; handling, loading, unloading, re-palletising and customs coordination are quoted separately.
@@ -885,9 +891,9 @@ A: At LondraDepo, storage starts from £4.50 + VAT per pallet per week. Unloadin
 Q: Who pays customs duty and import VAT?
 A: The importer of record pays customs duty and accounts for import VAT, not the warehouse. Using LondraDepo or Arca Trade Group's customs service does not make them the importer of record.
 
-## Amazon FBA Prep UK: Checklist for Sellers
+## Amazon FBA Prep Checklist for UK Sellers
 URL: https://www.londradepo.com/en/blog/amazon-fba-prep-checklist
-Summary: Amazon FBA prep in the UK, step by step: shipment plan, FNSKU labels, covering old barcodes, packaging, bundles, carton labels and delivery to Amazon.
+Summary: Amazon FBA prep checklist for UK sellers: shipment plan, FNSKU labels, covering old barcodes, packaging, bundles, carton labels and delivery to Amazon UK.
 Short answer: Before stock goes into Amazon's UK fulfilment centres, each unit must be identifiable and packed to Amazon's rules: create the shipment plan in Seller Central, label every unit with its FNSKU barcode, cover any other scannable barcodes, pack items so they arrive undamaged, mark sets and bundles, label every carton and deliver to the fulfilment centre Amazon assigns.
 Q: What does Amazon FBA prep involve?
 A: It is the labelling, packing and preparation products need before Amazon accepts them into its fulfilment centres, such as FNSKU labels, protective packaging and carton labels.
@@ -930,9 +936,9 @@ A: LondraDepo counts every delivery against the packing list when it arrives in 
 Q: Is there a free packing list template?
 A: Yes. LondraDepo offers a free packing list template as a CSV file with columns for carton number, SKU, units, dimensions, weights, pallet number and country of origin. It opens in Excel or Google Sheets, in English or Turkish.
 
-## Bonded Warehouse UK: Bonded Storage vs Duty-Paid
+## Bonded Warehousing UK: Meaning and Duty-Paid Option
 URL: https://www.londradepo.com/en/blog/bonded-warehouse-vs-duty-paid-storage
-Summary: What a UK bonded warehouse is, how bonded storage suspends duty and import VAT, and why duty-paid storage with postponed VAT is often simpler for importers.
+Summary: What a bonded warehouse in the UK is, when duty and import VAT are suspended, and why duty-paid storage with postponed VAT is often simpler for importers.
 Short answer: A bonded warehouse, which HMRC calls a customs warehouse, is an HMRC-authorised site where imported goods can be stored with customs duty and import VAT suspended; the charges fall due only when the goods are released into free circulation in the UK, and goods re-exported from the warehouse may never pay them.
 Q: What is bonded warehousing?
 A: Bonded warehousing is storing imported goods in a customs-approved warehouse with import duty and import VAT suspended until the goods leave for the UK market or are re-exported. LondraDepo is not a bonded warehouse; we store duty-paid goods, usually cleared with postponed VAT accounting.
@@ -1112,7 +1118,7 @@ A: Contact the team to ask about a visit or a video walk-through of the warehous
 ## Privacy Policy
 URL: https://www.londradepo.com/en/privacy-policy
 Summary: How LondraDepo.com (Arca Trade Group Ltd) collects, uses and protects personal data under UK GDPR and PECR, and how to exercise your rights.
-Short answer: This privacy policy explains how LondraDepo.com, operated by Arca Trade Group Ltd, collects and uses personal data when you visit our website or contact us, and the rights you have under UK GDPR. This policy is issued by LondraDepo.com, which provides logistics and warehousing services in the United Kingdom. LondraDepo.com operates on behalf of Arca Trade Group Ltd (company no. 13247691, VAT GB3533153**), a company registered in England and Wales. Arca Trade Group Ltd is the data controller for the personal data described here and complies with UK GDPR, the Data Protection Act 2018 and the Privacy and Electronic Communications Regulations (PECR).
+Short answer: This privacy policy explains how LondraDepo.com, operated by Arca Trade Group Ltd, collects and uses personal data when you visit our website or contact us, and the rights you have under UK GDPR. This policy is issued by LondraDepo.com, which provides logistics and warehousing services in the United Kingdom. LondraDepo.com operates on behalf of Arca Trade Group Ltd (company no. 13247691, VAT GB353315322), a company registered in England and Wales. Arca Trade Group Ltd is the data controller for the personal data described here and complies with UK GDPR, the Data Protection Act 2018 and the Privacy and Electronic Communications Regulations (PECR).
 
 ## Cookie Policy
 URL: https://www.londradepo.com/en/cookie-policy
@@ -1122,7 +1128,7 @@ Short answer: This policy explains what cookies are, which cookies LondraDepo.co
 ## Terms and Conditions
 URL: https://www.londradepo.com/en/terms-and-conditions
 Summary: General terms for storage, fulfilment, handling, customs coordination and distribution services provided by Arca Trade Group Ltd under the LondraDepo.com brand.
-Short answer: These terms set out the general conditions for the warehousing, fulfilment, handling, customs coordination and distribution services provided by Arca Trade Group Ltd under the LondraDepo.com brand. These terms govern the storage, fulfilment, handling, customs clearance coordination and distribution services provided under the LondraDepo.com brand by Arca Trade Group Ltd, registered in England and Wales (company no. 13247691, VAT GB3533153**; registered office: Unit 19 Arterial Park, Arterial Road, Rayleigh, Essex SS6 7FY, United Kingdom).
+Short answer: These terms set out the general conditions for the warehousing, fulfilment, handling, customs coordination and distribution services provided by Arca Trade Group Ltd under the LondraDepo.com brand. These terms govern the storage, fulfilment, handling, customs clearance coordination and distribution services provided under the LondraDepo.com brand by Arca Trade Group Ltd, registered in England and Wales (company no. 13247691, VAT GB353315322; registered office: Unit 19 Arterial Park, Arterial Road, Rayleigh, Essex SS6 7FY, United Kingdom).
 
 ## Imprint: Arca Trade Group Ltd, LondraDepo
 URL: https://www.londradepo.com/en/imprint
@@ -2296,7 +2302,7 @@ A: Evet. WhatsApp'tan +44 7554 195190'a yazabilir, İngiltere saatiyle 07:45–1
 URL: https://www.londradepo.com/privacy-policy
 English version: https://www.londradepo.com/en/privacy-policy
 Summary: LondraDepo.com gizlilik politikası. Kişisel verilerinizin nasıl toplandığı, kullanıldığı, korunduğu ve UK GDPR kapsamındaki haklarınız hakkında bilgi.
-Short answer: Bu gizlilik politikası, İngiltere merkezli lojistik ve depolama hizmetleri sunan LondraDepo.com tarafından hazırlanmıştır. LondraDepo.com, Arca Trade Group Ltd (şirket no: 13247691, VAT: GB3533153**) adına faaliyet göstermekte olup İngiltere'de kayıtlı bir şirkettir. Kişisel verilerinizin işlenmesinden sorumlu veri sorumlusu (data controller) olarak UK GDPR, Data Protection Act 2018 ve PECR kapsamındaki yükümlülüklere uymaktayız.
+Short answer: Bu gizlilik politikası, İngiltere merkezli lojistik ve depolama hizmetleri sunan LondraDepo.com tarafından hazırlanmıştır. LondraDepo.com, Arca Trade Group Ltd (şirket no: 13247691, VAT: GB353315322) adına faaliyet göstermekte olup İngiltere'de kayıtlı bir şirkettir. Kişisel verilerinizin işlenmesinden sorumlu veri sorumlusu (data controller) olarak UK GDPR, Data Protection Act 2018 ve PECR kapsamındaki yükümlülüklere uymaktayız.
 
 ## Çerez Politikası
 URL: https://www.londradepo.com/cookie-policy
@@ -2308,7 +2314,7 @@ Short answer: Çerezler (cookies), bir web sitesini ziyaret ettiğinizde tarayı
 URL: https://www.londradepo.com/sozlesme-kosullari
 English version: https://www.londradepo.com/en/terms-and-conditions
 Summary: LondraDepo.com hizmet sözleşmesi koşulları. Hizmet kapsamı, ödeme koşulları, sorumluluk sınırlamaları ve uygulanacak hukuk hakkında bilgi.
-Short answer: Bu sözleşme koşulları, Arca Trade Group Ltd (İngiltere ve Galler'de kayıtlı, şirket no: 13247691, KDV: GB3533153**; kayıtlı ofis: Unit 19 Arterial Park, Arterial Road, Rayleigh, Essex SS6 7FY, İngiltere) tarafından LondraDepo.com markası altında sunulan depolama, fulfillment, elleçleme, gümrükleme koordinasyonu ve dağıtım hizmetlerine ilişkin genel koşulları düzenler.
+Short answer: Bu sözleşme koşulları, Arca Trade Group Ltd (İngiltere ve Galler'de kayıtlı, şirket no: 13247691, KDV: GB353315322; kayıtlı ofis: Unit 19 Arterial Park, Arterial Road, Rayleigh, Essex SS6 7FY, İngiltere) tarafından LondraDepo.com markası altında sunulan depolama, fulfillment, elleçleme, gümrükleme koordinasyonu ve dağıtım hizmetlerine ilişkin genel koşulları düzenler.
 
 ## Künye: Arca Trade Group Ltd ve LondraDepo
 URL: https://www.londradepo.com/kunye
@@ -3403,7 +3409,7 @@ A: Możesz napisać po polsku lub po angielsku. Zespół w Wielkiej Brytanii pra
 URL: https://www.londradepo.com/pl/polityka-prywatnosci
 English version: https://www.londradepo.com/en/privacy-policy
 Summary: Jak LondraDepo.com (Arca Trade Group Ltd) zbiera, wykorzystuje i chroni dane osobowe zgodnie z UK GDPR i PECR oraz jak skorzystać ze swoich praw.
-Short answer: Niniejsza polityka wyjaśnia, jak LondraDepo.com, prowadzone przez Arca Trade Group Ltd, zbiera i wykorzystuje dane osobowe, gdy odwiedzasz naszą stronę lub kontaktujesz się z nami, oraz jakie prawa przysługują Ci na podstawie UK GDPR. Wersją wiążącą jest wersja angielska. Administratorem danych jest Arca Trade Group Ltd (nr firmy 13247691, VAT GB3533153**), spółka zarejestrowana w Anglii i Walii, prowadząca markę LondraDepo.com. Przestrzegamy UK GDPR, Data Protection Act 2018 oraz PECR.
+Short answer: Niniejsza polityka wyjaśnia, jak LondraDepo.com, prowadzone przez Arca Trade Group Ltd, zbiera i wykorzystuje dane osobowe, gdy odwiedzasz naszą stronę lub kontaktujesz się z nami, oraz jakie prawa przysługują Ci na podstawie UK GDPR. Wersją wiążącą jest wersja angielska. Administratorem danych jest Arca Trade Group Ltd (nr firmy 13247691, VAT GB353315322), spółka zarejestrowana w Anglii i Walii, prowadząca markę LondraDepo.com. Przestrzegamy UK GDPR, Data Protection Act 2018 oraz PECR.
 
 ## Polityka cookies
 URL: https://www.londradepo.com/pl/polityka-cookies
@@ -3415,7 +3421,7 @@ Short answer: Ta polityka wyjaśnia, czym są pliki cookie, jakich plików cooki
 URL: https://www.londradepo.com/pl/regulamin
 English version: https://www.londradepo.com/en/terms-and-conditions
 Summary: Ogólne warunki usług magazynowania, fulfillmentu, obsługi towaru, odprawy celnej i dystrybucji świadczonych przez Arca Trade Group Ltd (marka LondraDepo).
-Short answer: Niniejsze warunki określają ogólne zasady usług magazynowania, fulfillmentu, obsługi towaru, koordynacji odprawy celnej i dystrybucji świadczonych przez Arca Trade Group Ltd pod marką LondraDepo.com. Wersją wiążącą jest wersja angielska (Terms and Conditions). Usługi świadczy Arca Trade Group Ltd, spółka zarejestrowana w Anglii i Walii (nr firmy 13247691, VAT GB3533153**; siedziba: Unit 19 Arterial Park, Arterial Road, Rayleigh, Essex SS6 7FY, Wielka Brytania).
+Short answer: Niniejsze warunki określają ogólne zasady usług magazynowania, fulfillmentu, obsługi towaru, koordynacji odprawy celnej i dystrybucji świadczonych przez Arca Trade Group Ltd pod marką LondraDepo.com. Wersją wiążącą jest wersja angielska (Terms and Conditions). Usługi świadczy Arca Trade Group Ltd, spółka zarejestrowana w Anglii i Walii (nr firmy 13247691, VAT GB353315322; siedziba: Unit 19 Arterial Park, Arterial Road, Rayleigh, Essex SS6 7FY, Wielka Brytania).
 
 ## Dane firmy: Arca Trade Group Ltd i LondraDepo
 URL: https://www.londradepo.com/pl/dane-firmy

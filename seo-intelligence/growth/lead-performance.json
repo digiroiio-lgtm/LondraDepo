@@ -22,6 +22,18 @@
    "phone_call": 2,
    "booking_click": 1,
    "crm": "not accessed; qualification unknown"
+  },
+  {
+   "date": "2026-12-17",
+   "source": "GA4 events only",
+   "generate_lead": 7,
+   "form_start": 20,
+   "form_submit_attempt": 7,
+   "form_abandon": 4,
+   "whatsapp_click": 22,
+   "phone_call": 6,
+   "booking_click": 1,
+   "crm": "not accessed"
   }
  ]
 }

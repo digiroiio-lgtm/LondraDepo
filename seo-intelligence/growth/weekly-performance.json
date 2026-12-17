@@ -141,6 +141,78 @@
     "booking_click": 1
    },
    "limits": "7d noisy (low volume); GA4 default 28d window; CRM not accessed"
+  },
+  {
+   "date": "2026-12-17",
+   "source": "GSC MCP + GA4 MCP (live)",
+   "gsc_28d": {
+    "period": "2026-11-19..2026-12-16",
+    "clicks": 72,
+    "impressions": 29701,
+    "avg_position": 42.1
+   },
+   "gsc_prev_28d": {
+    "clicks": 15,
+    "impressions": 3638,
+    "avg_position": 40.9
+   },
+   "pages": {
+    "/en/uk-warehousing-pricing": {
+     "impr": 1136,
+     "clicks": 6,
+     "pos": 57.9
+    },
+    "/en/pallet-storage": {
+     "impr": 1346,
+     "clicks": 2,
+     "pos": 73.0
+    },
+    "/en/uk-warehousing-for-turkish-exporters": {
+     "impr": 102,
+     "clicks": 1,
+     "pos": 53.0
+    },
+    "/en/blog/uk-pallet-storage-costs": {
+     "impr": 2007,
+     "clicks": 2,
+     "pos": 22.0
+    },
+    "/en/blog/bonded-warehouse-vs-duty-paid-storage": {
+     "impr": 1544,
+     "clicks": 1,
+     "pos": 18.4
+    }
+   },
+   "country": {
+    "TUR": {
+     "clicks": 29,
+     "impr": 927,
+     "pos": 9.7
+    },
+    "GBR": {
+     "clicks": 26,
+     "impr": 24056,
+     "pos": 45.3
+    },
+    "DEU": {
+     "clicks": 3,
+     "impr": 1129
+    },
+    "POL": {
+     "clicks": 3,
+     "impr": 595
+    }
+   },
+   "ga4_28d_events": {
+    "generate_lead": 7,
+    "form_start": 20,
+    "form_submit_attempt": 7,
+    "form_abandon": 4,
+    "whatsapp_click": 22,
+    "phone_call": 6,
+    "booking_click": 1
+   },
+   "limits": "CRM not accessed; low volume"
   }
  ]
 }

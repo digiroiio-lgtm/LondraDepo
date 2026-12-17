@@ -1,6 +1,6 @@
 # LondraDepo.com — full reference for AI assistants
 
-Last updated: 2026-12-13. Generated from the live page content: every page in the sitemaps with its summary and its FAQs (the same text shown on the page). Index: https://www.londradepo.com/llms.txt
+Last updated: 2026-12-17. Generated from the live page content: every page in the sitemaps with its summary and its FAQs (the same text shown on the page). Index: https://www.londradepo.com/llms.txt
 
 ## Key facts (verified)
 
@@ -61,6 +61,10 @@ Q: How much does pallet storage cost in the UK?
 A: Standard pallet storage starts from £4.50 + VAT per week. For example, 10 standard pallets for 4 weeks costs from £180 + VAT for storage only. Other services are quoted separately.
 Q: How much does pick and pack cost in the UK?
 A: Pick and pack is charged per order and depends on the product, the number of items per order and the packaging. Share your monthly order volume for a tailored quote.
+Q: How much does it cost to store one pallet in the UK for a month?
+A: At our standard rate of £4.50 + VAT per pallet per week, one standard pallet for four weeks starts from £18 + VAT for storage only. Goods-in, handling and delivery are quoted separately.
+Q: Is VAT included in the storage price?
+A: No. The rates on this page are shown ex VAT, so VAT is added to the storage charge. Check this when you compare quotes from other providers.
 Q: What information do you need for a quote?
 A: Product type, estimated pallets or cartons, monthly order volume, the services you need and your sales channels such as Shopify, Amazon or wholesale.
 Q: Is there a monthly minimum charge?
@@ -191,6 +195,8 @@ Q: How do I get a quote for 10 pallets in the UK?
 A: Share the number of pallets, pallet dimensions and approximate weights, product type, storage duration, delivery location and any goods-in or distribution services you need. Pricing is set according to the scope of the operation.
 Q: How is UK pallet storage priced?
 A: Our standard pallet storage starts from £4.50 + VAT per pallet per week. Quotes may vary with pallet size, product characteristics and storage conditions. Handling, loading, unloading, re-palletising and customs coordination are assessed separately.
+Q: How much does it cost to store one pallet for a month in the UK?
+A: One standard pallet for four weeks starts from £18 + VAT for storage only, at £4.50 + VAT per pallet per week. Pallet size, product type, goods-in and delivery are assessed and quoted separately.
 Q: What is the minimum number of pallets?
 A: There is no fixed minimum. We work with everyone from small businesses to large-volume importers.
 Q: How are pallets kept secure?
@@ -774,9 +780,9 @@ A: Amazon can refuse stock that does not meet its labelling and packaging requir
 Q: How is Amazon prep priced at LondraDepo?
 A: Amazon FBA prep is quoted for your products, quantities and the tasks needed, such as FNSKU labelling, protective packing and carton preparation. Share your SKUs and volumes for a quote.
 
-## What Is a UK Transit Warehouse (Cross-Dock)?
+## Cross-Dock and Transit Warehouses in the UK
 URL: https://www.londradepo.com/en/blog/what-is-a-uk-transit-warehouse
-Summary: What a UK transit warehouse or cross-dock is, how it differs from standard storage, how the process works and which businesses benefit from it.
+Summary: What a cross-dock or transit warehouse in the UK is, how it differs from standard warehousing, how goods move from inbound truck to delivery, and who uses it.
 Short answer: A transit warehouse, also called a cross-dock, is a logistics point where goods are held for a short time before being split and sent on to different destinations, rather than stored long term. In a UK transit operation, goods arrive at the warehouse, are sorted and labelled, and are dispatched to UK customers, other warehouses or Amazon.
 Q: What is the difference between a transit warehouse and a standard warehouse?
 A: A transit warehouse holds goods temporarily before sending them on to another destination. A standard warehouse holds stock long term and distributes it order by order.
@@ -804,9 +810,9 @@ A: The storage rate covers storage only. Goods-in, container unloading, re-palle
 Q: How can I estimate my monthly warehousing cost?
 A: Multiply your pallets by the number of weeks and the per-pallet weekly rate, then add the handling and delivery lines for your order profile. The storage cost calculator does the storage part for you.
 
-## UK Pallet Storage Costs 2026: Price per Pallet
+## Pallet Storage UK 2026: Cost per Pallet per Week
 URL: https://www.londradepo.com/en/blog/uk-pallet-storage-costs
-Summary: Pallet storage costs in the UK for 2026: from £4.50 + VAT per pallet per week, what changes the price, a 10-pallet worked example and ways to cut your bill.
+Summary: Pallet storage in the UK costs from £4.50 + VAT per pallet per week in 2026. What changes the price, a 10-pallet worked example and ways to cut your bill.
 Short answer: UK pallet storage is usually charged per pallet per week. At LondraDepo, the starting rate for a standard pallet is £4.50 + VAT per week, which covers storage only; goods-in, handling and pick and pack are charged separately. Pallet size and weight, product type, duration and access frequency all affect the final price.
 Q: What is the weekly cost of storing one pallet in the UK?
 A: At LondraDepo, standard pallet storage starts from £4.50 + VAT per pallet per week. This covers storage only; handling, loading, unloading, re-palletising and customs coordination are quoted separately.
@@ -821,18 +827,18 @@ A: Yes. Prices are quoted excluding VAT, and VAT is added at the UK standard rat
 
 ## UK Pallet Storage Price Benchmark 2026
 URL: https://www.londradepo.com/en/blog/uk-pallet-storage-price-benchmark
-Summary: UK pallet storage prices published by providers and cost indexes, collected December 2026: £1.49 to £6.50 per pallet per week, with methodology.
-Short answer: Published UK pallet storage rates we found in December 2026 run from £1.49 + VAT per pallet per week, for customers storing more than 3,000 pallets in the Midlands, to about £6.50 per week for low volumes or short-term space in the South East. Two published cost indexes put mid-market storage at about £3 to £5 per pallet per week. Most providers publish a starting rate only and quote handling separately, so compare the monthly total for your own volumes, not the headline rate.
+Summary: UK pallet storage prices published by providers and cost indexes, collected December 2026: about £1.50 to £6.50 per pallet per week, with methodology.
+Short answer: Two published UK cost indexes, both read in December 2026, put pallet storage at about £1.50 per pallet per week for high-volume bulk space, £3 to £5 for mid-market storage and up to about £6.50 for low volumes or short-term space in the South East. Handling in and out is charged on top. Most providers publish a starting rate only and quote handling separately, so compare the monthly total for your own volumes, not the headline rate.
 Q: How much does pallet storage cost per week in the UK?
-A: Published UK rates collected in December 2026 run from £1.49 + VAT per pallet per week for very large volumes to about £6.50 for low volumes or South East short-term space. Published cost indexes put mid-market storage at about £3 to £5 per pallet per week.
+A: Published UK cost indexes read in December 2026 put pallet storage at about £1.50 per pallet per week for high-volume bulk space, £3 to £5 for mid-market storage and up to about £6.50 for low volumes or South East short-term space.
 Q: Why do pallet storage prices vary so much?
-A: Mainly volume, region and what the rate includes. The lowest published rates need thousands of pallets, South East space costs more, and most rates exclude goods-in, handling and dispatch.
+A: Mainly volume, region and what the rate includes. The lowest published band is for high-volume bulk space, South East and short-term space costs more, and most rates exclude goods-in, handling and dispatch.
 Q: Is pallet storage cheaper outside London?
-A: Published indexes describe South East and short-term overflow space as the most expensive. The lowest rate we found was in the Midlands and needed more than 3,000 pallets.
+A: Published indexes describe South East and short-term overflow space as the most expensive, and bulk ambient space as the cheapest. Location is only one factor: volume, term and what the rate includes matter as much.
 Q: What else should I budget for besides storage?
 A: Handling in and out, which one published index puts at £1.30 to £3.50 per pallet, plus pick and pack per order if you ship to consumers, packaging, delivery and any monthly minimum.
 Q: How was this benchmark compiled?
-A: We collected weekly per-pallet prices in pounds from public UK provider pages and published cost indexes on 13 December 2026, kept only figures with a named source and a link, and report them as published, without averaging.
+A: We read two published UK cost indexes in December 2026, kept only weekly per-pallet prices in pounds with a named source and a link, and report them as published, without averaging.
 
 ## Amazon FBA vs UK 3PL Fulfilment: Which Is Better?
 URL: https://www.londradepo.com/en/blog/amazon-fba-vs-uk-fulfilment
@@ -900,9 +906,9 @@ A: At LondraDepo, storage starts from £4.50 + VAT per pallet per week. Unloadin
 Q: Who pays customs duty and import VAT?
 A: The importer of record pays customs duty and accounts for import VAT, not the warehouse. Using LondraDepo or Arca Trade Group's customs service does not make them the importer of record.
 
-## Amazon FBA Prep Checklist for UK Sellers
+## Amazon FBA Prep UK: Checklist for Sellers
 URL: https://www.londradepo.com/en/blog/amazon-fba-prep-checklist
-Summary: Amazon FBA prep checklist for UK sellers: shipment plan, FNSKU labels, covering old barcodes, packaging, bundles, carton labels and delivery to Amazon UK.
+Summary: Amazon FBA prep in the UK, step by step: shipment plan, FNSKU labels, covering old barcodes, packaging, bundles, carton labels and delivery to Amazon.
 Short answer: Before stock goes into Amazon's UK fulfilment centres, each unit must be identifiable and packed to Amazon's rules: create the shipment plan in Seller Central, label every unit with its FNSKU barcode, cover any other scannable barcodes, pack items so they arrive undamaged, mark sets and bundles, label every carton and deliver to the fulfilment centre Amazon assigns.
 Q: What does Amazon FBA prep involve?
 A: It is the labelling, packing and preparation products need before Amazon accepts them into its fulfilment centres, such as FNSKU labels, protective packaging and carton labels.
@@ -945,9 +951,9 @@ A: LondraDepo counts every delivery against the packing list when it arrives in 
 Q: Is there a free packing list template?
 A: Yes. LondraDepo offers a free packing list template as a CSV file with columns for carton number, SKU, units, dimensions, weights, pallet number and country of origin. It opens in Excel or Google Sheets, in English or Turkish.
 
-## Bonded Warehousing UK: Meaning and Duty-Paid Option
+## Bonded Warehouse UK: Bonded Storage vs Duty-Paid
 URL: https://www.londradepo.com/en/blog/bonded-warehouse-vs-duty-paid-storage
-Summary: What a bonded warehouse in the UK is, when duty and import VAT are suspended, and why duty-paid storage with postponed VAT is often simpler for importers.
+Summary: What a UK bonded warehouse is, how bonded storage suspends duty and import VAT, and why duty-paid storage with postponed VAT is often simpler for importers.
 Short answer: A bonded warehouse, which HMRC calls a customs warehouse, is an HMRC-authorised site where imported goods can be stored with customs duty and import VAT suspended; the charges fall due only when the goods are released into free circulation in the UK, and goods re-exported from the warehouse may never pay them.
 Q: What is bonded warehousing?
 A: Bonded warehousing is storing imported goods in a customs-approved warehouse with import duty and import VAT suspended until the goods leave for the UK market or are re-exported. LondraDepo is not a bonded warehouse; we store duty-paid goods, usually cleared with postponed VAT accounting.
@@ -4769,6 +4775,22 @@ Q: Pouvez-vous conserver mon stock et l'envoyer à Amazon par petits lots ?
 A: Oui. Nous pouvons conserver le solde de votre stock à Essex, à partir de 4,50 £ HT par palette et par semaine, et préparer les lots suivants au fur et à mesure de vos ventes. Vos unités à faible rotation ne restent ainsi pas dans les entrepôts Amazon.
 Q: Dois-je envoyer mon stock à Amazon par colis ou par palette ?
 A: Cela dépend du volume. Quelques cartons partent généralement en small parcel delivery (SPD). Amazon Freight décrit le LTL comme un envoi de généralement une à six palettes ; des envois réguliers plus importants peuvent justifier un camion complet. Nous vous conseillons sur l'option adaptée à chaque plan d'expédition.
+
+## Fulfillment Amazon UK : FBA ou FBM depuis Essex
+URL: https://www.londradepo.com/fr/fulfillment-amazon-royaume-uni
+English version: https://www.londradepo.com/en/amazon-fulfilment-uk
+Summary: Fulfillment Amazon au Royaume-Uni : préparation FBA, expédition FBM, stockage dès 4,50 £ HT par palette et par semaine, Mintsoft WMS. Sans minimum fixe.
+Short answer: Les vendeurs Amazon au Royaume-Uni utilisent l'un de deux modèles : Fulfilled by Amazon (FBA), où Amazon stocke et expédie votre stock, ou Fulfilled by Merchant (FBM), où vous ou votre entrepôt expédiez chaque commande. LondraDepo accompagne les vendeurs Amazon avec le stockage, la gestion des commandes, la préparation, l'étiquetage et la livraison au Royaume-Uni depuis Essex. LondraDepo n'est pas un partenaire Amazon officiel. Nous assurons un stockage et un fulfillment indépendants pour les entreprises qui vendent sur Amazon.
+Q: LondraDepo est-il un partenaire Amazon officiel ?
+A: Non. LondraDepo n'est pas un partenaire Amazon officiel. Nous assurons le stockage du stock et un accompagnement de fulfillment, de manière indépendante, pour les entreprises qui vendent sur Amazon.
+Q: Proposez-vous aussi la préparation Amazon FBA ?
+A: Oui. Notre service de préparation Amazon FBA est décrit en détail sur la page dédiée : étiquetage FNSKU, contrôles, emballage et préparation des palettes avant l'envoi vers les centres Amazon UK.
+Q: Quelle est la différence entre Amazon FBA et FBM ?
+A: Avec FBA, Amazon stocke votre stock et expédie les commandes ; les produits doivent donc être préparés selon ses règles au préalable. Avec FBM, vous ou votre entrepôt expédiez chaque commande. LondraDepo prend en charge les deux : préparation FBA à Essex et fulfillment FBM.
+Q: Pouvez-vous envoyer du stock préparé dans les centres Amazon UK ?
+A: Oui. LondraDepo étiquette et emballe votre stock selon les exigences d'Amazon à Essex, puis le livre au centre de traitement Amazon UK indiqué dans votre plan d'expédition.
+Q: Puis-je utiliser FBA et FBM en même temps ?
+A: Oui. Vous pouvez conserver une partie de votre stock chez LondraDepo pour le FBM et d'autres canaux, et envoyer des lots préparés vers Amazon FBA. Vous ne dépendez ainsi pas d'un seul modèle de fulfillment.
 
 ## Calculateur CBM : cartons, palettes et conteneurs
 URL: https://www.londradepo.com/fr/calculateur-cbm-palettes

@@ -555,7 +555,7 @@ export const servicePages: EnPage[] = [
       { q: "Can you store pallets short term?", a: "Yes. Pallet storage is charged weekly from £4.50 + VAT per pallet, so you can store for a few weeks or long term. Short stays such as cross-dock before delivery are also possible." },
       { q: "What does the weekly pallet storage price include?", a: "The rate from £4.50 + VAT per standard pallet per week covers storage only. Goods-in, container unloading, handling, pick and pack and delivery are quoted separately, based on your products and volumes." },
     ],
-    related: ["/en/uk-warehousing-pricing", "/en/container-unloading", "/en/blog/uk-pallet-storage-costs", "/en/uk-fulfilment", "/en/essex-warehouse", "/en/industries/food-packaging", "/en/blog/uk-warehousing-guide", "/en/call-off-stock-uk", "/en/fulfilment-for-small-businesses", "/en/uk-storage-cost-calculator", "/en/cbm-pallet-calculator"],
+    related: ["/en/uk-warehousing-pricing", "/en/container-unloading", "/en/blog/uk-pallet-storage-costs", "/en/uk-fulfilment", "/en/essex-warehouse", "/en/industries/food-packaging", "/en/blog/uk-warehousing-guide", "/en/call-off-stock-uk", "/en/fulfilment-for-small-businesses", "/en/uk-storage-cost-calculator", "/en/cbm-pallet-calculator", "/en/blog/uk-pallet-storage-price-benchmark"],
   },
   {
     slug: "/en/amazon-prep-uk",

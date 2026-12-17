@@ -825,6 +825,21 @@ A: At LondraDepo, 10 standard pallets for 4 weeks start at £180 + VAT, or £216
 Q: Is VAT charged on pallet storage?
 A: Yes. Prices are quoted excluding VAT, and VAT is added at the UK standard rate of 20%. VAT-registered businesses can usually reclaim it.
 
+## UK Pallet Storage Price Benchmark 2026
+URL: https://www.londradepo.com/en/blog/uk-pallet-storage-price-benchmark
+Summary: UK pallet storage prices published by providers and cost indexes, collected December 2026: about £1.50 to £6.50 per pallet per week, with methodology.
+Short answer: Two published UK cost indexes, both read in December 2026, put pallet storage at about £1.50 per pallet per week for high-volume bulk space, £3 to £5 for mid-market storage and up to about £6.50 for low volumes or short-term space in the South East. Handling in and out is charged on top. Most providers publish a starting rate only and quote handling separately, so compare the monthly total for your own volumes, not the headline rate.
+Q: How much does pallet storage cost per week in the UK?
+A: Published UK cost indexes read in December 2026 put pallet storage at about £1.50 per pallet per week for high-volume bulk space, £3 to £5 for mid-market storage and up to about £6.50 for low volumes or South East short-term space.
+Q: Why do pallet storage prices vary so much?
+A: Mainly volume, region and what the rate includes. The lowest published band is for high-volume bulk space, South East and short-term space costs more, and most rates exclude goods-in, handling and dispatch.
+Q: Is pallet storage cheaper outside London?
+A: Published indexes describe South East and short-term overflow space as the most expensive, and bulk ambient space as the cheapest. Location is only one factor: volume, term and what the rate includes matter as much.
+Q: What else should I budget for besides storage?
+A: Handling in and out, which one published index puts at £1.30 to £3.50 per pallet, plus pick and pack per order if you ship to consumers, packaging, delivery and any monthly minimum.
+Q: How was this benchmark compiled?
+A: We read two published UK cost indexes in December 2026, kept only weekly per-pallet prices in pounds with a named source and a link, and report them as published, without averaging.
+
 ## Amazon FBA vs UK 3PL Fulfilment: Which Is Better?
 URL: https://www.londradepo.com/en/blog/amazon-fba-vs-uk-fulfilment
 Summary: Amazon FBA versus independent UK 3PL fulfilment compared on cost, channels, packaging, control and Prime, plus when a hybrid model makes sense.

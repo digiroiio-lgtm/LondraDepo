@@ -203,9 +203,9 @@ export const blogPages: EnPage[] = [
     kind: "article",
     parent: "/en/blog",
     article: { ...DATE, readMins: 5, section: "Warehousing" },
-    title: "What Is a UK Transit Warehouse (Cross-Dock)?",
+    title: "Cross-Dock and Transit Warehouses in the UK",
     description:
-      "What a UK transit warehouse or cross-dock is, how it differs from standard storage, how the process works and which businesses benefit from it.",
+      "What a cross-dock or transit warehouse in the UK is, how it differs from standard warehousing, how goods move from inbound truck to delivery, and who uses it.",
     label: "What Is a UK Transit Warehouse?",
     h1: "What Is a UK Transit Warehouse, and Who Is It For?",
     lead:
@@ -326,9 +326,9 @@ export const blogPages: EnPage[] = [
     kind: "article",
     parent: "/en/blog",
     article: { ...DATE, readMins: 5, section: "Warehousing" },
-    title: "UK Pallet Storage Costs 2026: Price per Pallet",
+    title: "Pallet Storage UK 2026: Cost per Pallet per Week",
     description:
-      "Pallet storage costs in the UK for 2026: from £4.50 + VAT per pallet per week, what changes the price, a 10-pallet worked example and ways to cut your bill.",
+      "Pallet storage in the UK costs from £4.50 + VAT per pallet per week in 2026. What changes the price, a 10-pallet worked example and ways to cut your bill.",
     label: "UK Pallet Storage Costs",
     h1: "How Much Does Pallet Storage Cost in the UK in 2026?",
     lead:
@@ -660,9 +660,9 @@ export const blogPages: EnPage[] = [
     kind: "article",
     parent: "/en/blog",
     article: { ...DATE, readMins: 5, section: "Amazon" },
-    title: "Amazon FBA Prep Checklist for UK Sellers",
+    title: "Amazon FBA Prep UK: Checklist for Sellers",
     description:
-      "Amazon FBA prep checklist for UK sellers: shipment plan, FNSKU labels, covering old barcodes, packaging, bundles, carton labels and delivery to Amazon UK.",
+      "Amazon FBA prep in the UK, step by step: shipment plan, FNSKU labels, covering old barcodes, packaging, bundles, carton labels and delivery to Amazon.",
     label: "Amazon FBA Prep Checklist",
     h1: "Amazon FBA Prep Checklist for UK Sellers",
     lead:
@@ -896,9 +896,9 @@ export const blogPages: EnPage[] = [
     kind: "article",
     parent: "/en/blog",
     article: { published: "2026-11-11", modified: "2026-11-11", readMins: 6, section: "Importing" },
-    title: "Bonded Warehousing UK: Meaning and Duty-Paid Option",
+    title: "Bonded Warehouse UK: Bonded Storage vs Duty-Paid",
     description:
-      "What a bonded warehouse in the UK is, when duty and import VAT are suspended, and why duty-paid storage with postponed VAT is often simpler for importers.",
+      "What a UK bonded warehouse is, how bonded storage suspends duty and import VAT, and why duty-paid storage with postponed VAT is often simpler for importers.",
     label: "Bonded Warehouse vs Duty-Paid Storage",
     h1: "Bonded Warehousing in the UK: Bonded Storage or Duty-Paid Storage?",
     lead:

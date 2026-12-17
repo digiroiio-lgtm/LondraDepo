@@ -2,7 +2,7 @@
 
 > UK warehousing, pallet storage, container unloading, ecommerce fulfilment, Amazon FBA prep and UK distribution from Rayleigh, Essex, near London, for Turkish and international businesses. Operated by Arca Trade Group Ltd. Turkish site at /, English at /en, Polish at /pl, German at /de, French at /fr, Italian at /it.
 
-Last updated: 2026-12-16. 329 pages. Full text with every page's summary and FAQs: https://www.londradepo.com/llms-full.txt
+Last updated: 2026-12-17. 329 pages. Full text with every page's summary and FAQs: https://www.londradepo.com/llms-full.txt
 
 ## Key facts
 
@@ -79,17 +79,17 @@ Last updated: 2026-12-16. 329 pages. Full text with every page's summary and FAQ
 - [UK Warehousing and Distribution: How It Works](https://www.londradepo.com/en/blog/uk-warehousing-guide): UK warehousing and logistics for overseas sellers: what warehousing services include, who needs them, how it works step by step and how to choose a partner.
 - [UK Fulfilment Services Explained: How It Works](https://www.londradepo.com/en/blog/what-is-uk-fulfilment): What UK fulfilment services and fulfilment centres do, why sellers fulfil from a UK warehouse, how a 3PL differs from Amazon FBA and which products suit it.
 - [Amazon Prep UK: A Step-by-Step Guide](https://www.londradepo.com/en/blog/amazon-prep-uk-guide): A step-by-step guide to Amazon FBA prep in the UK: why prep is needed, the seven stages from goods-in to check-in, FNSKU labelling and how prep is priced.
-- [What Is a UK Transit Warehouse (Cross-Dock)?](https://www.londradepo.com/en/blog/what-is-a-uk-transit-warehouse): What a UK transit warehouse or cross-dock is, how it differs from standard storage, how the process works and which businesses benefit from it.
+- [Cross-Dock and Transit Warehouses in the UK](https://www.londradepo.com/en/blog/what-is-a-uk-transit-warehouse): What a cross-dock or transit warehouse in the UK is, how it differs from standard warehousing, how goods move from inbound truck to delivery, and who uses it.
 - [UK Warehousing Prices 2026: A Full Cost Guide](https://www.londradepo.com/en/blog/uk-warehousing-prices-2026): How UK warehouse and fulfilment costs add up in 2026: pallet storage from £4.50 + VAT a week, pick and pack, packaging, carriage, goods-in and Amazon prep.
-- [UK Pallet Storage Costs 2026: Price per Pallet](https://www.londradepo.com/en/blog/uk-pallet-storage-costs): Pallet storage costs in the UK for 2026: from £4.50 + VAT per pallet per week, what changes the price, a 10-pallet worked example and ways to cut your bill.
+- [Pallet Storage UK 2026: Cost per Pallet per Week](https://www.londradepo.com/en/blog/uk-pallet-storage-costs): Pallet storage in the UK costs from £4.50 + VAT per pallet per week in 2026. What changes the price, a 10-pallet worked example and ways to cut your bill.
 - [Amazon FBA vs UK 3PL Fulfilment: Which Is Better?](https://www.londradepo.com/en/blog/amazon-fba-vs-uk-fulfilment): Amazon FBA versus independent UK 3PL fulfilment compared on cost, channels, packaging, control and Prime, plus when a hybrid model makes sense.
 - [How to Import Goods into the UK: A Practical Guide](https://www.londradepo.com/en/blog/uk-importing-guide): How to import goods into the UK: GB EORI, commodity codes, the UK Global Tariff, customs declarations, duty and import VAT, rules of origin and warehousing.
 - [How to Choose a UK 3PL: 12 Questions to Ask](https://www.londradepo.com/en/blog/how-to-choose-a-uk-3pl): Choosing a UK 3PL warehouse? 12 questions on location, pricing, stock visibility, channels, returns, minimums, contracts, insurance and customs support.
 - [UK Import Costs: Duty, VAT and Logistics](https://www.londradepo.com/en/blog/uk-import-costs): What it costs to import into the UK: freight, customs clearance, duty by commodity code, 20% import VAT, haulage, unloading and storage, with an example.
-- [Amazon FBA Prep Checklist for UK Sellers](https://www.londradepo.com/en/blog/amazon-fba-prep-checklist): Amazon FBA prep checklist for UK sellers: shipment plan, FNSKU labels, covering old barcodes, packaging, bundles, carton labels and delivery to Amazon UK.
+- [Amazon FBA Prep UK: Checklist for Sellers](https://www.londradepo.com/en/blog/amazon-fba-prep-checklist): Amazon FBA prep in the UK, step by step: shipment plan, FNSKU labels, covering old barcodes, packaging, bundles, carton labels and delivery to Amazon.
 - [Amazon Private Label vs Wholesale: UK Warehousing](https://www.londradepo.com/en/blog/amazon-private-label-wholesale-uk): How private label, wholesale and arbitrage Amazon sellers get stock into the UK, what a prep warehouse does for each, and how to plan storage and FBA batches.
 - [UK Import Documents: Invoice, Packing List, B/L](https://www.londradepo.com/en/blog/uk-import-documents): Documents to import goods into the UK: commercial invoice, packing list, bill of lading or air waybill and proof of origin, plus a free packing list template.
-- [Bonded Warehousing UK: Meaning and Duty-Paid Option](https://www.londradepo.com/en/blog/bonded-warehouse-vs-duty-paid-storage): What a bonded warehouse in the UK is, when duty and import VAT are suspended, and why duty-paid storage with postponed VAT is often simpler for importers.
+- [Bonded Warehouse UK: Bonded Storage vs Duty-Paid](https://www.londradepo.com/en/blog/bonded-warehouse-vs-duty-paid-storage): What a UK bonded warehouse is, how bonded storage suspends duty and import VAT, and why duty-paid storage with postponed VAT is often simpler for importers.
 - [Incoterms for UK Imports: EXW, FOB, CIF, DAP, DDP](https://www.londradepo.com/en/blog/incoterms-for-uk-imports): Incoterms 2020 explained for goods shipped to the UK: who pays freight, insurance, customs, duty and import VAT under EXW, FCA, FOB, CIF, DAP and DDP.
 - [UK Fulfilment Hidden Fees: 12 Charges to Check](https://www.londradepo.com/en/blog/uk-fulfilment-hidden-fees): Why is your 3PL invoice higher than the quote? 12 UK fulfilment charges to check: minimums, goods-in, storage, picking, packaging, returns and exit fees.
 

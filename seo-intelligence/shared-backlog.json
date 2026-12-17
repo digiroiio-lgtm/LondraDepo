@@ -4,7 +4,7 @@
    "id": "g-001",
    "task": "growth",
    "title": "Deepen /en/pallet-storage & /en/uk-warehousing-pricing (pos 65-75, 1.2k impr)",
-   "status": "recommended",
+   "status": "merged",
    "risk": "content-draft"
   },
   {
@@ -39,7 +39,7 @@
    "id": "c-004",
    "task": "competitive",
    "title": "Strengthen /en/uk-warehousing-pricing with published rate + calculator (with g-001)",
-   "status": "recommended",
+   "status": "done via PR #84",
    "risk": "content-draft"
   },
   {

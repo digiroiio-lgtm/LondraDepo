@@ -170,6 +170,23 @@
    ],
    "outcome": "NO MATERIAL CHANGE",
    "prs": []
+  },
+  {
+   "date": "2026-12-17",
+   "task": "growth (owner-directed)",
+   "model": "sonnet",
+   "subagents": [],
+   "sources": [
+    "GitHub",
+    "source page verification"
+   ],
+   "outcome": "merged #84, #91, #90 (benchmark verified, unverified prices removed); closed #25 as superseded",
+   "prs": [
+    "#84",
+    "#91",
+    "#90",
+    "#25 closed"
+   ]
   }
  ]
 }

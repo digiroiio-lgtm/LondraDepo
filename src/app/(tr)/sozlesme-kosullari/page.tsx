@@ -6,6 +6,7 @@ import StickyWhatsappCta from "@/components/StickyWhatsappCta";
 
 import { SITE_URL } from "@/lib/site";
 import { trAlternates } from "@/lib/i18n";
+import { ogLocale } from "@/lib/locales";
 const PAGE_URL = `${SITE_URL}/sozlesme-kosullari`;
 const LAST_UPDATED = "24 Kasım 2026";
 
@@ -15,6 +16,8 @@ export const metadata: Metadata = {
   description:
     "LondraDepo.com hizmet sözleşmesi koşulları. Hizmet kapsamı, ödeme koşulları, sorumluluk sınırlamaları ve uygulanacak hukuk hakkında bilgi.",
   alternates: trAlternates("/sozlesme-kosullari"),
+  openGraph: { title: "Sözleşme Koşulları | LondraDepo", description:
+    "LondraDepo.com hizmet sözleşmesi koşulları. Hizmet kapsamı, ödeme koşulları, sorumluluk sınırlamaları ve uygulanacak hukuk hakkında bilgi.", url: `${SITE_URL}/sozlesme-kosullari`, siteName: "LondraDepo.com", ...ogLocale("tr"), type: "website" },
   robots: { index: true, follow: true },
 };
 

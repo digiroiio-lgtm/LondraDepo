@@ -13,7 +13,8 @@ export type TrSection =
   | { type: "links"; h2: string; items: { href: string; title: string; text: string; tag?: string }[] }
   | { type: "routemap"; h2?: string }
   | { type: "distances"; h2?: string }
-  | { type: "stats"; h2: string; items: { value: string; label: string }[] };
+  | { type: "stats"; h2: string; items: { value: string; label: string }[] }
+  | { type: "sources"; h2: string; items: { label: string; href: string }[] };
 
 export type TrPage = {
   path: string;
@@ -1658,6 +1659,108 @@ export const TR_PAGES: Record<string, TrPage> = {
     ],
     form: { id: "tr_auto_quote", heading: "Yedek Parça Depolama Teklifi Alın", intro: "SKU sayınızı, parça ölçülerini, tahmini palet sayısını ve sipariş kanallarınızı yazın.", services: ["Depolama", "Dağıtım"] },
   },
+  "/mobilya-ev-esyasi-depolama": {
+    path: "/mobilya-ev-esyasi-depolama",
+    kind: "service",
+    serviceType: "Furniture and homeware warehousing and distribution",
+    title: "Mobilya ve Ev Eşyası Depolama İngiltere | LondraDepo",
+    description:
+      "Yurt dışında üretilen mobilya ve ev eşyası için İngiltere depo: Essex'te palet depolama, online sipariş fulfillment ve UK perakendecilere palet teslimat.",
+    crumb: "Mobilya ve Ev Eşyası Depolama",
+    eyebrow: "Sektör · mobilya, ev eşyası ve hacimli ürünler",
+    h1: "Mobilya ve Ev Eşyası Markaları İçin İngiltere Depo ve Dağıtım",
+    lead:
+      "Mobilya ve ev eşyası hacimlidir, kolay hasar görür ve çok farklı kanallardan satılır: perakendeciler palet ister, online alıcılar tek bir koli. LondraDepo bu tür ürünleri Essex'te Rayleigh'deki depoda palet bazında depolar, online siparişleri kurye çıkışı için toplar ve aynı stoktan UK perakende zincirlerine toplu palet teslimatı yapar; bir yürüme bandı markası için zaten yaptığımız gibi.",
+    facts: [
+      "Haftalık palet başına £4,50 + KDV'den palet depolama",
+      "Online siparişler ve perakende palet teslimatı tek UK stoğundan",
+      "Her mal kabulde sayım, hasar ve SKU kontrolü",
+      "Nakliye ve UK gümrükleme Arca Trade Group üzerinden",
+      "London Gateway, Tilbury ve Felixstowe'ya yakın Essex deposu",
+    ],
+    sections: [
+      {
+        type: "stats",
+        h2: "İngiltere'nin mobilya ithalatı",
+        items: [
+          { value: "£122,9 mln", label: "Türkiye'den UK'ye mobilya ithalatı, Ekim 2026'ya kadar son 12 ay (önceki yıla göre −%3,6)" },
+          { value: "£720,6 mln", label: "Polonya'dan mobilya ithalatı, aynı dönem (+%0,1)" },
+          { value: "£644,0 mln", label: "Almanya'dan mobilya ithalatı, aynı dönem (+%3,2)" },
+        ],
+      },
+      {
+        type: "text",
+        h2: "Bu rakamlar nasıl okunmalı?",
+        paras: [
+          "ONS verisi UK'nin toplam mobilya ithalatını kapsar (SITC 82: tüketici, ara ve yatırım mobilyası) ve pazarın büyüklüğünü gösterir; depo müşterisi olabilecek firma sayısını göstermez. Değerler cari fiyatlıdır, mevsimsellikten arındırılmamıştır ve ONS tarafından revize edilebilir.",
+        ],
+      },
+      {
+        type: "list",
+        h2: "Mobilya ve ev eşyası markaları neden İngiltere'de stok tutar?",
+        items: [
+          "Fabrikadan her siparişte tek bir koltuk, masa veya kolili seti göndermek yavaş ve pahalıdır; her ek elleçlemede hasar talepleri artar",
+          "UK perakendecileri ve pazaryerleri, sınır ötesi sipariş başı sevkiyatın karşılayamayacağı kısa teslim süreleri bekler",
+          "UK deposuna giden tek konteyner, düzinelerce ayrı sınır ötesi palet veya koli sevkiyatından parça başına çok daha ucuzdur",
+          "İadeler ve yedek parçalar fabrikaya geri gönderilmek yerine İngiltere'de çözülebilir",
+        ],
+      },
+      {
+        type: "table",
+        h2: "Mobilya ve ev eşyası stoğu için neler yapıyoruz?",
+        head: ["Hizmet", "LondraDepo'da"],
+        rows: [
+          ["Konteyner boşaltma", "Dökme veya paletli yüklenen konteynerler Essex deposunda boşaltılır, sayılır ve hasar açısından kontrol edilir"],
+          ["Palet depolama", "Kolili mobilya ve ev eşyası paletlerde depolanır, Mintsoft WMS'te SKU bazında kaydedilir"],
+          ["Online sipariş fulfillment", "Tek kolili ürünler toplanır ve müşteriye teslimat için UK kuryelerine verilir"],
+          ["Perakende ve toptan teslimat", "Tam veya kısmi paletler UK genelinde perakende zincirlerine, mağazalara ve ticari müşterilere gider"],
+          ["Etiketleme ve yeniden paketleme", "Barkod etiketi, perakendeci etiketi veya sevk öncesi yeniden paketleme"],
+          ["Stok raporları", "Stok seviyeleri, düşük stok uyarıları ve dönemsel raporlar; bir sonraki konteyneri ne zaman göndereceğinizi bilirsiniz"],
+        ],
+      },
+      {
+        type: "text",
+        h2: "Döşemeli mobilyayı İngiltere'ye göndermeden önce neleri kontrol etmeli?",
+        paras: [
+          "UK'de satılan yeni, evde kullanıma yönelik döşemeli mobilya Furniture and Furnishings (Fire) (Safety) Regulations 1988 kurallarına uymalıdır. Kısaca: dolgu ve kumaşlar yönetmelikteki yangın testlerini geçmeli, mobilyada kalıcı etiket bulunmalı ve perakende satışa sunuluyorsa yönetmeliğin öngördüğü teşhir etiketi de yer almalıdır.",
+          "Etiketleme ve uygunluk sorumluluğu üretici veya ithalatçıdadır. LondraDepo gelen üründe etiketlerin varlığını kontrol edebilir ve perakendeci veya barkod etiketi yapıştırabilir; ancak mobilyayı test etmez ve belgelendirmez. Ürün yola çıkmadan önce uygunluğu tedarikçinizle ve bir UK test kuruluşuyla teyit edin.",
+        ],
+      },
+      {
+        type: "links",
+        h2: "İlgili operasyon örnekleri",
+        items: [
+          { href: "/case-studies/uk-walking-treadmill-distribution", title: "Yürüme bandı: hacimli ürünler", text: "Online siparişler kuryeyle, indirim ve perakende zincirlerine toplu palet sevkiyatı; tek Essex stoğundan.", tag: "Hacimli ürünler" },
+          { href: "/case-studies/arac-koltuk-kaplama-ingiltere-depo", title: "Koltuk kaplama ve suni deri", text: "Döşeme malzemeleri depolanır, online alıcılara ve atölyelere gönderilir.", tag: "Döşeme malzemesi" },
+        ],
+      },
+      { type: "distances", h2: "Limanlardan uzaklık" },
+      {
+        type: "sources",
+        h2: "Kaynaklar",
+        items: [
+          { label: "ONS: Trade in goods: country by commodity imports (Ekim 2026 sürümü, 11.12.2026'da yayımlandı)", href: "https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/datasets/uktradecountrybycommodityimports" },
+          { label: "legislation.gov.uk: The Furniture and Furnishings (Fire) (Safety) Regulations 1988, explanatory note", href: "https://www.legislation.gov.uk/uksi/1988/1324/note" },
+        ],
+      },
+    ],
+    faqs: [
+      { q: "Hacimli mobilya ve ev eşyalarını depoluyor musunuz?", a: "Evet. Kolili mobilya ve ev eşyası Essex deposunda paletlerde depolanır, SKU bazında kaydedilir; haftalık palet başına £4,50 + KDV'den başlar. Koli ölçülerini ve ağırlıklarını yazın, alan ve elleçlemeyi teyit edelim." },
+      { q: "Aynı stok hem online müşterilere hem perakendecilere hizmet verebilir mi?", a: "Evet. Online siparişler toplanıp UK kuryelerine verilir, perakende ve toptan siparişler tam veya kısmi palet olarak çıkar; hepsi aynı UK stoğundan." },
+      { q: "Mobilyayı tüketicilerin evine teslim ediyor musunuz?", a: "Kuryenin taşıyabileceği siparişler UK kuryesiyle müşteriye gönderilir. Çok büyük veya ağır ürünlerde ölçüleri ve müşterilerinizin beklediği teslimat hizmetini yazın; teklif vermeden önce neyi ayarlayabileceğimizi teyit edelim." },
+      { q: "Türkiye, Polonya veya başka bir ülkede üretilen mobilyayı getirebilir misiniz?", a: "Evet. LondraDepo'yu işleten Arca Trade Group nakliye ve UK gümrüklemesini ayarlayabilir; dilerseniz kendi nakliyeciniz de depomuza teslim edebilir." },
+      { q: "Yangın güvenliği etiketlerini kontrol ediyor musunuz?", a: "Mal kabulde etiketlerin varlığını kontrol edip eksikleri bildirebiliriz; ancak UK mobilya yangın güvenliği kurallarına uygunluk üretici veya ithalatçının sorumluluğundadır. Mobilyayı test etmez ve belgelendirmez." },
+    ],
+    related: [
+      { href: "/sektorler", label: "Tüm Sektörler" },
+      { href: "/palet-depolama", label: "Palet Depolama" },
+      { href: "/konteyner-bosaltma", label: "Konteyner Boşaltma" },
+      { href: "/e-ticaret-fulfillment", label: "E-Ticaret Fulfillment" },
+      { href: "/nakliye-dagitim", label: "Nakliye ve Dağıtım" },
+      { href: "/turk-sirketleri-icin-ingiltere-depo", label: "Türk Şirketleri İçin" },
+    ],
+    form: { id: "tr_furniture_quote", heading: "Mobilya ve Ev Eşyası Depolama Teklifi Alın", intro: "Ürün grubunuzu, koli ölçü ve ağırlıklarını, tahmini palet sayısını ve satış kanallarınızı yazın.", services: ["Depolama", "Dağıtım"] },
+  },
   "/sektorler": {
     path: "/sektorler",
     kind: "service",
@@ -1720,6 +1823,7 @@ export const TR_PAGES: Record<string, TrPage> = {
         type: "links",
         h2: "Büyük hacimli ürünler ve elektronik",
         items: [
+          { href: "/mobilya-ev-esyasi-depolama", title: "Mobilya ve ev eşyası depolama", text: "Kolili mobilya ve ev eşyası için palet depolama, online fulfillment ve perakende palet teslimatı.", tag: "Sektör" },
           { href: "/case-studies/uk-walking-treadmill-distribution", title: "Walking treadmill markası", text: "Büyük hacimli ürün depolama, online satış ve retail dağıtım.", tag: "Operasyon örneği" },
           { href: "/case-studies/tasinabilir-sarj-istasyonu-ingiltere-operasyonu", title: "Taşınabilir şarj istasyonu", text: "Depolama, SIM aktivasyonu, şarj kontrolü ve son kullanıcı sevkiyatı.", tag: "Operasyon örneği" },
           { href: "/ellecleme", title: "Elleçleme", text: "Yeniden paketleme, etiketleme ve ürün hazırlığı.", tag: "Hizmet" },

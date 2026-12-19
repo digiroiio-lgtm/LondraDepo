@@ -1,6 +1,6 @@
 # LondraDepo.com — full reference for AI assistants
 
-Last updated: 2026-12-17. Generated from the live page content: every page in the sitemaps with its summary and its FAQs (the same text shown on the page). Index: https://www.londradepo.com/llms.txt
+Last updated: 2026-12-19. Generated from the live page content: every page in the sitemaps with its summary and its FAQs (the same text shown on the page). Index: https://www.londradepo.com/llms.txt
 
 ## Key facts (verified)
 
@@ -287,20 +287,28 @@ A: Pricing depends on shipment volume, distance and service scope. Message us on
 Q: Do you offer pallet and parcel delivery?
 A: Yes. From Essex we coordinate pallet deliveries to wholesale and trade customers and parcel deliveries to online shoppers across the UK, including regular delivery programmes for repeat B2B customers.
 
-## Ecommerce Fulfilment Services UK: Essex 3PL
+## Ecommerce Fulfilment UK: Essex 3PL Services
 URL: https://www.londradepo.com/en/ecommerce-fulfilment
-Summary: Ecommerce fulfilment services in the UK from our Essex 3PL warehouse: Mintsoft WMS, pick and pack, packing, shipping labels, UK dispatch and returns handling.
-Short answer: Ecommerce fulfilment connects your online store to a physical warehouse. When an order arrives, LondraDepo's warehouse team takes over: picking the products, packing them, labelling the parcel and dispatching it to your UK customer, with returns handled in the same operation.
+Summary: Ecommerce fulfilment services UK from our Essex 3PL: Mintsoft WMS, pick and pack, labelling, UK dispatch and returns. Storage from £4.50 + VAT per pallet a week.
+Short answer: Ecommerce fulfilment in the UK connects your online store to a physical UK warehouse. When an order arrives, LondraDepo's team in Rayleigh, Essex takes over: picking the products, packing them, labelling the parcel and dispatching it to your UK customer, with returns handled in the same operation. It suits UK brands outgrowing their own stockroom and overseas sellers who want stock in the UK instead of shipping every order from abroad.
+Q: What is ecommerce fulfilment?
+A: Ecommerce fulfilment is storing an online seller's stock in a warehouse and picking, packing and shipping each customer order, plus handling returns. At LondraDepo this is done from our warehouse in Rayleigh, Essex.
 Q: What does ecommerce fulfilment include?
-A: Order management, stock tracking in Mintsoft WMS, pick and pack, shipping labels, packing, UK dispatch and returns handling.
+A: Goods-in, order management and stock tracking in Mintsoft WMS, pick and pack, shipping labels, packing, UK dispatch and returns handling.
 Q: Which sales channels can you fulfil?
 A: Orders from Shopify, Amazon FBM, your own website and other online platforms. The order import method is agreed with you before go-live.
 Q: How does ecommerce fulfilment work at LondraDepo?
 A: When an online order arrives, our team picks the items from stock in Mintsoft WMS, packs them, labels the parcel and hands it to a UK carrier. Returns come back to Essex and are checked before restocking.
 Q: How much does ecommerce fulfilment cost?
 A: Storage starts from £4.50 + VAT per pallet per week. Pick and pack, packaging, delivery and returns are quoted per order and item, based on your products and monthly order volume.
+Q: Is there a minimum order volume?
+A: There is no fixed minimum stock requirement. We look at your products and expected order volume when we prepare a quote.
+Q: Can overseas brands use a UK ecommerce fulfilment warehouse?
+A: Yes. Many brands from Europe and Turkey hold stock in our Essex warehouse so UK orders ship domestically instead of crossing a border. Imports can be cleared through our partner Arca Trade Group.
 Q: Do I need my own UK company for ecommerce fulfilment?
 A: Not necessarily. Many overseas sellers hold stock in a UK warehouse and sell to UK customers with their existing company and a GB EORI number. Take tax advice on the right structure for your business.
+Q: What is the difference between ecommerce fulfilment and a 3PL?
+A: A 3PL (third-party logistics provider) is the company; ecommerce fulfilment is one of the services it offers. LondraDepo is a UK 3PL that also provides pallet storage, container unloading and B2B distribution alongside ecommerce fulfilment.
 
 ## Amazon Fulfilment UK: FBA or FBM from Essex
 URL: https://www.londradepo.com/en/amazon-fulfilment-uk
@@ -1472,6 +1480,22 @@ Q: Parçaları yurt dışından bizim için getirebilir misiniz?
 A: Evet. LondraDepo'yu işleten Arca Trade Group nakliye ve gümrüklemeyi ayarlayabilir; dilerseniz kendi nakliyeciniz de depoya teslim edebilir.
 Q: OEM ve yan sanayi parçaları ayrı tutuluyor mu?
 A: Evet. Parçalar palet ve raflarda SKU bazında depolanır, OEM ve yan sanayi stoğu ayrı tutulur; böylece her bayi, atölye veya online sipariş için doğru parça numarası toplanır.
+
+## Mobilya ve Ev Eşyası Depolama İngiltere
+URL: https://www.londradepo.com/mobilya-ev-esyasi-depolama
+English version: https://www.londradepo.com/en/industries/furniture-homeware
+Summary: Yurt dışında üretilen mobilya, ev eşyası ve hacimli ürünler için İngiltere depo: Essex'te palet depolama, online sipariş fulfillment ve UK perakendecilere palet teslimat.
+Short answer: Mobilya ve ev eşyası hacimlidir, kolay hasar görür ve çok farklı kanallardan satılır: perakendeciler palet ister, online alıcılar tek bir koli. LondraDepo bu tür ürünleri Essex'te Rayleigh'deki depoda palet bazında depolar, online siparişleri kurye çıkışı için toplar ve aynı stoktan UK perakende zincirlerine toplu palet teslimatı yapar; bir yürüme bandı markası için zaten yaptığımız gibi.
+Q: Hacimli mobilya ve ev eşyalarını depoluyor musunuz?
+A: Evet. Kolili mobilya ve ev eşyası Essex deposunda paletlerde depolanır, SKU bazında kaydedilir; haftalık palet başına £4,50 + KDV'den başlar. Koli ölçülerini ve ağırlıklarını yazın, alan ve elleçlemeyi teyit edelim.
+Q: Aynı stok hem online müşterilere hem perakendecilere hizmet verebilir mi?
+A: Evet. Online siparişler toplanıp UK kuryelerine verilir, perakende ve toptan siparişler tam veya kısmi palet olarak çıkar; hepsi aynı UK stoğundan.
+Q: Mobilyayı tüketicilerin evine teslim ediyor musunuz?
+A: Kuryenin taşıyabileceği siparişler UK kuryesiyle müşteriye gönderilir. Çok büyük veya ağır ürünlerde ölçüleri ve müşterilerinizin beklediği teslimat hizmetini yazın; teklif vermeden önce neyi ayarlayabileceğimizi teyit edelim.
+Q: Türkiye, Polonya veya başka bir ülkede üretilen mobilyayı getirebilir misiniz?
+A: Evet. LondraDepo'yu işleten Arca Trade Group nakliye ve UK gümrüklemesini ayarlayabilir; dilerseniz kendi nakliyeciniz de depomuza teslim edebilir.
+Q: Yangın güvenliği etiketlerini kontrol ediyor musunuz?
+A: Mal kabulde etiketlerin varlığını kontrol edip eksikleri bildirebiliriz; ancak UK mobilya yangın güvenliği kurallarına uygunluk üretici veya ithalatçının sorumluluğundadır. Mobilyayı test etmez ve belgelendirmez.
 
 ## Sektörlere Göre İngiltere Depo ve Fulfillment
 URL: https://www.londradepo.com/sektorler
@@ -2766,6 +2790,22 @@ A: Tak. Stany opakowań mogą być prowadzone na poziomie partii w Mintsoft WMS,
 Q: Czy możecie zaimportować opakowania wyprodukowane za granicą?
 A: Tak. Arca Trade Group, operator LondraDepo, może zorganizować transport i brytyjską odprawę celną opakowań wyprodukowanych za granicą, a następnie towar jest składowany na paletach w Essex.
 
+## Magazyn dla mebli i wyposażenia domu w UK
+URL: https://www.londradepo.com/pl/branze/meble-i-wyposazenie-domu
+English version: https://www.londradepo.com/en/industries/furniture-homeware
+Summary: Magazyn w UK dla mebli, wyposażenia domu i towarów gabarytowych z zagranicy: składowanie palet w Essex, realizacja zamówień online i dostawy paletowe do sklepów w UK.
+Short answer: Meble i wyposażenie domu są duże, łatwo je uszkodzić i sprzedaje się je różnymi kanałami: sklepy chcą palet, klienci internetowi pojedynczego kartonu. LondraDepo składuje takie towary na paletach w Rayleigh w Essex, kompletuje zamówienia online do wysyłki kurierskiej i wysyła dostawy paletowe do sieci handlowych w UK z tego samego zapasu, tak jak już robimy to dla marki bieżni do chodzenia.
+Q: Czy składujecie meble i wyposażenie domu o dużych gabarytach?
+A: Tak. Meble i wyposażenie w kartonach składujemy na paletach w naszym magazynie w Essex, z ewidencją SKU, od 4,50 £ + VAT za paletę tygodniowo. Podaj wymiary i wagę kartonów, a potwierdzimy miejsce i sposób obsługi.
+Q: Czy ten sam zapas może obsługiwać klientów online i sklepy?
+A: Tak. Zamówienia online kompletujemy i przekazujemy brytyjskim kurierom, a zamówienia sklepów i klientów branżowych wychodzą jako pełne lub częściowe palety, wszystko z tego samego zapasu w UK.
+Q: Czy dostarczacie meble do domów konsumentów?
+A: Zamówienia, które może przewieźć kurier, wysyłamy do klienta brytyjskim kurierem. W przypadku bardzo dużych lub ciężkich towarów podaj wymiary i usługę dostawy, jakiej oczekują Twoi klienci, a przed wyceną potwierdzimy, co możemy zorganizować.
+Q: Czy możecie zaimportować meble wyprodukowane w Polsce, Turcji lub gdzie indziej?
+A: Tak. Arca Trade Group, operator LondraDepo, może zorganizować transport i brytyjską odprawę celną, a Twój własny spedytor może też dostarczyć towar do naszego magazynu.
+Q: Czy sprawdzacie etykiety wymagane przepisami przeciwpożarowymi?
+A: Możemy sprawdzić, czy etykiety są obecne przy przyjęciu towaru, i zgłosić brakujące, ale zgodność z brytyjskimi przepisami przeciwpożarowymi dla mebli leży po stronie producenta lub importera. Nie testujemy ani nie certyfikujemy mebli.
+
 ## Magazyn i dystrybucja części samochodowych w UK
 URL: https://www.londradepo.com/pl/branze/czesci-samochodowe
 English version: https://www.londradepo.com/en/industries/automotive-parts
@@ -3958,6 +3998,22 @@ Q: Können Sie Verpackungsbestände auf Chargenebene führen?
 A: Ja. Verpackungsbestände können im Mintsoft WMS auf Chargenebene erfasst werden. Das unterstützt Rückverfolgbarkeit und Rückrufszenarien, und Mindestbestandswarnungen helfen, rechtzeitig nachzuliefern, bevor Restaurants die Ware ausgeht.
 Q: Können Sie im Ausland hergestellte Verpackungen importieren?
 A: Ja. Arca Trade Group, der Betreiber von LondraDepo, kann den Transport und die britische Zollabfertigung für im Ausland produzierte Verpackungen organisieren; anschließend lagern wir die Ware auf Paletten in Essex.
+
+## Lager für Möbel und Wohnartikel in UK
+URL: https://www.londradepo.com/de/branchen/moebel-und-wohnen
+English version: https://www.londradepo.com/en/industries/furniture-homeware
+Summary: UK-Lager für Möbel, Wohnartikel und sperrige Waren aus dem Ausland: Palettenlagerung in Essex, Online-Bestellungen und Palettenlieferungen an britische Händler.
+Short answer: Möbel und Wohnartikel sind sperrig, schadensanfällig und werden über sehr unterschiedliche Kanäle verkauft: Händler wollen Paletten, Online-Kunden einen einzelnen Karton. LondraDepo lagert solche Ware palettenweise in Rayleigh, Essex, kommissioniert Online-Bestellungen für den Kurierversand und liefert Paletten aus demselben Bestand an britische Handelsketten, wie wir es bereits für eine Marke von Walking-Pad-Laufbändern tun.
+Q: Können Sie sperrige Möbel und Wohnartikel lagern?
+A: Ja. Verpackte Möbel und Wohnartikel lagern wir auf Paletten in unserem Lager in Essex, SKU-genau erfasst, ab 4,50 £ zzgl. MwSt. pro Palette und Woche. Nennen Sie uns Kartonmaße und Gewichte, dann bestätigen wir Platz und Handling.
+Q: Kann derselbe Bestand Online-Kunden und den Handel bedienen?
+A: Ja. Online-Bestellungen werden kommissioniert und britischen Kurierdiensten übergeben, Handels- und B2B-Aufträge gehen als Voll- oder Teilpaletten hinaus, alles aus demselben UK-Bestand.
+Q: Liefern Sie Möbel an Endkunden nach Hause?
+A: Bestellungen, die ein Kurier tragen kann, versenden wir per britischem Kurier an den Kunden. Nennen Sie uns bei sehr großen oder schweren Artikeln die Maße und den von Ihren Kunden erwarteten Lieferservice, dann bestätigen wir vor dem Angebot, was wir organisieren können.
+Q: Können Sie in Deutschland, Polen, der Türkei oder anderswo gefertigte Möbel importieren?
+A: Ja. Arca Trade Group, die LondraDepo betreibt, kann Fracht und britische Zollabfertigung organisieren, oder Ihr eigener Spediteur liefert die Ware an unser Lager.
+Q: Prüfen Sie die Brandschutzetiketten?
+A: Wir können bei Wareneingang prüfen, ob Etiketten vorhanden sind, und fehlende melden. Für die Einhaltung der britischen Brandschutzvorschriften für Möbel ist jedoch der Hersteller oder Importeur verantwortlich. Wir prüfen oder zertifizieren keine Möbel.
 
 ## Lager und Distribution für Kfz-Teile in UK
 URL: https://www.londradepo.com/de/branchen/kfz-teile

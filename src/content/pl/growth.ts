@@ -143,6 +143,7 @@ export const plGrowth: EnPage[] = [
         h2: "Towary wielkogabarytowe i elektronika",
         intro: "Duże lub techniczne produkty, które wymagają miejsca, ostrożnej obsługi lub przygotowania przed wysyłką.",
         items: [
+          { href: "/pl/branze/meble-i-wyposazenie-domu", title: "Meble i wyposażenie domu", text: "Składowanie paletowe, realizacja zamówień online i dostawy paletowe do sklepów w UK.", tag: "Branża" },
           { href: "/pl/studia-przypadkow/dystrybucja-biezni-uk", title: "Marka bieżni do chodzenia", text: "Składowanie towarów gabarytowych, sprzedaż online i dystrybucja do sklepów w UK.", tag: "Studium przypadku" },
           { href: "/pl/studia-przypadkow/stacje-zasilania-uk", title: "Dostawca przenośnych stacji zasilania", text: "Składowanie, aktywacja kart SIM, kontrola naładowania i wysyłka do klientów końcowych.", tag: "Studium przypadku" },
           { href: "/pl/obsluga-ladunkow", title: "Obsługa ładunków", text: "Przepakowanie, ponowne etykietowanie i przygotowanie produktów w Essex.", tag: "Usługa" },
@@ -235,6 +236,103 @@ export const plGrowth: EnPage[] = [
     related: ["/pl/studia-przypadkow/dystrybucja-pudelek-na-pizze", "/pl/skladowanie-palet", "/pl/dystrybucja-uk", "/pl/import-do-wielkiej-brytanii"],
     cta: { h2: "Porozmawiajmy o składowaniu opakowań", text: "Opisz asortyment, szacowaną liczbę palet i rytm dostaw do Twoich klientów." },
     quote: { label: "Poproś o wycenę dystrybucji opakowań", service: "distribution" },
+  },
+  {
+    slug: "/pl/branze/meble-i-wyposazenie-domu",
+    parent: "/pl/branze",
+    kind: "service",
+    serviceType: "Magazynowanie i dystrybucja mebli i wyposażenia domu",
+    modified: "2026-12-19",
+    title: "Magazyn dla mebli i wyposażenia domu w UK",
+    description:
+      "Magazyn w UK dla mebli, wyposażenia domu i towarów gabarytowych z zagranicy: składowanie palet w Essex, realizacja zamówień online i dostawy paletowe do sklepów w UK.",
+    label: "Meble i wyposażenie domu",
+    eyebrow: "Branża · meble, wyposażenie domu i towary gabarytowe",
+    h1: "Magazyn i dystrybucja w UK dla marek meblowych i wyposażenia domu",
+    lead:
+      "Meble i wyposażenie domu są duże, łatwo je uszkodzić i sprzedaje się je różnymi kanałami: sklepy chcą palet, klienci internetowi pojedynczego kartonu. LondraDepo składuje takie towary na paletach w Rayleigh w Essex, kompletuje zamówienia online do wysyłki kurierskiej i wysyła dostawy paletowe do sieci handlowych w UK z tego samego zapasu, tak jak już robimy to dla marki bieżni do chodzenia.",
+    facts: [
+      "Składowanie na paletach od 4,50 £ + VAT za paletę tygodniowo",
+      "Zamówienia online i dostawy paletowe do sklepów z jednego zapasu w UK",
+      "Liczenie, kontrola uszkodzeń i weryfikacja SKU przy każdej dostawie",
+      "Transport i brytyjska odprawa celna przez Arca Trade Group",
+      "Magazyn w Essex w pobliżu London Gateway, Tilbury i Felixstowe",
+    ],
+    sections: [
+      {
+        type: "stats",
+        h2: "Import mebli do Wielkiej Brytanii",
+        items: [
+          { value: "720,6 mln £", label: "import mebli z Polski do UK, 12 miesięcy do października 2026 (+0,1% r/r)" },
+          { value: "644,0 mln £", label: "import mebli z Niemiec w tym samym okresie (+3,2% r/r)" },
+          { value: "122,9 mln £", label: "import mebli z Turcji w tym samym okresie (−3,6% r/r)" },
+        ],
+      },
+      {
+        type: "text",
+        h2: "Jak czytać te dane",
+        paras: [
+          "Dane ONS obejmują cały import mebli do UK (kategoria SITC 82: meble konsumenckie, pośrednie i inwestycyjne) i pokazują skalę rynku, a nie liczbę potencjalnych klientów magazynu. Są to wartości bieżące bez korekty sezonowej, które ONS może zrewidować.",
+        ],
+      },
+      {
+        type: "list",
+        h2: "Dlaczego marki meblowe i wyposażenia domu trzymają zapas w UK",
+        items: [
+          "Wysyłka jednej sofy, stołu lub kompletu w kartonie z fabryki przy każdym zamówieniu jest powolna i droga, a reklamacje z tytułu uszkodzeń rosną z każdą dodatkową obsługą",
+          "Brytyjscy detaliści i platformy sprzedażowe oczekują krótkich terminów dostaw, których nie da się dotrzymać przy wysyłce transgranicznej pod każde zamówienie",
+          "Jeden kontener do magazynu w UK kosztuje na sztukę znacznie mniej niż dziesiątki osobnych transgranicznych przesyłek paletowych lub paczek",
+          "Zwroty i części zamienne można obsłużyć w UK, bez odsyłania ich do fabryki",
+        ],
+      },
+      {
+        type: "cards",
+        h2: "Co robimy dla mebli i wyposażenia domu",
+        items: [
+          { title: "Rozładunek kontenerów", text: "Kontenery ładowane luzem lub na paletach rozładowujemy w magazynie w Essex, z liczeniem i kontrolą uszkodzeń." },
+          { title: "Składowanie paletowe", text: "Meble i wyposażenie w kartonach składowane na paletach, z ewidencją SKU w Mintsoft WMS." },
+          { title: "Realizacja zamówień online", text: "Pojedyncze kartony kompletujemy i przekazujemy brytyjskim kurierom do dostawy do klienta." },
+          { title: "Dostawy dla sklepów i klientów branżowych", text: "Pełne lub częściowe palety wysyłamy do sieci handlowych, sklepów i klientów B2B w całej Wielkiej Brytanii." },
+          { title: "Etykietowanie i przepakowanie", text: "Etykiety z kodami kreskowymi, etykiety sieci handlowych lub przepakowanie przed wysyłką." },
+          { title: "Raporty stanów", text: "Stany magazynowe, alerty niskiego stanu i raporty okresowe, abyś wiedział, kiedy wysłać kolejny kontener." },
+        ],
+      },
+      {
+        type: "text",
+        h2: "Co sprawdzić przed wysyłką mebli tapicerowanych do UK",
+        paras: [
+          "Nowe meble tapicerowane przeznaczone do użytku domowego, sprzedawane w UK, muszą spełniać wymogi Furniture and Furnishings (Fire) (Safety) Regulations 1988. W skrócie: wypełnienia i pokrycia muszą przejść testy ogniowe określone w przepisach, a meble muszą mieć trwałą etykietę oraz, gdy są oferowane w sprzedaży detalicznej, etykietę wystawową wymaganą przez przepisy.",
+          "Odpowiedzialność za etykietowanie i zgodność ponosi producent lub importer. LondraDepo może sprawdzić, czy etykiety są obecne na przyjmowanym towarze, i nakleić etykiety sieci handlowych lub kody kreskowe, ale nie testujemy ani nie certyfikujemy mebli. Zgodność potwierdź u dostawcy i w brytyjskim laboratorium badawczym, zanim towar wyruszy.",
+        ],
+      },
+      {
+        type: "links",
+        h2: "Powiązane studia przypadków",
+        items: [
+          { href: "/pl/studia-przypadkow/dystrybucja-biezni-uk", title: "Bieżnie do chodzenia: towary gabarytowe", text: "Zamówienia online kurierem i hurtowe dostawy paletowe do sieci handlowych z jednego zapasu w Essex.", tag: "Towary gabarytowe" },
+          { href: "/pl/studia-przypadkow/magazyn-pokrowcow-samochodowych", title: "Pokrowce i ekoskóra", text: "Materiały tapicerskie składowane i wysyłane do klientów online i warsztatów.", tag: "Materiały tapicerskie" },
+        ],
+      },
+      { type: "distances", h2: "Odległość od portów" },
+      {
+        type: "sources",
+        h2: "Źródła",
+        items: [
+          { label: "ONS: Trade in goods: country by commodity imports (wydanie z października 2026, publikacja 11.12.2026)", href: "https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/datasets/uktradecountrybycommodityimports" },
+          { label: "legislation.gov.uk: The Furniture and Furnishings (Fire) (Safety) Regulations 1988, explanatory note", href: "https://www.legislation.gov.uk/uksi/1988/1324/note" },
+        ],
+      },
+    ],
+    faqs: [
+      { q: "Czy składujecie meble i wyposażenie domu o dużych gabarytach?", a: "Tak. Meble i wyposażenie w kartonach składujemy na paletach w naszym magazynie w Essex, z ewidencją SKU, od 4,50 £ + VAT za paletę tygodniowo. Podaj wymiary i wagę kartonów, a potwierdzimy miejsce i sposób obsługi." },
+      { q: "Czy ten sam zapas może obsługiwać klientów online i sklepy?", a: "Tak. Zamówienia online kompletujemy i przekazujemy brytyjskim kurierom, a zamówienia sklepów i klientów branżowych wychodzą jako pełne lub częściowe palety, wszystko z tego samego zapasu w UK." },
+      { q: "Czy dostarczacie meble do domów konsumentów?", a: "Zamówienia, które może przewieźć kurier, wysyłamy do klienta brytyjskim kurierem. W przypadku bardzo dużych lub ciężkich towarów podaj wymiary i usługę dostawy, jakiej oczekują Twoi klienci, a przed wyceną potwierdzimy, co możemy zorganizować." },
+      { q: "Czy możecie zaimportować meble wyprodukowane w Polsce, Turcji lub gdzie indziej?", a: "Tak. Arca Trade Group, operator LondraDepo, może zorganizować transport i brytyjską odprawę celną, a Twój własny spedytor może też dostarczyć towar do naszego magazynu." },
+      { q: "Czy sprawdzacie etykiety wymagane przepisami przeciwpożarowymi?", a: "Możemy sprawdzić, czy etykiety są obecne przy przyjęciu towaru, i zgłosić brakujące, ale zgodność z brytyjskimi przepisami przeciwpożarowymi dla mebli leży po stronie producenta lub importera. Nie testujemy ani nie certyfikujemy mebli." },
+    ],
+    related: ["/pl/branze", "/pl/studia-przypadkow/dystrybucja-biezni-uk", "/pl/skladowanie-palet", "/pl/rozladunek-kontenerow", "/pl/logistyka-ecommerce-uk", "/pl/dystrybucja-uk", "/pl/wejscie-na-rynek-brytyjski"],
+    cta: { h2: "Porozmawiajmy o składowaniu mebli i wyposażenia domu", text: "Opisz asortyment, wymiary i wagę kartonów, szacowaną liczbę palet i kanały sprzedaży: online, sklepy lub oba." },
+    quote: { label: "Poproś o wycenę dla mebli i wyposażenia", service: "storage" },
   },
   {
     slug: "/pl/branze/czesci-samochodowe",

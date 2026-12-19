@@ -7,6 +7,7 @@ import StickyWhatsappCta from "@/components/StickyWhatsappCta";
 
 import { SITE_URL } from "@/lib/site";
 import { trAlternates } from "@/lib/i18n";
+import { ogLocale } from "@/lib/locales";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -14,6 +15,8 @@ export const metadata: Metadata = {
   description:
     "LondraDepo.com gizlilik politikası. Kişisel verilerinizin nasıl toplandığı, kullanıldığı, korunduğu ve UK GDPR kapsamındaki haklarınız hakkında bilgi.",
   alternates: trAlternates("/privacy-policy"),
+  openGraph: { title: "Gizlilik Politikası | LondraDepo", description:
+    "LondraDepo.com gizlilik politikası. Kişisel verilerinizin nasıl toplandığı, kullanıldığı, korunduğu ve UK GDPR kapsamındaki haklarınız hakkında bilgi.", url: `${SITE_URL}/privacy-policy`, siteName: "LondraDepo.com", ...ogLocale("tr"), type: "website" },
   robots: { index: true, follow: true },
 };
 

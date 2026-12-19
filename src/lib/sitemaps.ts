@@ -36,6 +36,7 @@ const TR: ReadonlyArray<readonly [string, Freq, number]> = [
   ["/felixstowe-liman-depo", "monthly", 0.8],
   ["/konteyner-bosaltma", "monthly", 0.8],
   ["/otomotiv-yedek-parca-depolama", "monthly", 0.8],
+  ["/mobilya-ev-esyasi-depolama", "monthly", 0.8],
   ["/sektorler", "monthly", 0.7],
   ["/teklif-al", "monthly", 0.8],
   ["/ingiltere-ithalat-lojistigi", "monthly", 0.9],

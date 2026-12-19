@@ -212,6 +212,7 @@ export const growthPages: EnPage[] = [
   },
   {
     slug: "/en/industries/furniture-homeware",
+    tr: "/mobilya-ev-esyasi-depolama",
     parent: "/en/industries",
     kind: "service",
     modified: "2026-12-05",

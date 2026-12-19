@@ -1665,7 +1665,7 @@ export const TR_PAGES: Record<string, TrPage> = {
     serviceType: "Furniture and homeware warehousing and distribution",
     title: "Mobilya ve Ev Eşyası Depolama İngiltere | LondraDepo",
     description:
-      "Yurt dışında üretilen mobilya, ev eşyası ve hacimli ürünler için İngiltere depo: Essex'te palet depolama, online sipariş fulfillment ve UK perakendecilere palet teslimat.",
+      "Yurt dışında üretilen mobilya ve ev eşyası için İngiltere depo: Essex'te palet depolama, online sipariş fulfillment ve UK perakendecilere palet teslimat.",
     crumb: "Mobilya ve Ev Eşyası Depolama",
     eyebrow: "Sektör · mobilya, ev eşyası ve hacimli ürünler",
     h1: "Mobilya ve Ev Eşyası Markaları İçin İngiltere Depo ve Dağıtım",

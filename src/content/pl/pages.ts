@@ -446,6 +446,23 @@ export const plPages: EnPage[] = [
         ],
       },
       {
+        type: "stats",
+        h2: "Polska w brytyjskim imporcie towarów",
+        items: [
+          { value: "15,1 mld £", label: "import towarów z Polski do UK, 12 miesięcy do października 2026" },
+          { value: "+4,9%", label: "zmiana wobec poprzednich 12 miesięcy" },
+          { value: "720,6 mln £", label: "w tym meble (+0,1% r/r)" },
+          { value: "258,9 mln £", label: "w tym wyroby z drewna i korka" },
+        ],
+      },
+      {
+        type: "text",
+        h2: "Jak czytać te dane",
+        paras: [
+          "To wartość całego importu z Polski do UK, a nie liczba firm, którym potrzebny jest magazyn. Pokazuje skalę wymiany handlowej, na której działają polscy producenci i eksporterzy. Dane ONS są podane w cenach bieżących, bez korekty sezonowej, i mogą zostać zrewidowane.",
+        ],
+      },
+      {
         type: "steps",
         h2: "Z Polski do klienta w UK",
         items: [
@@ -453,6 +470,13 @@ export const plPages: EnPage[] = [
           { title: "Odprawa", text: "Brytyjskie zgłoszenie celne składa Arca Trade Group lub Twoja agencja." },
           { title: "Magazyn", text: "Rozładunek, liczenie i składowanie w Essex." },
           { title: "Sprzedaż", text: "Zamówienia B2B i e-commerce realizowane z lokalnego zapasu." },
+        ],
+      },
+      {
+        type: "sources",
+        h2: "Źródło danych",
+        items: [
+          { label: "ONS: Trade in goods: country by commodity imports (wydanie z października 2026, publikacja 11.12.2026)", href: "https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/datasets/uktradecountrybycommodityimports" },
         ],
       },
     ],

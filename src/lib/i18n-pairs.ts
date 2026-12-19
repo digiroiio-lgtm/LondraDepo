@@ -57,7 +57,7 @@ export const PAGE_SETS: ReadonlyArray<PageSet> = [
   { tr: "/blog/ingiltere-palet-depolama-maliyetleri", en: "/en/blog/uk-pallet-storage-costs", pl: "/pl/blog/koszty-skladowania-palet-uk", de: "/de/blog/kosten-palettenlagerung-uk" },
   { tr: "/blog/amazon-fba-vs-uk-fulfillment", en: "/en/blog/amazon-fba-vs-uk-fulfilment", pl: "/pl/blog/amazon-fba-czy-fulfillment-uk", de: "/de/blog/amazon-fba-oder-uk-fulfillment" },
   { tr: "/blog", en: "/en/blog", pl: "/pl/blog", de: "/de/blog" },
-  { en: "/en/industries/furniture-homeware", it: "/it/settori/arredamento-e-casa" },
+  { tr: "/mobilya-ev-esyasi-depolama", en: "/en/industries/furniture-homeware", pl: "/pl/branze/meble-i-wyposazenie-domu", de: "/de/branchen/moebel-und-wohnen", it: "/it/settori/arredamento-e-casa" },
   { tr: "/privacy-policy", en: "/en/privacy-policy", pl: "/pl/polityka-prywatnosci", de: "/de/datenschutz", fr: "/fr/politique-de-confidentialite", it: "/it/privacy" },
   { tr: "/cookie-policy", en: "/en/cookie-policy", pl: "/pl/polityka-cookies", de: "/de/cookie-richtlinie", fr: "/fr/politique-de-cookies", it: "/it/cookie-policy" },
   { tr: "/sozlesme-kosullari", en: "/en/terms-and-conditions", pl: "/pl/regulamin", de: "/de/agb", fr: "/fr/conditions-generales", it: "/it/termini-e-condizioni" },

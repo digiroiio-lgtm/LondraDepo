@@ -680,6 +680,23 @@ export const dePages: EnPage[] = [
         ],
       },
       {
+        type: "stats",
+        h2: "Deutschland im britischen Warenimport",
+        items: [
+          { value: "77,1 Mrd. £", label: "Warenimporte aus Deutschland nach UK, 12 Monate bis Oktober 2026" },
+          { value: "+4,9 %", label: "Veränderung gegenüber den vorherigen 12 Monaten" },
+          { value: "11,6 Mrd. £", label: "davon Maschinen (mechanische Maschinen)" },
+          { value: "644,0 Mio. £", label: "davon Möbel (+3,2 % zum Vorjahr)" },
+        ],
+      },
+      {
+        type: "text",
+        h2: "So sind diese Zahlen zu lesen",
+        paras: [
+          "Die Zahlen zeigen den gesamten Import aus Deutschland nach UK, nicht die Zahl der Unternehmen, die ein Lager brauchen. Sie belegen die Größe des Handels, in dem deutsche Hersteller und Marken tätig sind. Die ONS-Daten sind in laufenden Preisen ohne Saisonbereinigung angegeben und können revidiert werden.",
+        ],
+      },
+      {
         type: "steps",
         h2: "Von Deutschland zum Kunden in UK",
         items: [
@@ -687,6 +704,13 @@ export const dePages: EnPage[] = [
           { title: "Zollabfertigung", text: "Die britische Zollanmeldung übernimmt Arca Trade Group oder Ihr eigener Zollagent." },
           { title: "Lager", text: "Entladung, Zählung und Einlagerung in Essex, erfasst im Mintsoft WMS." },
           { title: "Verkauf", text: "B2B- und E-Commerce-Aufträge werden aus dem lokalen Bestand abgewickelt." },
+        ],
+      },
+      {
+        type: "sources",
+        h2: "Datenquelle",
+        items: [
+          { label: "ONS: Trade in goods: country by commodity imports (Ausgabe Oktober 2026, veröffentlicht am 11.12.2026)", href: "https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/datasets/uktradecountrybycommodityimports" },
         ],
       },
     ],

@@ -24,15 +24,15 @@
   {
    "id": "c-002",
    "task": "competitive",
-   "title": "PL/DE equivalents for Polish and German exporters",
-   "status": "recommended",
+   "title": "RETRACTED 2026-12-19: PL/DE/FR exporter pages already exist",
+   "status": "retracted",
    "risk": "content-draft"
   },
   {
    "id": "c-003",
    "task": "competitive",
-   "title": "London Gateway / Tilbury container unloading + warehouse page (EN)",
-   "status": "recommended",
+   "title": "RETRACTED 2026-12-19: LG/Tilbury and Felixstowe pages already exist (EN/TR)",
+   "status": "retracted",
    "risk": "content-draft"
   },
   {
@@ -45,8 +45,8 @@
   {
    "id": "c-005",
    "task": "competitive",
-   "title": "Owner: allow hosts (ons.gov.uk, uktradeinfo.com, ec.europa.eu, assets.publishing.service.gov.uk, competitor domains) + Semrush access for next competitive run",
-   "status": "owner-action",
+   "title": "Hosts allowed 2026-12-05 (ONS, HMRC, Eurostat, competitors). Still open: Semrush API units exhausted; prep4fba.co.uk host; Blue30 page content truncated",
+   "status": "partly-done",
    "risk": "none"
   },
   {
@@ -76,7 +76,21 @@
    "title": "GA4: exclude vercel.com/preview referrals",
    "status": "owner-action",
    "risk": "analytics"
+  },
+  {
+   "id": "c-009",
+   "task": "competitive",
+   "title": "Watch furniture/homeware (PL £721m, DE £644m): add PL/DE versions of the EN furniture page only after 28-56d GSC evidence",
+   "status": "watch",
+   "risk": "content-draft"
+  },
+  {
+   "id": "c-010",
+   "task": "competitive",
+   "title": "Owner: top up Semrush API units (competitor keyword gap and backlink data unavailable)",
+   "status": "owner-action",
+   "risk": "none"
   }
  ],
- "updated_at": "2026-12-07"
+ "updated_at": "2026-12-19"
 }

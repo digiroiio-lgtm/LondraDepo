@@ -1,37 +1,38 @@
 {
- "updated": "2026-12-05",
- "method": "Weights: trade 20, industry mix 20, warehouse suitability 20, logistics/geography 15, search demand & competition 15, commercial accessibility 10. Components lacking data set to neutral 50 and flagged. PROVISIONAL ranking, not a forecast.",
- "confidence": "low",
+ "updated": "2026-12-19",
+ "method": "Weights: trade 20, industry mix 20, warehouse suitability 20, logistics/geography 15, search demand & competition 15, commercial accessibility 10. Components lacking data neutral 50 and flagged. Provisional ranking, not a forecast. 2026-12-19: ONS trade values added.",
+ "confidence": "low-medium",
  "scores": [
   {
    "country": "Turkey",
-   "score": 66,
-   "evidence": "GSC 28d: 352 impr, 16 clicks, pos 9.0 (best-performing market); TR site strongest; SERP competition thin (no dedicated TR-exporter UK warehouse found; ShipBob and directories only). Trade value not found.",
+   "score": 65,
+   "prev": 66,
+   "evidence": "GSC 27d (21 Nov-17 Dec): 1,006 impr, 32 clicks, pos 9.3 - the only market with page-1 positions; ONS imports £12.9bn (-5.8%), clothing £842m and textiles £546m are its strongest lines; competitors do not target Turkish exporters (site audit)",
    "gaps": [
-    "UK imports from TR not retrieved",
-    "industry mix unverified"
+    "industry mix vs warehouse fit unverified"
    ]
   },
   {
    "country": "Germany",
-   "score": 60,
-   "evidence": "Largest UK import source £76.6bn (12m to Sep 2026, +5.1%); GSC 504 impr, 3 clicks, pos 38; DE site exists; SERP for DE queries led by IHK/GTAI guidance (thin provider competition)",
+   "score": 61,
+   "prev": 60,
+   "evidence": "Largest source £77.1bn (+4.9%); machinery/vehicles dominate (poor pallet fit unverified), packaging/plastics ~£1.7bn; GSC 1,114 impr, 3 clicks, pos 37.6",
    "gaps": [
-    "product mix unverified"
+    "addressable share small"
    ]
   },
   {
    "country": "Poland",
-   "score": 55,
-   "evidence": "GSC 349 impr, 2 clicks, pos 36; PL site; customs-agency queries pos 5-38; SERP thin on sender-side providers. Trade value not found.",
-   "gaps": [
-    "UK imports from PL not retrieved"
-   ]
+   "score": 60,
+   "prev": 55,
+   "evidence": "£15.1bn (+4.9%); furniture £721m is the largest of the three markets; GSC 599 impr, 4 clicks, pos 35.6; PL page exists",
+   "gaps": []
   },
   {
    "country": "Netherlands",
-   "score": 52,
-   "evidence": "£55.6bn (+8.9%) strong, but transit/re-export heavy and no NL language/demand in GSC",
+   "score": 50,
+   "prev": 52,
+   "evidence": "DBT £55.6bn (+8.9%, 12m to Sep) but re-export heavy; no demand in GSC",
    "gaps": [
     "re-export share"
    ]
@@ -39,30 +40,53 @@
   {
    "country": "France",
    "score": 50,
-   "evidence": "£37.9bn (+7.6%); FR site wave 1 live since Dec 2026 (28-56d window)",
+   "prev": 50,
+   "evidence": "DBT £37.9bn (+7.6%); GSC 114 impr, 1 click, pos 23.9; FR site in 28-56d window",
+   "gaps": []
+  },
+  {
+   "country": "Hungary",
+   "score": 42,
+   "prev": null,
+   "evidence": "£4.8bn, +26.6% (largest rise, one source); no demand or pages",
    "gaps": [
-    "no GSC demand yet"
+    "verify growth; sector mix"
    ]
+  },
+  {
+   "country": "Czechia",
+   "score": 40,
+   "prev": null,
+   "evidence": "£6.3bn (+5.1%); no demand data",
+   "gaps": []
   },
   {
    "country": "Belgium",
    "score": 45,
-   "evidence": "£32.2bn (+3.7%); GSC 56 impr pos 13.5",
-   "gaps": [
-    "no BE-language page"
-   ]
+   "prev": 45,
+   "evidence": "DBT £32.2bn (+3.7%)",
+   "gaps": []
   },
   {
    "country": "Italy",
    "score": 38,
-   "evidence": "£23.4bn, -4.7%",
+   "prev": 38,
+   "evidence": "DBT £23.4bn (-4.7%); IT site live (wave 1)",
+   "gaps": []
+  },
+  {
+   "country": "Romania",
+   "score": 33,
+   "prev": null,
+   "evidence": "£3.9bn (-0.6%)",
+   "gaps": []
+  },
+  {
+   "country": "Slovakia",
+   "score": 30,
+   "prev": null,
+   "evidence": "£1.5bn (+4.0%)",
    "gaps": []
   }
- ],
- "unscored_no_data": [
-  "Czechia",
-  "Romania",
-  "Hungary",
-  "Slovakia"
  ]
 }

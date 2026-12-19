@@ -1,9 +1,42 @@
 {
- "updated": "2026-12-05",
- "status": "not scored - product-by-country trade data and competitor site evidence unavailable this run",
- "note": "Do not infer. Next run: retrieve HMRC commodity tables for TR/PL/DE and score packaging, furniture, homeware, textiles, consumer goods, e-commerce, industrial, automotive components.",
- "qualitative_signals": [
-  "GSC demand is dominated by 3PL/pallet-storage cost and Amazon FBA prep queries (UK searchers), not industry-specific queries",
-  "Amazon FBA prep UK: crowded directory layer (amzprep, Trustpilot, Fulfill.com)"
+ "updated": "2026-12-19",
+ "confidence": "low",
+ "method": "Indicative only. Trade-size proxy from ONS product lines (TR/PL/DE) plus existing site coverage; pallet suitability, contract value and competition not evidenced. Revisit when lead data (CRM) is available.",
+ "scores": [
+  {
+   "industry": "Furniture & homeware",
+   "score": 62,
+   "evidence": "PL furniture imports £721m, DE £644m, TR £123m (12m to Oct 2026); EN industry page live (PR #77, 5 Dec) - measure before new pages"
+  },
+  {
+   "industry": "Packaging & plastics",
+   "score": 58,
+   "evidence": "DE plastics+paper ~£2.7bn, PL ~£0.4bn, TR ~£0.5bn; existing food-packaging pages and pizza-box case study"
+  },
+  {
+   "industry": "E-commerce / fulfilment",
+   "score": 56,
+   "evidence": "Largest UK search demand (3PL/fulfilment queries, 20k+ UK impressions) but pos 40-60 and ShipBob/AMZ Prep dominate"
+  },
+  {
+   "industry": "Textiles & clothing",
+   "score": 52,
+   "evidence": "TR clothing £842m + fabrics £546m; hanging/boxed goods suitability and competition unverified"
+  },
+  {
+   "industry": "Automotive components",
+   "score": 50,
+   "evidence": "Road vehicles large but parts not isolated; page exists (EN/TR/PL/DE) + case study"
+  },
+  {
+   "industry": "Industrial / machinery",
+   "score": 40,
+   "evidence": "Large values (DE £11.6bn mech.) but project/heavy goods, low pallet fit assumed (unverified)"
+  },
+  {
+   "industry": "Household goods, other non-food",
+   "score": null,
+   "evidence": "not isolated in data"
+  }
  ]
 }

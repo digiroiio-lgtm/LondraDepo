@@ -1,41 +1,38 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-19",
  "gaps": [
   {
    "id": "c-001",
-   "gap": "Dedicated 'UK warehouse for Turkish exporters' landing/guide (EN + TR)",
-   "evidence": "SERP: no dedicated provider; TR is best GSC market (pos 9)",
-   "risk": "content-draft",
-   "priority": 1
+   "gap": "Strengthen existing EN page for Turkish exporters (already handled by growth PR #83); no new page",
+   "status": "covered"
   },
   {
    "id": "c-002",
-   "gap": "Same for Polish and German exporters (PL/DE)",
-   "evidence": "SERP led by gov/IHK/GTAI guidance and carriers; 349/504 impr",
-   "risk": "content-draft",
-   "priority": 2
+   "gap": "None: PL/DE/FR exporter pages exist. Possible: measure PL/DE positions (pos 35-38) before expanding",
+   "status": "retracted"
   },
   {
    "id": "c-003",
-   "gap": "London Gateway / Tilbury container unloading & warehouse page (EN)",
-   "evidence": "SERP dominated by DP World corporate; few warehouse operators; warehouse is 13 mi from LG (site fact)",
-   "risk": "content-draft",
-   "priority": 3
+   "gap": "None: LG/Tilbury and Felixstowe pages exist (EN/TR). Check their GSC positions in next growth run",
+   "status": "retracted"
   },
   {
-   "id": "c-004",
-   "gap": "Pallet storage cost transparency page already exists (/en/uk-warehousing-pricing); SERP cost guides conflict and lack authoritative prices - strengthen with published rate (£3.50+VAT/pallet/week, existing site fact) and calculator",
-   "evidence": "SERP + g-001 pos 65-75",
-   "risk": "content-draft",
-   "priority": 4
+   "id": "c-006",
+   "gap": "Furniture & homeware: Poland (£721m) and Germany (£644m) are the largest furniture import sources of the three; EN page exists (PR #77) - add PL/DE localisations only if EN page earns impressions in 28-56d window",
+   "status": "watch",
+   "evidence": "ONS 12m to Oct 2026"
   },
   {
-   "id": "c-005",
-   "gap": "3PL calculator / assessment tool (competitor AMZ Prep has one); LondraDepo already has CBM, storage cost, container planner tools",
-   "evidence": "competitor snippets",
-   "risk": "none",
-   "priority": 5
+   "id": "c-007",
+   "gap": "Published-price + calculator positioning: competitors hide prices (only AMZ Prep from-prices, USD); LondraDepo's £3.50+VAT/pallet/week is a differentiator - already in PR #84/#90",
+   "status": "covered"
+  },
+  {
+   "id": "c-008",
+   "gap": "Guides competitors lack: pallet storage and container-unloading how-tos in PL/DE/TR (their blogs cover 3PL selection and compliance)",
+   "status": "candidate-draft-pr (owner approval)"
   }
  ],
- "excluded": "No capability claims beyond verified site facts (not bonded, no Amazon partner status)"
+ "excluded": "No capability claims beyond verified site facts (not bonded, no Amazon partner status)",
+ "correction": "2026-12-19: c-002 and c-003 of 2026-12-05 were wrong - pages exist: PL /pl/magazyn-dla-polskich-firm, DE /de/lager-fuer-deutsche-unternehmen, FR /fr/entrepot-pour-entreprises-francaises, EN /en/london-gateway-tilbury-warehousing, /en/felixstowe-port-warehousing, TR /london-gateway-tilbury-depo. Lesson: check src/lib/i18n-pairs.ts and content slugs before proposing pages."
 }

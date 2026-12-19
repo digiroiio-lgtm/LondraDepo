@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05",
- "status": "partial",
+ "updated": "2026-12-19",
+ "status": "partial-improved",
  "imports_goods_gbp_bn": {
   "Germany": {
    "cy2025": 73.7,
@@ -52,6 +52,93 @@
   "teu": "not published by DfT in these tables"
  },
  "warehouse_distances_site_published": "SS6 7FY: London Gateway 13 mi/~20 min, Tilbury 16 mi/~20 min, Central London 37 mi, Felixstowe 62 mi/~1.25h",
- "regulatory": "UK-EU SPS agreement applies from 1 Mar 2028; BTOM unchanged until then (gov.uk 20 Nov 2026). CBAM/ETS2/customs: not verified",
- "reuse_rule": "reuse until new HMRC/ONS release (next ~mid-Jan 2027)"
+ "regulatory": "No EU-wide 2026 import-control notice found. Turkey-specific trade-remedy notices: glass containers (registration from 24 Mar 2026), rainbow trout CVD (6 Nov 2026) - not relevant to current services. SPS agreement from 1 Mar 2028 (earlier finding).",
+ "reuse_rule": "reuse until new HMRC/ONS release (next ~mid-Jan 2027)",
+ "imports_goods_ons_12m_nov2025_oct2026_gbp_m": {
+  "Germany": {
+   "v": 77127,
+   "yoy": "+4.9%"
+  },
+  "Poland": {
+   "v": 15116,
+   "yoy": "+4.9%"
+  },
+  "Turkey": {
+   "v": 12852,
+   "yoy": "-5.8%"
+  },
+  "Czechia": {
+   "v": 6252,
+   "yoy": "+5.1%"
+  },
+  "Hungary": {
+   "v": 4772,
+   "yoy": "+26.6% (single source)"
+  },
+  "Romania": {
+   "v": 3877,
+   "yoy": "-0.6%"
+  },
+  "Slovakia": {
+   "v": 1491,
+   "yoy": "+4.0%"
+  }
+ },
+ "imports_basis": "ONS Trade in goods: country by commodity imports, Oct 2026 edition, released 2026-12-11, NSA current prices; not reconciled with DBT figures (Germany DBT £76.6bn to Sep 2026)",
+ "product_lines_12m_to_oct2026_gbp_m": {
+  "Turkey": {
+   "clothing": 842,
+   "textile_fabrics": 546,
+   "furniture": 123,
+   "plastics_nonprimary": 257,
+   "paper_paperboard": 264,
+   "electrical_machinery": 1796,
+   "metal_manufactures": 1345,
+   "misc_manufactures": 1639
+  },
+  "Poland": {
+   "furniture": 721,
+   "wood_cork_manuf": 259,
+   "plastics_nonprimary": 205,
+   "paper_paperboard": 202,
+   "electrical_machinery": 2817,
+   "mechanical_machinery": 1255,
+   "metal_manufactures": 947,
+   "misc_manufactures": 1827
+  },
+  "Germany": {
+   "furniture": 644,
+   "plastics_primary": 961,
+   "plastics_nonprimary": 781,
+   "paper_paperboard": 971,
+   "mechanical_machinery": 11554,
+   "electrical_machinery": 7628,
+   "metal_manufactures": 4505
+  }
+ },
+ "product_notes": "SITC-style lines; overlapping; vehicle parts, household goods, packaging not isolated; imports are not all addressable customers",
+ "ports_dft_q3_2026": {
+  "Felixstowe": {
+   "tonnes_k": 5180.1,
+   "yoy": "-5.0%",
+   "units_k": 555.9,
+   "units_yoy": "+4.1%"
+  },
+  "London": {
+   "tonnes_k": 14186.2,
+   "yoy": "-3.4%",
+   "units_k": 698.1,
+   "units_yoy": "-0.1%"
+  },
+  "Dover": {
+   "tonnes_k": 4266.3,
+   "yoy": "-9.7%",
+   "units_k": 1195.4,
+   "units_yoy": "-8.0%"
+  },
+  "Tilbury": "no separate row (within London?, unconfirmed)",
+  "release": "DfT PORT0502, 2026-12-10, provisional",
+  "note": "supersedes earlier Q2 record-quarter snippet; London container group was 19.6 Mt in 2025 (+38%)"
+ },
+ "next_refresh": "HMRC/ONS Nov 2026 release ~mid-Jan 2027"
 }

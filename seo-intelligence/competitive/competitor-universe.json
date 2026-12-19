@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05",
- "coverage": "PARTIAL: search snippets only; all competitor domains failed DNS in session; Semrush call denied",
+ "updated": "2026-12-19",
+ "coverage": "IMPROVED: 6 of 8 priority sites read directly (hosts now allowed); Blue30 page content truncated; prep4fba.co.uk unreachable; Semrush has no API units left",
  "priority_set_this_run": [
   "blue30.co.uk",
   "amzprep.com",
@@ -103,6 +103,12 @@
   "Green Fulfilment",
   "Zunapro (appears in TR/PL/DE queries)"
  ],
- "changes_since_last": "first run - baseline only",
- "next_run": "re-run site-level audit once hosts are allowed"
+ "changes_since_last": "No competitor change detectable; first direct reads. Verified: AMZ Prep lists UK sites Southampton, Peterborough, Northampton, Heathrow, Wallasey (not Southend as snippet said); Uniserve HQ Upminster Essex (Tilbury per snippet earlier); Blue30 Rochford per snippet only; ShipBob UK page has no Turkey mention (Turkey pages exist elsewhere, 144-542 days old per snippet).",
+ "next_run": "re-run site-level audit once hosts are allowed",
+ "findings": [
+  "AMZ Prep: only competitor with published from-prices ($0.40/item, $1.00/order; USD) and calculators; ISO 9001, Trustpilot 4.6/Clutch 4.9; English only",
+  "Uniserve, ShipBob, Transmec, DP World: quote-only, no prices; English only (Transmec Italian only)",
+  "No audited competitor offers PL/DE/TR/FR pages or targets Turkish/Polish exporters entering the UK; LondraDepo already has 6 language versions - a verified differentiator",
+  "Competitor blogs: 3PL-selection/compliance topics; few pallet-storage or container-unloading guides"
+ ]
 }

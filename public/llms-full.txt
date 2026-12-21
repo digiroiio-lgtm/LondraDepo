@@ -1,6 +1,6 @@
 # LondraDepo.com — full reference for AI assistants
 
-Last updated: 2026-12-19. Generated from the live page content: every page in the sitemaps with its summary and its FAQs (the same text shown on the page). Index: https://www.londradepo.com/llms.txt
+Last updated: 2026-12-21. Generated from the live page content: every page in the sitemaps with its summary and its FAQs (the same text shown on the page). Index: https://www.londradepo.com/llms.txt
 
 ## Key facts (verified)
 
@@ -1484,7 +1484,7 @@ A: Evet. Parçalar palet ve raflarda SKU bazında depolanır, OEM ve yan sanayi 
 ## Mobilya ve Ev Eşyası Depolama İngiltere
 URL: https://www.londradepo.com/mobilya-ev-esyasi-depolama
 English version: https://www.londradepo.com/en/industries/furniture-homeware
-Summary: Yurt dışında üretilen mobilya, ev eşyası ve hacimli ürünler için İngiltere depo: Essex'te palet depolama, online sipariş fulfillment ve UK perakendecilere palet teslimat.
+Summary: Yurt dışında üretilen mobilya ve ev eşyası için İngiltere depo: Essex'te palet depolama, online sipariş fulfillment ve UK perakendecilere palet teslimat.
 Short answer: Mobilya ve ev eşyası hacimlidir, kolay hasar görür ve çok farklı kanallardan satılır: perakendeciler palet ister, online alıcılar tek bir koli. LondraDepo bu tür ürünleri Essex'te Rayleigh'deki depoda palet bazında depolar, online siparişleri kurye çıkışı için toplar ve aynı stoktan UK perakende zincirlerine toplu palet teslimatı yapar; bir yürüme bandı markası için zaten yaptığımız gibi.
 Q: Hacimli mobilya ve ev eşyalarını depoluyor musunuz?
 A: Evet. Kolili mobilya ve ev eşyası Essex deposunda paletlerde depolanır, SKU bazında kaydedilir; haftalık palet başına £4,50 + KDV'den başlar. Koli ölçülerini ve ağırlıklarını yazın, alan ve elleçlemeyi teyit edelim.
@@ -4692,7 +4692,7 @@ A: Oui. Les procédures s'appliquent aux livraisons depuis l'ensemble de l'UE, y
 Q: Puis-je écrire en français ?
 A: Oui, vous pouvez nous écrire en français ou en anglais. Notre équipe au Royaume-Uni travaille en anglais et en turc ; l'offre et les échanges suivants se font donc en anglais.
 
-## Entrepôt au Royaume-Uni près de Londres | Essex
+## Entrepôt logistique près de Londres, Royaume-Uni
 URL: https://www.londradepo.com/fr/entrepot-royaume-uni
 English version: https://www.londradepo.com/en/uk-warehousing
 Summary: Entrepôt au Royaume-Uni à Rayleigh, Essex : réception, stockage, Mintsoft WMS, préparation de commandes et distribution. Palettes dès 4,50 £ HT par semaine.
@@ -4848,7 +4848,7 @@ A: Oui. LondraDepo étiquette et emballe votre stock selon les exigences d'Amazo
 Q: Puis-je utiliser FBA et FBM en même temps ?
 A: Oui. Vous pouvez conserver une partie de votre stock chez LondraDepo pour le FBM et d'autres canaux, et envoyer des lots préparés vers Amazon FBA. Vous ne dépendez ainsi pas d'un seul modèle de fulfillment.
 
-## Calculateur CBM : cartons, palettes et conteneurs
+## Calcul CBM et volume d'une palette en m³
 URL: https://www.londradepo.com/fr/calculateur-cbm-palettes
 English version: https://www.londradepo.com/en/cbm-pallet-calculator
 Summary: Calculateur CBM gratuit : dimensions et cartons donnent le volume en m³, le poids, les palettes UK ou Euro et le remplissage d'un conteneur.

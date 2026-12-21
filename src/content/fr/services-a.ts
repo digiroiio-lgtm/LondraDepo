@@ -7,12 +7,12 @@ export const frServicesA: EnPage[] = [
     modified: "2026-12-02",
     kind: "service",
     serviceType: "Entreposage",
-    title: "Entrepôt au Royaume-Uni près de Londres | Essex",
+    title: "Entrepôt logistique près de Londres, Royaume-Uni",
     description:
       "Entrepôt au Royaume-Uni à Rayleigh, Essex : réception, stockage, Mintsoft WMS, préparation de commandes et distribution. Palettes dès 4,50 £ HT par semaine.",
     label: "Entrepôt Royaume-Uni",
     eyebrow: "Essex, près de Londres",
-    h1: "Entrepôt au Royaume-Uni : stockage et distribution",
+    h1: "Entrepôt logistique au Royaume-Uni, près de Londres",
     lead:
       "LondraDepo, exploité par Arca Trade Group, fournit un entrepôt au Royaume-Uni à Rayleigh, Essex, près de Londres. Les entreprises étrangères y font réceptionner leurs marchandises, les stockent sur palettes ou en cartons, suivent leurs stocks dans Mintsoft WMS, font préparer leurs commandes et distribuer dans tout le Royaume-Uni, sans louer de site ni recruter d'équipe sur place. Le stockage commence à 4,50 £ HT par palette et par semaine.",
     facts: [
@@ -25,7 +25,7 @@ export const frServicesA: EnPage[] = [
     sections: [
       {
         type: "cards",
-        h2: "Nos services d'entrepôt au Royaume-Uni",
+        h2: "Entrepôt logistique près de Londres : nos services",
         items: [
           { title: "Réception des marchandises", text: "Les livraisons sont comptées, contrôlées et enregistrées dans le système dès leur arrivée." },
           { title: "Stockage de palettes", text: "Stockage court ou long terme des marchandises palettisées, avec des niveaux de stock visibles à tout moment." },

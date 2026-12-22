@@ -135,6 +135,13 @@
    "score": 95,
    "urls": 330,
    "outcome": "healthy; no code change"
+  },
+  {
+   "date": "2026-12-22",
+   "commit": "cf2818a",
+   "score": 95,
+   "urls": 333,
+   "outcome": "healthy; OG image change (#98) verified; no code change"
   }
  ]
 }

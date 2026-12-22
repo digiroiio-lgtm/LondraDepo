@@ -18,5 +18,24 @@
   "AHK UK / GTAI guides (later)",
   "UK 3PL directories (genuine listings only)"
  ],
- "semrush_units_left": 1490
+ "semrush_units_left": 1490,
+ "experiments": [
+  {
+   "id": "a-003",
+   "pr": 90,
+   "page": "/en/blog/uk-pallet-storage-price-benchmark",
+   "merged": "2026-12-17",
+   "baseline": {
+    "impr": 0,
+    "authority_score": 2,
+    "referring_domains": 221
+   },
+   "kpis": [
+    "GSC impressions pallet storage cost queries",
+    "new genuine referring domains",
+    "AI referral landings"
+   ],
+   "window": "2027-01-14..2027-02-11"
+  }
+ ]
 }

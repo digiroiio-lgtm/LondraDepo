@@ -774,7 +774,7 @@ export const servicePages: EnPage[] = [
       { q: "How is distribution priced?", a: "Pricing depends on shipment volume, distance and service scope. Message us on WhatsApp for a bespoke quote." },
       { q: "Do you offer pallet and parcel delivery?", a: "Yes. From Essex we coordinate pallet deliveries to wholesale and trade customers and parcel deliveries to online shoppers across the UK, including regular delivery programmes for repeat B2B customers." },
     ],
-    related: ["/en/cargo-handling", "/en/uk-warehousing", "/en/essex-warehouse", "/en/industries/food-packaging", "/en/industries/automotive-parts", "/en/industries", "/en/call-off-stock-uk", "/en/bulk-shipping-uk-distribution"],
+    related: ["/en/cargo-handling", "/en/uk-warehousing", "/en/essex-warehouse", "/en/industries/food-packaging", "/en/industries/automotive-parts", "/en/industries", "/en/call-off-stock-uk", "/en/bulk-shipping-uk-distribution", "/en/blog/uk-pallet-delivery-costs"],
   },
   {
     slug: "/en/ecommerce-fulfilment",

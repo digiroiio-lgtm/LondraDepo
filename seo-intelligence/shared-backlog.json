@@ -90,6 +90,27 @@
    "title": "Owner: top up Semrush API units (competitor keyword gap and backlink data unavailable)",
    "status": "owner-action",
    "risk": "none"
+  },
+  {
+   "id": "a-005",
+   "task": "authority",
+   "title": "GSC-driven title/H1/H2/FAQ changes on 10 pages (draft #102, commit 1)",
+   "status": "draft PR #102 awaiting owner",
+   "risk": "content-draft"
+  },
+  {
+   "id": "a-006",
+   "task": "authority",
+   "title": "New guide /en/blog/uk-pallet-delivery-costs (draft #102, commit 2)",
+   "status": "draft PR #102 awaiting owner source check",
+   "risk": "content-draft"
+  },
+  {
+   "id": "a-007",
+   "task": "authority",
+   "title": "Bonded storage demand (~1.4k impr/28d, pos ~20): owner decision on bonded partnership; never claim bonded",
+   "status": "owner-decision",
+   "risk": "major"
   }
  ],
  "updated_at": "2026-12-19"

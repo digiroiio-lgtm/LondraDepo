@@ -1,1 +1,14 @@
-{"changes":[]}
+{
+ "changes": [
+  {
+   "date": "2026-12-22",
+   "pr": 101,
+   "type": "auto-merge low-risk",
+   "change": "TR layout Service schema url /shopify-fulfillment (301) -> /shopify-ingiltere-depo",
+   "evidence": "GSC 28d: 562 impr on redirecting URL",
+   "qa": "tsc, lint, build, seo:* pass",
+   "deploy": "Vercel success; prod home references new URL; smoke 200",
+   "merge_sha": "576e0a2"
+  }
+ ]
+}

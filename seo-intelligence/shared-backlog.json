@@ -95,14 +95,14 @@
    "id": "a-005",
    "task": "authority",
    "title": "GSC-driven title/H1/H2/FAQ changes on 10 pages (draft #102, commit 1)",
-   "status": "draft PR #102 awaiting owner",
+   "status": "merged by owner request 2026-12-22 (#102); live; measure 2027-01-19..2027-02-16",
    "risk": "content-draft"
   },
   {
    "id": "a-006",
    "task": "authority",
    "title": "New guide /en/blog/uk-pallet-delivery-costs (draft #102, commit 2)",
-   "status": "draft PR #102 awaiting owner source check",
+   "status": "merged by owner request 2026-12-22 (#102); live; measure 2027-01-19..2027-02-16",
    "risk": "content-draft"
   },
   {

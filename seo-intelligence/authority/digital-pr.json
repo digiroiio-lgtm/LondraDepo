@@ -36,6 +36,69 @@
     "AI referral landings"
    ],
    "window": "2027-01-14..2027-02-11"
+  },
+  {
+   "id": "a-005/a-006",
+   "pr": 102,
+   "merged": "2026-12-22",
+   "window": "2027-01-19..2027-02-16",
+   "baseline_source": "GSC export 28d (~22 Nov-19 Dec 2026)",
+   "baseline": {
+    "/en/blog/bonded-warehouse-vs-duty-paid-storage": {
+     "impr": 1623,
+     "pos": 18.5,
+     "clicks": 1
+    },
+    "/en/essex-warehouse": {
+     "impr": 388,
+     "pos": 20.0,
+     "clicks": 0
+    },
+    "/en/blog/uk-pallet-storage-costs": {
+     "impr": 2073,
+     "pos": 20.7,
+     "clicks": 2
+    },
+    "/en/container-unloading": {
+     "impr": 349,
+     "pos": 29.5,
+     "clicks": 2
+    },
+    "/en/blog/uk-warehousing-guide": {
+     "impr": 4201,
+     "pos": 45.5,
+     "clicks": 0
+    },
+    "/en/amazon-uk-fulfilment-centres": {
+     "impr": 424,
+     "pos": 8.7,
+     "clicks": 3
+    },
+    "/en/cbm-pallet-calculator": {
+     "impr": 153,
+     "pos": 10.4,
+     "clicks": 0
+    },
+    "/cbm-palet-hesaplama": {
+     "impr": 239,
+     "pos": 8.8,
+     "clicks": 2
+    },
+    "/blog/ingiltere-ithalat-maliyetleri": {
+     "impr": 162,
+     "pos": 5.2,
+     "clicks": 3
+    },
+    "/en/blog/uk-pallet-delivery-costs": {
+     "impr": 0,
+     "note": "new; target 'pallet delivery cost' 133 impr pos 36.5"
+    }
+   },
+   "kpis": [
+    "clicks/CTR per page",
+    "positions for named queries",
+    "quote/WhatsApp events from these landing pages"
+   ]
   }
  ]
 }

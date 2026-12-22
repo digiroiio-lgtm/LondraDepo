@@ -774,7 +774,7 @@ export const servicePages: EnPage[] = [
       { q: "How is distribution priced?", a: "Pricing depends on shipment volume, distance and service scope. Message us on WhatsApp for a bespoke quote." },
       { q: "Do you offer pallet and parcel delivery?", a: "Yes. From Essex we coordinate pallet deliveries to wholesale and trade customers and parcel deliveries to online shoppers across the UK, including regular delivery programmes for repeat B2B customers." },
     ],
-    related: ["/en/cargo-handling", "/en/uk-warehousing", "/en/essex-warehouse", "/en/industries/food-packaging", "/en/industries/automotive-parts", "/en/industries", "/en/call-off-stock-uk", "/en/bulk-shipping-uk-distribution"],
+    related: ["/en/cargo-handling", "/en/uk-warehousing", "/en/essex-warehouse", "/en/industries/food-packaging", "/en/industries/automotive-parts", "/en/industries", "/en/call-off-stock-uk", "/en/bulk-shipping-uk-distribution", "/en/blog/uk-pallet-delivery-costs"],
   },
   {
     slug: "/en/ecommerce-fulfilment",
@@ -920,11 +920,11 @@ export const servicePages: EnPage[] = [
     tr: "/essex-depo",
     kind: "service",
     serviceType: "Warehousing",
-    title: "Essex Warehouse near London – Rayleigh, SS6 7FY",
+    title: "3PL Warehouse in Essex: Storage & Fulfilment",
     description:
       "Our Essex warehouse in Rayleigh (SS6 7FY): about 40 minutes to east London, 20–30 minutes to Tilbury and London Gateway. Storage from £4.50 + VAT.",
     label: "Essex Warehouse",
-    h1: "Essex Warehouse near London",
+    h1: "Essex 3PL Warehouse near London: Storage, Fulfilment and Distribution",
     lead:
       "LondraDepo's warehouse is at Unit 19 Arterial Park, Arterial Road, Rayleigh, Essex SS6 7FY. It is about 40 minutes from east London via the A127, 20–30 minutes from the ports of Tilbury and London Gateway and about 62 miles (roughly 1¼ hours) by road from Felixstowe, with a loading ramp and wide gate suitable for container unloading and palletised deliveries.",
     facts: [
@@ -945,6 +945,14 @@ export const servicePages: EnPage[] = [
         ],
       },
       {
+        type: "text",
+        h2: "Warehousing and distribution from Essex",
+        paras: [
+          "Goods arrive by container from Felixstowe, London Gateway or Tilbury, or as pallets and part loads, and are counted, checked and booked into Mintsoft WMS on the day of delivery.",
+          "From the same warehouse, stock goes out as ecommerce orders, Amazon FBA shipments or pallet deliveries to UK retailers and wholesalers, so storage, fulfilment and distribution sit with one Essex 3PL instead of several providers.",
+        ],
+      },
+      {
         type: "cards",
         h2: "Services at the Essex warehouse",
         items: [
@@ -959,6 +967,7 @@ export const servicePages: EnPage[] = [
     ],
     faqs: [
       { q: "Where is the Essex warehouse?", a: "The LondraDepo warehouse is at Unit 19 Arterial Park, Arterial Road, Rayleigh, Essex SS6 7FY, with direct access to the A127 and M25. It serves businesses importing into the UK and selling across Great Britain." },
+      { q: "Is there a 3PL warehouse in Essex near London?", a: "Yes. LondraDepo is a third-party logistics (3PL) warehouse at Unit 19 Arterial Park, Rayleigh, Essex SS6 7FY, about 40 minutes from east London. It provides goods-in, pallet storage, pick and pack, ecommerce fulfilment, Amazon prep and UK distribution from one site." },
       { q: "How far is the Essex warehouse from London?", a: "The warehouse is about 37 miles by road from central London and around 40 minutes from east London via the A127. It is not inside London, but it is well placed to serve London and the South East." },
       { q: "Which ports are closest to the Essex warehouse?", a: "DP World London Gateway is about 13 miles by road and the Port of Tilbury about 16 miles, both around 20 minutes by car. The Port of Felixstowe is about 62 miles away." },
       { q: "Can the Essex warehouse receive full containers?", a: "Yes. The warehouse receives 20ft, 40ft and 40ft high-cube FCL containers as well as LCL and palletised part loads. Each delivery is counted, checked for visible damage and booked into Mintsoft WMS." },

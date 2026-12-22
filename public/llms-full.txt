@@ -1,6 +1,6 @@
 # LondraDepo.com — full reference for AI assistants
 
-Last updated: 2026-12-19. Generated from the live page content: every page in the sitemaps with its summary and its FAQs (the same text shown on the page). Index: https://www.londradepo.com/llms.txt
+Last updated: 2026-12-22. Generated from the live page content: every page in the sitemaps with its summary and its FAQs (the same text shown on the page). Index: https://www.londradepo.com/llms.txt
 
 ## Key facts (verified)
 
@@ -325,12 +325,14 @@ A: Yes. LondraDepo labels and packs your stock to Amazon's requirements in Essex
 Q: Can I use FBA and FBM at the same time?
 A: Yes. You can keep part of your stock at LondraDepo for FBM and other channels and send prepared batches into Amazon FBA, so you are not dependent on a single fulfilment model.
 
-## Essex Warehouse near London – Rayleigh, SS6 7FY
+## 3PL Warehouse in Essex: Storage & Fulfilment
 URL: https://www.londradepo.com/en/essex-warehouse
 Summary: Our Essex warehouse in Rayleigh (SS6 7FY): about 40 minutes to east London, 20–30 minutes to Tilbury and London Gateway. Storage from £4.50 + VAT.
 Short answer: LondraDepo's warehouse is at Unit 19 Arterial Park, Arterial Road, Rayleigh, Essex SS6 7FY. It is about 40 minutes from east London via the A127, 20–30 minutes from the ports of Tilbury and London Gateway and about 62 miles (roughly 1¼ hours) by road from Felixstowe, with a loading ramp and wide gate suitable for container unloading and palletised deliveries.
 Q: Where is the Essex warehouse?
 A: The LondraDepo warehouse is at Unit 19 Arterial Park, Arterial Road, Rayleigh, Essex SS6 7FY, with direct access to the A127 and M25. It serves businesses importing into the UK and selling across Great Britain.
+Q: Is there a 3PL warehouse in Essex near London?
+A: Yes. LondraDepo is a third-party logistics (3PL) warehouse at Unit 19 Arterial Park, Rayleigh, Essex SS6 7FY, about 40 minutes from east London. It provides goods-in, pallet storage, pick and pack, ecommerce fulfilment, Amazon prep and UK distribution from one site.
 Q: How far is the Essex warehouse from London?
 A: The warehouse is about 37 miles by road from central London and around 40 minutes from east London via the A127. It is not inside London, but it is well placed to serve London and the South East.
 Q: Which ports are closest to the Essex warehouse?
@@ -355,7 +357,7 @@ A: No, not by default. Using our warehouse or our group's customs service does n
 Q: Is your warehouse a bonded warehouse?
 A: No. LondraDepo is not an HMRC-authorised customs warehouse. Goods are stored after they have been cleared into free circulation.
 
-## Container Unloading in Essex – FCL & LCL Devanning
+## Container Unloading and Storage in Essex
 URL: https://www.londradepo.com/en/container-unloading
 Summary: Container unloading at our Essex warehouse: 20ft, 40ft and 40ft high-cube FCL and LCL, counting, damage checks, re-palletising, WMS booking and storage.
 Short answer: LondraDepo unloads FCL and LCL deliveries at Unit 19 Arterial Park, Rayleigh, Essex, including 20ft, 40ft and 40ft high-cube containers. Each delivery is counted, checked for visible damage, re-palletised or labelled where needed and booked into Mintsoft WMS, then stored or prepared for onward UK distribution.
@@ -457,6 +459,8 @@ Summary: Send one bulk shipment to the UK instead of hundreds of parcels. We cle
 Short answer: Instead of sending hundreds of separate international parcels from your own country, you ship the goods to the UK once, as one bulk consignment of pallets or cartons. The shipment is cleared into the UK, received and counted at LondraDepo in Rayleigh, Essex, then labelled and packed from your address file and handed to UK domestic carriers, or delivered as pallets to business recipients. You get a delivery report back, and any goods left over stay in stock from £4.50 + VAT per pallet per week, with no fixed minimum.
 Q: How is one bulk shipment different from posting parcels to the UK from abroad?
 A: With separate parcels, every item crosses the border on its own. With a bulk shipment, the goods travel once as pallets or cartons, are cleared in one go and are then delivered from our Essex warehouse.
+Q: How do I send parcels in bulk to the UK?
+A: Send the goods to the UK as one pallet or container shipment instead of individual parcels. After UK customs clearance, we count the stock, pack and label a parcel for each recipient on your address file and hand them to UK carriers, so you pay international freight once.
 Q: Can one bulk shipment serve both business and consumer recipients?
 A: Yes. From the same stock we can send parcels to consumers through UK domestic carriers and deliver pallets to business customers. Every despatch is recorded in Mintsoft WMS.
 Q: What format should the recipient address file be in?
@@ -647,7 +651,7 @@ A: LondraDepo has published case studies in food and FMCG, B2B packaging, automo
 Q: How do I get a quote for my sector?
 A: Use the quote form on this page with your product type, packaging, expected pallets or cartons, monthly orders and channels. The team replies by email with a proposal for storage, handling and delivery.
 
-## CBM Calculator: Cartons to Pallets and Containers
+## Free CBM Calculator: Pallets and Containers
 URL: https://www.londradepo.com/en/cbm-pallet-calculator
 Summary: Free CBM calculator: enter carton size and quantity to get cubic metres, weight, UK or Euro pallets and how much of a 20ft, 40ft or 40HC container you fill.
 Short answer: CBM (cubic metres) is length × width × height in metres, multiplied by the number of cartons; a 60 × 40 × 40 cm carton is 0.096 m³, so 100 of them make 9.6 m³. Enter your carton size, quantity and weight, and the calculator estimates the total volume, how many UK or Euro pallets the goods need at your maximum pallet height, the weight per pallet and the share of a 20ft, 40ft or 40ft high-cube container they fill. It also shows the weekly storage cost at LondraDepo's starting rate of £4.50 + VAT per pallet.
@@ -709,9 +713,9 @@ A: Yes. LondraDepo unloads loose-loaded (floor-loaded) and palletised 20ft, 40ft
 Q: How far is your warehouse from the container ports?
 A: LondraDepo's warehouse in Rayleigh, Essex is about 13 miles by road from DP World London Gateway, 16 miles from the Port of Tilbury and 62 miles from the Port of Felixstowe.
 
-## Amazon UK Fulfilment Centres: Codes and Distances
+## Amazon UK Fulfilment Centre Codes and Locations
 URL: https://www.londradepo.com/en/amazon-uk-fulfilment-centres
-Summary: Amazon UK fulfilment centre codes and locations, from LCY2 Tilbury and LCY1 London to MAN1, with distances from our Essex FBA prep warehouse.
+Summary: Amazon UK fulfilment centre codes in one table, from LCY2 Tilbury and LCY1 London to MAN1, with locations, road distances from Essex and FBA delivery rules.
 Short answer: Amazon runs fulfilment centres across the UK, each known by a code such as LCY2 (Tilbury, Essex), LCY1 (east London), LTN1 (Bedfordshire), BHX1 (Staffordshire) or MAN1 (Manchester Airport). You do not choose the centre: Amazon assigns it in your Seller Central shipment plan, sometimes splitting one plan across several sites.
 Q: What is the difference between an Amazon warehouse and a fulfilment centre?
 A: A fulfilment centre is Amazon's name for the warehouses that receive, store and ship FBA sellers' stock. Amazon's network also has other sites, such as sort centres and delivery stations, that do not take seller inventory, so ship FBA stock only to the centre named in your shipment plan.
@@ -743,7 +747,7 @@ A: Yes. The guides are written from experience running LondraDepo's warehouse in
 
 ## UK Warehousing and Distribution: How It Works
 URL: https://www.londradepo.com/en/blog/uk-warehousing-guide
-Summary: UK warehousing and logistics for overseas sellers: what warehousing services include, who needs them, how it works step by step and how to choose a partner.
+Summary: UK warehousing and distribution explained for overseas sellers: what each covers, who needs it, how it works step by step and how to choose a partner.
 Short answer: UK warehousing services store your goods securely once they arrive in the UK and prepare them for dispatch to customers or sales channels when needed; most providers combine warehousing and logistics (goods-in, storage, fulfilment and delivery) under one contract. Holding physical stock in the UK shortens delivery times, simplifies imports and supports sales on marketplaces such as Amazon and Etsy. This guide explains how it works and how to choose a partner.
 Q: What is warehousing and distribution?
 A: Warehousing and distribution means a provider receives your goods, stores them and then sends them on to customers, shops or marketplaces. In the UK this usually covers goods-in, pallet or carton storage, order picking and packing, and parcel or pallet delivery from the same warehouse.
@@ -830,6 +834,8 @@ Q: Is there a minimum number of pallets for UK storage?
 A: Minimum quantities and acceptance terms are confirmed at quotation stage, based on your products and operating needs.
 Q: How much do 10 pallets cost to store for a month?
 A: At LondraDepo, 10 standard pallets for 4 weeks start at £180 + VAT, or £216 including 20% VAT, based on the published rate of £4.50 + VAT per pallet per week.
+Q: How much do warehouses charge for storage?
+A: Most UK warehouses charge per pallet per week. Published UK cost indexes read in December 2026 put mid-market pallet storage at about £3 to £5 per pallet per week, about £1.50 for high-volume bulk space and up to about £6.50 for low volumes or short-term South East space. LondraDepo starts from £4.50 + VAT.
 Q: Is VAT charged on pallet storage?
 A: Yes. Prices are quoted excluding VAT, and VAT is added at the UK standard rate of 20%. VAT-registered businesses can usually reclaim it.
 
@@ -847,6 +853,21 @@ Q: What else should I budget for besides storage?
 A: Handling in and out, which one published index puts at £1.30 to £3.50 per pallet, plus pick and pack per order if you ship to consumers, packaging, delivery and any monthly minimum.
 Q: How was this benchmark compiled?
 A: We read two published UK cost indexes in December 2026, kept only weekly per-pallet prices in pounds with a named source and a link, and report them as published, without averaging.
+
+## UK Pallet Delivery Costs 2026: Published Prices
+URL: https://www.londradepo.com/en/blog/uk-pallet-delivery-costs
+Summary: How much it costs to ship a pallet in the UK: published prices from pallet network resellers by pallet size, speed and route, plus surcharges, collected December 2026.
+Short answer: Published starting prices for sending one pallet within mainland UK ran from £44.59 to £62.40 + VAT in December 2026, depending on pallet size, speed and the reseller. Route matters too: one broker's sample table shows a full 1,000 kg pallet from £60.98 + VAT between nearby English regions and £107.52 + VAT from the Scottish Central Belt to North West London. These are starting prices shown before a booking; your quote depends on postcodes, weight, access and extras such as a tail-lift or a failed delivery.
+Q: How much does it cost to ship a pallet in the UK?
+A: Published starting prices for one pallet within mainland UK ran from £44.59 to £62.40 + VAT in December 2026, depending on size and speed. Longer routes cost more: one broker's sample full-pallet price from the Scottish Central Belt to North West London was £107.52 + VAT.
+Q: Is a half pallet much cheaper than a full pallet?
+A: Usually only a little. One reseller shows a half pallet at £49.04 + VAT and a full pallet at £51.85 + VAT, and one broker's sample routes put the full pallet about £9 to £14 above the half pallet.
+Q: How long does UK pallet delivery take?
+A: Economy pallet services usually take 2–3 working days and premium services 1–2 working days. Timed next-day services, such as delivery by noon, cost more.
+Q: What extra charges apply to pallet delivery?
+A: Common extras are failed collections or deliveries, Highlands and islands surcharges, tail-lift or smaller vehicles, residential addresses, non-stackable pallets, waiting time and extra insurance. One national network's bookings through a UK reseller show a minimum £25.00 + VAT failed-visit charge.
+Q: Can LondraDepo deliver pallets from its warehouse?
+A: Yes. We store stock at our Essex warehouse and arrange pallet and parcel deliveries across the UK, quoted for your routes, volumes and delivery requirements.
 
 ## Amazon FBA vs UK 3PL Fulfilment: Which Is Better?
 URL: https://www.londradepo.com/en/blog/amazon-fba-vs-uk-fulfilment
@@ -890,6 +911,8 @@ Q: What is a 3PL warehouse?
 A: A 3PL (third-party logistics) warehouse stores your stock and handles goods-in, order picking, packing, delivery and returns for you, so you do not need your own warehouse or staff.
 Q: What should I send a 3PL to get an accurate quote?
 A: Your product type and sizes, number of SKUs, pallets or cartons in stock, monthly orders and average items per order, sales channels, expected return rate and delivery regions.
+Q: How do you find a good 3PL storage warehouse?
+A: Shortlist providers near your arrival port and customers, send each the same volumes, ask the 12 questions in this guide and compare the monthly total rather than the storage rate alone. Then visit the warehouse, check how stock is reported and ask for references from businesses like yours.
 Q: Is the cheapest storage rate the best deal?
 A: Not necessarily. Storage, goods-in, pick and pack, packaging, delivery and returns are usually priced separately, so compare the monthly total for your real volumes.
 Q: Should I visit a 3PL warehouse before choosing?
@@ -959,7 +982,7 @@ A: LondraDepo counts every delivery against the packing list when it arrives in 
 Q: Is there a free packing list template?
 A: Yes. LondraDepo offers a free packing list template as a CSV file with columns for carton number, SKU, units, dimensions, weights, pallet number and country of origin. It opens in Excel or Google Sheets, in English or Turkish.
 
-## Bonded Warehouse UK: Bonded Storage vs Duty-Paid
+## Bonded Warehouse UK: How Bonded Storage Works
 URL: https://www.londradepo.com/en/blog/bonded-warehouse-vs-duty-paid-storage
 Summary: What a UK bonded warehouse is, how bonded storage suspends duty and import VAT, and why duty-paid storage with postponed VAT is often simpler for importers.
 Short answer: A bonded warehouse, which HMRC calls a customs warehouse, is an HMRC-authorised site where imported goods can be stored with customs duty and import VAT suspended; the charges fall due only when the goods are released into free circulation in the UK, and goods re-exported from the warehouse may never pay them.
@@ -973,6 +996,10 @@ Q: Does LondraDepo offer bonded storage?
 A: No. LondraDepo in Rayleigh, Essex is a duty-paid warehouse: goods are cleared through UK customs before we store them. Arca Trade Group, which operates LondraDepo, can handle the import declaration and port collection.
 Q: Do I need a bonded warehouse to delay paying import VAT?
 A: Usually not. GOV.UK says VAT-registered importers in Great Britain can use postponed VAT accounting, declaring and recovering import VAT on the same VAT Return instead of paying it at the border, with no approval needed. A bonded warehouse is mainly about suspending duty.
+Q: How does a bonded warehouse work?
+A: Imported goods are declared into HMRC's customs warehousing procedure and stored in an HMRC-authorised warehouse with customs duty and import VAT suspended. The charges become due only when the goods are released into free circulation in the UK; goods re-exported from the warehouse may never pay them.
+Q: Who approves bonded warehouses in the UK?
+A: HMRC. A bonded or customs warehouse must be run by a warehousekeeper that HMRC has authorised and supervises, under conditions on record keeping and how goods are stored and handled. LondraDepo is a duty-paid warehouse and does not hold this authorisation.
 Q: When is a bonded warehouse worth it?
 A: A bonded warehouse is worth considering for goods with high duty rates, excise goods such as alcohol, stock stored for many months before sale, or goods that may be re-exported. For stock sold in the UK soon after arrival, duty-paid storage is usually simpler.
 
@@ -1484,7 +1511,7 @@ A: Evet. Parçalar palet ve raflarda SKU bazında depolanır, OEM ve yan sanayi 
 ## Mobilya ve Ev Eşyası Depolama İngiltere
 URL: https://www.londradepo.com/mobilya-ev-esyasi-depolama
 English version: https://www.londradepo.com/en/industries/furniture-homeware
-Summary: Yurt dışında üretilen mobilya, ev eşyası ve hacimli ürünler için İngiltere depo: Essex'te palet depolama, online sipariş fulfillment ve UK perakendecilere palet teslimat.
+Summary: Yurt dışında üretilen mobilya ve ev eşyası için İngiltere depo: Essex'te palet depolama, online sipariş fulfillment ve UK perakendecilere palet teslimat.
 Short answer: Mobilya ve ev eşyası hacimlidir, kolay hasar görür ve çok farklı kanallardan satılır: perakendeciler palet ister, online alıcılar tek bir koli. LondraDepo bu tür ürünleri Essex'te Rayleigh'deki depoda palet bazında depolar, online siparişleri kurye çıkışı için toplar ve aynı stoktan UK perakende zincirlerine toplu palet teslimatı yapar; bir yürüme bandı markası için zaten yaptığımız gibi.
 Q: Hacimli mobilya ve ev eşyalarını depoluyor musunuz?
 A: Evet. Kolili mobilya ve ev eşyası Essex deposunda paletlerde depolanır, SKU bazında kaydedilir; haftalık palet başına £4,50 + KDV'den başlar. Koli ölçülerini ve ağırlıklarını yazın, alan ve elleçlemeyi teyit edelim.
@@ -1849,7 +1876,7 @@ A: Genel kural olarak tek katlı yüklemede 20ft konteynerin tabanına yaklaşı
 Q: Planlayıcıdaki tarihler kesin mi?
 A: Hayır. Planlayıcı ETA'dan geriye doğru önerilen son tarihleri verir. Gemi varışı, liman tahliyesi ve gümrük kontrolleri değişebileceği için varıştan sonraki adımlar konteyner tahliye edildikten sonra olacak şekilde gösterilir.
 
-## CBM Hesaplama: Koliden Palete ve Konteynere
+## Ücretsiz CBM Hesaplama: Koli, Palet ve Konteyner
 URL: https://www.londradepo.com/cbm-palet-hesaplama
 English version: https://www.londradepo.com/en/cbm-pallet-calculator
 Summary: Ücretsiz CBM hesaplama: koli ölçüsü ve adedini girin; metreküp, ağırlık, UK veya Euro palet sayısı ve 20ft, 40ft, 40HC konteyner doluluğunu görün.
@@ -2063,7 +2090,7 @@ A: Mümkünse evet. Ziyaret veya görüntülü tur raf düzenini, temizliği ve 
 Q: 3PL ile hangi sözleşme şartlarını kontrol etmeliyim?
 A: Sözleşme süresini, fesih bildirim süresini ve ayrılırken stoğun nasıl teslim edileceğini, ayrıca aylık minimum ücret olup olmadığını ve ürünleriniz için hangi sigortanın geçerli olduğunu kontrol edin.
 
-## İngiltere İthalat Maliyetleri: Vergi, KDV, Lojistik
+## İngiltere İthalat Maliyetleri 2026: Vergi, KDV, Örnek Hesap
 URL: https://www.londradepo.com/blog/ingiltere-ithalat-maliyetleri
 English version: https://www.londradepo.com/en/blog/uk-import-costs
 Summary: İngiltere'ye ithalat maliyeti: nakliye, gümrükleme, gümrük vergisi, %20 ithalat KDV'si, taşıma, boşaltma, depolama ve fulfillment; örnek hesapla.
@@ -2793,7 +2820,7 @@ A: Tak. Arca Trade Group, operator LondraDepo, może zorganizować transport i b
 ## Magazyn dla mebli i wyposażenia domu w UK
 URL: https://www.londradepo.com/pl/branze/meble-i-wyposazenie-domu
 English version: https://www.londradepo.com/en/industries/furniture-homeware
-Summary: Magazyn w UK dla mebli, wyposażenia domu i towarów gabarytowych z zagranicy: składowanie palet w Essex, realizacja zamówień online i dostawy paletowe do sklepów w UK.
+Summary: Magazyn w UK dla mebli, wyposażenia domu i towarów gabarytowych: składowanie palet w Essex, zamówienia online i dostawy paletowe do sklepów w UK.
 Short answer: Meble i wyposażenie domu są duże, łatwo je uszkodzić i sprzedaje się je różnymi kanałami: sklepy chcą palet, klienci internetowi pojedynczego kartonu. LondraDepo składuje takie towary na paletach w Rayleigh w Essex, kompletuje zamówienia online do wysyłki kurierskiej i wysyła dostawy paletowe do sieci handlowych w UK z tego samego zapasu, tak jak już robimy to dla marki bieżni do chodzenia.
 Q: Czy składujecie meble i wyposażenie domu o dużych gabarytach?
 A: Tak. Meble i wyposażenie w kartonach składujemy na paletach w naszym magazynie w Essex, z ewidencją SKU, od 4,50 £ + VAT za paletę tygodniowo. Podaj wymiary i wagę kartonów, a potwierdzimy miejsce i sposób obsługi.

@@ -128,7 +128,7 @@ const jsonLd = {
       serviceType: "Shopify Fulfillment",
       description: "Shopify üzerinden satış yapan işletmeler için UK fulfillment. LondraDepo, Shopify'ın resmi partneri değildir.",
       areaServed: { "@type": "Country", name: "United Kingdom" },
-      url: `${SITE_URL}/shopify-fulfillment`,
+      url: `${SITE_URL}/shopify-ingiltere-depo`,
     },
     {
       "@type": "Service",

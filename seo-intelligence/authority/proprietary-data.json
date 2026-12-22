@@ -20,6 +20,19 @@
    "name": "Warehousing Cost Index / Demand by Country",
    "readiness": "not ready - no aggregated CRM data",
    "priority": 4
+  },
+  {
+   "name": "UK Pallet Delivery Costs guide",
+   "status": "draft PR #102; names removed from page at owner request 2026-12-22",
+   "sources_unnamed_on_page": [
+    "https://www.pallet2ship.co.uk/pallet-delivery-UK",
+    "https://uk.interparcel.com/couriers/palletways/economy",
+    "https://uk.interparcel.com/couriers/palletways/premium",
+    "https://uk.interparcel.com/couriers/palletways/surcharges",
+    "https://parcelbroker.co.uk/pallet-delivery"
+   ],
+   "collected": "2026-12-22",
+   "recheck": "quarterly"
   }
  ],
  "rule": "no customer identities, confidential prices or operational security data"

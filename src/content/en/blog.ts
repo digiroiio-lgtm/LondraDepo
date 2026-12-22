@@ -13,9 +13,9 @@ export const blogPages: EnPage[] = [
     article: { ...DATE, readMins: 6, section: "Warehousing" },
     title: "UK Warehousing and Distribution: How It Works",
     description:
-      "UK warehousing and logistics for overseas sellers: what warehousing services include, who needs them, how it works step by step and how to choose a partner.",
+      "UK warehousing and distribution explained for overseas sellers: what each covers, who needs it, how it works step by step and how to choose a partner.",
     label: "UK Warehousing Guide",
-    h1: "UK Warehousing Services: A Complete Guide for Overseas Sellers",
+    h1: "UK Warehousing and Distribution: How It Works for Overseas Sellers",
     lead:
       "UK warehousing services store your goods securely once they arrive in the UK and prepare them for dispatch to customers or sales channels when needed; most providers combine warehousing and logistics (goods-in, storage, fulfilment and delivery) under one contract. Holding physical stock in the UK shortens delivery times, simplifies imports and supports sales on marketplaces such as Amazon and Etsy. This guide explains how it works and how to choose a partner.",
     sections: [
@@ -28,6 +28,14 @@ export const blogPages: EnPage[] = [
           "Importers selling to UK wholesale or retail customers",
           "Manufacturers in food, textiles, home and electronics",
           "SMEs that want to test the UK market",
+        ],
+      },
+      {
+        type: "text",
+        h2: "Warehousing vs distribution: what is the difference?",
+        paras: [
+          "Warehousing is everything that happens to stock inside the building: receiving goods, counting and booking them into stock, storing them on pallets or shelving and preparing orders.",
+          "Distribution is moving the goods out again: parcel delivery to consumers, pallet delivery to shops and wholesalers, collections and transfers between warehouses. Most UK providers sell both together, so one partner holds the stock and ships it.",
         ],
       },
       {
@@ -359,6 +367,20 @@ export const blogPages: EnPage[] = [
         note: "Storage-only starting total: £180 + VAT, excluding other activities.",
       },
       {
+        type: "calculator",
+        h2: "Pallet storage cost calculator",
+        intro: "Enter your pallets and weeks to estimate the storage line at £4.50 + VAT per pallet per week.",
+      },
+      {
+        type: "links",
+        h2: "UK pallet storage prices compared",
+        intro: "How the £4.50 starting rate compares with rates that UK providers and cost indexes publish.",
+        items: [
+          { href: "/en/blog/uk-pallet-storage-price-benchmark", title: "UK Pallet Storage Price Benchmark 2026", text: "Published UK pallet storage rates by volume band, with sources and methodology.", tag: "Research" },
+          { href: "/en/uk-storage-cost-calculator", title: "UK Pallet Storage Cost Calculator", text: "Pallets × weeks at £4.50 + VAT, with VAT shown.", tag: "Tool" },
+        ],
+      },
+      {
         type: "list",
         h2: "How to optimise pallet storage costs",
         items: [
@@ -374,6 +396,7 @@ export const blogPages: EnPage[] = [
       { q: "What affects the price of pallet storage?", a: "Pallet size and weight, product type, storage period, access frequency, warehouse location and any extra services." },
       { q: "Is there a minimum number of pallets for UK storage?", a: "Minimum quantities and acceptance terms are confirmed at quotation stage, based on your products and operating needs." },
       { q: "How much do 10 pallets cost to store for a month?", a: "At LondraDepo, 10 standard pallets for 4 weeks start at £180 + VAT, or £216 including 20% VAT, based on the published rate of £4.50 + VAT per pallet per week." },
+      { q: "How much do warehouses charge for storage?", a: "Most UK warehouses charge per pallet per week. Published UK cost indexes read in December 2026 put mid-market pallet storage at about £3 to £5 per pallet per week, about £1.50 for high-volume bulk space and up to about £6.50 for low volumes or short-term South East space. LondraDepo starts from £4.50 + VAT." },
       { q: "Is VAT charged on pallet storage?", a: "Yes. Prices are quoted excluding VAT, and VAT is added at the UK standard rate of 20%. VAT-registered businesses can usually reclaim it." },
     ],
     related: ["/en/pallet-storage", "/en/uk-warehousing-pricing", "/en/blog/uk-pallet-storage-price-benchmark", "/en/blog/uk-warehousing-prices-2026", "/en/blog/what-is-a-uk-transit-warehouse"],
@@ -678,6 +701,7 @@ export const blogPages: EnPage[] = [
     faqs: [
       { q: "What is a 3PL warehouse?", a: "A 3PL (third-party logistics) warehouse stores your stock and handles goods-in, order picking, packing, delivery and returns for you, so you do not need your own warehouse or staff." },
       { q: "What should I send a 3PL to get an accurate quote?", a: "Your product type and sizes, number of SKUs, pallets or cartons in stock, monthly orders and average items per order, sales channels, expected return rate and delivery regions." },
+      { q: "How do you find a good 3PL storage warehouse?", a: "Shortlist providers near your arrival port and customers, send each the same volumes, ask the 12 questions in this guide and compare the monthly total rather than the storage rate alone. Then visit the warehouse, check how stock is reported and ask for references from businesses like yours." },
       { q: "Is the cheapest storage rate the best deal?", a: "Not necessarily. Storage, goods-in, pick and pack, packaging, delivery and returns are usually priced separately, so compare the monthly total for your real volumes." },
       { q: "Should I visit a 3PL warehouse before choosing?", a: "Yes, if you can. A visit or video walk-through shows racking, cleanliness and security, and lets you meet the team who will handle your stock day to day." },
       { q: "How do I move my stock if I switch 3PL?", a: "Check the notice period and stock release terms in your current contract, agree a release date, then arrange collection to the new warehouse, where every unit should be counted in before orders restart. LondraDepo organises the transfer for clients moving to Essex, quoted per move." },
@@ -996,11 +1020,11 @@ export const blogPages: EnPage[] = [
     kind: "article",
     parent: "/en/blog",
     article: { published: "2026-11-11", modified: "2026-11-11", readMins: 6, section: "Importing" },
-    title: "Bonded Warehouse UK: Bonded Storage vs Duty-Paid",
+    title: "Bonded Warehouse UK: How Bonded Storage Works",
     description:
       "What a UK bonded warehouse is, how bonded storage suspends duty and import VAT, and why duty-paid storage with postponed VAT is often simpler for importers.",
     label: "Bonded Warehouse vs Duty-Paid Storage",
-    h1: "Bonded Warehousing in the UK: Bonded Storage or Duty-Paid Storage?",
+    h1: "Bonded Warehouse UK: What It Is, How It Works and When You Need One",
     lead:
       "A bonded warehouse, which HMRC calls a customs warehouse, is an HMRC-authorised site where imported goods can be stored with customs duty and import VAT suspended; the charges fall due only when the goods are released into free circulation in the UK, and goods re-exported from the warehouse may never pay them. A duty-paid (cleared) warehouse such as LondraDepo stores goods after the import declaration, once duty and import VAT have been paid or accounted for. For VAT-registered importers, postponed VAT accounting already removes the import VAT cash outlay, so a bonded warehouse mainly pays off when duty is high or goods may leave the UK again.",
     facts: [
@@ -1030,6 +1054,16 @@ export const blogPages: EnPage[] = [
         paras: [
           "GOV.UK describes customs warehousing as a special procedure that lets importers store goods while duties and import VAT are suspended. From the warehouse, goods can be declared to another customs procedure, re-exported, or released into free circulation, at which point duty and VAT become due.",
           "There are two types. A public customs warehouse stores other people's goods; a private customs warehouse stores the operator's own goods. The person placing goods into the warehouse, the depositor, must be established in the UK and either declare the goods into the procedure or appoint an agent to do it.",
+        ],
+      },
+      {
+        type: "steps",
+        h2: "How a bonded warehouse works under HMRC rules",
+        items: [
+          { title: "HMRC authorises the warehouse", text: "A warehousekeeper applies to HMRC to run a public or private customs warehouse and must meet its conditions on records, treatment and storage of goods." },
+          { title: "Goods are declared into customs warehousing", text: "On arrival, the depositor, who must be established in the UK, or their agent declares the goods to the customs warehousing procedure instead of releasing them into free circulation." },
+          { title: "Duty and import VAT are suspended", text: "While the goods stay in the warehouse under HMRC supervision, customs duty and import VAT are not paid." },
+          { title: "Goods leave the warehouse", text: "Released into free circulation, the goods become liable to duty and import VAT. Re-exported or moved to another customs procedure, the charges are handled under that route instead." },
         ],
       },
       {
@@ -1067,6 +1101,8 @@ export const blogPages: EnPage[] = [
       { q: "Is a bonded warehouse the same as a customs warehouse?", a: "Yes, in UK usage. HMRC's term is customs warehousing, a special procedure run by warehousekeepers it authorises and supervises. Bonded warehouse is the common trade name for the same thing, also used for excise goods such as alcohol." },
       { q: "Does LondraDepo offer bonded storage?", a: "No. LondraDepo in Rayleigh, Essex is a duty-paid warehouse: goods are cleared through UK customs before we store them. Arca Trade Group, which operates LondraDepo, can handle the import declaration and port collection." },
       { q: "Do I need a bonded warehouse to delay paying import VAT?", a: "Usually not. GOV.UK says VAT-registered importers in Great Britain can use postponed VAT accounting, declaring and recovering import VAT on the same VAT Return instead of paying it at the border, with no approval needed. A bonded warehouse is mainly about suspending duty." },
+      { q: "How does a bonded warehouse work?", a: "Imported goods are declared into HMRC's customs warehousing procedure and stored in an HMRC-authorised warehouse with customs duty and import VAT suspended. The charges become due only when the goods are released into free circulation in the UK; goods re-exported from the warehouse may never pay them." },
+      { q: "Who approves bonded warehouses in the UK?", a: "HMRC. A bonded or customs warehouse must be run by a warehousekeeper that HMRC has authorised and supervises, under conditions on record keeping and how goods are stored and handled. LondraDepo is a duty-paid warehouse and does not hold this authorisation." },
       { q: "When is a bonded warehouse worth it?", a: "A bonded warehouse is worth considering for goods with high duty rates, excise goods such as alcohol, stock stored for many months before sale, or goods that may be re-exported. For stock sold in the UK soon after arrival, duty-paid storage is usually simpler." },
     ],
     related: ["/en/uk-customs-clearance", "/en/blog/uk-import-costs", "/en/blog/uk-importing-guide", "/en/uk-import-logistics", "/en/london-gateway-tilbury-warehousing", "/en/pallet-storage"],

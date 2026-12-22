@@ -82,12 +82,12 @@ export const growthPages: EnPage[] = [
     tr: "/konteyner-bosaltma",
     kind: "service",
     serviceType: "Container unloading",
-    title: "Container Unloading in Essex – FCL & LCL Devanning",
+    title: "Container Unloading and Storage in Essex",
     description:
       "Container unloading at our Essex warehouse: 20ft, 40ft and 40ft high-cube FCL and LCL, counting, damage checks, re-palletising, WMS booking and storage.",
     label: "Container Unloading",
     eyebrow: "Essex · near Tilbury, London Gateway and Felixstowe routes",
-    h1: "Container Unloading in Essex (FCL and LCL)",
+    h1: "Container Unloading and Storage in Essex (FCL and LCL)",
     lead:
       "LondraDepo unloads FCL and LCL deliveries at Unit 19 Arterial Park, Rayleigh, Essex, including 20ft, 40ft and 40ft high-cube containers. Each delivery is counted, checked for visible damage, re-palletised or labelled where needed and booked into Mintsoft WMS, then stored or prepared for onward UK distribution.",
     facts: [
@@ -690,6 +690,7 @@ export const growthPagesP2: EnPage[] = [
     ],
     faqs: [
       { q: "How is one bulk shipment different from posting parcels to the UK from abroad?", a: "With separate parcels, every item crosses the border on its own. With a bulk shipment, the goods travel once as pallets or cartons, are cleared in one go and are then delivered from our Essex warehouse." },
+      { q: "How do I send parcels in bulk to the UK?", a: "Send the goods to the UK as one pallet or container shipment instead of individual parcels. After UK customs clearance, we count the stock, pack and label a parcel for each recipient on your address file and hand them to UK carriers, so you pay international freight once." },
       { q: "Can one bulk shipment serve both business and consumer recipients?", a: "Yes. From the same stock we can send parcels to consumers through UK domestic carriers and deliver pallets to business customers. Every despatch is recorded in Mintsoft WMS." },
       { q: "What format should the recipient address file be in?", a: "A CSV or Excel file works best, with one line per recipient showing the name, full UK address and the quantity each recipient should receive. We check the file with you before labelling starts." },
       { q: "Who clears the bulk shipment through UK customs and pays import VAT?", a: "The UK importer of record clears the goods and accounts for import VAT and duty. That can be the manufacturer with a UK VAT registration, the UK buyer, or customs representation through Arca Trade Group, agreed before the first shipment." },
@@ -1434,7 +1435,7 @@ export const calculatorPages: EnPage[] = [
     kind: "service",
     serviceType: "CBM and pallet calculator",
     modified: "2026-11-11",
-    title: "CBM Calculator: Cartons to Pallets and Containers",
+    title: "Free CBM Calculator: Pallets and Containers",
     description:
       "Free CBM calculator: enter carton size and quantity to get cubic metres, weight, UK or Euro pallets and how much of a 20ft, 40ft or 40HC container you fill.",
     label: "CBM and Pallet Calculator",
@@ -1820,9 +1821,9 @@ export const portPages: EnPage[] = [
     kind: "service",
     serviceType: "Amazon FBA prep and delivery to Amazon UK fulfilment centres",
     modified: "2026-11-10",
-    title: "Amazon UK Fulfilment Centres: Codes and Distances",
+    title: "Amazon UK Fulfilment Centre Codes and Locations",
     description:
-      "Amazon UK fulfilment centre codes and locations, from LCY2 Tilbury and LCY1 London to MAN1, with distances from our Essex FBA prep warehouse.",
+      "Amazon UK fulfilment centre codes in one table, from LCY2 Tilbury and LCY1 London to MAN1, with locations, road distances from Essex and FBA delivery rules.",
     label: "Amazon UK Fulfilment Centres",
     eyebrow: "Amazon FBA · UK fulfilment centre guide",
     h1: "Amazon UK Fulfilment Centres: Codes, Locations and Distances",

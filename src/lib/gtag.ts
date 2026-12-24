@@ -1,5 +1,6 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
 import { readQuoteParams } from "@/lib/quote-params";
+import { pageGroup } from "@/lib/page-group";
 
 /*
  * Advanced Consent Mode: gtag.js loads for every visitor. Without analytics consent, Consent Mode sends
@@ -11,16 +12,8 @@ import { readQuoteParams } from "@/lib/quote-params";
 // GA4 reads them as traffic-source fields and rewrites the session's attribution.
 type Params = Record<string, string | number | undefined>;
 
-/** Topic of the page an event fires on, so GA4 can split leads by cluster (register as an event-scoped custom dimension). */
-export function pageGroup(path: string): string {
-  const p = path.toLowerCase();
-  if (/amazon|fba|private-label/.test(p)) return "amazon";
-  if (/shopify/.test(p)) return "shopify";
-  if (/import|ithalat|gumruk|customs|konteyner|container|incoterms|antrepo|bonded|cbm|liman|port|felixstowe|tilbury/.test(p)) return "import";
-  if (/fulfil|e-ticaret|ecommerce|pick|siparis/.test(p)) return "fulfilment";
-  if (/depo|warehous|storage|pallet|palet/.test(p)) return "storage";
-  return "other";
-}
+/** Topic of the page an event fires on, so GA4 can split leads by cluster (event-scoped custom dimension). */
+export { pageGroup };
 
 function send(event: string, params: Params, opts: { beacon?: boolean } = {}) {
   if (typeof window === "undefined") return;

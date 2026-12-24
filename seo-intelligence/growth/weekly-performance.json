@@ -213,6 +213,76 @@
     "booking_click": 1
    },
    "limits": "CRM not accessed; low volume"
+  },
+  {
+   "date": "2026-12-24",
+   "source": "GSC MCP + GA4 MCP (live)",
+   "gsc_28d": {
+    "period": "2026-11-26..2026-12-23",
+    "clicks": 78,
+    "impressions": 25288,
+    "avg_position": 38.9
+   },
+   "gsc_prev_28d": {
+    "clicks": 17,
+    "impressions": 13217,
+    "avg_position": 44.2
+   },
+   "pages": {
+    "/en/uk-warehousing-pricing": {
+     "impr": 1048,
+     "clicks": 6,
+     "pos": 53.2
+    },
+    "/en/pallet-storage": {
+     "impr": 1617,
+     "clicks": 3,
+     "pos": 68.2
+    },
+    "/en/blog/uk-pallet-storage-costs": {
+     "impr": 1985,
+     "clicks": 2,
+     "pos": 20.2
+    },
+    "/en/blog/bonded-warehouse-vs-duty-paid-storage": {
+     "impr": 1582,
+     "clicks": 1,
+     "pos": 18.6
+    },
+    "/en/amazon-uk-fulfilment-centres": {
+     "impr": 466,
+     "clicks": 3,
+     "pos": 8.8
+    }
+   },
+   "country": {
+    "TUR": {
+     "clicks": 31,
+     "impr": 1110,
+     "pos": 8.9
+    },
+    "GBR": {
+     "clicks": 28,
+     "impr": 19840,
+     "pos": 42.5
+    },
+    "POL": {
+     "clicks": 4
+    },
+    "DEU": {
+     "clicks": 3
+    }
+   },
+   "ga4_28d_events": {
+    "generate_lead": 8,
+    "form_start": 28,
+    "form_submit_attempt": 10,
+    "form_abandon": 7,
+    "whatsapp_click": 23,
+    "phone_call": 7,
+    "form_error": 2
+   },
+   "limits": "holiday week; CRM not accessed"
   }
  ]
 }

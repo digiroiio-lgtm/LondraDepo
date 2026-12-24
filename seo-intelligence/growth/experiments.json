@@ -11,7 +11,8 @@
     "clicks": 0
    },
    "window_end": "2027-01-07..2027-02-04",
-   "check_2026-12-17": "7d after merge: impr 102, pos 53.0, 1 click (baseline 92/53.8/0); too early, window to 2027-01-07..02-04"
+   "check_2026-12-17": "7d after merge: impr 102, pos 53.0, 1 click (baseline 92/53.8/0); too early, window to 2027-01-07..02-04",
+   "check_2026-12-24": "7d after merge (g-002: 14d): too early; pricing pos 53.2 (baseline 60.9), pallet 68.2 (74.2), uk-pallet-storage-costs 2k impr pos 20.2 CTR 0.1% - no verdict until window ends"
   },
   {
    "id": "g-001",
@@ -35,7 +36,8 @@
    },
    "window": "28-56 days from merge",
    "check_2026-12-17": "PR #84 still draft, not merged; pricing pos 57.9 / pallet 73.0 moved without our change - no attribution",
-   "window_end": "2027-01-14..2027-02-11"
+   "window_end": "2027-01-14..2027-02-11",
+   "check_2026-12-24": "7d after merge (g-002: 14d): too early; pricing pos 53.2 (baseline 60.9), pallet 68.2 (74.2), uk-pallet-storage-costs 2k impr pos 20.2 CTR 0.1% - no verdict until window ends"
   },
   {
    "id": "g-003",
@@ -48,7 +50,8 @@
     "/en/blog/amazon-fba-prep-checklist"
    ],
    "baseline": "pallet-storage-costs 2007 impr pos 22 CTR 0.1%; bonded 1544 impr pos 18.4",
-   "window_end": "2027-01-14..2027-02-11"
+   "window_end": "2027-01-14..2027-02-11",
+   "check_2026-12-24": "7d after merge (g-002: 14d): too early; pricing pos 53.2 (baseline 60.9), pallet 68.2 (74.2), uk-pallet-storage-costs 2k impr pos 20.2 CTR 0.1% - no verdict until window ends"
   },
   {
    "id": "g-004",
@@ -56,7 +59,8 @@
    "status": "merged 2026-12-17 after source verification; unverified provider prices removed",
    "page": "/en/blog/uk-pallet-storage-price-benchmark",
    "baseline": "new page, 0 impressions",
-   "window_end": "2027-01-14..2027-02-11"
+   "window_end": "2027-01-14..2027-02-11",
+   "check_2026-12-24": "7d after merge (g-002: 14d): too early; pricing pos 53.2 (baseline 60.9), pallet 68.2 (74.2), uk-pallet-storage-costs 2k impr pos 20.2 CTR 0.1% - no verdict until window ends"
   }
  ]
 }

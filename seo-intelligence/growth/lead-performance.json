@@ -34,6 +34,17 @@
    "phone_call": 6,
    "booking_click": 1,
    "crm": "not accessed"
+  },
+  {
+   "date": "2026-12-24",
+   "source": "GA4 events only",
+   "generate_lead": 8,
+   "form_start": 28,
+   "form_submit_attempt": 10,
+   "form_abandon": 7,
+   "whatsapp_click": 23,
+   "phone_call": 7,
+   "crm": "not accessed"
   }
  ]
 }

@@ -1,0 +1,113 @@
+{
+  "note": "Service-card photos from Unsplash (images.unsplash.com, which serves free-licence photos only). Our own warehouse photos are in WarehouseGallery.",
+  "assets": [
+    {
+      "file": "/images/services/fulfilment-centre.webp",
+      "unsplashImage": "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d",
+      "licence": "Unsplash License (free, commercial use allowed; not Unsplash+)",
+      "licenceCheckedOn": "2026-12-03",
+      "photographer": "not recorded: unsplash.com photo pages are not reachable from the build environment",
+      "category": "fulfilment",
+      "use": "illustrative service-card photo, not LondraDepo's own warehouse"
+    },
+    {
+      "file": "/images/services/warehouse-aisle.webp",
+      "unsplashImage": "https://images.unsplash.com/photo-1553413077-190dd305871c",
+      "licence": "Unsplash License (free, commercial use allowed; not Unsplash+)",
+      "licenceCheckedOn": "2026-12-03",
+      "photographer": "not recorded: unsplash.com photo pages are not reachable from the build environment",
+      "category": "storage",
+      "use": "illustrative service-card photo, not LondraDepo's own warehouse"
+    },
+    {
+      "file": "/images/services/pallet-racking.webp",
+      "unsplashImage": "https://images.unsplash.com/photo-1587293852726-70cdb56c2866",
+      "licence": "Unsplash License (free, commercial use allowed; not Unsplash+)",
+      "licenceCheckedOn": "2026-12-03",
+      "photographer": "not recorded: unsplash.com photo pages are not reachable from the build environment",
+      "category": "pallet storage",
+      "use": "illustrative service-card photo, not LondraDepo's own warehouse"
+    },
+    {
+      "file": "/images/services/reach-truck-pallets.webp",
+      "unsplashImage": "https://images.unsplash.com/photo-1616401784845-180882ba9ba8",
+      "licence": "Unsplash License (free, commercial use allowed; not Unsplash+)",
+      "licenceCheckedOn": "2026-12-03",
+      "photographer": "not recorded: unsplash.com photo pages are not reachable from the build environment",
+      "category": "goods-in / pallet handling",
+      "use": "illustrative service-card photo, not LondraDepo's own warehouse"
+    },
+    {
+      "file": "/images/services/carton-storage.webp",
+      "unsplashImage": "https://images.unsplash.com/photo-1590247813693-5541d1c609fd",
+      "licence": "Unsplash License (free, commercial use allowed; not Unsplash+)",
+      "licenceCheckedOn": "2026-12-03",
+      "photographer": "not recorded: unsplash.com photo pages are not reachable from the build environment",
+      "category": "carton storage",
+      "use": "illustrative service-card photo, not LondraDepo's own warehouse"
+    },
+    {
+      "file": "/images/services/stock-aisle.webp",
+      "unsplashImage": "https://images.unsplash.com/photo-1624927637280-f033784c1279",
+      "licence": "Unsplash License (free, commercial use allowed; not Unsplash+)",
+      "licenceCheckedOn": "2026-12-03",
+      "photographer": "not recorded: unsplash.com photo pages are not reachable from the build environment",
+      "category": "stock control",
+      "use": "illustrative service-card photo, not LondraDepo's own warehouse"
+    },
+    {
+      "file": "/images/services/parcel-handover.webp",
+      "unsplashImage": "https://images.unsplash.com/photo-1566576721346-d4a3b4eaeb55",
+      "licence": "Unsplash License (free, commercial use allowed; not Unsplash+)",
+      "licenceCheckedOn": "2026-12-03",
+      "photographer": "not recorded: unsplash.com photo pages are not reachable from the build environment",
+      "category": "dispatch / delivery",
+      "use": "illustrative service-card photo, not LondraDepo's own warehouse"
+    },
+    {
+      "file": "/images/services/distribution-centre.webp",
+      "unsplashImage": "https://images.unsplash.com/photo-1565891741441-64926e441838",
+      "licence": "Unsplash License (free, commercial use allowed; not Unsplash+)",
+      "licenceCheckedOn": "2026-12-03",
+      "photographer": "not recorded: unsplash.com photo pages are not reachable from the build environment",
+      "category": "UK distribution",
+      "use": "illustrative service-card photo, not LondraDepo's own warehouse"
+    },
+    {
+      "file": "/images/services/container-terminal.webp",
+      "unsplashImage": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3",
+      "licence": "Unsplash License (free, commercial use allowed; not Unsplash+)",
+      "licenceCheckedOn": "2026-12-03",
+      "photographer": "not recorded: unsplash.com photo pages are not reachable from the build environment",
+      "category": "containers / import",
+      "use": "illustrative service-card photo, not LondraDepo's own warehouse"
+    },
+    {
+      "file": "/images/services/container-port.webp",
+      "unsplashImage": "https://images.unsplash.com/photo-1578575437130-527eed3abbec",
+      "licence": "Unsplash License (free, commercial use allowed; not Unsplash+)",
+      "licenceCheckedOn": "2026-12-03",
+      "photographer": "not recorded: unsplash.com photo pages are not reachable from the build environment",
+      "category": "port / shipping",
+      "use": "illustrative service-card photo, not LondraDepo's own warehouse"
+    },
+    {
+      "file": "/images/services/paperwork.webp",
+      "unsplashImage": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85",
+      "licence": "Unsplash License (free, commercial use allowed; not Unsplash+)",
+      "licenceCheckedOn": "2026-12-03",
+      "photographer": "not recorded: unsplash.com photo pages are not reachable from the build environment",
+      "category": "documents / checks",
+      "use": "illustrative service-card photo, not LondraDepo's own warehouse"
+    },
+    {
+      "file": "/images/services/carton-packing.webp",
+      "unsplashImage": "https://images.unsplash.com/photo-1607166452427-7e4477079cb9",
+      "licence": "Unsplash License (free, commercial use allowed; not Unsplash+)",
+      "licenceCheckedOn": "2026-12-03",
+      "photographer": "not recorded: unsplash.com photo pages are not reachable from the build environment",
+      "category": "packing",
+      "use": "illustrative service-card photo, not LondraDepo's own warehouse"
+    }
+  ]
+}

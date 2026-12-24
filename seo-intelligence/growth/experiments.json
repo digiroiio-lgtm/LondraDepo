@@ -61,6 +61,12 @@
    "baseline": "new page, 0 impressions",
    "window_end": "2027-01-14..2027-02-11",
    "check_2026-12-24": "7d after merge (g-002: 14d): too early; pricing pos 53.2 (baseline 60.9), pallet 68.2 (74.2), uk-pallet-storage-costs 2k impr pos 20.2 CTR 0.1% - no verdict until window ends"
+  },
+  {
+   "id": "g-005",
+   "pr": 92,
+   "status": "merged 2026-12-24 (owner request)",
+   "check": "GA4 page_group '(not set)' share should drop to ~0 within ~1 week (check 2027-01-01+)"
   }
  ]
 }

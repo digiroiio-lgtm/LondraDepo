@@ -245,7 +245,7 @@ export const plGrowth: EnPage[] = [
     modified: "2026-12-19",
     title: "Magazyn dla mebli i wyposażenia domu w UK",
     description:
-      "Magazyn w UK dla mebli, wyposażenia domu i towarów gabarytowych z zagranicy: składowanie palet w Essex, realizacja zamówień online i dostawy paletowe do sklepów w UK.",
+      "Magazyn w UK dla mebli, wyposażenia domu i towarów gabarytowych: składowanie palet w Essex, zamówienia online i dostawy paletowe do sklepów w UK.",
     label: "Meble i wyposażenie domu",
     eyebrow: "Branża · meble, wyposażenie domu i towary gabarytowe",
     h1: "Magazyn i dystrybucja w UK dla marek meblowych i wyposażenia domu",

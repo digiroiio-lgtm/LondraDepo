@@ -56,6 +56,9 @@ export const OG_IMAGE = {
 } as const;
 
 /** Open Graph locale plus every other language as og:locale:alternate, and the default share image. */
-export function ogLocale(l: Locale): { locale: string; alternateLocale: string[]; images: (typeof OG_IMAGE)[] } {
-  return { locale: LOCALES[l].og, alternateLocale: LOCALE_ORDER.filter((x) => x !== l).map((x) => LOCALES[x].og), images: [OG_IMAGE] };
+export function ogLocale(
+  l: Locale,
+  image?: { url: string; width: number; height: number; alt: string },
+): { locale: string; alternateLocale: string[]; images: { url: string; width: number; height: number; alt: string }[] } {
+  return { locale: LOCALES[l].og, alternateLocale: LOCALE_ORDER.filter((x) => x !== l).map((x) => LOCALES[x].og), images: [image ?? OG_IMAGE] };
 }

@@ -908,7 +908,7 @@ export const TR_PAGES: Record<string, TrPage> = {
   "/blog/ingiltere-ithalat-maliyetleri": {
     path: "/blog/ingiltere-ithalat-maliyetleri",
     kind: "article",
-    title: "İngiltere İthalat Maliyetleri: Vergi, KDV, Lojistik",
+    title: "İngiltere İthalat Maliyetleri 2026: Vergi, KDV, Örnek Hesap",
     description:
       "İngiltere'ye ithalat maliyeti: nakliye, gümrükleme, gümrük vergisi, %20 ithalat KDV'si, taşıma, boşaltma, depolama ve fulfillment; örnek hesapla.",
     crumb: "İngiltere İthalat Maliyetleri",
@@ -1384,7 +1384,7 @@ export const TR_PAGES: Record<string, TrPage> = {
     path: "/cbm-palet-hesaplama",
     kind: "service",
     serviceType: "CBM and pallet calculator",
-    title: "CBM Hesaplama: Koliden Palete ve Konteynere | LondraDepo",
+    title: "Ücretsiz CBM Hesaplama: Koli, Palet ve Konteyner | LondraDepo",
     description:
       "Ücretsiz CBM hesaplama: koli ölçüsü ve adedini girin; metreküp, ağırlık, UK veya Euro palet sayısı ve 20ft, 40ft, 40HC konteyner doluluğunu görün.",
     crumb: "CBM ve Palet Hesaplama",

@@ -3,7 +3,7 @@
  * They show the kind of work, not our own building: our own photos are in WarehouseGallery.
  * Alt texts describe what each photo actually shows, per language.
  */
-export type ImgLang = "tr" | "en" | "pl" | "de" | "fr";
+export type ImgLang = "tr" | "en" | "pl" | "de" | "fr" | "it";
 
 type Img = { src: string; alt: Record<ImgLang, string> };
 
@@ -16,6 +16,7 @@ export const SERVICE_IMAGES = {
       pl: "Duży magazyn fulfillmentu pełen żółtych pojemników i kartonów",
       de: "Großes Fulfillment-Lager mit gelben Kisten und Kartons",
       fr: "Grand entrepôt de préparation de commandes rempli de bacs jaunes et de cartons",
+      it: "Grande magazzino di evasione ordini pieno di cassette gialle e scatole",
     },
   },
   aisle: {
@@ -26,6 +27,7 @@ export const SERVICE_IMAGES = {
       pl: "Długa alejka magazynowa z towarem w kartonach na wysokich regałach",
       de: "Langer Lagergang mit verpackter Ware in hohen Regalen",
       fr: "Longue allée d'entrepôt avec des marchandises en cartons sur de hauts rayonnages",
+      it: "Lunga corsia di magazzino con merce in scatole su scaffalature alte",
     },
   },
   pallets: {
@@ -36,6 +38,7 @@ export const SERVICE_IMAGES = {
       pl: "Towary na paletach składowane na regałach magazynowych",
       de: "Palettierte Waren in industriellen Lagerregalen",
       fr: "Marchandises palettisées stockées sur des rayonnages industriels",
+      it: "Merce pallettizzata immagazzinata su scaffalature industriali",
     },
   },
   reachTruck: {
@@ -46,6 +49,7 @@ export const SERVICE_IMAGES = {
       pl: "Pomarańczowy wózek wysokiego składowania między regałami z paletami",
       de: "Orangefarbener Schubmaststapler zwischen Palettenregalen",
       fr: "Chariot rétractable orange entre des rayonnages de palettes",
+      it: "Carrello retrattile arancione tra scaffalature di merce pallettizzata",
     },
   },
   cartons: {
@@ -56,6 +60,7 @@ export const SERVICE_IMAGES = {
       pl: "Setki jednakowych kartonów równo ułożonych na pomarańczowych regałach",
       de: "Hunderte gleicher Kartons ordentlich auf orangefarbenen Regalen",
       fr: "Des centaines de cartons identiques rangés sur des rayonnages orange",
+      it: "Centinaia di scatole identiche disposte ordinatamente su scaffalature arancioni",
     },
   },
   stock: {
@@ -66,6 +71,7 @@ export const SERVICE_IMAGES = {
       pl: "Oświetlona alejka magazynowa z zapasem na paletach i w kartonach",
       de: "Beleuchteter Lagergang mit Paletten- und Kartonware",
       fr: "Allée d'entrepôt éclairée bordée de stock en palettes et en cartons",
+      it: "Corsia di magazzino illuminata con merce pallettizzata e in scatole",
     },
   },
   parcel: {
@@ -76,6 +82,7 @@ export const SERVICE_IMAGES = {
       pl: "Przekazanie oznakowanej paczki do doręczenia",
       de: "Übergabe eines etikettierten Pakets zur Zustellung",
       fr: "Remise d'un colis étiqueté pour la livraison",
+      it: "Un pacco con etichetta consegnato per la spedizione",
     },
   },
   distribution: {
@@ -86,6 +93,7 @@ export const SERVICE_IMAGES = {
       pl: "Widok z lotu ptaka na centrum dystrybucyjne z ciężarówkami przy rampach",
       de: "Luftaufnahme eines Distributionszentrums mit Lkw an den Laderampen",
       fr: "Vue aérienne d'un centre de distribution avec des camions aux quais",
+      it: "Vista aerea di un centro di distribuzione con camion alle baie di carico",
     },
   },
   containers: {
@@ -96,6 +104,7 @@ export const SERVICE_IMAGES = {
       pl: "Widok z lotu ptaka na terminal kontenerowy w porcie",
       de: "Luftaufnahme eines Containerterminals im Hafen",
       fr: "Vue aérienne d'un terminal à conteneurs portuaire",
+      it: "Vista aerea di un terminal portuale con container impilati",
     },
   },
   port: {
@@ -106,6 +115,7 @@ export const SERVICE_IMAGES = {
       pl: "Kontenerowiec ładowany pod dźwigami portowymi",
       de: "Containerschiff wird unter Hafenkränen beladen",
       fr: "Porte-conteneurs chargé sous les grues du port",
+      it: "Nave portacontainer caricata sotto le gru del porto",
     },
   },
   paperwork: {
@@ -116,6 +126,7 @@ export const SERVICE_IMAGES = {
       pl: "Dłoń wypełniająca dokument długopisem na biurku",
       de: "Hand füllt am Schreibtisch ein Dokument mit einem Stift aus",
       fr: "Main remplissant un document au stylo sur un bureau",
+      it: "Mano che compila un documento con una penna su una scrivania",
     },
   },
   packing: {
@@ -126,6 +137,7 @@ export const SERVICE_IMAGES = {
       pl: "Zwykłe zamknięte pudełko kartonowe na białym tle",
       de: "Schlichter geschlossener Karton auf weißem Hintergrund",
       fr: "Simple boîte en carton fermée sur fond blanc",
+      it: "Semplice scatola di cartone chiusa su sfondo bianco",
     },
   },
 } satisfies Record<string, Img>;
@@ -156,4 +168,5 @@ export const PHOTO_NOTE: Record<ImgLang, string> = {
   pl: "Zdjęcia poglądowe (Unsplash).",
   de: "Symbolbilder (Unsplash).",
   fr: "Photos d'illustration (Unsplash).",
+  it: "Foto illustrative (Unsplash).",
 };

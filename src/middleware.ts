@@ -4,8 +4,8 @@ import { PANEL_COOKIE, verifySession } from "@/lib/panel/auth";
 /** Password gate for the private panel. Everything under /panel and /api/panel needs a valid session cookie. */
 export async function middleware(req: NextRequest) {
   const { pathname } = req.nextUrl;
-  // The snapshot endpoint authenticates with its own bearer token (Claude writes analytics snapshots there).
-  const open = pathname === "/panel/giris" || pathname === "/api/panel/login" || pathname === "/api/panel/snapshot";
+  // The snapshot and radar endpoints authenticate with their own bearer token (Claude writes analytics snapshots and prospect records there).
+  const open = pathname === "/panel/giris" || pathname === "/api/panel/login" || pathname === "/api/panel/snapshot" || pathname === "/api/panel/radar";
   const ok = open || (await verifySession(req.cookies.get(PANEL_COOKIE)?.value));
   if (ok) {
     const res = NextResponse.next();

@@ -4,7 +4,7 @@ import type { Locale } from "@/lib/locales";
  * Texts of the content-page template (EnPageView) for the languages rendered with it.
  * TR pages use their own templates, so only the template languages are listed.
  */
-export type ViewLocale = Extract<Locale, "en" | "pl" | "de" | "fr">;
+export type ViewLocale = Extract<Locale, "en" | "pl" | "de" | "fr" | "it">;
 
 export type ViewStrings = {
   dateLocale: string;
@@ -197,5 +197,44 @@ export const VIEW: Record<ViewLocale, ViewStrings> = {
       addressTitle: "Adresse de l'entrepôt", addressText: "Unit 19 Arterial Park, Arterial Road, Rayleigh, Essex SS6 7FY · Ouvrir dans Google Maps",
     },
     sourceLabel: "Source",
+  },
+  it: {
+    dateLocale: "it-IT",
+    home: "Home",
+    lastUpdated: "Ultimo aggiornamento:",
+    atAGlance: "In breve",
+    thisPage: "(questa pagina)",
+    bestIf: "Ideale se:",
+    byline: () => "Di Sertaç Yılmaz · Revisione di Yusuf Barış, Operations Manager · Aggiornato",
+    readMins: "min di lettura",
+    whatsapp: "Scrivici su WhatsApp",
+    whatsappLong: "Ci scriva su WhatsApp",
+    book: "Prenota una chiamata di 15 minuti (in inglese)",
+    bookShort: "Prenota una chiamata (15 min)",
+    ctaDefault: { h2: "Richiedi un preventivo per un magazzino nel Regno Unito", text: "Descriva prodotti, volumi e canali di vendita: prepariamo un preventivo su misura per la Sua attività." },
+    inlineIntro: "Bastano circa due minuti. Rispondiamo via e-mail, in inglese, con una proposta su misura.",
+    trust: [
+      "Magazzino: Unit 19 Arterial Park, Rayleigh, Essex SS6 7FY",
+      "Gestito da Arca Trade Group Ltd (Company No. 13247691), membro BIFA",
+      "Stoccaggio da 4,50 £ + IVA per pallet a settimana",
+      "Richieste in italiano o in inglese; rispondiamo in inglese",
+    ],
+    preferTalk: "Preferisce parlarne prima?",
+    or: "oppure",
+    messageWhatsapp: "ci scriva su WhatsApp",
+    midPage: "Descriva prodotti, volumi e canali di vendita. Prepariamo una proposta su misura per la Sua attività.",
+    faq: "Domande frequenti",
+    related: "Pagine correlate",
+    heroAlt: "Magazzino e centro di fulfillment LondraDepo a Rayleigh, Essex (Regno Unito)",
+    defaultQuote: "Richiedi un preventivo di stoccaggio",
+    contact: {
+      quoteTitle: "Richiedi un preventivo online", quoteText: "Modulo breve: servizio, prodotto e volumi",
+      whatsappText: "+44 7554 195190 · risposta più rapida",
+      phoneTitle: "Telefono", phoneText: "+44 7554 195190 · in inglese",
+      emailTitle: "E-mail", emailText: "support@londradepo.com · risposta in orario d'ufficio britannico",
+      officeTitle: "Ufficio di Arca Trade Group", officeText: "+44 1268 203 283 · Sales@arcatrade.co.uk · 07:45–17:30 ora del Regno Unito",
+      addressTitle: "Indirizzo del magazzino", addressText: "Unit 19 Arterial Park, Arterial Road, Rayleigh, Essex SS6 7FY · Apri in Google Maps",
+    },
+    sourceLabel: "Fonte",
   },
 };

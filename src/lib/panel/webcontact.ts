@@ -55,12 +55,6 @@ export const PHONE_FORMATS: { value: string; when: string }[] = [
 export const REPLIES = { yok: "Yanıt yok", yanit: "Yanıt geldi", olumlu: "Olumlu", gorusme: "Görüşme yapıldı", teklif: "Teklif gönderildi", ilgisiz: "İlgilenmiyor" } as const;
 export type Reply = keyof typeof REPLIES;
 
-export const APPROVAL = {
-  first2: "İlk 2 formu göndermeden önce bana göster, sonra devam et",
-  each: "Her formu göndermeden önce bana sor",
-} as const;
-export type Approval = keyof typeof APPROVAL;
-
 /** What stopped the agent on a "captcha" row, so blocked forms can be worked through later by hand. */
 export const BLOCK_TYPES = {
   recaptcha: "Google reCAPTCHA (\"Ben robot değilim\" / resim seçme)",
@@ -269,7 +263,18 @@ ${SIGNATURE}`;
 
 // ---------- Agent task text ----------
 
-export type ContactOpts = { count: number; approval: Approval };
+/** How many forms to send; `mode` decides whether the agent may replace a company it cannot send to. */
+export type ContactOpts = { count: number; mode?: "research" | "list" | "blocked" };
+
+/** Upper bound for the form count the owner can ask for in one run. */
+export const MAX_FORMS = 50;
+
+const countRule = (o: ContactOpts) =>
+  o.mode === "blocked"
+    ? `10. Listedeki ${o.count} şirketin her birini yukarıdaki çalışma şekliyle, doğrulamada benimle birlikte gönder.`
+    : o.mode === "list"
+      ? `10. Listedeki ${o.count} şirketin her birine formu onay sormadan, bu kurallarla doldur ve gönder. Gönderemediğin şirketi atlama: CSV'de nedeniyle birlikte kaydet.`
+      : `10. Bu çalışmada tam olarak ${o.count} form gönder; onay sormadan, bu kurallarla doldur ve gönder. Bir şirkete gönderemezsen (form yok, uygun değil, doğrulama vb.) onu CSV'ye nedeniyle yaz ve yerine yeni bir uygun şirket bul; ${o.count} gönderime ulaşana kadar devam et. Yeterli uygun şirket bulamazsan dur ve nedenini notes sütununa yaz.`;
 
 const fieldRules = (o: ContactOpts) => `## Form doldurma kuralları
 1. Şirketin web sitesinde iletişim sayfasını bul (Contact, Contact us, Get in touch, İletişim, Bize ulaşın). Satış veya genel iletişim formunu kullan.
@@ -303,8 +308,8 @@ ${PHONE_FORMATS.map((f, i) => `      ${i + 1}) ${f.value}  — ${f.when}`).join(
    - Sonraki şirkete geç.
 8. Form yoksa yalnızca sayfada yayımlanan kurumsal e-posta adresini email_fallback sütununa yaz, form_status = no_form. E-POSTA GÖNDERME.
 9. Her şirkete yalnızca BİR kez gönder. Gönderimden sonra çıkan teyit mesajını confirmation_text sütununa kopyala.
-10. Bu çalışmada en fazla ${o.count} form gönder.
-11. Onay: ${o.approval === "each" ? "Her formu Gönder'e basmadan önce doldurulmuş hâlini bana göster ve onayımı bekle." : "İlk 2 formu Gönder'e basmadan önce doldurulmuş hâlini bana göster ve onayımı bekle; onaylarsam kalanları aynı kurallarla onay sormadan gönder."} Onay isterken her şirket için şunu da yaz: kullandığın kanal (iletişim formu / satış formu / yalnız e-posta), formun URL'si ve form satış talebine uygun mu (ör. vergi numarası, üyelik veya yalnız müşteri desteği istiyorsa uygun değildir: gönderme, form_status=skipped, notes alanına sebebini yaz).
+${countRule(o)}
+11. Göndermeden önce formun satış talebine uygun olduğunu kendin kontrol et: vergi numarası, üyelik/giriş isteyen, yalnız müşteri desteği veya sipariş formlarına gönderme; form_status = skipped yaz ve sebebini notes sütununa yaz. Her şirket için kullandığın kanalı (iletişim formu / satış formu / yalnız e-posta) ve formun URL'sini contact_page_url sütununa kaydet.
 
 ## Mesaj kuralları
 - Dil: Türkiye merkezli şirketlere Türkçe, diğerlerine İngilizce.
@@ -357,7 +362,7 @@ export function buildContactPromptFromLeads(leads: Lead[], o: ContactOpts): stri
 ## Şirketler (sırayla; araştırma yapıldı, doğrudan iletişim sayfasına git)
 ${rows.join("\n")}
 
-${fieldRules(o)}
+${fieldRules({ ...o, mode: "list" })}
 ${output([])}`;
 }
 
@@ -379,7 +384,7 @@ export function buildContactPromptResearch(t: Target, existing: string[], o: Con
 Önce aşağıdaki kurallarla uygun şirketleri bul ve doğrula, sonra her birinin iletişim formunu doldur.
 
 ${brief}
-${fieldRules(o)}
+${fieldRules({ ...o, mode: "research" })}
 ${output(COLUMNS)}`;
 }
 
@@ -460,7 +465,7 @@ ${(c.message || "—").split("\n").map((l) => `   | ${l}`).join("\n")}`);
 ## Şirketler
 ${rows.join("\n\n")}
 
-${fieldRules({ count: cs.length, approval: "each" })}
+${fieldRules({ count: cs.length, mode: "blocked" })}
 ${output([])}`;
 }
 

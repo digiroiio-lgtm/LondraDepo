@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { ogLocale } from "@/lib/locales";
+import { ogImage, twitterCard } from "@/lib/og";
 import { palletOffer } from "@/lib/offers";
 import Link from "next/link";
 import Header from "@/components/Header";
@@ -24,11 +25,13 @@ import { readable } from "@/lib/readable";
 
 /** Metadata for a data-driven Turkish page (canonical + reciprocal hreflang via trAlternates). */
 export function trPageMetadata(p: TrPage): Metadata {
+  const img = ogImage(p.path, p.title);
   return {
     title: p.title,
     description: p.description,
     alternates: trAlternates(p.path),
-    openGraph: { title: p.title, description: p.description, url: `${SITE_URL}${p.path}`, siteName: "LondraDepo.com", ...ogLocale("tr"), type: p.kind === "article" ? "article" : "website" },
+    openGraph: { title: p.title, description: p.description, url: `${SITE_URL}${p.path}`, siteName: "LondraDepo.com", ...ogLocale("tr", img), type: p.kind === "article" ? "article" : "website" },
+    twitter: twitterCard(p.title, p.description, img),
   };
 }
 
@@ -158,6 +161,19 @@ function Block({ s }: { s: TrSection }) {
               </div>
             ))}
           </dl>
+        </section>
+      );
+    case "sources":
+      return (
+        <section className="mb-10">
+          {h2}
+          <ol className="list-decimal pl-5 space-y-1.5 text-sm text-slate-700">
+            {s.items.map((it) => (
+              <li key={it.href}>
+                <a href={it.href} target="_blank" rel="noopener noreferrer" className="underline hover:text-[#0b2545]">{it.label}</a>
+              </li>
+            ))}
+          </ol>
         </section>
       );
     case "links":

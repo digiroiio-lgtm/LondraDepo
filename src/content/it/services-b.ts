@@ -1,0 +1,328 @@
+import type { EnPage } from "../en/types";
+
+/** Italian pages (wave 1, part B): UK fulfilment, Shopify fulfilment, Amazon FBA prep. Translated from the English pages (FR used as structural model). */
+const MODIFIED = "2026-12-05";
+
+const NOT_PARTNER_SHOPIFY = "LondraDepo non è un partner ufficiale di Shopify. Offriamo stoccaggio e fulfillment alle aziende che vendono tramite Shopify.";
+
+const AMAZON_SOURCES = [
+  { label: "Amazon Freight (in inglese): LTL verso i centri Amazon UK, checklist per lo spedizioniere (dic. 2025)", href: "https://freight.amazon.co.uk/newsroom/uk-ltl-amazon-fcs-checklist" },
+  { label: "Amazon Freight (in inglese): preparazione dei pallet, dimensioni, pellicola ed etichette (dic. 2025)", href: "https://freight.amazon.co.uk/newsroom/pallet-site-prep-dimensions-wrapping-labels-tail-lift-alternatives" },
+];
+
+export const itServicesB: EnPage[] = [
+  {
+    slug: "/it/fulfillment-regno-unito",
+    kind: "service",
+    serviceType: "Fulfillment",
+    modified: MODIFIED,
+    title: "Fulfillment nel Regno Unito per marchi importatori",
+    description: "Fulfillment nel Regno Unito da Essex: picking, imballaggio personalizzato, prep Amazon FBA, ordini Shopify, resi e stock in Mintsoft WMS. Senza minimo.",
+    label: "Fulfillment Regno Unito",
+    eyebrow: "Fulfillment · Magazzino nel Regno Unito",
+    h1: "Fulfillment nel Regno Unito per marchi importatori",
+    lead: "Il fulfillment nel Regno Unito consiste nel tenere la merce in un magazzino britannico e nel far prelevare, imballare e spedire ogni ordine cliente per Suo conto. LondraDepo, gestito da Arca Trade Group, offre questo servizio dal magazzino di Rayleigh, nell'Essex, ai marchi che importano nel Regno Unito: picking, imballaggio, preparazione Amazon FBA, ordini multicanale e resi. Lo stoccaggio dei pallet parte da 4,50 £ + IVA a pallet a settimana.",
+    facts: [
+      "Magazzino: Unit 19 Arterial Park, Rayleigh, Essex SS6 7FY",
+      "Ordini Shopify, Amazon FBM e altri canali dallo stesso stock",
+      "Stock gestito in Mintsoft WMS",
+      "Preparazione Amazon FBA come processo distinto",
+      "Stoccaggio da 4,50 £ + IVA a pallet a settimana",
+      "Nessun minimo fisso di stock",
+    ],
+    sections: [
+      {
+        type: "cards",
+        h2: "Cosa comprende il nostro fulfillment nel Regno Unito",
+        items: [
+          { title: "Picking", text: "Ogni ordine viene prelevato con precisione dagli scaffali." },
+          { title: "Imballaggio", text: "I prodotti vengono imballati secondo gli standard del Suo marchio." },
+          { title: "Prep Amazon FBA", text: "Etichettatura conforme a FBA, preparazione e invio ad Amazon." },
+          { title: "Ordini Shopify ed Etsy", text: "Gli ordini delle Sue piattaforme e-commerce entrano nel flusso di fulfillment; l'ambito dell'integrazione viene concordato con Lei." },
+          { title: "Gestione dei resi", text: "I resi dal Regno Unito vengono ricevuti, controllati e segnalati." },
+          { title: "Monitoraggio dello stock", text: "I livelli di stock vengono comunicati con regolarità e si possono configurare degli avvisi." },
+        ],
+      },
+      {
+        type: "text",
+        h2: "Per chi vende dall'Italia e vuole stock nel Regno Unito",
+        paras: [
+          "Dopo la Brexit, spedire ogni singolo ordine dall'Italia al Regno Unito significa gestire documenti doganali e tempi di transito internazionali collo per collo. Tenere la merce in un magazzino britannico cambia l'impostazione: l'importazione avviene in blocco, gli ordini partono con i corrieri nazionali britannici dall'Essex e i resi tornano in Essex invece di attraversare di nuovo la frontiera.",
+          "Lo stesso stock britannico può servire il Suo negozio Shopify, gli ordini Amazon FBM, la preparazione per Amazon FBA e le richieste dei clienti all'ingrosso. Per l'importazione, il trasporto e lo sdoganamento è disponibile il supporto di Arca Trade Group, che gestisce LondraDepo.",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "Posso gestire ordini Shopify e Amazon da un unico magazzino britannico?", a: "Sì. Gli ordini Shopify e le spedizioni Amazon FBM possono essere preparati dallo stesso magazzino, a condizione che l'integrazione e la gestione dello stock siano impostate correttamente. La preparazione Amazon FBA, cioè l'etichettatura e l'invio ad Amazon, è un processo distinto. L'idoneità viene confermata in base ai Suoi prodotti e alla Sua organizzazione." },
+      { q: "Che cos'è il fulfillment nel Regno Unito?", a: "È il processo con cui gli ordini dei clienti vengono prelevati, imballati e spediti da un magazzino britannico. Conserviamo la Sua merce nel nostro magazzino di Rayleigh, nell'Essex, prepariamo gli ordini e li inviamo ai Suoi clienti." },
+      { q: "Offrite la preparazione Amazon FBA?", a: "Sì. Con il nostro servizio di prep Amazon rendiamo i prodotti conformi ai requisiti FBA, li etichettiamo e li spediamo al centro logistico Amazon nel Regno Unito. Il dettaglio del servizio è nella pagina dedicata alla preparazione Amazon FBA." },
+      { q: "Esiste un minimo di stock per il fulfillment?", a: "No, non c'è un minimo di stock fisso. Proponiamo soluzioni flessibili, adatte alle Sue esigenze e ai Suoi volumi. Può quindi iniziare con una quantità ridotta e far crescere l'attività nel Regno Unito man mano che le vendite aumentano." },
+      { q: "Quanto costa il fulfillment nel Regno Unito?", a: "Lo stoccaggio parte da 4,50 £ + IVA a pallet a settimana. Ricevimento merce, picking e imballaggio, materiali, consegna e resi vengono quotati in base ai Suoi prodotti, al volume mensile di ordini e al numero medio di articoli per ordine." },
+      { q: "Posso chiedere un preventivo di fulfillment in italiano?", a: "Può inviare la richiesta in italiano o in inglese. Il nostro team lavora in inglese e in turco, quindi Le rispondiamo in inglese." },
+    ],
+    related: ["/it/fulfillment-shopify-regno-unito", "/it/preparazione-amazon-fba-regno-unito", "/it/stoccaggio-pallet-regno-unito", "/it/prezzi-magazzino-regno-unito", "/it/magazzino-regno-unito", "/it/ingresso-mercato-regno-unito"],
+    quote: { label: "Richiedere un preventivo di fulfillment", service: "fulfilment" },
+    cta: { h2: "Richieda un preventivo di fulfillment nel Regno Unito", text: "Ci indichi i prodotti, i volumi mensili e i canali di vendita interessati. Può scriverci in italiano o in inglese; rispondiamo in inglese, perché il nostro team lavora in inglese e in turco." },
+  },
+  {
+    slug: "/it/fulfillment-shopify-regno-unito",
+    kind: "service",
+    serviceType: "Fulfillment Shopify",
+    modified: MODIFIED,
+    title: "Fulfillment Shopify nel Regno Unito, stock in Essex",
+    description: "Fulfillment Shopify nel Regno Unito: stoccaggio in Essex, picking, imballaggio, spedizione ai clienti britannici e resi. Pallet da 4,50 £ + IVA a settimana.",
+    label: "Fulfillment Shopify Regno Unito",
+    eyebrow: "Fulfillment Shopify · Magazzino nel Regno Unito",
+    h1: "Fulfillment Shopify nel Regno Unito: il Suo stock in Essex",
+    lead: "Il fulfillment Shopify nel Regno Unito significa che un magazzino terzo britannico conserva il Suo stock e spedisce per Lei gli ordini del Suo negozio Shopify ai clienti britannici. LondraDepo lo fa da Rayleigh, nell'Essex, vicino a Londra: riceviamo e stocchiamo la merce, prepariamo e imballiamo ogni ordine, lo spediamo al cliente e gestiamo i resi, così può vendere nel Regno Unito dall'Italia o da qualsiasi altro Paese senza aprire un magazzino proprio. Lo stoccaggio parte da 4,50 £ + IVA a pallet a settimana. " + NOT_PARTNER_SHOPIFY,
+    facts: [
+      "Magazzino: Unit 19 Arterial Park, Rayleigh, Essex SS6 7FY",
+      "Stock gestito in Mintsoft WMS",
+      "Picking, imballaggio, spedizione e resi gestiti dal nostro team di magazzino",
+      "Stoccaggio da 4,50 £ + IVA a pallet a settimana",
+      "Ordini Shopify, Amazon e all'ingrosso servibili dallo stesso stock britannico",
+      "Importazione degli ordini e ambito di automazione concordati prima del preventivo",
+    ],
+    sections: [
+      {
+        type: "cards",
+        h2: "Cosa comprende il fulfillment Shopify nel Regno Unito",
+        items: [
+          { title: "Ricevimento merce e stoccaggio", text: "Pallet o cartoni vengono ricevuti, contati rispetto alla packing list e registrati in Mintsoft WMS, poi stoccati in Essex." },
+          { title: "Picking e imballaggio", text: "Ogni ordine Shopify viene prelevato dallo stock e imballato con un confezionamento adatto al prodotto." },
+          { title: "Spedizione nel Regno Unito", text: "I colli vengono consegnati ai corrieri britannici per la consegna ai Suoi clienti in tutta la Gran Bretagna." },
+          { title: "Resi", text: "Gli articoli resi vengono controllati e rimessi in stock oppure messi da parte, secondo le Sue istruzioni." },
+          { title: "Altri canali", text: "Lo stesso stock può servire la preparazione Amazon FBA, gli ordini Amazon FBM e gli ordini all'ingrosso su pallet, senza dividere l'inventario tra più fornitori." },
+          { title: "Supporto all'importazione", text: "Trasporto e sdoganamento nel Regno Unito sono disponibili tramite Arca Trade Group, che gestisce LondraDepo." },
+        ],
+      },
+      {
+        type: "steps",
+        h2: "Come funziona il fulfillment Shopify con LondraDepo",
+        items: [
+          { title: "Invio dello stock", text: "Spedisca i prodotti al nostro magazzino in Essex, su pallet o in cartoni." },
+          { title: "Ricevimento merce", text: "Gli articoli vengono contati, controllati e registrati nel WMS." },
+          { title: "Ordine effettuato", text: "Un cliente britannico ordina dal Suo negozio Shopify e l'ordine arriva al nostro team." },
+          { title: "Prelievo", text: "Il team preleva l'ordine dallo stock." },
+          { title: "Imballaggio", text: "L'articolo viene imballato con un confezionamento adeguato." },
+          { title: "Spedizione", text: "L'ordine viene consegnato al Suo cliente britannico; i resi tornano in Essex." },
+        ],
+      },
+      {
+        type: "table",
+        h2: "Quanto costa il fulfillment Shopify nel Regno Unito?",
+        intro: "Lo stoccaggio è l'unica tariffa pubblicata. Tutto il resto dipende dai Suoi prodotti e dal profilo degli ordini, quindi viene quotato dopo aver visto i Suoi volumi.",
+        head: ["Voce di costo", "Come viene calcolata da LondraDepo"],
+        rows: [
+          ["Stoccaggio", "Da 4,50 £ + IVA a pallet a settimana (10 pallet per 4 settimane partono da 180 £ + IVA)"],
+          ["Ricevimento merce", "Quotato per consegna: pallet, cartoni o scarico di container"],
+          ["Picking e imballaggio", "Quotato per ordine e per articolo, in base a dimensioni del prodotto e imballaggio"],
+          ["Consegna nel Regno Unito", "Quotata in base a dimensioni del collo, peso e livello di servizio"],
+          ["Resi", "Quotati per articolo reso"],
+        ],
+        note: "Ci invii ordini mensili, numero di SKU, articoli medi per ordine e dimensioni dei prodotti per ricevere un preventivo basato sui volumi.",
+      },
+      {
+        type: "text",
+        h2: "Pianificare 100 o 200 ordini al mese",
+        paras: [
+          "Un volume mensile di 100 o 200 ordini non basta, da solo, a fissare un prezzo di fulfillment. Si valutano insieme dimensioni dei prodotti, numero di SKU, articoli medi per ordine, pallet o cartoni in stoccaggio, esigenze di imballaggio, tasso di reso e aree di consegna.",
+          "Pianifichiamo ricevimento merce, visibilità dello stock, importazione degli ordini, picking e imballaggio e consegna nel Regno Unito. L'ambito di automazione del collegamento con Shopify viene verificato prima del preventivo; non promettiamo in anticipo né una connessione automatica né un tempo di consegna specifico.",
+        ],
+      },
+      {
+        type: "text",
+        h2: "Venditori Shopify italiani: perché tenere stock nel Regno Unito dopo la Brexit",
+        paras: [
+          "Molti negozi Shopify italiani iniziano a vendere nel Regno Unito spedendo ogni ordine dall'Italia. Con stock in un magazzino britannico la merce viene importata in blocco e sdoganata una sola volta, tramite Arca Trade Group o il Suo spedizioniere; gli ordini partono con i corrieri nazionali britannici e i clienti ricevono la merce con tempi di consegna interni, invece di attendere un trasporto internazionale.",
+          "Il Suo negozio Shopify può essere registrato in Italia o in un altro Paese: potete vendere ai clienti britannici anche così, ma occorre tenere lo stock in un magazzino nel Regno Unito e rispettare i requisiti doganali per importare merci nel Paese.",
+        ],
+      },
+      {
+        type: "text",
+        h2: "Perché evadere gli ordini Shopify dall'Essex?",
+        paras: [
+          "Rayleigh dista 13 miglia su strada da DP World London Gateway, 16 miglia dal porto di Tilbury e 37 miglia dal centro di Londra, con accesso diretto alla A127 e alla M25. La merce importata raggiunge rapidamente il magazzino e i colli partono con le reti di corrieri britannici che servono Londra e il Sud-Est.",
+          "Gli acquirenti britannici comprano online su larga scala: nel 2026 le vendite via internet hanno rappresentato circa il 28% di tutte le vendite al dettaglio in Gran Bretagna, secondo l'Office for National Statistics. Tenere lo stock nel Regno Unito permette a un negozio Shopify di offrire tempi di consegna nazionali e resi semplici nel Regno Unito, invece di spedire ogni ordine dall'estero.",
+        ],
+      },
+      {
+        type: "table",
+        h2: "Magazzino nel Regno Unito o spedizione di ogni ordine dall'estero",
+        intro: "Molti negozi Shopify che vendono nel Regno Unito iniziano spedendo gli ordini dal proprio Paese. Tenere lo stock in un magazzino britannico cambia quattro aspetti:",
+        head: ["", "Magazzino nel Regno Unito (LondraDepo)", "Spedizione di ogni ordine dall'estero"],
+        rows: [
+          ["Dogana", "Lo stock viene importato in blocco e sdoganato una volta, tramite Arca Trade Group o il Suo spedizioniere", "Ogni collo attraversa la frontiera e richiede la propria documentazione doganale"],
+          ["Consegna al cliente", "Servizi di corriere nazionali britannici dall'Essex", "Servizi di corriere internazionali con transito più lungo"],
+          ["Resi", "Tornano in Essex, vengono controllati e rimessi in stock o messi da parte secondo le Sue istruzioni", "Rispediti oltre frontiera, oppure persi"],
+          ["Altri canali", "Lo stesso stock serve anche prep Amazon FBA, FBM e ordini all'ingrosso", "Di solito serve uno stock separato per ogni canale"],
+        ],
+      },
+      {
+        type: "steps",
+        h2: "Come funzionano i resi Shopify con un magazzino nel Regno Unito",
+        intro: "Gli acquirenti britannici si aspettano un reso semplice, senza uscire dal Paese. Con lo stock in Essex, i resi tornano da noi invece di attraversare una frontiera.",
+        items: [
+          { title: "Il cliente restituisce il collo", text: "La Sua policy di reso indirizza i clienti britannici al nostro indirizzo di Rayleigh, in Essex." },
+          { title: "Ricevimento e controllo", text: "Il collo viene aperto, abbinato all'ordine e controllato nelle condizioni." },
+          { title: "Rimessa in stock o accantonamento", text: "Gli articoli rivendibili tornano disponibili in Mintsoft WMS; quelli danneggiati vengono messi da parte secondo le Sue istruzioni." },
+          { title: "Rimborso su Shopify", text: "Le comunichiamo l'esito, così può rimborsare o cambiare l'ordine nel pannello di amministrazione Shopify." },
+        ],
+      },
+      {
+        type: "text",
+        h2: "Vende anche nell'UE? Tenga separati lo stock britannico e quello UE",
+        paras: [
+          "Da quando il Regno Unito ha lasciato il mercato unico dell'UE, le merci inviate dalla Gran Bretagna a clienti dell'UE sono esportazioni, con dichiarazioni doganali, dazi e IVA a carico del lato UE. La maggior parte dei marchi Shopify che vendono su entrambi i mercati tiene quindi stock britannico per gli ordini britannici e stock separato nell'UE per gli ordini UE.",
+          "LondraDepo gestisce la parte britannica dall'Essex. Se vende anche nell'UE, pianifichi un magazzino UE per quegli ordini, invece di spedire ogni collo UE dal Regno Unito.",
+        ],
+      },
+      {
+        type: "list",
+        h2: "Cosa inviarci per un preventivo di fulfillment Shopify",
+        items: [
+          "Volume mensile di ordini e come varia nei mesi di punta",
+          "Numero di SKU e numero medio di articoli per ordine",
+          "Dimensioni e pesi dei prodotti, ed eventuali articoli fragili o con imballaggio speciale",
+          "Come arriverà lo stock: pallet, cartoni o container, e da quale Paese",
+          "Dove si trovano i Suoi clienti e quali servizi di consegna desidera offrire",
+          "Tasso di reso atteso e cosa fare degli articoli resi",
+        ],
+        outro: "Non esiste un minimo fisso: alcuni clienti iniziano con un solo pallet di prova e poi crescono. Confermiamo l'ambito di importazione degli ordini Shopify e di integrazione prima del preventivo.",
+      },
+      {
+        type: "links",
+        h2: "Fulfillment e-commerce nella pratica",
+        items: [
+          { href: "/en/case-studies/cruyff-uk-fulfilment", title: "Cruyff: fulfillment moda nel Regno Unito (in inglese)", text: "Un marchio di moda ha spostato gli ordini online britannici dai Paesi Bassi al nostro magazzino in Essex, con consegna nel Regno Unito il giorno dopo o in 2 giorni.", tag: "Caso studio" },
+          { href: "/it/prezzi-magazzino-regno-unito", title: "Prezzi del magazzino nel Regno Unito", text: "Le tariffe di stoccaggio dei pallet, da 4,50 £ + IVA a pallet a settimana.", tag: "Prezzi" },
+          { href: "/it/preparazione-amazon-fba-regno-unito", title: "Preparazione Amazon FBA nel Regno Unito", text: "Serva Amazon FBA e FBM dallo stesso stock britannico del Suo negozio Shopify.", tag: "Servizio" },
+        ],
+      },
+      {
+        type: "sources",
+        h2: "Fonti",
+        items: [
+          { label: "Office for National Statistics (in inglese): vendite via internet in percentuale sul totale delle vendite al dettaglio (serie J4MC)", href: "https://www.ons.gov.uk/businessindustryandtrade/retailindustry/timeseries/j4mc" },
+        ],
+      },
+    ],
+    faqs: [
+      { q: "Come si gestiscono i resi Shopify in un magazzino britannico?", a: "I clienti britannici inviano i resi al magazzino LondraDepo di Rayleigh, in Essex. Abbiniamo ogni reso al suo ordine, controlliamo le condizioni, rimettiamo in stock in Mintsoft WMS gli articoli rivendibili e mettiamo da parte quelli danneggiati, poi Le comunichiamo l'esito così può rimborsare su Shopify." },
+      { q: "Posso evadere ordini Shopify per l'UE da un magazzino britannico?", a: "Si può fare, ma ogni collo dalla Gran Bretagna all'UE è un'esportazione, con documenti doganali, dazi e IVA a carico del lato UE. La maggior parte dei marchi che vendono su entrambi i mercati tiene lo stock britannico in un magazzino nel Regno Unito come LondraDepo e uno stock separato nell'UE." },
+      { q: "Che cos'è il fulfillment Shopify nel Regno Unito?", a: "È un servizio in cui un magazzino britannico conserva il Suo stock e preleva, imballa e spedisce gli ordini Shopify ai clienti nel Regno Unito. LondraDepo lo offre da Rayleigh, nell'Essex, vicino a Londra, inclusa la gestione dei resi." },
+      { q: "Quanto costa il fulfillment Shopify nel Regno Unito?", a: "Da LondraDepo lo stoccaggio parte da 4,50 £ + IVA a pallet a settimana. Ricevimento merce, picking e imballaggio, consegna e resi vengono quotati separatamente in base ai Suoi prodotti e al volume mensile di ordini." },
+      { q: "Posso trovare un magazzino britannico per il mio negozio Shopify?", a: "Sì. LondraDepo offre stoccaggio e fulfillment degli ordini in Essex alle aziende che vendono su Shopify. Quando arriva un ordine, il nostro team lo preleva, lo imballa e lo spedisce al Suo cliente britannico." },
+      { q: "LondraDepo è un partner ufficiale di Shopify?", a: "No. LondraDepo non è un partner ufficiale di Shopify. Offriamo supporto di fulfillment e stoccaggio alle aziende che vendono tramite Shopify." },
+      { q: "Gli ordini Shopify vengono elaborati automaticamente?", a: "Consigliamo di discutere con noi le opzioni di importazione degli ordini e di integrazione. Pianifichiamo insieme il processo operativo e confermiamo l'ambito di automazione prima del preventivo." },
+      { q: "Potete evadere ordini Shopify e Amazon dallo stesso stock?", a: "Sì. Lo stesso stock britannico può servire gli ordini Shopify, la prep Amazon FBA o gli ordini FBM e gli ordini all'ingrosso su pallet, quindi non servono magazzini separati per ogni canale." },
+      { q: "Esiste un volume minimo di ordini per il fulfillment Shopify?", a: "No. LondraDepo non ha un minimo fisso per il fulfillment Shopify: alcuni clienti partono da un solo pallet di prova nel nostro magazzino in Essex e poi crescono, con stoccaggio da 4,50 £ + IVA a pallet a settimana e fulfillment quotato in base al profilo degli ordini." },
+      { q: "Perché tenere lo stock Shopify nel Regno Unito invece di spedire dall'estero?", a: "Con lo stock nel magazzino LondraDepo in Essex, la merce passa la dogana britannica una sola volta in blocco, gli ordini partono con i corrieri nazionali britannici e i resi tornano in Essex, invece di far attraversare la frontiera a ogni collo con la propria documentazione doganale." },
+      { q: "Il mio negozio Shopify è registrato fuori dal Regno Unito. Posso vendere ai clienti britannici?", a: "Sì. Può vendere nel Regno Unito con un negozio registrato in un altro Paese, per esempio in Italia. Deve però tenere lo stock in un magazzino nel Regno Unito e rispettare i requisiti doganali per l'importazione di merci nel Paese." },
+      { q: "Posso descrivere il mio negozio Shopify in italiano?", a: "Può inviare la richiesta in italiano o in inglese. Il nostro team lavora in inglese e in turco, quindi Le rispondiamo in inglese." },
+    ],
+    related: ["/it/fulfillment-regno-unito", "/it/preparazione-amazon-fba-regno-unito", "/it/logistica-3pl-regno-unito", "/it/prezzi-magazzino-regno-unito", "/it/stoccaggio-pallet-regno-unito", "/it/ingresso-mercato-regno-unito"],
+    quote: { label: "Richiedere un preventivo Shopify", service: "fulfilment" },
+    cta: { h2: "Richieda un preventivo di fulfillment Shopify", text: "Ci indichi ordini mensili, numero di SKU e dimensioni dei prodotti: quoteremo stoccaggio, picking e imballaggio e consegna nel Regno Unito. Può scriverci in italiano o in inglese; rispondiamo in inglese, perché il nostro team lavora in inglese e in turco." },
+  },
+  {
+    slug: "/it/preparazione-amazon-fba-regno-unito",
+    kind: "service",
+    serviceType: "Preparazione Amazon FBA",
+    modified: MODIFIED,
+    title: "Prep center Amazon FBA nel Regno Unito, senza minimo",
+    description: "Prep center Amazon FBA nel Regno Unito, in Essex: etichette FNSKU, controlli, imballaggio e consegna ai centri Amazon UK. Nessun minimo fisso.",
+    label: "Preparazione Amazon FBA",
+    eyebrow: "Prep Amazon FBA · Essex",
+    h1: "Prep center Amazon FBA nel Regno Unito, in Essex",
+    lead: "La preparazione Amazon FBA (prep) è il lavoro di etichettatura, imballaggio e preparazione che i prodotti richiedono prima che Amazon li accetti nei propri centri logistici. LondraDepo, gestito da Arca Trade Group, la svolge dall'Essex: etichette FNSKU, controlli di conformità, imballaggio, supporto per il piano di spedizione e consegna al centro Amazon del Regno Unito assegnato da Amazon. È la soluzione per chi vende su Amazon dall'Italia e cerca un prep center Amazon UK vicino ai centri logistici britannici. LondraDepo non è un partner ufficiale di Amazon.",
+    facts: [
+      "Prezzo per prodotto, quantità e attività: la prep FBA non è gratuita",
+      "Riferimento di mercato indicativo nel Regno Unito: circa 0,30-0,60 £ per unità (indicativo, non è un preventivo LondraDepo)",
+      "Di solito 2-5 giorni lavorativi dal termine della prep all'arrivo da Amazon",
+      "Focus su Amazon UK (amazon.co.uk), con supporto per i marketplace Amazon UE",
+      "Amazon LCY2 Tilbury: circa 16 miglia su strada; Amazon LCY1 Londra: circa 32 miglia",
+      "Nessun minimo fisso: si può iniziare con un pallet di prova o pochi cartoni",
+    ],
+    sections: [
+      {
+        type: "cards",
+        h2: "Cosa copre la nostra prep Amazon FBA",
+        items: [
+          { title: "Etichettatura FNSKU", text: "Applichiamo le etichette FNSKU e i codici a barre richiesti da Amazon." },
+          { title: "Controlli di conformità FBA", text: "I prodotti vengono verificati rispetto ai requisiti FBA di Amazon." },
+          { title: "Imballaggio e preparazione", text: "La merce viene preparata secondo le regole di Amazon su imballaggi e cartoni." },
+          { title: "Piani di spedizione", text: "Supporto nella creazione dei piani di spedizione in Amazon Seller Central." },
+          { title: "Consegna ad Amazon", text: "La merce preparata viene consegnata al centro logistico Amazon UK assegnato." },
+          { title: "Monitoraggio e reporting", text: "Dopo la spedizione seguiamo il check-in presso il centro logistico Amazon." },
+        ],
+      },
+      {
+        type: "table",
+        h2: "Pacco, pallet o camion completo: come inviare lo stock ad Amazon UK",
+        intro: "Una volta preparato lo stock in Essex, parte verso il centro logistico indicato nel piano di spedizione, secondo una di queste tre opzioni.",
+        head: ["Opzione", "Cosa significa", "Di solito adatta a"],
+        rows: [
+          ["Small parcel delivery (SPD)", "Cartoni etichettati singolarmente, inviati con un corriere di colli", "Pochi cartoni o una prima spedizione di prova"],
+          ["Less-than-truckload (LTL)", "Pallet che condividono il camion con la merce di altri speditori; secondo Amazon Freight di norma da uno a sei pallet", "Volumi palettizzati regolari e contenuti"],
+          ["Full truckload (FTL)", "Un camion dedicato verso il centro logistico", "Carichi che riempiono regolarmente un camion, o quasi"],
+        ],
+        note: "Definizioni di LTL e FTL tratte dalle linee guida di Amazon Freight per il Regno Unito (dicembre 2025). Amazon indica il centro logistico di destinazione nel piano di spedizione.",
+      },
+      {
+        type: "list",
+        h2: "Regole sui pallet Amazon UK da tenere presenti",
+        intro: "Le linee guida di Amazon Freight per il Regno Unito indicano quanto segue per le consegne di pallet ai centri Amazon:",
+        items: [
+          "Formato: la maggior parte dei centri Amazon UK accetta il pallet britannico standard (1200 × 1000 mm) e l'europallet (1200 × 800 mm); da confermare con il centro interessato.",
+          "Altezza: di norma limitata a 1,8 metri, base compresa.",
+          "Peso: di norma fino a 1.000 kg per pallet, pallet incluso.",
+          "Etichette: ogni cartone riporta la propria etichetta di spedizione Amazon e ogni pallet un'etichetta ben visibile con il riferimento di spedizione, idealmente su due lati adiacenti.",
+          "Appuntamento: la consegna è pianificata su una fascia oraria; carico, etichette e documenti devono corrispondere alla prenotazione, altrimenti possono essere applicati costi di riconsegna.",
+        ],
+        outro: "I limiti di peso e dimensione dei cartoni sono stabiliti in Amazon Seller Central e cambiano nel tempo. Verifichiamo i Suoi cartoni rispetto ai requisiti in vigore prima di ogni partenza dal nostro magazzino.",
+      },
+      {
+        type: "text",
+        h2: "Come gestiamo la tratta Amazon dall'Essex",
+        paras: [
+          "Riceviamo il Suo stock, lo verifichiamo rispetto al piano di spedizione, applichiamo le etichette FNSKU e dei cartoni e costruiamo i pallet entro i limiti di ingombro, altezza e peso di Amazon. I cartoni o i pallet preparati partono poi con un corriere di colli o di pallet verso il centro logistico assegnato da Amazon, e dopo la spedizione seguiamo il check-in.",
+          "Non tutto lo stock deve andare ad Amazon in una volta sola. Può tenere il resto nel nostro magazzino da 4,50 £ + IVA a pallet a settimana e inviare i lotti successivi man mano che l'inventario Amazon si vende, evitando di pagare le tariffe di stoccaggio Amazon sulle unità a bassa rotazione. Se Amazon divide un piano di spedizione tra più centri logistici, etichettiamo e inviamo ogni parte separatamente.",
+        ],
+      },
+      {
+        type: "text",
+        h2: "Venditori Amazon dall'Italia: prep nel Regno Unito dopo la Brexit",
+        paras: [
+          "Chi vende su Amazon UK dall'Italia di solito deve portare la merce nel Regno Unito prima di inviarla ai centri Amazon locali. Con LondraDepo la merce arriva al nostro magazzino in Essex, dove viene controllata, etichettata e preparata, e da lì prosegue verso il centro Amazon assegnato: LCY2 Tilbury dista circa 16 miglia su strada.",
+          "Per il trasporto e lo sdoganamento della merce verso il Regno Unito è disponibile il supporto di Arca Trade Group, che gestisce LondraDepo. Può scriverci in italiano o in inglese; rispondiamo in inglese.",
+        ],
+      },
+      {
+        type: "links",
+        h2: "Preparare la spedizione Amazon",
+        items: [
+          { href: "/en/amazon-uk-fulfilment-centres", title: "Centri logistici Amazon UK (in inglese)", text: "Codici, località e distanze su strada dal nostro magazzino, da LCY2 Tilbury a MAN1.", tag: "Guida" },
+          { href: "/en/container-arrival-planner", title: "Pianificatore di arrivo del container (in inglese)", text: "Piano datato dal porto britannico al nostro magazzino, prima dell'inizio della prep.", tag: "Strumento gratuito" },
+          { href: "/it/fulfillment-regno-unito", title: "Fulfillment nel Regno Unito", text: "Preparazione, spedizione e resi per gli ordini Amazon FBM e altri canali.", tag: "Servizio" },
+          { href: "/it/stoccaggio-pallet-regno-unito", title: "Stoccaggio pallet nel Regno Unito", text: "Tenga il resto dello stock in Essex e invii i lotti man mano che vende.", tag: "Servizio" },
+        ],
+      },
+      { type: "sources", h2: "Fonti", items: AMAZON_SOURCES },
+    ],
+    faqs: [
+      { q: "La prep Amazon FBA è gratuita e come viene tariffata?", a: "No. Etichettatura FNSKU, controlli sui prodotti, polybagging, imballaggio e preparazione di cartoni e pallet vengono addebitati in base alle necessità. Nel mercato britannico la prep standard si colloca spesso intorno a 0,30-0,60 £ per unità; è un riferimento indicativo e non un preventivo LondraDepo. Fissiamo la tariffa esatta in base a tipo di prodotto, quantità e ambito." },
+      { q: "Che cos'è la prep Amazon FBA?", a: "La prep Amazon FBA comprende l'etichettatura, l'imballaggio e la preparazione necessari affinché i Suoi prodotti vengano accettati in un centro logistico Amazon UK." },
+      { q: "Quanto tempo serve per far arrivare lo stock ad Amazon UK?", a: "Terminata la prep nel nostro magazzino in Essex, i prodotti raggiungono di norma il centro logistico Amazon in 2-5 giorni lavorativi. Questo tempo non comprende la prep stessa, che dipende dal volume e dalle attività richieste." },
+      { q: "Quali marketplace Amazon servite?", a: "Il nostro focus principale è la prep e la spedizione per Amazon UK (amazon.co.uk). Offriamo anche supporto per i marketplace Amazon dell'Unione europea, dal nostro magazzino in Essex." },
+      { q: "Fate l'etichettatura FNSKU?", a: "Sì. L'etichettatura FNSKU e dei codici a barre secondo i requisiti di Amazon fa parte del nostro servizio di prep Amazon in Essex, insieme alla copertura dei vecchi codici a barre, all'imballaggio protettivo e alla preparazione dei cartoni prima della consegna ad Amazon UK." },
+      { q: "Quali dimensioni e altezza di pallet accetta Amazon UK?", a: "Le linee guida di Amazon Freight per il Regno Unito indicano che la maggior parte dei centri Amazon accetta il pallet britannico standard (1200 × 1000 mm) e l'europallet (1200 × 800 mm), con altezza di norma limitata a 1,8 metri pallet incluso e peso fino a circa 1.000 kg. Costruiamo i pallet entro questi limiti in Essex." },
+      { q: "Potete tenere il mio stock e inviarlo ad Amazon a lotti più piccoli?", a: "Sì. Possiamo conservare il resto del Suo stock in Essex da 4,50 £ + IVA a pallet a settimana e preparare i lotti successivi per Amazon man mano che l'inventario si vende, così le unità a bassa rotazione non restano nei magazzini Amazon." },
+      { q: "Devo inviare lo stock ad Amazon per pacco o per pallet?", a: "Dipende dal volume. Pochi cartoni di solito partono in small parcel delivery (SPD); Amazon Freight descrive il LTL come un invio di norma da uno a sei pallet; carichi regolari più grandi possono giustificare un camion completo. La consigliamo sull'opzione adatta a ogni piano di spedizione." },
+      { q: "Vendo su Amazon dall'Italia: potete fare da prep center nel Regno Unito?", a: "Sì. Può inviare la merce al nostro magazzino in Essex, dove la riceviamo, la controlliamo, applichiamo le etichette FNSKU e la prepariamo per il centro Amazon UK assegnato. LondraDepo non è un partner ufficiale di Amazon: offriamo prep e stoccaggio indipendenti. Può scriverci in italiano o in inglese; rispondiamo in inglese." },
+    ],
+    related: ["/it/fulfillment-regno-unito", "/it/fulfillment-shopify-regno-unito", "/it/stoccaggio-pallet-regno-unito", "/it/magazzino-regno-unito", "/it/prezzi-magazzino-regno-unito", "/it/ingresso-mercato-regno-unito"],
+    quote: { label: "Richiedere un preventivo Amazon FBA", service: "amazon-prep" },
+    cta: { h2: "Richieda un preventivo di prep Amazon FBA", text: "Ci indichi i prodotti, le quantità e la data prevista di invio ad Amazon UK. Fissiamo la tariffa per prodotto, quantità e attività. Può scriverci in italiano o in inglese; rispondiamo in inglese, perché il nostro team lavora in inglese e in turco." },
+  },
+];

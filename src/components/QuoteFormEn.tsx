@@ -1,5 +1,6 @@
 "use client";
 
+import { attributionFields } from "@/lib/attribution";
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import Link from "next/link";
 import { useForm } from "@formspree/react";
@@ -145,6 +146,7 @@ export default function QuoteFormEn({ defaultService, formId = "en_request_a_quo
       website: f.website,
       notes: f.notes,
       consent: "Agreed to be contacted about this enquiry (privacy policy shown)",
+      ...attributionFields(),
       ...tracking,
     });
   }

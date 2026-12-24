@@ -6,7 +6,7 @@ export const pl: UiStrings = {
   sticky: { href: "https://wa.me/447554195190?text=Dzie%C5%84%20dobry%2C%20chcia%C5%82bym%20otrzyma%C4%87%20wycen%C4%99%20magazynowania%20w%20Wielkiej%20Brytanii.", aria: "Napisz do nas na WhatsApp", label: "WhatsApp" },
   footer: {
     rights: "Wszelkie prawa zastrzeżone.",
-    companyLine: "Arca Trade Group Ltd · Spółka zarejestrowana w Anglii i Walii (Registered in England & Wales) · Nr firmy: 13247691 · VAT: GB353315322",
+    companyLine: "Arca Trade Group Ltd · Spółka zarejestrowana w Anglii i Walii (Registered in England & Wales) · Nr firmy: 13247691 · VAT: GB3533153**",
     registeredOffice: "Siedziba i magazyn: Unit 19 Arterial Park, Arterial Road, Rayleigh, Essex SS6 7FY, Wielka Brytania",
     legal: [
       { href: "/pl/polityka-prywatnosci", label: "Polityka prywatności" },

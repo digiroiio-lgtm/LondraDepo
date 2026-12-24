@@ -11,11 +11,11 @@ export const blogPages: EnPage[] = [
     kind: "article",
     parent: "/en/blog",
     article: { ...DATE, readMins: 6, section: "Warehousing" },
-    title: "UK Warehousing Services Guide: How It Works",
+    title: "UK Warehousing and Distribution: How It Works",
     description:
-      "UK warehousing and logistics for overseas sellers: what warehousing services include, who needs them, how it works step by step and how to choose a partner.",
+      "UK warehousing and distribution explained for overseas sellers: what each covers, who needs it, how it works step by step and how to choose a partner.",
     label: "UK Warehousing Guide",
-    h1: "UK Warehousing Services: A Complete Guide for Overseas Sellers",
+    h1: "UK Warehousing and Distribution: How It Works for Overseas Sellers",
     lead:
       "UK warehousing services store your goods securely once they arrive in the UK and prepare them for dispatch to customers or sales channels when needed; most providers combine warehousing and logistics (goods-in, storage, fulfilment and delivery) under one contract. Holding physical stock in the UK shortens delivery times, simplifies imports and supports sales on marketplaces such as Amazon and Etsy. This guide explains how it works and how to choose a partner.",
     sections: [
@@ -28,6 +28,14 @@ export const blogPages: EnPage[] = [
           "Importers selling to UK wholesale or retail customers",
           "Manufacturers in food, textiles, home and electronics",
           "SMEs that want to test the UK market",
+        ],
+      },
+      {
+        type: "text",
+        h2: "Warehousing vs distribution: what is the difference?",
+        paras: [
+          "Warehousing is everything that happens to stock inside the building: receiving goods, counting and booking them into stock, storing them on pallets or shelving and preparing orders.",
+          "Distribution is moving the goods out again: parcel delivery to consumers, pallet delivery to shops and wholesalers, collections and transfers between warehouses. Most UK providers sell both together, so one partner holds the stock and ships it.",
         ],
       },
       {
@@ -63,6 +71,7 @@ export const blogPages: EnPage[] = [
       },
     ],
     faqs: [
+      { q: "What is warehousing and distribution?", a: "Warehousing and distribution means a provider receives your goods, stores them and then sends them on to customers, shops or marketplaces. In the UK this usually covers goods-in, pallet or carton storage, order picking and packing, and parcel or pallet delivery from the same warehouse." },
       { q: "Who is a UK warehouse service suitable for?", a: "Exporting brands, ecommerce sellers, wholesalers, food producers and importers that need stock in the UK." },
       { q: "Do you accept palletised goods?", a: "Yes. LondraDepo provides pallet storage for businesses that need it, starting from £4.50 + VAT per pallet per week." },
       { q: "Do you only store goods, or distribute them too?", a: "Both. Alongside storage, LondraDepo provides order picking and packing, ecommerce fulfilment, Amazon FBA prep and UK distribution by parcel or pallet, all from the same warehouse in Rayleigh, Essex." },
@@ -202,9 +211,9 @@ export const blogPages: EnPage[] = [
     kind: "article",
     parent: "/en/blog",
     article: { ...DATE, readMins: 5, section: "Warehousing" },
-    title: "What Is a UK Transit Warehouse (Cross-Dock)?",
+    title: "Cross-Dock and Transit Warehouses in the UK",
     description:
-      "What a UK transit warehouse or cross-dock is, how it differs from standard storage, how the process works and which businesses benefit from it.",
+      "What a cross-dock or transit warehouse in the UK is, how it differs from standard warehousing, how goods move from inbound truck to delivery, and who uses it.",
     label: "What Is a UK Transit Warehouse?",
     h1: "What Is a UK Transit Warehouse, and Who Is It For?",
     lead:
@@ -325,11 +334,11 @@ export const blogPages: EnPage[] = [
     kind: "article",
     parent: "/en/blog",
     article: { ...DATE, readMins: 5, section: "Warehousing" },
-    title: "Pallet Storage UK: Costs per Pallet in 2026",
+    title: "Pallet Storage UK 2026: Cost per Pallet per Week",
     description:
-      "Pallet storage costs in the UK for 2026: from £4.50 + VAT per pallet per week, what changes the price, a 10-pallet worked example and ways to cut your bill.",
+      "Pallet storage in the UK costs from £4.50 + VAT per pallet per week in 2026. What changes the price, a 10-pallet worked example and ways to cut your bill.",
     label: "UK Pallet Storage Costs",
-    h1: "Pallet Storage UK: Costs per Pallet in 2026",
+    h1: "How Much Does Pallet Storage Cost in the UK in 2026?",
     lead:
       "UK pallet storage is usually charged per pallet per week. At LondraDepo, the starting rate for a standard pallet is £4.50 + VAT per week, which covers storage only; goods-in, handling and pick and pack are charged separately. Pallet size and weight, product type, duration and access frequency all affect the final price.",
     sections: [
@@ -358,6 +367,20 @@ export const blogPages: EnPage[] = [
         note: "Storage-only starting total: £180 + VAT, excluding other activities.",
       },
       {
+        type: "calculator",
+        h2: "Pallet storage cost calculator",
+        intro: "Enter your pallets and weeks to estimate the storage line at £4.50 + VAT per pallet per week.",
+      },
+      {
+        type: "links",
+        h2: "UK pallet storage prices compared",
+        intro: "How the £4.50 starting rate compares with rates that UK providers and cost indexes publish.",
+        items: [
+          { href: "/en/blog/uk-pallet-storage-price-benchmark", title: "UK Pallet Storage Price Benchmark 2026", text: "Published UK pallet storage rates by volume band, with sources and methodology.", tag: "Research" },
+          { href: "/en/uk-storage-cost-calculator", title: "UK Pallet Storage Cost Calculator", text: "Pallets × weeks at £4.50 + VAT, with VAT shown.", tag: "Tool" },
+        ],
+      },
+      {
         type: "list",
         h2: "How to optimise pallet storage costs",
         items: [
@@ -373,9 +396,203 @@ export const blogPages: EnPage[] = [
       { q: "What affects the price of pallet storage?", a: "Pallet size and weight, product type, storage period, access frequency, warehouse location and any extra services." },
       { q: "Is there a minimum number of pallets for UK storage?", a: "Minimum quantities and acceptance terms are confirmed at quotation stage, based on your products and operating needs." },
       { q: "How much do 10 pallets cost to store for a month?", a: "At LondraDepo, 10 standard pallets for 4 weeks start at £180 + VAT, or £216 including 20% VAT, based on the published rate of £4.50 + VAT per pallet per week." },
+      { q: "How much do warehouses charge for storage?", a: "Most UK warehouses charge per pallet per week. Published UK cost indexes read in December 2026 put mid-market pallet storage at about £3 to £5 per pallet per week, about £1.50 for high-volume bulk space and up to about £6.50 for low volumes or short-term South East space. LondraDepo starts from £4.50 + VAT." },
       { q: "Is VAT charged on pallet storage?", a: "Yes. Prices are quoted excluding VAT, and VAT is added at the UK standard rate of 20%. VAT-registered businesses can usually reclaim it." },
     ],
-    related: ["/en/pallet-storage", "/en/uk-warehousing-pricing", "/en/blog/uk-warehousing-prices-2026", "/en/blog/what-is-a-uk-transit-warehouse"],
+    related: ["/en/pallet-storage", "/en/uk-warehousing-pricing", "/en/blog/uk-pallet-storage-price-benchmark", "/en/blog/uk-warehousing-prices-2026", "/en/blog/what-is-a-uk-transit-warehouse"],
+  },
+  {
+    slug: "/en/blog/uk-pallet-storage-price-benchmark",
+    modified: "2026-12-17",
+    serviceBox: { href: "/en/pallet-storage", title: "Need pallet storage near London?", text: "LondraDepo stores pallets in Rayleigh, Essex, from £4.50 + VAT per pallet per week, with no fixed minimum.", cta: "Pallet storage UK" },
+    kind: "article",
+    parent: "/en/blog",
+    article: { published: "2026-12-13", modified: "2026-12-17", readMins: 6, section: "Research" },
+    title: "UK Pallet Storage Price Benchmark 2026",
+    description: "UK pallet storage prices published by providers and cost indexes, collected December 2026: about £1.50 to £6.50 per pallet per week, with methodology.",
+    label: "UK Pallet Storage Price Benchmark",
+    h1: "UK Pallet Storage Price Benchmark: What Providers Publish (December 2026)",
+    lead:
+      "Two published UK cost indexes, both read in December 2026, put pallet storage at about £1.50 per pallet per week for high-volume bulk space, £3 to £5 for mid-market storage and up to about £6.50 for low volumes or short-term space in the South East. Handling in and out is charged on top. Most providers publish a starting rate only and quote handling separately, so compare the monthly total for your own volumes, not the headline rate.",
+    facts: [
+      "Collected: December 2026 from two published UK cost indexes (AMZ Prep and Eightx)",
+      "Lowest published band: about £1.50 per pallet per week for high-volume bulk space",
+      "Mid-market band in published indexes: about £3 to £5 per pallet per week",
+      "Upper end: about £5 to £6.50 per week for low volumes or South East short-term space",
+      "LondraDepo, Essex: from £4.50 + VAT per pallet per week, no fixed minimum",
+    ],
+    sections: [
+      {
+        type: "table",
+        h2: "Volume bands in published UK cost indexes",
+        head: ["Source", "Band", "Published figure (per pallet per week)"],
+        rows: [
+          ["AMZ Prep UK 3PL cost calculator (updated July 2026)", "High volume", "£1.50 – £3.00, excluding VAT"],
+          ["AMZ Prep UK 3PL cost calculator (updated July 2026)", "Mid volume", "£3.00 – £5.00, excluding VAT"],
+          ["AMZ Prep UK 3PL cost calculator (updated July 2026)", "Low volume", "£5.00 – £6.50, excluding VAT"],
+          ["Eightx UK 3PL Cost Index 2026", "Mid-market B2C", "About £3 – £5"],
+          ["Eightx UK 3PL Cost Index 2026", "Bulk ambient to South East short-term", "From near £1.50 up to £6.50"],
+          ["AMZ Prep UK 3PL cost calculator (updated July 2026)", "Long-term storage (6+ months)", "Can add a 15% to 50% premium"],
+        ],
+      },
+      {
+        type: "table",
+        h2: "Handling and pick and pack: published figures",
+        intro: "Storage is only one line. These published figures show what is usually added on top.",
+        head: ["Charge", "Source", "Published figure"],
+        rows: [
+          ["Pallet handling in and out", "Eightx UK 3PL Cost Index 2026", "£1.30 – £3.50 per pallet"],
+          ["Pick and pack, low volume", "AMZ Prep (July 2026)", "£1.50 – £2.20 per order"],
+          ["Pick and pack, mid volume", "AMZ Prep (July 2026)", "£1.00 – £1.50 per order"],
+          ["Pick and pack, high volume", "AMZ Prep (July 2026)", "£0.45 – £1.00 per order"],
+          ["Pick and pack, overall range", "Eightx UK 3PL Cost Index 2026", "£0.45 – £2.20 per order"],
+        ],
+      },
+      {
+        type: "list",
+        h2: "What moves the price",
+        items: [
+          "Volume: the lowest published band is for high-volume bulk space; low volumes sit at the top of the range",
+          "Region: indexes describe South East and short-term overflow space as the most expensive",
+          "What is included: most rates cover storage only, with goods-in, handling and dispatch charged per pallet or per order",
+          "Minimums and contract length: a low weekly rate with a monthly minimum can cost more than a higher rate with none",
+          "Pallet size, weight and product type: oversized, heavy, food or high-value goods can be priced differently",
+        ],
+      },
+      {
+        type: "list",
+        h2: "Methodology",
+        items: [
+          "Collected in December 2026 from two published UK cost indexes, AMZ Prep (updated July 2026) and Eightx (June 2026), each read in full on its own page",
+          "Included: prices in pounds per pallet per week from a named published index, with a source link",
+          "Excluded: monthly or daily rates, self-storage prices, individual provider price claims we could not read on the provider's own page, and figures without an identifiable source",
+          "Figures are reported as published. We did not compute averages or contact providers; the indexes describe market ranges, not any one provider's price",
+          "Built from public data only; it uses no customer, contract or operational data",
+          "We plan to recheck the sources each quarter and date every update",
+        ],
+        outro: "Spotted a published rate we missed or one that has changed? Tell us and we will check it for the next update.",
+      },
+      {
+        type: "table",
+        h2: "Where LondraDepo sits",
+        head: ["Line", "LondraDepo"],
+        rows: [
+          ["Storage", "From £4.50 + VAT per pallet per week, inside the published mid-market band"],
+          ["Minimums", "No fixed minimum volume; start with one pallet"],
+          ["Goods-in, handling, pick and pack, delivery", "Quoted for your volumes before you send stock"],
+          ["Location", "Rayleigh, Essex: about 13 miles from London Gateway and 16 miles from Tilbury"],
+        ],
+      },
+      {
+        type: "sources",
+        h2: "Sources",
+        items: [
+          { label: "AMZ Prep: UK 3PL cost calculator", href: "https://amzprep.com/europe/uk-3pl-cost-calculator/" },
+          { label: "Eightx: UK 3PL Cost Index", href: "https://eightx.co/blog/uk-3pl-cost-index" },
+        ],
+      },
+    ],
+    faqs: [
+      { q: "How much does pallet storage cost per week in the UK?", a: "Published UK cost indexes read in December 2026 put pallet storage at about £1.50 per pallet per week for high-volume bulk space, £3 to £5 for mid-market storage and up to about £6.50 for low volumes or South East short-term space." },
+      { q: "Why do pallet storage prices vary so much?", a: "Mainly volume, region and what the rate includes. The lowest published band is for high-volume bulk space, South East and short-term space costs more, and most rates exclude goods-in, handling and dispatch." },
+      { q: "Is pallet storage cheaper outside London?", a: "Published indexes describe South East and short-term overflow space as the most expensive, and bulk ambient space as the cheapest. Location is only one factor: volume, term and what the rate includes matter as much." },
+      { q: "What else should I budget for besides storage?", a: "Handling in and out, which one published index puts at £1.30 to £3.50 per pallet, plus pick and pack per order if you ship to consumers, packaging, delivery and any monthly minimum." },
+      { q: "How was this benchmark compiled?", a: "We read two published UK cost indexes in December 2026, kept only weekly per-pallet prices in pounds with a named source and a link, and report them as published, without averaging." },
+    ],
+    related: ["/en/blog/uk-pallet-storage-costs", "/en/pallet-storage", "/en/uk-warehousing-pricing", "/en/uk-storage-cost-calculator", "/en/blog/uk-fulfilment-hidden-fees", "/en/blog/how-to-choose-a-uk-3pl"],
+  },
+  {
+    slug: "/en/blog/uk-pallet-delivery-costs",
+    modified: "2026-12-22",
+    serviceBox: { href: "/en/uk-distribution", title: "Need pallets delivered across the UK?", text: "We store your stock in Essex and send pallets and parcels to UK customers, quoted for your routes and volumes.", cta: "UK distribution services" },
+    kind: "article",
+    parent: "/en/blog",
+    article: { published: "2026-12-22", modified: "2026-12-22", readMins: 6, section: "Research" },
+    title: "UK Pallet Delivery Costs 2026: Published Prices",
+    description: "How much it costs to ship a pallet in the UK: published prices from pallet network resellers by pallet size, speed and route, plus surcharges, collected December 2026.",
+    label: "UK Pallet Delivery Costs",
+    h1: "How Much Does It Cost to Ship a Pallet in the UK? (December 2026)",
+    lead:
+      "Published starting prices for sending one pallet within mainland UK ran from £44.59 to £62.40 + VAT in December 2026, depending on pallet size, speed and the reseller. Route matters too: one broker's sample table shows a full 1,000 kg pallet from £60.98 + VAT between nearby English regions and £107.52 + VAT from the Scottish Central Belt to North West London. These are starting prices shown before a booking; your quote depends on postcodes, weight, access and extras such as a tail-lift or a failed delivery.",
+    facts: [
+      "Collected: 22 December 2026, read directly on the sources' public pages",
+      "Single pallet, mainland UK: published starting prices from £44.59 to £62.40 + VAT",
+      "Full pallet sample routes: £60.98 to £107.52 + VAT, depending on distance",
+      "Faster services cost more: 2–3 day economy from £51.00, 1-day by-noon from £62.40 + VAT",
+      "Failed collection or delivery: minimum £25.00 + VAT on one network's bookings",
+    ],
+    sections: [
+      {
+        type: "table",
+        h2: "Published prices by pallet size",
+        intro: "Headline prices one reseller shows for each pallet size. Weight limits differ between providers.",
+        head: ["Pallet size", "Max weight", "Published price"],
+        rows: [
+          ["Mini quarter pallet", "150 kg", "£44.59 + VAT"],
+          ["Quarter pallet", "300 kg", "£47.07 + VAT"],
+          ["Half pallet", "600 kg", "£49.04 + VAT"],
+          ["Full pallet", "1,200 kg", "£51.85 + VAT"],
+        ],
+        note: "Source: a UK pallet delivery reseller's public price page, read 22 December 2026. Highlands, islands and some other areas can cost more and are priced in the quote.",
+      },
+      {
+        type: "table",
+        h2: "Published prices by delivery speed",
+        head: ["Service", "Delivery time", "Published price"],
+        rows: [
+          ["Economy", "2–3 working days", "From £51.00 + VAT"],
+          ["Premium", "1–2 working days", "From £52.00 + VAT"],
+          ["Next day by noon", "1 working day, by noon", "From £62.40 + VAT"],
+        ],
+        note: "Source: a UK reseller's public pages for one national pallet network, up to 1,000 kg per pallet, read 22 December 2026.",
+      },
+      {
+        type: "table",
+        h2: "How the route changes the price",
+        intro: "Sample region-to-region prices one broker publishes for a half pallet (500 kg) and a full pallet (1,000 kg).",
+        head: ["Route", "Half pallet", "Full pallet"],
+        rows: [
+          ["Midlands & Central England → North West & South Yorkshire", "£51.14", "£60.98"],
+          ["South & East England → South & Central England", "£59.54", "£70.01"],
+          ["North West London → Midlands & Central England", "£63.60", "£74.01"],
+          ["East England & North-East → Scottish Central Belt", "£89.96", "£102.19"],
+          ["Scottish Central Belt → North West London", "£93.67", "£107.52"],
+        ],
+        note: "Source: a UK pallet delivery broker's public sample price table, prices from, excluding VAT, read 22 December 2026.",
+      },
+      {
+        type: "list",
+        h2: "What adds to the price",
+        items: [
+          "A failed collection or delivery because nobody is present, the pallet is unsafe or access is restricted: minimum £25.00 + VAT on one national network's bookings through a UK reseller",
+          "Highlands, islands, Northern Ireland, the Isle of Man and the Isle of Wight: extra charges shown during the quote",
+          "A smaller vehicle or tail-lift when the address cannot take an 18-tonne lorry or has no forklift",
+          "Residential delivery, non-stackable pallets and waiting time beyond the allowance",
+          "Insurance above the cover included in the price",
+        ],
+        outro: "Ask for these lines before you book: a low headline price with surcharges can cost more than a higher all-in price.",
+      },
+      {
+        type: "list",
+        h2: "Methodology",
+        items: [
+          "Collected on 22 December 2026 by reading the public pages of UK pallet delivery resellers and brokers",
+          "Included: prices in pounds for single-pallet delivery within mainland UK, shown on the page with a pallet size, service or route",
+          "Excluded: international prices, figures seen only in search listings, and prices that conflicted on the same page",
+          "Sources are UK pallet delivery resellers and brokers; we do not name them on this page",
+          "Figures are reported as published, excluding VAT unless stated. We did not average them or request quotes",
+          "Built from public data only, with no customer or contract data. We plan to recheck the sources each quarter",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "How much does it cost to ship a pallet in the UK?", a: "Published starting prices for one pallet within mainland UK ran from £44.59 to £62.40 + VAT in December 2026, depending on size and speed. Longer routes cost more: one broker's sample full-pallet price from the Scottish Central Belt to North West London was £107.52 + VAT." },
+      { q: "Is a half pallet much cheaper than a full pallet?", a: "Usually only a little. One reseller shows a half pallet at £49.04 + VAT and a full pallet at £51.85 + VAT, and one broker's sample routes put the full pallet about £9 to £14 above the half pallet." },
+      { q: "How long does UK pallet delivery take?", a: "Economy pallet services usually take 2–3 working days and premium services 1–2 working days. Timed next-day services, such as delivery by noon, cost more." },
+      { q: "What extra charges apply to pallet delivery?", a: "Common extras are failed collections or deliveries, Highlands and islands surcharges, tail-lift or smaller vehicles, residential addresses, non-stackable pallets, waiting time and extra insurance. One national network's bookings through a UK reseller show a minimum £25.00 + VAT failed-visit charge." },
+      { q: "Can LondraDepo deliver pallets from its warehouse?", a: "Yes. We store stock at our Essex warehouse and arrange pallet and parcel deliveries across the UK, quoted for your routes, volumes and delivery requirements." },
+    ],
+    related: ["/en/uk-distribution", "/en/bulk-shipping-uk-distribution", "/en/blog/uk-pallet-storage-costs", "/en/blog/uk-pallet-storage-price-benchmark", "/en/call-off-stock-uk", "/en/request-a-quote"],
   },
   {
     slug: "/en/blog/amazon-fba-vs-uk-fulfilment",
@@ -577,11 +794,13 @@ export const blogPages: EnPage[] = [
     faqs: [
       { q: "What is a 3PL warehouse?", a: "A 3PL (third-party logistics) warehouse stores your stock and handles goods-in, order picking, packing, delivery and returns for you, so you do not need your own warehouse or staff." },
       { q: "What should I send a 3PL to get an accurate quote?", a: "Your product type and sizes, number of SKUs, pallets or cartons in stock, monthly orders and average items per order, sales channels, expected return rate and delivery regions." },
+      { q: "How do you find a good 3PL storage warehouse?", a: "Shortlist providers near your arrival port and customers, send each the same volumes, ask the 12 questions in this guide and compare the monthly total rather than the storage rate alone. Then visit the warehouse, check how stock is reported and ask for references from businesses like yours." },
       { q: "Is the cheapest storage rate the best deal?", a: "Not necessarily. Storage, goods-in, pick and pack, packaging, delivery and returns are usually priced separately, so compare the monthly total for your real volumes." },
       { q: "Should I visit a 3PL warehouse before choosing?", a: "Yes, if you can. A visit or video walk-through shows racking, cleanliness and security, and lets you meet the team who will handle your stock day to day." },
+      { q: "How do I move my stock if I switch 3PL?", a: "Check the notice period and stock release terms in your current contract, agree a release date, then arrange collection to the new warehouse, where every unit should be counted in before orders restart. LondraDepo organises the transfer for clients moving to Essex, quoted per move." },
       { q: "What contract terms should I check with a 3PL?", a: "Check the contract length, the notice period and how stock is released if you leave, as well as any minimum monthly charges and what insurance applies to your goods." },
     ],
-    related: ["/en/3pl-uk", "/en/shopify-fulfilment-uk", "/en/uk-warehousing", "/en/uk-fulfilment", "/en/uk-warehousing-pricing", "/en/uk-storage-cost-calculator", "/en/industries"],
+    related: ["/en/3pl-uk", "/en/switch-fulfilment-provider", "/en/blog/uk-fulfilment-hidden-fees", "/en/shopify-fulfilment-uk", "/en/uk-warehousing", "/en/uk-fulfilment", "/en/uk-warehousing-pricing", "/en/uk-storage-cost-calculator"],
   },
   {
     slug: "/en/blog/uk-import-costs",
@@ -658,9 +877,9 @@ export const blogPages: EnPage[] = [
     kind: "article",
     parent: "/en/blog",
     article: { ...DATE, readMins: 5, section: "Amazon" },
-    title: "Amazon FBA Prep Checklist for UK Sellers",
+    title: "Amazon FBA Prep UK: Checklist for Sellers",
     description:
-      "Amazon FBA prep checklist for UK sellers: shipment plan, FNSKU labels, covering old barcodes, packaging, bundles, carton labels and delivery to Amazon UK.",
+      "Amazon FBA prep in the UK, step by step: shipment plan, FNSKU labels, covering old barcodes, packaging, bundles, carton labels and delivery to Amazon.",
     label: "Amazon FBA Prep Checklist",
     h1: "Amazon FBA Prep Checklist for UK Sellers",
     lead:
@@ -894,11 +1113,11 @@ export const blogPages: EnPage[] = [
     kind: "article",
     parent: "/en/blog",
     article: { published: "2026-11-11", modified: "2026-11-11", readMins: 6, section: "Importing" },
-    title: "Bonded Warehouse UK: Meaning and Duty-Paid Option",
+    title: "Bonded Warehouse UK: How Bonded Storage Works",
     description:
-      "What a bonded warehouse in the UK is, when duty and import VAT are suspended, and why duty-paid storage with postponed VAT is often simpler for importers.",
+      "What a UK bonded warehouse is, how bonded storage suspends duty and import VAT, and why duty-paid storage with postponed VAT is often simpler for importers.",
     label: "Bonded Warehouse vs Duty-Paid Storage",
-    h1: "Bonded Warehouse Meaning: Customs Warehouse or Duty-Paid Storage?",
+    h1: "Bonded Warehouse UK: What It Is, How It Works and When You Need One",
     lead:
       "A bonded warehouse, which HMRC calls a customs warehouse, is an HMRC-authorised site where imported goods can be stored with customs duty and import VAT suspended; the charges fall due only when the goods are released into free circulation in the UK, and goods re-exported from the warehouse may never pay them. A duty-paid (cleared) warehouse such as LondraDepo stores goods after the import declaration, once duty and import VAT have been paid or accounted for. For VAT-registered importers, postponed VAT accounting already removes the import VAT cash outlay, so a bonded warehouse mainly pays off when duty is high or goods may leave the UK again.",
     facts: [
@@ -931,6 +1150,16 @@ export const blogPages: EnPage[] = [
         ],
       },
       {
+        type: "steps",
+        h2: "How a bonded warehouse works under HMRC rules",
+        items: [
+          { title: "HMRC authorises the warehouse", text: "A warehousekeeper applies to HMRC to run a public or private customs warehouse and must meet its conditions on records, treatment and storage of goods." },
+          { title: "Goods are declared into customs warehousing", text: "On arrival, the depositor, who must be established in the UK, or their agent declares the goods to the customs warehousing procedure instead of releasing them into free circulation." },
+          { title: "Duty and import VAT are suspended", text: "While the goods stay in the warehouse under HMRC supervision, customs duty and import VAT are not paid." },
+          { title: "Goods leave the warehouse", text: "Released into free circulation, the goods become liable to duty and import VAT. Re-exported or moved to another customs procedure, the charges are handled under that route instead." },
+        ],
+      },
+      {
         type: "text",
         h2: "Do you need a bonded warehouse? Usually not for UK sales",
         paras: [
@@ -960,10 +1189,13 @@ export const blogPages: EnPage[] = [
       },
     ],
     faqs: [
+      { q: "What is bonded warehousing?", a: "Bonded warehousing is storing imported goods in a customs-approved warehouse with import duty and import VAT suspended until the goods leave for the UK market or are re-exported. LondraDepo is not a bonded warehouse; we store duty-paid goods, usually cleared with postponed VAT accounting." },
       { q: "What does bonded warehouse mean?", a: "A bonded warehouse, called a customs warehouse by HMRC, is an authorised site where imported goods are stored with customs duty and import VAT suspended. The charges become due when the goods are released into free circulation in the UK, and are not due if the goods are re-exported." },
       { q: "Is a bonded warehouse the same as a customs warehouse?", a: "Yes, in UK usage. HMRC's term is customs warehousing, a special procedure run by warehousekeepers it authorises and supervises. Bonded warehouse is the common trade name for the same thing, also used for excise goods such as alcohol." },
       { q: "Does LondraDepo offer bonded storage?", a: "No. LondraDepo in Rayleigh, Essex is a duty-paid warehouse: goods are cleared through UK customs before we store them. Arca Trade Group, which operates LondraDepo, can handle the import declaration and port collection." },
       { q: "Do I need a bonded warehouse to delay paying import VAT?", a: "Usually not. GOV.UK says VAT-registered importers in Great Britain can use postponed VAT accounting, declaring and recovering import VAT on the same VAT Return instead of paying it at the border, with no approval needed. A bonded warehouse is mainly about suspending duty." },
+      { q: "How does a bonded warehouse work?", a: "Imported goods are declared into HMRC's customs warehousing procedure and stored in an HMRC-authorised warehouse with customs duty and import VAT suspended. The charges become due only when the goods are released into free circulation in the UK; goods re-exported from the warehouse may never pay them." },
+      { q: "Who approves bonded warehouses in the UK?", a: "HMRC. A bonded or customs warehouse must be run by a warehousekeeper that HMRC has authorised and supervises, under conditions on record keeping and how goods are stored and handled. LondraDepo is a duty-paid warehouse and does not hold this authorisation." },
       { q: "When is a bonded warehouse worth it?", a: "A bonded warehouse is worth considering for goods with high duty rates, excise goods such as alcohol, stock stored for many months before sale, or goods that may be re-exported. For stock sold in the UK soon after arrival, duty-paid storage is usually simpler." },
     ],
     related: ["/en/uk-customs-clearance", "/en/blog/uk-import-costs", "/en/blog/uk-importing-guide", "/en/uk-import-logistics", "/en/london-gateway-tilbury-warehousing", "/en/pallet-storage"],
@@ -1047,6 +1279,70 @@ export const blogPages: EnPage[] = [
     ],
     related: ["/en/blog/uk-import-documents", "/en/blog/uk-importing-guide", "/en/blog/uk-import-costs", "/en/blog/bonded-warehouse-vs-duty-paid-storage", "/en/uk-customs-clearance", "/en/uk-import-logistics", "/en/cbm-pallet-calculator"],
   },
+  {
+    slug: "/en/blog/uk-fulfilment-hidden-fees",
+    modified: "2026-12-07",
+    serviceBox: { href: "/en/switch-fulfilment-provider", title: "Invoices higher than your quote?", text: "Send us your recent invoices and we will compare the same volume at LondraDepo, line by line.", cta: "Request a fulfilment review" },
+    kind: "article",
+    parent: "/en/blog",
+    article: { published: "2026-12-07", modified: "2026-12-07", readMins: 6, section: "Choosing a partner" },
+    title: "UK Fulfilment Hidden Fees: 12 Charges to Check",
+    description: "Why is your 3PL invoice higher than the quote? 12 UK fulfilment charges to check: minimums, goods-in, storage, picking, packaging, returns and exit fees.",
+    label: "UK Fulfilment Hidden Fees",
+    h1: "UK Fulfilment Hidden Fees: 12 Charges to Check Before You Sign",
+    lead:
+      "A fulfilment invoice is usually higher than the headline rate because a 3PL charges many small lines on top of storage and picking: account or onboarding fees, monthly minimums, goods-in by the hour, extra items per order, packaging, labels, returns, stock counts, peak surcharges and fees for releasing stock when you leave. None of these is unusual on its own. The problem is finding them after you have moved. Ask every provider to price each line below for your real volumes, then compare the monthly total.",
+    sections: [
+      {
+        type: "table",
+        h2: "The 12 charges to ask about",
+        head: ["Charge", "What to ask"],
+        rows: [
+          ["1. Set-up or onboarding fee", "Is there a one-off fee to open the account or connect your store?"],
+          ["2. Monthly minimum", "Is there a minimum monthly charge, and what happens if your orders fall below it?"],
+          ["3. Goods-in", "Is receiving charged per pallet, per carton, per unit or per hour, and is loose-loaded container unloading extra?"],
+          ["4. Storage unit and period", "Is storage charged per pallet, shelf or bin, weekly or monthly, and on peak stock or the average?"],
+          ["5. Long-term storage surcharge", "Do rates rise for slow-moving stock after a set number of weeks?"],
+          ["6. Pick fee structure", "Is there a fee per order plus a fee per extra item, and how are multi-item orders priced?"],
+          ["7. Packaging materials", "Are boxes, mailers, void fill and tape included or charged per order?"],
+          ["8. Labelling and inserts", "Are carrier labels, barcode labels, inserts and gift notes charged separately?"],
+          ["9. Returns", "Is each returned item charged, and does that include inspection and restocking?"],
+          ["10. Stock counts and adjustments", "Are cycle counts, stocktakes or investigations of missing stock charged?"],
+          ["11. Peak and carrier surcharges", "Do fees rise in Q4, and are carrier fuel or size surcharges passed on?"],
+          ["12. Exit and stock release", "What does it cost to release and load out your stock if you leave, and what notice is required?"],
+        ],
+      },
+      {
+        type: "text",
+        h2: "How to compare quotes without surprises",
+        paras: [
+          "Give every provider the same scenario: pallets or cartons in stock, deliveries per month, orders per month, items per order, packaging type, return rate and channels. Ask for a monthly total for that scenario as well as the rate card, because a low storage price can be offset by higher handling charges.",
+          "Then read the contract for minimums, notice periods and exit charges. Sellers who move provider often say the cost of leaving was the charge they had not checked.",
+        ],
+      },
+      {
+        type: "table",
+        h2: "How LondraDepo prices these lines",
+        head: ["Line", "LondraDepo"],
+        rows: [
+          ["Storage", "From £4.50 + VAT per pallet per week"],
+          ["Minimums", "No fixed minimum volume"],
+          ["Contract", "No long-term contract"],
+          ["Goods-in, pick and pack, packaging, delivery", "Quoted for your volumes before you send stock"],
+          ["Returns", "Quoted per returned item"],
+          ["Stock visibility", "Stock and orders in Mintsoft WMS"],
+        ],
+      },
+    ],
+    faqs: [
+      { q: "Why is my fulfilment invoice higher than the quote?", a: "Usually because lines outside storage and picking were not in the quote you compared: goods-in, extra items per order, packaging, labels, returns, stock counts, peak surcharges or a monthly minimum. Ask your provider for an itemised invoice and match each line to the rate card." },
+      { q: "What is a 3PL monthly minimum charge?", a: "It is the lowest amount a provider bills each month regardless of your actual activity. If your orders fall below it, you pay the minimum anyway, which makes a small start expensive." },
+      { q: "Are exit fees common when leaving a fulfilment provider?", a: "Some providers charge to pick, pack and load out your stock when you leave, and contracts usually set a notice period. Check both before you sign, and again before you plan a move." },
+      { q: "Should a fulfilment quote include packaging and labels?", a: "Ask for them to be priced explicitly. Boxes, mailers, void fill, carrier labels and inserts are often charged per order, and leaving them out makes one quote look cheaper than another." },
+      { q: "How can I estimate my monthly UK fulfilment cost?", a: "Add storage (pallets × weeks × weekly rate), goods-in for your deliveries, pick and pack for your orders and items per order, packaging, delivery and returns. LondraDepo's storage cost calculator covers the storage line." },
+    ],
+    related: ["/en/switch-fulfilment-provider", "/en/blog/how-to-choose-a-uk-3pl", "/en/uk-warehousing-pricing", "/en/blog/uk-pallet-storage-costs", "/en/uk-storage-cost-calculator", "/en/fulfilment-for-small-businesses"],
+  },
 ];
 
 const guide = (slug: string) => {
@@ -1089,7 +1385,7 @@ export const blogHub: EnPage = {
     {
       type: "links",
       h2: "Fulfilment and choosing a partner",
-      items: [guide("/en/blog/what-is-uk-fulfilment"), guide("/en/blog/how-to-choose-a-uk-3pl"), guide("/en/blog/amazon-fba-vs-uk-fulfilment")],
+      items: [guide("/en/blog/what-is-uk-fulfilment"), guide("/en/blog/how-to-choose-a-uk-3pl"), guide("/en/blog/uk-fulfilment-hidden-fees"), guide("/en/blog/amazon-fba-vs-uk-fulfilment")],
     },
     {
       type: "links",

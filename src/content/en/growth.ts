@@ -82,12 +82,12 @@ export const growthPages: EnPage[] = [
     tr: "/konteyner-bosaltma",
     kind: "service",
     serviceType: "Container unloading",
-    title: "Container Unloading in Essex – FCL & LCL Devanning",
+    title: "Container Unloading and Storage in Essex",
     description:
       "Container unloading at our Essex warehouse: 20ft, 40ft and 40ft high-cube FCL and LCL, counting, damage checks, re-palletising, WMS booking and storage.",
     label: "Container Unloading",
     eyebrow: "Essex · near Tilbury, London Gateway and Felixstowe routes",
-    h1: "Container Unloading in Essex (FCL and LCL)",
+    h1: "Container Unloading and Storage in Essex (FCL and LCL)",
     lead:
       "LondraDepo unloads FCL and LCL deliveries at Unit 19 Arterial Park, Rayleigh, Essex, including 20ft, 40ft and 40ft high-cube containers. Each delivery is counted, checked for visible damage, re-palletised or labelled where needed and booked into Mintsoft WMS, then stored or prepared for onward UK distribution.",
     facts: [
@@ -211,7 +211,99 @@ export const growthPages: EnPage[] = [
     cta: { h2: "Discuss your packaging storage requirements", text: "Share your product range, expected pallets and customer delivery pattern." },
   },
   {
+    slug: "/en/industries/furniture-homeware",
+    tr: "/mobilya-ev-esyasi-depolama",
+    parent: "/en/industries",
+    kind: "service",
+    modified: "2026-12-05",
+    serviceType: "Furniture and homeware warehousing and distribution",
+    title: "Furniture & Homeware Warehousing UK",
+    description:
+      "UK warehousing for furniture, homeware and bulky goods made abroad: pallet storage in Essex, online order fulfilment and pallet deliveries to UK retailers.",
+    label: "Furniture & Homeware",
+    eyebrow: "Industry · furniture, homeware and bulky goods",
+    h1: "UK Warehousing and Distribution for Furniture and Homeware Brands",
+    lead:
+      "Furniture and homeware are bulky, easy to damage and sold through very different channels: retailers want pallets, online shoppers want one boxed item. LondraDepo stores this kind of stock by the pallet in Rayleigh, Essex, picks online orders for courier dispatch and sends bulk pallet deliveries to UK retail chains from the same stock, as we already do for a walking treadmill brand.",
+    facts: [
+      "Pallet storage from £4.50 + VAT per pallet per week",
+      "Online orders and retail pallet deliveries from one UK stock",
+      "Counting, damage checks and SKU checks on every inbound delivery",
+      "Freight and UK customs clearance through Arca Trade Group",
+      "Essex warehouse near London Gateway, Tilbury and Felixstowe",
+    ],
+    sections: [
+      {
+        type: "stats",
+        h2: "The UK furniture import market",
+        items: [
+          { value: "£694.6m", label: "UK furniture imports in September 2026, up 9% year on year" },
+          { value: "£321.7m", label: "of it from the EU in the same month" },
+          { value: "£59.2m", label: "imports from Poland, September 2026" },
+          { value: "£247.4m", label: "imports from China, September 2026" },
+        ],
+      },
+      {
+        type: "list",
+        h2: "Why furniture and homeware brands hold stock in the UK",
+        items: [
+          "Shipping one sofa, table or boxed set from the factory per order is slow and expensive, and damage claims rise with every extra handling",
+          "UK retailers and marketplaces expect short lead times that a cross-border shipment per order cannot meet",
+          "One container into a UK warehouse costs far less per item than dozens of separate cross-border pallet or parcel shipments",
+          "Returns and replacement parts can be handled inside the UK instead of travelling back to the factory",
+        ],
+      },
+      {
+        type: "cards",
+        h2: "What we do for furniture and homeware stock",
+        items: [
+          { title: "Container unloading", text: "Loose-loaded or palletised containers unloaded at our Essex warehouse, counted and checked for damage." },
+          { title: "Pallet storage", text: "Boxed furniture and homeware stored on pallets, recorded by SKU in Mintsoft WMS." },
+          { title: "Online order fulfilment", text: "Single boxed items picked and handed to UK couriers for delivery to the customer." },
+          { title: "Retail and trade deliveries", text: "Full or part pallets sent to retail chains, stores and trade customers across the UK." },
+          { title: "Relabelling and repacking", text: "Barcode labels, retailer labels or repacking before dispatch." },
+          { title: "Stock reports", text: "Stock levels, low-stock alerts and periodic reports so you know when to ship the next container." },
+        ],
+      },
+      {
+        type: "text",
+        h2: "What to check before shipping upholstered furniture to the UK",
+        paras: [
+          "New domestic upholstered furniture sold in the UK must meet the Furniture and Furnishings (Fire) (Safety) Regulations 1988. In short, fillings and covers must pass the fire tests in the regulations, and furniture must carry the permanent label and, where it is offered for retail sale, the display label the regulations specify.",
+          "Labelling and compliance stay the responsibility of the manufacturer or importer. LondraDepo can check that labels are present on inbound goods and apply retailer or barcode labels, but we do not test or certify furniture. Confirm compliance with your supplier and a UK testing house before the goods ship.",
+        ],
+      },
+      {
+        type: "links",
+        h2: "Related case studies",
+        items: [
+          { href: "/en/case-studies/uk-walking-treadmill-distribution", title: "Walking treadmills: bulky goods", text: "Online orders by courier and bulk pallet shipments to discount and retail chains from one Essex stock.", tag: "Bulky goods" },
+          { href: "/en/case-studies/car-seat-cover-uk-warehousing", title: "Seat covers and faux leather", text: "Upholstery materials stored and dispatched to online buyers and workshops.", tag: "Upholstery materials" },
+        ],
+      },
+      { type: "distances", h2: "Distance from the ports" },
+      {
+        type: "sources",
+        h2: "Sources",
+        items: [
+          { label: "Big Furniture Group: Furniture imports up in September 2026 (analysis of UK trade data)", href: "https://www.bigfurnituregroup.com/furniture-imports-up-in-september-2026-exports-also-rise" },
+          { label: "legislation.gov.uk: The Furniture and Furnishings (Fire) (Safety) Regulations 1988, explanatory note", href: "https://www.legislation.gov.uk/uksi/1988/1324/note" },
+        ],
+      },
+    ],
+    faqs: [
+      { q: "Can you store bulky furniture and homeware?", a: "Yes. Boxed furniture and homeware are stored on pallets in our Essex warehouse, recorded by SKU, from £4.50 + VAT per pallet per week. Tell us the box sizes and weights so we can confirm space and handling." },
+      { q: "Can the same stock serve online customers and retailers?", a: "Yes. Online orders are picked and handed to UK couriers, and retail or trade orders go out as full or part pallets, all from the same UK stock." },
+      { q: "Do you deliver furniture to consumers' homes?", a: "Orders that a courier can carry are dispatched to the customer by UK courier. For very large or heavy items, tell us the dimensions and the delivery service your customers expect, and we will confirm what we can arrange before quoting." },
+      { q: "Can you import furniture made in Poland, Turkey or elsewhere?", a: "Yes. Arca Trade Group, which operates LondraDepo, can arrange freight and UK customs clearance, or your own forwarder can deliver to our warehouse." },
+      { q: "Do you check fire safety labels?", a: "We can check that labels are present when goods arrive and report missing ones, but compliance with the UK furniture fire safety regulations is the responsibility of the manufacturer or importer. We do not test or certify furniture." },
+    ],
+    related: ["/en/industries", "/en/case-studies/uk-walking-treadmill-distribution", "/en/pallet-storage", "/en/container-unloading", "/en/ecommerce-fulfilment", "/en/uk-distribution", "/en/uk-market-entry"],
+    cta: { h2: "Discuss your furniture and homeware storage", text: "Share your product range, box sizes and weights, expected pallets and how you sell: online, retail or both." },
+  },
+  {
     slug: "/en/uk-market-entry",
+    modified: "2026-12-04",
     tr: "/turkiyeden-ingiltereye-satis",
     kind: "service",
     serviceType: "UK market entry logistics",
@@ -244,6 +336,60 @@ export const growthPages: EnPage[] = [
         ],
       },
       {
+        type: "text",
+        h2: "Why international brands hold stock in the UK",
+        paras: [
+          "Since the UK left the EU customs union, every consignment moving from the EU or Türkiye into Great Britain needs an import customs declaration. Sending single parcels or small orders across the border one by one means a declaration, duty and VAT handling and a cross-border transit time on every order. Importing in bulk to a UK warehouse turns that into one import per shipment, after which UK orders move as domestic deliveries.",
+          "UK retailers, wholesalers and online shoppers also expect UK-based stock: retail buyers book deliveries into their own warehouses, and online customers compare you with next-day and two-day UK delivery. A local stock point lets you offer that without opening your own UK site, hiring staff or signing a lease.",
+        ],
+      },
+      {
+        type: "table",
+        h2: "Priority source markets: how goods usually reach the UK",
+        intro: "The route your goods take decides how you plan stock levels and receiving. These are the patterns we see most often; your forwarder confirms the exact option.",
+        head: ["Shipping from", "Typical route to the UK", "What to plan first"],
+        rows: [
+          ["Türkiye", "Sea containers (FCL or LCL) into London Gateway, Tilbury or Felixstowe, or road trailers via mainland Europe", "GB EORI, commodity codes, UK labelling, container unloading and pallet storage"],
+          ["Poland", "Road: full trailers or groupage via the Channel crossings", "Import declarations for each trailer, a UK stock point for wholesale and ecommerce orders"],
+          ["Germany", "Road via the Channel crossings or short-sea ferries", "Customs set-up for UK imports and local stock for UK B2B and online customers"],
+          ["Netherlands", "Road and ferry routes from Rotterdam and the Hook of Holland", "Moving UK fulfilment from an EU warehouse to UK stock"],
+          ["France", "Short Channel crossings by road", "Bulk imports instead of per-order cross-border shipping"],
+        ],
+      },
+      {
+        type: "links",
+        h2: "Start with your market",
+        items: [
+          { href: "/en/uk-warehousing-for-turkish-exporters", title: "UK warehousing for Turkish exporters", text: "Container receiving, storage and UK distribution for manufacturers shipping from Türkiye.", tag: "Türkiye" },
+          { href: "/pl/magazyn-dla-polskich-firm", title: "Magazyn w UK dla polskich firm (in Polish)", text: "UK warehousing for Polish manufacturers, wholesalers and online sellers, written in Polish.", tag: "Poland" },
+          { href: "/de/lager-fuer-deutsche-unternehmen", title: "Lager in UK für deutsche Unternehmen (in German)", text: "UK warehousing for German manufacturers and brands, written in German.", tag: "Germany" },
+          { href: "/fr/entrepot-pour-entreprises-francaises", title: "Entrepôt au Royaume-Uni pour entreprises françaises (in French)", text: "UK warehousing for French manufacturers and brands, written in French.", tag: "France" },
+          { href: "/en/case-studies/cruyff-uk-fulfilment", title: "From a Dutch warehouse to UK stock", text: "How Cruyff moved UK fulfilment from the Netherlands to Essex.", tag: "Netherlands" },
+        ],
+      },
+      {
+        type: "links",
+        h2: "Sectors we already handle",
+        intro: "These are live operations, not plans. Furniture, homeware and plastics producers usually follow the same palletised import and B2B delivery pattern as packaging; tell us your product and order profile.",
+        items: [
+          { href: "/en/industries/food-packaging", title: "Food packaging and catering supplies", text: "Palletised packaging stock with scheduled deliveries to restaurants and trade customers.", tag: "Packaging" },
+          { href: "/en/industries/automotive-parts", title: "Automotive parts", text: "Part-level stock, B2B orders and UK delivery for aftermarket suppliers.", tag: "Automotive" },
+          { href: "/en/case-studies/cruyff-uk-fulfilment", title: "Fashion ecommerce fulfilment", text: "Repacking, hang tags and next-day UK delivery for a fashion brand.", tag: "Fashion" },
+          { href: "/en/case-studies/tortilla-uk-distribution", title: "Food import and distribution", text: "From one trial pallet to six 40ft high-cube containers a month.", tag: "Food" },
+          { href: "/en/case-studies/uk-walking-treadmill-distribution", title: "Bulky consumer goods", text: "Storage and UK delivery of walking treadmills.", tag: "Consumer goods" },
+          { href: "/en/case-studies/portable-power-station-uk-operations", title: "Electronics", text: "UK operations for portable power stations.", tag: "Electronics" },
+        ],
+      },
+      { type: "distances", h2: "Where your stock would be" },
+      {
+        type: "text",
+        h2: "What LondraDepo does, and what it does not",
+        paras: [
+          "LondraDepo is a duty-paid warehouse in Rayleigh, Essex: 870.5 m² of warehouse space with a 10 m clear internal height. Stock and orders are managed in Mintsoft, a third-party warehouse management system that gives you live stock and order visibility. Pallet storage starts from £4.50 + VAT per pallet per week; goods-in, pick and pack, labelling and delivery are quoted separately.",
+          "It is not a bonded warehouse, so goods are cleared and duty is paid before they are stored. International freight (sea, air, road and rail) and UK customs clearance are arranged separately by Arca Trade Group, the BIFA-member company that operates LondraDepo; you are also welcome to use your own forwarder.",
+        ],
+      },
+      {
         type: "table",
         h2: "Which UK sales model fits you?",
         head: ["Model", "Typical customer", "What LondraDepo does"],
@@ -263,6 +409,15 @@ export const growthPages: EnPage[] = [
           { value: "7", label: "published UK operations across sectors" },
         ],
       },
+      {
+        type: "sources",
+        h2: "Official UK guidance",
+        items: [
+          { label: "GOV.UK: Get an EORI number", href: "https://www.gov.uk/eori" },
+          { label: "GOV.UK: Import goods into the UK, step by step", href: "https://www.gov.uk/import-goods-into-uk" },
+          { label: "GOV.UK: Look up commodity codes, duty and VAT rates (UK Trade Tariff)", href: "https://www.gov.uk/trade-tariff" },
+        ],
+      },
     ],
     faqs: [
       { q: "Do I need a UK company to sell in the UK?", a: "Not necessarily. Many overseas businesses sell into the UK with a GB EORI number and an outsourced warehouse. The right structure depends on your sales model and VAT position, so take professional advice." },
@@ -271,8 +426,8 @@ export const growthPages: EnPage[] = [
       { q: "Do you offer market entry consultancy?", a: "Yes. Support with an initial operating plan, warehouse and fulfilment model, marketplace set-up and UK distribution is available and quoted separately." },
       { q: "Can I test the UK market before committing to large volumes?", a: "Yes. There is no fixed minimum, so you can start with a single trial pallet. The tortilla producer in our case studies entered the UK this way and now ships six 40ft high-cube containers a month." },
     ],
-    related: ["/en/uk-import-logistics", "/en/uk-warehousing-for-turkish-exporters", "/en/blog/uk-importing-guide", "/en/uk-warehousing-benefits", "/en/case-studies/tortilla-uk-distribution", "/en/uk-warehousing-pricing"],
-    cta: { h2: "Plan your UK market entry", text: "Tell us what you sell, where you ship from and how you want to sell in the UK." },
+    related: ["/en/uk-import-logistics", "/en/uk-warehousing-for-turkish-exporters", "/en/industries", "/en/blog/uk-importing-guide", "/en/case-studies", "/en/uk-warehousing-pricing"],
+    cta: { h2: "Plan your UK market entry", text: "Tell us what you sell, where you ship from, your expected pallets or cartons and how you want to sell in the UK. We reply with a storage and handling quote." },
   },
   {
     slug: "/en/3pl-uk",
@@ -367,7 +522,7 @@ export const growthPages: EnPage[] = [
       { q: "Can you also arrange freight and customs?", a: "Yes. Arca Trade Group, which operates LondraDepo, arranges sea, air, road and rail freight and UK customs declarations. You can also use your own forwarder and only our warehouse." },
       { q: "What do 3PL services in the UK usually include?", a: "UK 3PL services usually cover goods-in, pallet and carton storage, stock control, order picking and packing, Amazon prep, returns and UK delivery. LondraDepo provides these from Essex, with stock tracked in Mintsoft WMS." },
     ],
-    related: ["/en/uk-warehousing", "/en/ecommerce-fulfilment", "/en/pick-and-pack", "/en/pallet-storage", "/en/uk-warehousing-pricing", "/en/blog/how-to-choose-a-uk-3pl", "/en/request-a-quote"],
+    related: ["/en/uk-warehousing", "/en/ecommerce-fulfilment", "/en/pick-and-pack", "/en/pallet-storage", "/en/uk-warehousing-pricing", "/en/blog/how-to-choose-a-uk-3pl", "/en/request-a-quote", "/en/switch-fulfilment-provider", "/en/blog/uk-fulfilment-hidden-fees"],
   },
 ];
 
@@ -535,6 +690,7 @@ export const growthPagesP2: EnPage[] = [
     ],
     faqs: [
       { q: "How is one bulk shipment different from posting parcels to the UK from abroad?", a: "With separate parcels, every item crosses the border on its own. With a bulk shipment, the goods travel once as pallets or cartons, are cleared in one go and are then delivered from our Essex warehouse." },
+      { q: "How do I send parcels in bulk to the UK?", a: "Send the goods to the UK as one pallet or container shipment instead of individual parcels. After UK customs clearance, we count the stock, pack and label a parcel for each recipient on your address file and hand them to UK carriers, so you pay international freight once." },
       { q: "Can one bulk shipment serve both business and consumer recipients?", a: "Yes. From the same stock we can send parcels to consumers through UK domestic carriers and deliver pallets to business customers. Every despatch is recorded in Mintsoft WMS." },
       { q: "What format should the recipient address file be in?", a: "A CSV or Excel file works best, with one line per recipient showing the name, full UK address and the quantity each recipient should receive. We check the file with you before labelling starts." },
       { q: "Who clears the bulk shipment through UK customs and pays import VAT?", a: "The UK importer of record clears the goods and accounts for import VAT and duty. That can be the manufacturer with a UK VAT registration, the UK buyer, or customs representation through Arca Trade Group, agreed before the first shipment." },
@@ -885,14 +1041,14 @@ export const growthPagesP2: EnPage[] = [
     slug: "/en/uk-warehousing-for-turkish-exporters",
     tr: "/turk-sirketleri-icin-ingiltere-depo",
     kind: "service",
-    modified: "2026-11-10",
+    modified: "2026-12-10",
     serviceType: "UK warehousing for Turkish exporters",
-    title: "UK Warehousing & Fulfilment for Turkish Exporters",
+    title: "Turkey to UK Warehousing & Fulfilment for Exporters",
     description:
-      "UK warehousing, fulfilment and distribution for Turkish manufacturers: Turkish-speaking team, Turkey–UK freight and customs, and an Essex warehouse.",
+      "Shipping from Turkey to the UK? Store, fulfil and distribute from Essex, with Turkey–UK freight, customs and a Turkish-speaking team. Pallets from £4.50 + VAT/week.",
     label: "For Turkish Exporters",
     eyebrow: "Turkey → United Kingdom",
-    h1: "UK Warehousing and Fulfilment for Turkish Exporters",
+    h1: "Turkey to UK Warehousing and Fulfilment for Turkish Exporters",
     lead:
       "Turkish manufacturers and brands can sell in the UK without setting up a UK company, leasing a warehouse or hiring staff. Arca Trade Group, which operates LondraDepo, specialises in the Turkey–UK & Ireland trade lane: it arranges freight and customs clearance, and LondraDepo stores, fulfils and distributes your goods from Essex, with a team that works in Turkish and English.",
     facts: [
@@ -915,6 +1071,7 @@ export const growthPagesP2: EnPage[] = [
           { title: "Stock visibility", text: "Stock and orders are tracked in Mintsoft WMS." },
         ],
       },
+      { type: "distances", h2: "Where your containers arrive and how far the warehouse is" },
       teamQuote("sertacExporters"),
       {
         type: "table",
@@ -962,6 +1119,7 @@ export const growthPagesP2: EnPage[] = [
       },
     ],
     faqs: [
+      { q: "Which UK ports do goods from Turkey arrive at, and how far is your warehouse?", a: "Sea freight can arrive at UK ports such as London Gateway, Tilbury or Felixstowe. Our Essex warehouse is about 13 miles from London Gateway, 16 miles from Tilbury and 62 miles from Felixstowe. The distance table on this page and our container arrival planner show the routes." },
       { q: "Can I sell in the UK without setting up a UK company?", a: "Yes, it is possible. You can store products in our UK warehouse and sell through platforms such as Shopify or Amazon or to wholesale buyers. We recommend independent advice on tax and company law." },
       { q: "Can I ship goods from Turkey and store them in the UK?", a: "Yes. Freight from Turkey and UK customs clearance can be handled by our parent company Arca Trade Group, and goods are stored in our warehouse once cleared. You can also use your own forwarder and customs broker." },
       { q: "What does it cost to set up a UK operation this way?", a: "Working through LondraDepo means much lower fixed costs than setting up your own warehouse and team. Pallet storage starts from £4.50 + VAT per pallet per week; contact us for a tailored quote." },
@@ -970,7 +1128,7 @@ export const growthPagesP2: EnPage[] = [
       { q: "Is there a free trade agreement between Turkey and the UK?", a: "Yes. The UK–Turkey trade agreement removes or reduces customs duty on many goods. To use it, the goods need proof of Turkish origin; import VAT is still paid or accounted for separately." },
       { q: "Should I use Amazon FBA or FBM?", a: "LondraDepo supports Amazon FBM, where stock stays in our warehouse and we fulfil Amazon orders from Essex, and also prepares stock for FBA. See our Amazon prep page for FBA." },
     ],
-    related: ["/en/uk-market-entry", "/en/uk-import-logistics", "/en/uk-customs-clearance", "/en/uk-warehousing", "/en/uk-warehousing-pricing"],
+    related: ["/en/uk-market-entry", "/en/uk-import-logistics", "/en/uk-customs-clearance", "/en/container-unloading", "/en/london-gateway-tilbury-warehousing", "/en/uk-warehousing-pricing"],
     cta: { h2: "Start your UK operation", text: "All you need to begin is your product and a message. Tell us what you sell and where it ships from." },
   },
   {
@@ -1025,6 +1183,174 @@ export const growthPagesP2: EnPage[] = [
     related: ["/en/london-gateway-tilbury-warehousing", "/en/felixstowe-port-warehousing", "/en/container-arrival-planner", "/en/container-unloading", "/en/uk-import-logistics", "/en/essex-warehouse"],
     cta: { h2: "Plan your port-to-warehouse move", text: "Tell us the arrival port, container size, ETA and what should happen to the goods next." },
   },
+  {
+    slug: "/en/switch-fulfilment-provider",
+    kind: "service",
+    modified: "2026-12-07",
+    serviceType: "Switching UK fulfilment provider",
+    title: "Switch UK Fulfilment Provider: How the Move Works",
+    description: "Unhappy with your UK 3PL? Move your stock to LondraDepo in Essex: help with the transfer, Mintsoft WMS, no fixed minimum and no long-term contract.",
+    label: "Switch Fulfilment Provider",
+    eyebrow: "Changing 3PL in the UK",
+    h1: "Ready to Switch Your UK Fulfilment Provider?",
+    lead:
+      "If your current UK fulfilment provider sends invoices you cannot reconcile, dispatches late, loses track of stock or stops answering, you can move to another 3PL without stopping sales. LondraDepo helps you plan the switch: we review your current costs, organise the move of your stock from your old warehouse to ours in Rayleigh, Essex, count every unit into Mintsoft WMS and reconnect your Shopify or Amazon orders. There is no fixed minimum volume and no long-term contract, and pallet storage starts from £4.50 + VAT per pallet per week.",
+    facts: [
+      "Warehouse: Unit 19 Arterial Park, Rayleigh, Essex SS6 7FY",
+      "We organise the move of your stock from your current provider, quoted per move",
+      "Every unit counted in and tracked in Mintsoft WMS",
+      "No fixed minimum volume and no long-term contract",
+      "Pallet storage from £4.50 + VAT per pallet per week",
+      "Shopify, Amazon FBA prep and FBM, marketplaces and wholesale from one stock",
+    ],
+    sections: [
+      {
+        type: "list",
+        h2: "Signs it is time to change your 3PL",
+        intro: "These are the problems online sellers describe most often when they talk about leaving a fulfilment provider.",
+        items: [
+          "Invoices contain charges you did not expect or cannot match to the quote",
+          "Storage charges keep rising while your stock level stays the same",
+          "Orders leave the warehouse late, causing marketplace late-dispatch warnings",
+          "Wrong items or wrong quantities reach your customers",
+          "Stock levels in the warehouse system do not match what you sent in",
+          "Returns sit unprocessed, so stock is not available to sell again",
+          "Your volume is now too small for them to prioritise, or too irregular for their minimums",
+          "Support tickets take days to answer and nobody owns your account",
+        ],
+      },
+      {
+        type: "steps",
+        h2: "How a switch to LondraDepo works",
+        intro: "We plan the timing with you so you can keep selling during the move.",
+        items: [
+          { title: "Fulfilment review", text: "Send us your recent invoices, SKU list, stock levels and monthly orders. We show what the same volume would cost with us, line by line." },
+          { title: "Exit plan", text: "Check the notice terms in your current contract and agree a date to release your stock; we plan the move around it." },
+          { title: "Stock transfer", text: "We organise the collection of your pallets or cartons from your current warehouse, the loading crew and equipment, and the delivery to Essex." },
+          { title: "Goods-in and count", text: "Every carton and unit is counted and recorded in Mintsoft WMS, so you start with a verified stock figure." },
+          { title: "Channels reconnected", text: "Your Shopify store, Amazon FBM orders or other channels are connected so orders flow to our warehouse." },
+          { title: "First orders shipped", text: "Orders are picked, packed and dispatched from Rayleigh, and returns come back to us." },
+        ],
+      },
+      {
+        type: "table",
+        h2: "What the stock transfer price depends on",
+        intro: "We organise the whole move, but every move is different, so it is quoted individually once we know the details below.",
+        head: ["Factor", "Why it changes the price"],
+        rows: [
+          ["Volume of stock", "Number of pallets, cartons or loose units decides how many vehicles and trips are needed"],
+          ["Distance and route", "Miles between your current warehouse and Rayleigh, Essex, and any access restrictions at either site"],
+          ["Vehicle type", "Curtain-sider, box van or smaller vehicle, depending on volume and whether goods are palletised"],
+          ["Loading time", "How long loading takes at the old warehouse, and whether their team or ours loads the goods"],
+          ["Crew size", "How many people are needed to load, unload and check the goods"],
+          ["Handling equipment", "Whether forklifts or pallet trucks can be used, or whether loose cartons are handled by hand"],
+          ["Unloading and count", "Time to unload, count every unit and record it in Mintsoft WMS on arrival"],
+          ["Palletising or repacking", "Whether loose stock must be palletised, wrapped or relabelled before or after the move"],
+        ],
+        note: "Send us your stock list, both addresses and your preferred moving date for a move quote. Prices vary with these factors, so we do not publish a fixed rate.",
+      },
+      {
+        type: "table",
+        h2: "What changes when you move",
+        head: ["Common complaint", "How LondraDepo works"],
+        rows: [
+          ["Charges you could not predict", "Each cost line is quoted for your volumes before you move"],
+          ["High minimums for a small brand", "No fixed minimum volume; you can start small"],
+          ["Locked into a long contract", "No long-term contract"],
+          ["Stock figures you cannot trust", "Units counted in and tracked in Mintsoft WMS"],
+          ["Returns left in a corner", "Returned items checked and restocked or set aside as you instruct, quoted per item"],
+          ["No single point of contact", "A small team in Essex that speaks English and Turkish"],
+        ],
+        note: "We do not comment on other providers. This table lists the issues sellers raise publicly and how our own service is set up.",
+      },
+      {
+        type: "links",
+        h2: "Before you decide",
+        items: [
+          { href: "/en/blog/uk-fulfilment-hidden-fees", title: "UK fulfilment fees to check", text: "The cost lines that make a 3PL invoice higher than the quote.", tag: "Guide" },
+          { href: "/en/blog/how-to-choose-a-uk-3pl", title: "How to choose a UK 3PL", text: "12 questions to ask every provider before you sign.", tag: "Guide" },
+          { href: "/en/uk-warehousing-pricing", title: "UK warehousing pricing", text: "How storage, handling and fulfilment are priced at LondraDepo.", tag: "Pricing" },
+          { href: "/en/fulfilment-for-small-businesses", title: "Fulfilment for small businesses", text: "No fixed minimum volume and no long-term contract.", tag: "Service" },
+        ],
+      },
+    ],
+    faqs: [
+      { q: "Can I switch fulfilment provider without stopping sales?", a: "Usually yes. The move is planned around your stock release date, and you can keep some stock with your old provider until the new stock has been counted in, so there is only a short gap in which orders are paused or rerouted." },
+      { q: "Can LondraDepo collect my stock from my current 3PL?", a: "Yes. We organise the collection of your pallets or cartons from your current warehouse and their delivery to our Essex site, once your current provider has released the stock under the terms of your contract." },
+      { q: "How much does it cost to move stock from another warehouse to LondraDepo?", a: "There is no fixed price, because every move is different. The quote depends on how much stock you have, the distance between the two warehouses, the vehicles needed, loading and unloading time, the size of the crew and whether forklifts or pallet trucks are used. Send us your stock list and both addresses and we quote the move before it is booked." },
+      { q: "What should I send for a fulfilment review?", a: "Your last two or three invoices, your SKU list with sizes, current stock levels, monthly orders and items per order, sales channels and return rate. We compare the same volume line by line." },
+      { q: "Is there a minimum contract when I move my fulfilment to LondraDepo?", a: "No. There is no long-term contract and no fixed minimum volume. Pallet storage starts from £4.50 + VAT per pallet per week and other services are quoted for your volumes." },
+      { q: "How do you make sure my stock count is right after the move?", a: "Every carton and unit is counted when it arrives and recorded in Mintsoft WMS. Differences against your old provider's figures are reported to you before orders start." },
+    ],
+    related: ["/en/uk-fulfilment", "/en/ecommerce-fulfilment", "/en/3pl-uk", "/en/shopify-fulfilment-uk", "/en/pick-and-pack", "/en/uk-warehousing-pricing"],
+    quote: { label: "Request a Fulfilment Review", service: "fulfilment" },
+  },
+  {
+    slug: "/en/fulfilment-for-small-businesses",
+    kind: "service",
+    modified: "2026-12-07",
+    serviceType: "Small business ecommerce fulfilment",
+    title: "UK Fulfilment for Small Businesses: No Fixed Minimum",
+    description: "UK fulfilment for small online brands: no fixed minimum volume, no long-term contract, Shopify and Amazon orders from Essex. Pallets from £4.50 + VAT.",
+    label: "Fulfilment for Small Businesses",
+    eyebrow: "Small and growing online brands",
+    h1: "UK Fulfilment for Small Businesses",
+    lead:
+      "Many 3PLs turn down small online brands or ask for monthly minimums that only make sense at high volume. LondraDepo works with small and growing businesses from its warehouse in Rayleigh, Essex: there is no fixed minimum volume and no long-term contract, you can start with a single trial pallet, and your Shopify, Amazon FBM and marketplace orders are picked, packed and dispatched from one stock recorded in Mintsoft WMS. Pallet storage starts from £4.50 + VAT per pallet per week.",
+    facts: [
+      "No fixed minimum volume; start with a trial pallet",
+      "No long-term contract",
+      "Pallet storage from £4.50 + VAT per pallet per week",
+      "Pick and pack, labels, UK dispatch and returns",
+      "Stock and orders in Mintsoft WMS",
+      "Team speaks English and Turkish",
+    ],
+    sections: [
+      {
+        type: "cards",
+        h2: "Who it suits",
+        items: [
+          { title: "Brands moving out of the garage", text: "You pack orders yourself today and want to spend that time on sales instead." },
+          { title: "Shops turned down for low volume", text: "Larger 3PLs said your monthly orders were too few, or asked for a minimum you cannot reach." },
+          { title: "Irregular product drops", text: "You sell in launches or seasons, so order volume rises and falls." },
+          { title: "Overseas brands testing the UK", text: "You want UK stock and UK delivery times without committing to a large volume." },
+        ],
+      },
+      {
+        type: "table",
+        h2: "What you pay for",
+        intro: "Each line is quoted for your products and volumes before you start, so the invoice matches the quote.",
+        head: ["Cost line", "How it is charged"],
+        rows: [
+          ["Storage", "From £4.50 + VAT per pallet per week"],
+          ["Goods-in", "Quoted for your deliveries (pallets or cartons)"],
+          ["Pick and pack", "Priced per order, quoted for your items per order"],
+          ["Packaging and labels", "Quoted for your packaging choice"],
+          ["UK delivery", "Carrier rates quoted for your parcel sizes"],
+          ["Returns", "Quoted per returned item"],
+        ],
+      },
+      {
+        type: "steps",
+        h2: "How to start",
+        items: [
+          { title: "Tell us what you sell", text: "Product sizes, number of SKUs, monthly orders and sales channels." },
+          { title: "Get a line-by-line quote", text: "Every cost line for your volumes, with no fixed minimum." },
+          { title: "Send your first stock", text: "Even a single pallet or a few cartons; we count it into Mintsoft WMS." },
+          { title: "Orders flow to us", text: "Shopify or Amazon FBM orders are picked, packed and dispatched from Essex." },
+        ],
+      },
+    ],
+    faqs: [
+      { q: "Is there a minimum order volume for small business fulfilment?", a: "No. There is no fixed minimum volume, so a small online brand can start with a trial pallet or a few cartons and grow from there." },
+      { q: "Do I have to sign a long-term contract to use LondraDepo fulfilment?", a: "No. There is no long-term contract. Each cost line is quoted for your products and volumes before you send stock." },
+      { q: "Which sales channels can a small brand connect?", a: "Shopify orders, Amazon FBM orders, marketplaces and wholesale pallet orders can all be fulfilled from the same stock in our Essex warehouse, recorded in Mintsoft WMS." },
+      { q: "How much does fulfilment cost for a small online shop?", a: "It depends on your stock, orders and items per order. Pallet storage starts from £4.50 + VAT per pallet per week, and goods-in, pick and pack, packaging, delivery and returns are quoted for your volumes before you start." },
+      { q: "Can I keep packing some orders myself while LondraDepo handles the rest?", a: "Yes. Some sellers keep a small stock at home for special orders and send the bulk to us; tell us how you want orders split when we quote." },
+    ],
+    related: ["/en/switch-fulfilment-provider", "/en/ecommerce-fulfilment", "/en/shopify-fulfilment-uk", "/en/pick-and-pack", "/en/pallet-storage", "/en/blog/uk-fulfilment-hidden-fees"],
+    quote: { label: "Get a Small Business Fulfilment Quote", service: "fulfilment" },
+  },
 ];
 
 // Lead magnet: storage cost calculator (paired with the Turkish calculator page).
@@ -1035,12 +1361,12 @@ export const calculatorPages: EnPage[] = [
     kind: "service",
     serviceType: "Container unloading and storage",
     modified: "2026-11-13",
-    title: "Shipping Container Types: 20ft, 40ft and 40ft HC",
+    title: "Shipping Container Sizes UK: 20ft, 40ft, 40ft HC",
     description:
       "20ft, 40ft and 40ft high-cube shipping containers compared: typical volume, pallets per container, FCL versus LCL, and unloading at our Essex warehouse.",
     label: "Shipping Container Types",
     eyebrow: "Importing guide",
-    h1: "Shipping Container Types: 20ft, 40ft and 40ft High-Cube",
+    h1: "Shipping Container Sizes: 20ft, 40ft and 40ft High-Cube",
     lead:
       "Most sea freight to the UK travels in three dry container sizes: the 20ft, the 40ft and the 40ft high-cube (40HC). A 20ft container has a typical internal volume of about 33 m³ and takes roughly 10 standard UK pallets on the floor; a 40ft has about 67 m³ and takes roughly 20 pallets; a 40ft high-cube has the same floor but is about 30 cm taller, giving about 76 m³, which suits light, bulky cartons. Smaller loads travel as LCL (groupage), sharing a container with other shippers. LondraDepo unloads all three sizes, loose or palletised, at its warehouse in Rayleigh, Essex, 13 to 16 miles from London Gateway and Tilbury.",
     facts: [
@@ -1093,6 +1419,7 @@ export const calculatorPages: EnPage[] = [
       },
     ],
     faqs: [
+      { q: "What shipping container sizes are used for imports to the UK?", a: "Three dry container sizes carry most sea freight to the UK: the 20ft (about 33 m³, roughly 10 standard UK pallets), the 40ft (about 67 m³, roughly 20 pallets) and the 40ft high-cube (about 76 m³, the same floor but about 30 cm taller)." },
       { q: "What is the difference between a 40ft and a 40ft high-cube container?", a: "A 40ft high-cube has the same floor as a standard 40ft but is about 30 cm taller, so its typical internal volume is about 76 m³ against about 67 m³. It suits light, bulky cartons that can use the extra height; heavy goods usually fill the weight limit first." },
       { q: "How many pallets fit in a 20ft container?", a: "About 10 standard UK pallets (1200 × 1000 mm) fit on the floor of a 20ft container when single-stacked, and about 20 in a 40ft or 40ft high-cube. The real number depends on pallet size, height and loading pattern." },
       { q: "When should I ship FCL instead of LCL?", a: "Compare the LCL price for your cubic metres with a full 20ft container once your shipment reaches about half a 20ft, roughly 15 m³. Above that, FCL is often cheaper and the goods travel sealed. LondraDepo receives both FCL and LCL in Essex." },
@@ -1108,7 +1435,7 @@ export const calculatorPages: EnPage[] = [
     kind: "service",
     serviceType: "CBM and pallet calculator",
     modified: "2026-11-11",
-    title: "CBM Calculator: Cartons to Pallets and Containers",
+    title: "Free CBM Calculator: Pallets and Containers",
     description:
       "Free CBM calculator: enter carton size and quantity to get cubic metres, weight, UK or Euro pallets and how much of a 20ft, 40ft or 40HC container you fill.",
     label: "CBM and Pallet Calculator",
@@ -1494,9 +1821,9 @@ export const portPages: EnPage[] = [
     kind: "service",
     serviceType: "Amazon FBA prep and delivery to Amazon UK fulfilment centres",
     modified: "2026-11-10",
-    title: "Amazon UK Fulfilment Centres: Codes and Distances",
+    title: "Amazon UK Fulfilment Centre Codes and Locations",
     description:
-      "Amazon UK fulfilment centre codes and locations, from LCY2 Tilbury and LCY1 London to MAN1, with distances from our Essex FBA prep warehouse.",
+      "Amazon UK fulfilment centre codes in one table, from LCY2 Tilbury and LCY1 London to MAN1, with locations, road distances from Essex and FBA delivery rules.",
     label: "Amazon UK Fulfilment Centres",
     eyebrow: "Amazon FBA · UK fulfilment centre guide",
     h1: "Amazon UK Fulfilment Centres: Codes, Locations and Distances",
@@ -1597,7 +1924,7 @@ export const industryHub: EnPage = {
   slug: "/en/industries",
   tr: "/sektorler",
   kind: "hub",
-  modified: "2026-11-10",
+  modified: "2026-12-05",
   title: "UK Warehousing by Industry",
   description:
     "UK warehousing and fulfilment by industry: food and FMCG, packaging, automotive parts, fashion and ecommerce, bulky goods and electronics, with case studies.",
@@ -1660,6 +1987,7 @@ export const industryHub: EnPage = {
       items: [
         { href: "/en/case-studies/uk-walking-treadmill-distribution", title: "Walking treadmill brand", text: "Bulky goods storage, online sales and retail distribution across the UK.", tag: "Case study" },
         { href: "/en/case-studies/portable-power-station-uk-operations", title: "Portable power station supplier", text: "Storage, SIM activation, charge checks and end-customer dispatch.", tag: "Case study" },
+        { href: "/en/industries/furniture-homeware", title: "Furniture and homeware warehousing", text: "Pallet storage, online orders and retail pallet deliveries for bulky goods.", tag: "Industry" },
         { href: "/en/cargo-handling", title: "Cargo handling", text: "Repacking, relabelling and product preparation in Essex.", tag: "Service" },
       ],
     },

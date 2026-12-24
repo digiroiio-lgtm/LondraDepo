@@ -446,6 +446,23 @@ export const plPages: EnPage[] = [
         ],
       },
       {
+        type: "stats",
+        h2: "Polska w brytyjskim imporcie towarów",
+        items: [
+          { value: "15,1 mld £", label: "import towarów z Polski do UK, 12 miesięcy do października 2026" },
+          { value: "+4,9%", label: "zmiana wobec poprzednich 12 miesięcy" },
+          { value: "720,6 mln £", label: "w tym meble (+0,1% r/r)" },
+          { value: "258,9 mln £", label: "w tym wyroby z drewna i korka" },
+        ],
+      },
+      {
+        type: "text",
+        h2: "Jak czytać te dane",
+        paras: [
+          "To wartość całego importu z Polski do UK, a nie liczba firm, którym potrzebny jest magazyn. Pokazuje skalę wymiany handlowej, na której działają polscy producenci i eksporterzy. Dane ONS są podane w cenach bieżących, bez korekty sezonowej, i mogą zostać zrewidowane.",
+        ],
+      },
+      {
         type: "steps",
         h2: "Z Polski do klienta w UK",
         items: [
@@ -453,6 +470,13 @@ export const plPages: EnPage[] = [
           { title: "Odprawa", text: "Brytyjskie zgłoszenie celne składa Arca Trade Group lub Twoja agencja." },
           { title: "Magazyn", text: "Rozładunek, liczenie i składowanie w Essex." },
           { title: "Sprzedaż", text: "Zamówienia B2B i e-commerce realizowane z lokalnego zapasu." },
+        ],
+      },
+      {
+        type: "sources",
+        h2: "Źródło danych",
+        items: [
+          { label: "ONS: Trade in goods: country by commodity imports (wydanie z października 2026, publikacja 11.12.2026)", href: "https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/datasets/uktradecountrybycommodityimports" },
         ],
       },
     ],
@@ -500,7 +524,7 @@ export const plLegalPages: EnPage[] = [
     h1: "Polityka prywatności",
     lead: "Niniejsza polityka wyjaśnia, jak LondraDepo.com, prowadzone przez Arca Trade Group Ltd, zbiera i wykorzystuje dane osobowe, gdy odwiedzasz naszą stronę lub kontaktujesz się z nami, oraz jakie prawa przysługują Ci na podstawie UK GDPR. Wersją wiążącą jest wersja angielska.",
     sections: [
-      { type: "text", h2: "1. Administrator danych", paras: ["Administratorem danych jest Arca Trade Group Ltd (nr firmy 13247691, VAT GB353315322), spółka zarejestrowana w Anglii i Walii, prowadząca markę LondraDepo.com. Przestrzegamy UK GDPR, Data Protection Act 2018 oraz PECR.", "Wnioski dotyczące danych i kontakt: support@londradepo.com. Siedziba: Unit 19 Arterial Park, Arterial Road, Rayleigh, Essex SS6 7FY, Wielka Brytania."] },
+      { type: "text", h2: "1. Administrator danych", paras: ["Administratorem danych jest Arca Trade Group Ltd (nr firmy 13247691, VAT GB3533153**), spółka zarejestrowana w Anglii i Walii, prowadząca markę LondraDepo.com. Przestrzegamy UK GDPR, Data Protection Act 2018 oraz PECR.", "Wnioski dotyczące danych i kontakt: support@londradepo.com. Siedziba: Unit 19 Arterial Park, Arterial Road, Rayleigh, Essex SS6 7FY, Wielka Brytania."] },
       { type: "text", h2: "2. Jakie dane zbieramy", paras: ["Formularze i wiadomości: gdy kontaktujesz się z nami przez stronę lub WhatsApp, możemy zbierać imię i nazwisko, adres e-mail, numer telefonu i treść wiadomości.", "Analityka: za Twoją zgodą dane o korzystaniu ze strony mogą być przetwarzane przez Google Analytics 4 i Vercel Analytics. Bez zgody Google Analytics działa w trybie Consent Mode: otrzymuje tylko sygnały bez plików cookie i identyfikatorów, wykorzystywane do zbiorczych, modelowanych statystyk. Przechowywanie danych reklamowych jest zawsze wyłączone.", "Dane techniczne: standardowe logi serwera (adres IP, przeglądarka, czas dostępu) mogą być przechowywane krótko ze względów bezpieczeństwa."] },
       { type: "list", h2: "3. Cele przetwarzania", items: ["Odpowiedź na zapytania i przygotowanie ofert", "Obsługa relacji z klientami i komunikacja", "Pomiar i ulepszanie działania strony (za zgodą na analitykę)", "Wypełnianie obowiązków prawnych"] },
       { type: "list", h2: "4. Podstawy prawne", items: ["Umowa: przetwarzamy dane kontaktowe, aby odpowiedzieć na zapytanie o usługę.", "Prawnie uzasadniony interes: dane techniczne potrzebne do bezpieczeństwa strony.", "Zgoda: analityczne pliki cookie włączamy dopiero po wyrażeniu zgody."] },
@@ -558,7 +582,7 @@ export const plLegalPages: EnPage[] = [
     h1: "Regulamin usług",
     lead: "Niniejsze warunki określają ogólne zasady usług magazynowania, fulfillmentu, obsługi towaru, koordynacji odprawy celnej i dystrybucji świadczonych przez Arca Trade Group Ltd pod marką LondraDepo.com. Wersją wiążącą jest wersja angielska (Terms and Conditions).",
     sections: [
-      { type: "text", h2: "1. Strony i zakres", paras: ["Usługi świadczy Arca Trade Group Ltd, spółka zarejestrowana w Anglii i Walii (nr firmy 13247691, VAT GB353315322; siedziba: Unit 19 Arterial Park, Arterial Road, Rayleigh, Essex SS6 7FY, Wielka Brytania)."] },
+      { type: "text", h2: "1. Strony i zakres", paras: ["Usługi świadczy Arca Trade Group Ltd, spółka zarejestrowana w Anglii i Walii (nr firmy 13247691, VAT GB3533153**; siedziba: Unit 19 Arterial Park, Arterial Road, Rayleigh, Essex SS6 7FY, Wielka Brytania)."] },
       { type: "list", h2: "2. Zakres usług", items: ["Przyjęcie towaru i prowadzenie stanów magazynowych", "Składowanie palet i kartonów", "Kompletacja, pakowanie i przygotowanie wysyłek (pick and pack)", "Fulfillment e-commerce i Amazon FBA prep", "Koordynacja transportu i odprawy celnej przez Arca Trade Group", "Dystrybucja w Wielkiej Brytanii"] },
       { type: "text", h2: "3. Płatności", paras: ["Opłaty określa oferta lub umowa o świadczenie usług. Ceny podajemy w funtach szterlingach (GBP), bez VAT. Warunki płatności ustala umowa."] },
       { type: "list", h2: "4. Obowiązki klienta", items: ["Dostarczenie kompletnych dokumentów do zgłoszeń celnych", "Zgodność produktów z przepisami (oznakowanie, normy)", "Przekazywanie dokładnych informacji o towarze i zamówieniach", "Niewysyłanie towarów niebezpiecznych bez wcześniejszego uzgodnienia"] },

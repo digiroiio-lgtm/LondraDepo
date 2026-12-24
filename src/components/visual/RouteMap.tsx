@@ -34,6 +34,12 @@ const T = {
     wh: "Entrepôt LondraDepo", whSub: "Rayleigh, Essex", london: "Centre de Londres", tilbury: "Port de Tilbury", gateway: "London Gateway", felix: "Port de Felixstowe",
     mi: "miles", note: "Schéma indicatif, non à l'échelle. Distances par la route d'après le calcul d'itinéraire, novembre 2026.",
   },
+  it: {
+    title: "Distanze stradali dal magazzino LondraDepo di Rayleigh, Essex",
+    desc: "Su strada circa 13 miglia fino a London Gateway, 16 miglia fino al porto di Tilbury, 37 miglia fino al centro di Londra e 62 miglia fino al porto di Felixstowe.",
+    wh: "Magazzino LondraDepo", whSub: "Rayleigh, Essex", london: "Centro di Londra", tilbury: "Porto di Tilbury", gateway: "London Gateway", felix: "Porto di Felixstowe",
+    mi: "miglia", note: "Schema indicativo, non in scala. Distanze stradali secondo il calcolo del percorso, novembre 2026.",
+  },
 } as const;
 
 const WH = { x: 300, y: 236 };

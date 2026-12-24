@@ -136,6 +136,7 @@ export const deGrowth: EnPage[] = [
         h2: "Sperrige Waren und Unterhaltungselektronik",
         intro: "Große oder technische Produkte, die Platz, sorgfältige Handhabung oder eine Vorbereitung vor dem Versand brauchen.",
         items: [
+          { href: "/de/branchen/moebel-und-wohnen", title: "Möbel und Wohnartikel", text: "Palettenlagerung, Online-Fulfillment und Palettenlieferungen an den britischen Handel.", tag: "Branche" },
           { href: "/de/fallstudien/walking-pad-distribution-uk", title: "Marke für Walking Pads", text: "Lagerung sperriger Ware, Online-Verkauf und Belieferung des Handels in UK.", tag: "Fallstudie" },
           { href: "/de/fallstudien/powerstation-logistik-uk", title: "Anbieter tragbarer Powerstations", text: "Lagerung, SIM-Aktivierung, Ladekontrolle und Versand an Endkunden.", tag: "Fallstudie" },
           { href: "/de/warenumschlag", title: "Warenumschlag", text: "Umverpackung, Neuetikettierung und Produktvorbereitung in Essex.", tag: "Leistung" },
@@ -228,6 +229,103 @@ export const deGrowth: EnPage[] = [
     related: ["/de/fallstudien/pizzakartons-distribution-uk", "/de/palettenlager-england", "/de/distribution-grossbritannien", "/de/import-nach-grossbritannien"],
     cta: { h2: "Sprechen wir über die Lagerung Ihrer Verpackungen", text: "Beschreiben Sie Ihr Sortiment, die erwartete Palettenzahl und den Lieferrhythmus Ihrer Kunden." },
     quote: { label: "Angebot für Verpackungsdistribution anfordern", service: "distribution" },
+  },
+  {
+    slug: "/de/branchen/moebel-und-wohnen",
+    parent: "/de/branchen",
+    kind: "service",
+    serviceType: "Lagerung und Distribution von Möbeln und Wohnartikeln",
+    modified: "2026-12-19",
+    title: "Lager für Möbel und Wohnartikel in UK",
+    description:
+      "UK-Lager für Möbel, Wohnartikel und sperrige Waren aus dem Ausland: Palettenlagerung in Essex, Online-Bestellungen und Palettenlieferungen an britische Händler.",
+    label: "Möbel und Wohnen",
+    eyebrow: "Branche · Möbel, Wohnartikel und sperrige Waren",
+    h1: "UK-Lager und Distribution für Möbel- und Wohnmarken",
+    lead:
+      "Möbel und Wohnartikel sind sperrig, schadensanfällig und werden über sehr unterschiedliche Kanäle verkauft: Händler wollen Paletten, Online-Kunden einen einzelnen Karton. LondraDepo lagert solche Ware palettenweise in Rayleigh, Essex, kommissioniert Online-Bestellungen für den Kurierversand und liefert Paletten aus demselben Bestand an britische Handelsketten, wie wir es bereits für eine Marke von Walking-Pad-Laufbändern tun.",
+    facts: [
+      "Palettenlagerung ab 4,50 £ zzgl. MwSt. pro Palette und Woche",
+      "Online-Bestellungen und Palettenlieferungen an den Handel aus einem UK-Bestand",
+      "Zählung, Schadens- und SKU-Kontrolle bei jedem Wareneingang",
+      "Fracht und britische Zollabfertigung über Arca Trade Group",
+      "Lager in Essex nahe London Gateway, Tilbury und Felixstowe",
+    ],
+    sections: [
+      {
+        type: "stats",
+        h2: "Der britische Möbelimport",
+        items: [
+          { value: "644,0 Mio. £", label: "Möbelimporte aus Deutschland nach UK, 12 Monate bis Oktober 2026 (+3,2 % zum Vorjahr)" },
+          { value: "720,6 Mio. £", label: "Möbelimporte aus Polen im selben Zeitraum (+0,1 % zum Vorjahr)" },
+          { value: "122,9 Mio. £", label: "Möbelimporte aus der Türkei im selben Zeitraum (−3,6 % zum Vorjahr)" },
+        ],
+      },
+      {
+        type: "text",
+        h2: "So sind diese Zahlen zu lesen",
+        paras: [
+          "Die ONS-Daten umfassen den gesamten Möbelimport nach UK (SITC-Gruppe 82: Konsum-, Zwischen- und Investitionsmöbel) und zeigen die Größe des Marktes, nicht die Zahl möglicher Lagerkunden. Es sind laufende Preise ohne Saisonbereinigung, die das ONS revidieren kann.",
+        ],
+      },
+      {
+        type: "list",
+        h2: "Warum Möbel- und Wohnmarken Bestand in UK halten",
+        items: [
+          "Ein Sofa, einen Tisch oder ein Set im Karton je Bestellung ab Werk zu schicken ist langsam und teuer, und mit jeder zusätzlichen Handhabung steigen die Schadensmeldungen",
+          "Britische Händler und Marktplätze erwarten kurze Lieferzeiten, die ein grenzüberschreitender Versand je Bestellung nicht einhalten kann",
+          "Ein Container in ein UK-Lager kostet pro Stück deutlich weniger als Dutzende einzelne grenzüberschreitende Paletten- oder Paketsendungen",
+          "Retouren und Ersatzteile lassen sich in UK abwickeln, statt zurück ins Werk zu reisen",
+        ],
+      },
+      {
+        type: "cards",
+        h2: "Was wir für Möbel und Wohnartikel übernehmen",
+        items: [
+          { title: "Containerentladung", text: "Lose oder palettiert geladene Container entladen wir in unserem Lager in Essex, gezählt und auf Schäden geprüft." },
+          { title: "Palettenlagerung", text: "Verpackte Möbel und Wohnartikel lagern auf Paletten, SKU-genau erfasst im Mintsoft WMS." },
+          { title: "Online-Fulfillment", text: "Einzelne verpackte Artikel werden kommissioniert und an britische Kurierdienste für die Zustellung an den Kunden übergeben." },
+          { title: "Handels- und B2B-Lieferungen", text: "Voll- oder Teilpaletten gehen an Handelsketten, Geschäfte und Geschäftskunden in ganz Großbritannien." },
+          { title: "Etikettierung und Umpacken", text: "Barcode-Etiketten, Händleretiketten oder Umpacken vor dem Versand." },
+          { title: "Bestandsberichte", text: "Bestände, Warnungen bei niedrigem Bestand und regelmäßige Berichte, damit Sie wissen, wann der nächste Container fällig ist." },
+        ],
+      },
+      {
+        type: "text",
+        h2: "Was vor dem Versand von Polstermöbeln nach UK zu prüfen ist",
+        paras: [
+          "Neue Polstermöbel für den Hausgebrauch, die in UK verkauft werden, müssen die Furniture and Furnishings (Fire) (Safety) Regulations 1988 erfüllen. Kurz gesagt: Füllungen und Bezüge müssen die in den Vorschriften festgelegten Brandprüfungen bestehen, und die Möbel müssen ein dauerhaftes Etikett tragen sowie, wenn sie im Einzelhandel angeboten werden, das vorgeschriebene Ausstellungsetikett.",
+          "Für Kennzeichnung und Konformität bleibt der Hersteller oder Importeur verantwortlich. LondraDepo kann prüfen, ob Etiketten an der eingehenden Ware vorhanden sind, und Händler- oder Barcode-Etiketten anbringen, wir prüfen oder zertifizieren Möbel jedoch nicht. Klären Sie die Konformität mit Ihrem Lieferanten und einem britischen Prüfinstitut, bevor die Ware versendet wird.",
+        ],
+      },
+      {
+        type: "links",
+        h2: "Verwandte Fallstudien",
+        items: [
+          { href: "/de/fallstudien/walking-pad-distribution-uk", title: "Walking-Pad-Laufbänder: sperrige Waren", text: "Online-Bestellungen per Kurier und Palettenlieferungen an Handelsketten aus einem Bestand in Essex.", tag: "Sperrige Waren" },
+          { href: "/de/fallstudien/autositzbezuege-lager-uk", title: "Sitzbezüge und Kunstleder", text: "Polstermaterialien, gelagert und an Online-Käufer und Werkstätten versandt.", tag: "Polstermaterialien" },
+        ],
+      },
+      { type: "distances", h2: "Entfernung zu den Häfen" },
+      {
+        type: "sources",
+        h2: "Quellen",
+        items: [
+          { label: "ONS: Trade in goods: country by commodity imports (Ausgabe Oktober 2026, veröffentlicht am 11.12.2026)", href: "https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/datasets/uktradecountrybycommodityimports" },
+          { label: "legislation.gov.uk: The Furniture and Furnishings (Fire) (Safety) Regulations 1988, explanatory note", href: "https://www.legislation.gov.uk/uksi/1988/1324/note" },
+        ],
+      },
+    ],
+    faqs: [
+      { q: "Können Sie sperrige Möbel und Wohnartikel lagern?", a: "Ja. Verpackte Möbel und Wohnartikel lagern wir auf Paletten in unserem Lager in Essex, SKU-genau erfasst, ab 4,50 £ zzgl. MwSt. pro Palette und Woche. Nennen Sie uns Kartonmaße und Gewichte, dann bestätigen wir Platz und Handling." },
+      { q: "Kann derselbe Bestand Online-Kunden und den Handel bedienen?", a: "Ja. Online-Bestellungen werden kommissioniert und britischen Kurierdiensten übergeben, Handels- und B2B-Aufträge gehen als Voll- oder Teilpaletten hinaus, alles aus demselben UK-Bestand." },
+      { q: "Liefern Sie Möbel an Endkunden nach Hause?", a: "Bestellungen, die ein Kurier tragen kann, versenden wir per britischem Kurier an den Kunden. Nennen Sie uns bei sehr großen oder schweren Artikeln die Maße und den von Ihren Kunden erwarteten Lieferservice, dann bestätigen wir vor dem Angebot, was wir organisieren können." },
+      { q: "Können Sie in Deutschland, Polen, der Türkei oder anderswo gefertigte Möbel importieren?", a: "Ja. Arca Trade Group, die LondraDepo betreibt, kann Fracht und britische Zollabfertigung organisieren, oder Ihr eigener Spediteur liefert die Ware an unser Lager." },
+      { q: "Prüfen Sie die Brandschutzetiketten?", a: "Wir können bei Wareneingang prüfen, ob Etiketten vorhanden sind, und fehlende melden. Für die Einhaltung der britischen Brandschutzvorschriften für Möbel ist jedoch der Hersteller oder Importeur verantwortlich. Wir prüfen oder zertifizieren keine Möbel." },
+    ],
+    related: ["/de/branchen", "/de/fallstudien/walking-pad-distribution-uk", "/de/palettenlager-england", "/de/containerentladung", "/de/fulfillment-grossbritannien", "/de/distribution-grossbritannien", "/de/markteintritt-grossbritannien"],
+    cta: { h2: "Sprechen wir über die Lagerung Ihrer Möbel und Wohnartikel", text: "Nennen Sie Sortiment, Kartonmaße und Gewichte, erwartete Paletten und Ihre Vertriebswege: online, Handel oder beides." },
+    quote: { label: "Angebot für Möbel und Wohnartikel anfordern", service: "storage" },
   },
   {
     slug: "/de/branchen/kfz-teile",
@@ -334,6 +432,35 @@ export const deGrowth: EnPage[] = [
           { value: "1 → 6 × 40HC", label: "Lebensmittelmarke: von der Testpalette zu monatlichen Containern" },
           { value: "7", label: "veröffentlichte Operationen in UK aus verschiedenen Branchen" },
           { value: "4,50 £", label: "zzgl. MwSt. pro Palette und Woche, ohne feste Mindestmenge" },
+        ],
+      },
+      {
+        type: "links",
+        h2: "Branchen, die wir bereits betreuen",
+        intro: "Das sind laufende Operationen, keine Pläne. Hersteller von Möbeln, Wohnaccessoires und Kunststoffwaren folgen meist demselben Muster wie Verpackungen: palettierter Import und B2B-Belieferung. Nennen Sie uns Ihr Produkt und Ihr Auftragsprofil.",
+        items: [
+          { href: "/de/lager-fuer-deutsche-unternehmen", title: "Lager in UK für deutsche Unternehmen", text: "Transport, Zoll, Lager und Distribution für Hersteller und Marken aus Deutschland und Österreich.", tag: "Deutschland" },
+          { href: "/de/branchen/lebensmittel-und-verpackung", title: "Lebensmittelverpackungen und Gastronomiebedarf", text: "Palettierte Verpackungsbestände mit planbaren Lieferungen an Gastronomie und Handel.", tag: "Verpackung" },
+          { href: "/de/branchen/kfz-teile", title: "Kfz-Teile", text: "Bestände auf Teileebene, B2B-Aufträge und Zustellung in ganz UK.", tag: "Automotive" },
+          { href: "/de/fallstudien/cruyff-fulfillment-uk", title: "Mode-Fulfillment", text: "Wie Cruyff das UK-Fulfillment aus den Niederlanden nach Essex verlegt hat.", tag: "Mode" },
+        ],
+      },
+      { type: "distances", h2: "Wo Ihre Ware liegen würde" },
+      {
+        type: "text",
+        h2: "Was LondraDepo leistet und was nicht",
+        paras: [
+          "LondraDepo ist ein Lager für verzollte Ware in Rayleigh, Essex, mit 870,5 m² Lagerfläche und 10 m lichter Innenhöhe. Bestände und Aufträge werden in Mintsoft geführt, einem Lagerverwaltungssystem eines Drittanbieters mit Echtzeit-Einblick in Bestände und Aufträge. Palettenlagerung beginnt bei 4,50 £ zzgl. MwSt. pro Palette und Woche; Wareneingang, Kommissionierung, Etikettierung und Zustellung werden separat kalkuliert.",
+          "Es ist kein Zolllager: Die Ware wird vor der Einlagerung verzollt. Internationale Fracht und die Zollabfertigung in UK organisiert Arca Trade Group, das BIFA-Mitgliedsunternehmen hinter LondraDepo, als separate Leistung; Sie können auch Ihren eigenen Spediteur nutzen.",
+        ],
+      },
+      {
+        type: "sources",
+        h2: "Offizielle britische Informationen",
+        items: [
+          { label: "GOV.UK: EORI-Nummer beantragen (Englisch)", href: "https://www.gov.uk/eori" },
+          { label: "GOV.UK: Waren nach Großbritannien importieren (Englisch)", href: "https://www.gov.uk/import-goods-into-uk" },
+          { label: "GOV.UK: UK Trade Tariff, Zolltarifnummern und Abgaben (Englisch)", href: "https://www.gov.uk/trade-tariff" },
         ],
       },
     ],

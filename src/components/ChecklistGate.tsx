@@ -1,5 +1,6 @@
 "use client";
 
+import { attributionFields } from "@/lib/attribution";
 import Emoji from "@/components/visual/Emoji";
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import Link from "next/link";
@@ -72,7 +73,7 @@ export default function ChecklistGate({ lang, variant = "import" }: { lang: "en"
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
     const tr: Record<string, string> = {};
-    for (const k of ["utm_source", "utm_medium", "utm_campaign", "gclid"]) {
+    for (const k of ["utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content", "gclid"]) {
       const v = params.get(k);
       if (v) tr[k] = v.slice(0, 200);
     }
@@ -113,6 +114,7 @@ export default function ChecklistGate({ lang, variant = "import" }: { lang: "en"
       company: f.company,
       email: f.email,
       consent: "Agreed to receive the checklist and be contacted (privacy policy shown)",
+      ...attributionFields(),
       ...tracking,
     });
   }

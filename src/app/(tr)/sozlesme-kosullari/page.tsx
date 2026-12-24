@@ -6,6 +6,7 @@ import StickyWhatsappCta from "@/components/StickyWhatsappCta";
 
 import { SITE_URL } from "@/lib/site";
 import { trAlternates } from "@/lib/i18n";
+import { ogLocale } from "@/lib/locales";
 const PAGE_URL = `${SITE_URL}/sozlesme-kosullari`;
 const LAST_UPDATED = "24 Kasım 2026";
 
@@ -15,6 +16,8 @@ export const metadata: Metadata = {
   description:
     "LondraDepo.com hizmet sözleşmesi koşulları. Hizmet kapsamı, ödeme koşulları, sorumluluk sınırlamaları ve uygulanacak hukuk hakkında bilgi.",
   alternates: trAlternates("/sozlesme-kosullari"),
+  openGraph: { title: "Sözleşme Koşulları | LondraDepo", description:
+    "LondraDepo.com hizmet sözleşmesi koşulları. Hizmet kapsamı, ödeme koşulları, sorumluluk sınırlamaları ve uygulanacak hukuk hakkında bilgi.", url: `${SITE_URL}/sozlesme-kosullari`, siteName: "LondraDepo.com", ...ogLocale("tr"), type: "website" },
   robots: { index: true, follow: true },
 };
 
@@ -52,7 +55,7 @@ export default function SozlesmeKosullariPage() {
             <section className="mb-8">
               <h2 className="text-xl font-bold text-[#0b2545] mb-3">1. Taraflar ve Kapsam</h2>
               <p className="text-slate-600 leading-relaxed">
-                Bu sözleşme koşulları, <strong>Arca Trade Group Ltd</strong> (İngiltere ve Galler&apos;de kayıtlı, şirket no: 13247691, KDV: GB353315322;
+                Bu sözleşme koşulları, <strong>Arca Trade Group Ltd</strong> (İngiltere ve Galler&apos;de kayıtlı, şirket no: 13247691, KDV: GB3533153**;
                 kayıtlı ofis: Unit 19 Arterial Park, Arterial Road, Rayleigh, Essex SS6 7FY, İngiltere) tarafından
                 <strong> LondraDepo.com</strong> markası altında sunulan depolama, fulfillment,
                 elleçleme, gümrükleme koordinasyonu ve dağıtım hizmetlerine ilişkin genel koşulları

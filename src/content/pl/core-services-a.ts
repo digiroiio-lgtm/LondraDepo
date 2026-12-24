@@ -34,7 +34,7 @@ export const plCoreServicesA: EnPage[] = [
     lead:
       "LondraDepo.com to marka magazynowa i fulfillmentowa firmy Arca Trade Group Ltd, spółki zarejestrowanej w Anglii i Walii (nr 13247691), działającej od 2021 roku. Prowadzimy fizyczny magazyn w Rayleigh w hrabstwie Essex i obsługujemy cały proces, od przyjęcia kontenera po dostawę w Wielkiej Brytanii, dla marek, które sprzedają na rynek brytyjski z zagranicy.",
     facts: [
-      "Podmiot: Arca Trade Group Ltd · nr spółki 13247691 · VAT GB353315322",
+      "Podmiot: Arca Trade Group Ltd · nr spółki 13247691 · VAT GB3533153**",
       "Zarejestrowany członek BIFA (British International Freight Association)",
       "Magazyn: Unit 19 Arterial Park, Arterial Road, Rayleigh, Essex SS6 7FY",
       "Języki obsługi: angielski i turecki",

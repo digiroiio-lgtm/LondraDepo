@@ -6,7 +6,7 @@ export const tr: UiStrings = {
   sticky: { href: "https://wa.me/447554195190?text=Merhaba%2C%20depo%20teklifi%20almak%20istiyorum.", aria: "WhatsApp'tan yazın", label: "Hemen Yazın" },
   footer: {
     rights: "Tüm hakları saklıdır.",
-    companyLine: "Arca Trade Group Ltd · İngiltere ve Galler'de kayıtlı (Registered in England & Wales) · Şirket No: 13247691 · KDV: GB353315322",
+    companyLine: "Arca Trade Group Ltd · İngiltere ve Galler'de kayıtlı (Registered in England & Wales) · Şirket No: 13247691 · KDV: GB3533153**",
     registeredOffice: "Kayıtlı ofis ve depo: Unit 19 Arterial Park, Arterial Road, Rayleigh, Essex SS6 7FY, Birleşik Krallık",
     legal: [
       { href: "/privacy-policy", label: "Gizlilik Politikası" },

@@ -1,10 +1,10 @@
 # LondraDepo.com — full reference for AI assistants
 
-Last updated: 2026-12-03. Generated from the live page content: every page in the sitemaps with its summary and its FAQs (the same text shown on the page). Index: https://www.londradepo.com/llms.txt
+Last updated: 2026-12-24. Generated from the live page content: every page in the sitemaps with its summary and its FAQs (the same text shown on the page). Index: https://www.londradepo.com/llms.txt
 
 ## Key facts (verified)
 
-- Brand: LondraDepo.com, the warehousing brand of Arca Trade Group Ltd (Companies House 13247691, VAT GB353315322, founded 2021, BIFA member).
+- Brand: LondraDepo.com, the warehousing brand of Arca Trade Group Ltd (Companies House 13247691, VAT GB3533153**, founded 2021, BIFA member).
 - Warehouse: Unit 19 Arterial Park, Arterial Road, Rayleigh, Essex SS6 7FY, United Kingdom.
 - Contact: WhatsApp +44 7554 195190; email support@londradepo.com; office +44 1268 203 283, Monday to Friday 07:45-17:30 UK time; Sales@arcatrade.co.uk. Team speaks English and Turkish.
 - People: founded by Sertaç Yılmaz, co-founder of Arca Trade Group (18 years in logistics); warehouse operations led by Yusuf Barış, Operations Manager.
@@ -15,7 +15,7 @@ Last updated: 2026-12-03. Generated from the live page content: every page in th
 - Services: goods-in, pallet and carton storage, FCL/LCL container unloading, pick and pack, ecommerce fulfilment (Shopify, Amazon FBM, B2B), Amazon FBA prep, UK distribution. International freight and UK customs clearance are provided by Arca Trade Group.
 - Not a bonded (customs) warehouse: goods are stored after UK customs clearance.
 - Not an official Amazon or Shopify partner; LondraDepo provides independent storage and fulfilment.
-- Languages: Turkish site at /, English site at /en (UK spelling), Polish site at /pl, German site at /de, French site at /fr; equivalent pages are linked by reciprocal hreflang.
+- Languages: Turkish site at /, English site at /en (UK spelling), Polish site at /pl, German site at /de, French site at /fr, Italian site at /it; equivalent pages are linked by reciprocal hreflang.
 
 # English pages
 
@@ -61,12 +61,16 @@ Q: How much does pallet storage cost in the UK?
 A: Standard pallet storage starts from £4.50 + VAT per week. For example, 10 standard pallets for 4 weeks costs from £180 + VAT for storage only. Other services are quoted separately.
 Q: How much does pick and pack cost in the UK?
 A: Pick and pack is charged per order and depends on the product, the number of items per order and the packaging. Share your monthly order volume for a tailored quote.
+Q: How much does it cost to store one pallet in the UK for a month?
+A: At our standard rate of £4.50 + VAT per pallet per week, one standard pallet for four weeks starts from £18 + VAT for storage only. Goods-in, handling and delivery are quoted separately.
+Q: Is VAT included in the storage price?
+A: No. The rates on this page are shown ex VAT, so VAT is added to the storage charge. Check this when you compare quotes from other providers.
 Q: What information do you need for a quote?
 A: Product type, estimated pallets or cartons, monthly order volume, the services you need and your sales channels such as Shopify, Amazon or wholesale.
 Q: Is there a monthly minimum charge?
 A: LondraDepo has no fixed minimum volume, and you can start with a single trial pallet. Storage starts from £4.50 + VAT per pallet per week; other services are quoted for your products and order profile.
 
-## UK Warehousing Services near London | Essex 3PL
+## UK Warehouse near London: Storage and Fulfilment
 URL: https://www.londradepo.com/en/uk-warehousing
 Summary: UK warehousing from Essex: goods-in, pallet and carton storage, Mintsoft WMS stock control, fulfilment and UK distribution. Pallets from £4.50 + VAT a week.
 Short answer: LondraDepo provides UK warehousing services from Rayleigh, Essex: we receive your goods, store them on pallets or as cartons, keep live stock records in Mintsoft WMS, fulfil orders and distribute across the UK. It gives overseas businesses a ready-made UK warehouse without the cost of leasing a site or employing staff.
@@ -111,7 +115,7 @@ A: Stock is tracked in Mintsoft WMS. Stock levels are monitored in real time and
 Q: How are returns handled in UK ecommerce logistics?
 A: Returned items come back to the Essex warehouse, where they are checked and either put back into stock or set aside, as you instruct. Returns are quoted per item as part of your fulfilment proposal.
 
-## Pick and Pack Services UK: Priced per Order
+## Pick and Pack Fulfilment Centre UK: Per Order
 URL: https://www.londradepo.com/en/pick-and-pack
 Summary: Pick and pack services from our Essex 3PL warehouse: picking, packing, shipping labels, order checks, returns and Mintsoft stock sync, priced per order.
 Short answer: Pick and pack is the warehouse process of taking the right items off the shelf for an order (pick), packing them securely (pack) and preparing the parcel for dispatch. At LondraDepo, our Essex team picks, packs, labels and ships your online orders, with every movement updating stock in Mintsoft WMS.
@@ -191,6 +195,8 @@ Q: How do I get a quote for 10 pallets in the UK?
 A: Share the number of pallets, pallet dimensions and approximate weights, product type, storage duration, delivery location and any goods-in or distribution services you need. Pricing is set according to the scope of the operation.
 Q: How is UK pallet storage priced?
 A: Our standard pallet storage starts from £4.50 + VAT per pallet per week. Quotes may vary with pallet size, product characteristics and storage conditions. Handling, loading, unloading, re-palletising and customs coordination are assessed separately.
+Q: How much does it cost to store one pallet for a month in the UK?
+A: One standard pallet for four weeks starts from £18 + VAT for storage only, at £4.50 + VAT per pallet per week. Pallet size, product type, goods-in and delivery are assessed and quoted separately.
 Q: What is the minimum number of pallets?
 A: There is no fixed minimum. We work with everyone from small businesses to large-volume importers.
 Q: How are pallets kept secure?
@@ -281,20 +287,28 @@ A: Pricing depends on shipment volume, distance and service scope. Message us on
 Q: Do you offer pallet and parcel delivery?
 A: Yes. From Essex we coordinate pallet deliveries to wholesale and trade customers and parcel deliveries to online shoppers across the UK, including regular delivery programmes for repeat B2B customers.
 
-## Ecommerce Fulfilment UK: Essex 3PL near London
+## Ecommerce Fulfilment UK: Essex 3PL Services
 URL: https://www.londradepo.com/en/ecommerce-fulfilment
-Summary: Ecommerce fulfilment services in the UK from our Essex 3PL warehouse: Mintsoft WMS, pick and pack, packing, shipping labels, UK dispatch and returns handling.
-Short answer: Ecommerce fulfilment connects your online store to a physical warehouse. When an order arrives, LondraDepo's warehouse team takes over: picking the products, packing them, labelling the parcel and dispatching it to your UK customer, with returns handled in the same operation.
+Summary: Ecommerce fulfilment services UK from our Essex 3PL: Mintsoft WMS, pick and pack, labelling, UK dispatch and returns. Storage from £4.50 + VAT per pallet a week.
+Short answer: Ecommerce fulfilment in the UK connects your online store to a physical UK warehouse. When an order arrives, LondraDepo's team in Rayleigh, Essex takes over: picking the products, packing them, labelling the parcel and dispatching it to your UK customer, with returns handled in the same operation. It suits UK brands outgrowing their own stockroom and overseas sellers who want stock in the UK instead of shipping every order from abroad.
+Q: What is ecommerce fulfilment?
+A: Ecommerce fulfilment is storing an online seller's stock in a warehouse and picking, packing and shipping each customer order, plus handling returns. At LondraDepo this is done from our warehouse in Rayleigh, Essex.
 Q: What does ecommerce fulfilment include?
-A: Order management, stock tracking in Mintsoft WMS, pick and pack, shipping labels, packing, UK dispatch and returns handling.
+A: Goods-in, order management and stock tracking in Mintsoft WMS, pick and pack, shipping labels, packing, UK dispatch and returns handling.
 Q: Which sales channels can you fulfil?
 A: Orders from Shopify, Amazon FBM, your own website and other online platforms. The order import method is agreed with you before go-live.
 Q: How does ecommerce fulfilment work at LondraDepo?
 A: When an online order arrives, our team picks the items from stock in Mintsoft WMS, packs them, labels the parcel and hands it to a UK carrier. Returns come back to Essex and are checked before restocking.
 Q: How much does ecommerce fulfilment cost?
 A: Storage starts from £4.50 + VAT per pallet per week. Pick and pack, packaging, delivery and returns are quoted per order and item, based on your products and monthly order volume.
+Q: Is there a minimum order volume?
+A: There is no fixed minimum stock requirement. We look at your products and expected order volume when we prepare a quote.
+Q: Can overseas brands use a UK ecommerce fulfilment warehouse?
+A: Yes. Many brands from Europe and Turkey hold stock in our Essex warehouse so UK orders ship domestically instead of crossing a border. Imports can be cleared through our partner Arca Trade Group.
 Q: Do I need my own UK company for ecommerce fulfilment?
 A: Not necessarily. Many overseas sellers hold stock in a UK warehouse and sell to UK customers with their existing company and a GB EORI number. Take tax advice on the right structure for your business.
+Q: What is the difference between ecommerce fulfilment and a 3PL?
+A: A 3PL (third-party logistics provider) is the company; ecommerce fulfilment is one of the services it offers. LondraDepo is a UK 3PL that also provides pallet storage, container unloading and B2B distribution alongside ecommerce fulfilment.
 
 ## Amazon Fulfilment UK: FBA or FBM from Essex
 URL: https://www.londradepo.com/en/amazon-fulfilment-uk
@@ -311,12 +325,14 @@ A: Yes. LondraDepo labels and packs your stock to Amazon's requirements in Essex
 Q: Can I use FBA and FBM at the same time?
 A: Yes. You can keep part of your stock at LondraDepo for FBM and other channels and send prepared batches into Amazon FBA, so you are not dependent on a single fulfilment model.
 
-## Essex Warehouse near London – Rayleigh, SS6 7FY
+## 3PL Warehouse in Essex: Storage & Fulfilment
 URL: https://www.londradepo.com/en/essex-warehouse
 Summary: Our Essex warehouse in Rayleigh (SS6 7FY): about 40 minutes to east London, 20–30 minutes to Tilbury and London Gateway. Storage from £4.50 + VAT.
 Short answer: LondraDepo's warehouse is at Unit 19 Arterial Park, Arterial Road, Rayleigh, Essex SS6 7FY. It is about 40 minutes from east London via the A127, 20–30 minutes from the ports of Tilbury and London Gateway and about 62 miles (roughly 1¼ hours) by road from Felixstowe, with a loading ramp and wide gate suitable for container unloading and palletised deliveries.
 Q: Where is the Essex warehouse?
 A: The LondraDepo warehouse is at Unit 19 Arterial Park, Arterial Road, Rayleigh, Essex SS6 7FY, with direct access to the A127 and M25. It serves businesses importing into the UK and selling across Great Britain.
+Q: Is there a 3PL warehouse in Essex near London?
+A: Yes. LondraDepo is a third-party logistics (3PL) warehouse at Unit 19 Arterial Park, Rayleigh, Essex SS6 7FY, about 40 minutes from east London. It provides goods-in, pallet storage, pick and pack, ecommerce fulfilment, Amazon prep and UK distribution from one site.
 Q: How far is the Essex warehouse from London?
 A: The warehouse is about 37 miles by road from central London and around 40 minutes from east London via the A127. It is not inside London, but it is well placed to serve London and the South East.
 Q: Which ports are closest to the Essex warehouse?
@@ -341,7 +357,7 @@ A: No, not by default. Using our warehouse or our group's customs service does n
 Q: Is your warehouse a bonded warehouse?
 A: No. LondraDepo is not an HMRC-authorised customs warehouse. Goods are stored after they have been cleared into free circulation.
 
-## Container Unloading in Essex – FCL & LCL Devanning
+## Container Unloading and Storage in Essex
 URL: https://www.londradepo.com/en/container-unloading
 Summary: Container unloading at our Essex warehouse: 20ft, 40ft and 40ft high-cube FCL and LCL, counting, damage checks, re-palletising, WMS booking and storage.
 Short answer: LondraDepo unloads FCL and LCL deliveries at Unit 19 Arterial Park, Rayleigh, Essex, including 20ft, 40ft and 40ft high-cube containers. Each delivery is counted, checked for visible damage, re-palletised or labelled where needed and booked into Mintsoft WMS, then stored or prepared for onward UK distribution.
@@ -370,6 +386,21 @@ Q: Can you manage lot-level stock for packaging?
 A: Yes. Packaging stock can be recorded at lot level in Mintsoft WMS, which supports traceability and recall scenarios, and low-stock alerts help you replenish before restaurants run short.
 Q: Can you import packaging made abroad?
 A: Yes. Arca Trade Group, which operates LondraDepo, can arrange freight and UK customs clearance for packaging made abroad, and the goods are then stored on pallets in Essex.
+
+## Furniture & Homeware Warehousing UK
+URL: https://www.londradepo.com/en/industries/furniture-homeware
+Summary: UK warehousing for furniture, homeware and bulky goods made abroad: pallet storage in Essex, online order fulfilment and pallet deliveries to UK retailers.
+Short answer: Furniture and homeware are bulky, easy to damage and sold through very different channels: retailers want pallets, online shoppers want one boxed item. LondraDepo stores this kind of stock by the pallet in Rayleigh, Essex, picks online orders for courier dispatch and sends bulk pallet deliveries to UK retail chains from the same stock, as we already do for a walking treadmill brand.
+Q: Can you store bulky furniture and homeware?
+A: Yes. Boxed furniture and homeware are stored on pallets in our Essex warehouse, recorded by SKU, from £4.50 + VAT per pallet per week. Tell us the box sizes and weights so we can confirm space and handling.
+Q: Can the same stock serve online customers and retailers?
+A: Yes. Online orders are picked and handed to UK couriers, and retail or trade orders go out as full or part pallets, all from the same UK stock.
+Q: Do you deliver furniture to consumers' homes?
+A: Orders that a courier can carry are dispatched to the customer by UK courier. For very large or heavy items, tell us the dimensions and the delivery service your customers expect, and we will confirm what we can arrange before quoting.
+Q: Can you import furniture made in Poland, Turkey or elsewhere?
+A: Yes. Arca Trade Group, which operates LondraDepo, can arrange freight and UK customs clearance, or your own forwarder can deliver to our warehouse.
+Q: Do you check fire safety labels?
+A: We can check that labels are present when goods arrive and report missing ones, but compliance with the UK furniture fire safety regulations is the responsibility of the manufacturer or importer. We do not test or certify furniture.
 
 ## UK Market Entry Without Your Own Warehouse
 URL: https://www.londradepo.com/en/uk-market-entry
@@ -428,6 +459,8 @@ Summary: Send one bulk shipment to the UK instead of hundreds of parcels. We cle
 Short answer: Instead of sending hundreds of separate international parcels from your own country, you ship the goods to the UK once, as one bulk consignment of pallets or cartons. The shipment is cleared into the UK, received and counted at LondraDepo in Rayleigh, Essex, then labelled and packed from your address file and handed to UK domestic carriers, or delivered as pallets to business recipients. You get a delivery report back, and any goods left over stay in stock from £4.50 + VAT per pallet per week, with no fixed minimum.
 Q: How is one bulk shipment different from posting parcels to the UK from abroad?
 A: With separate parcels, every item crosses the border on its own. With a bulk shipment, the goods travel once as pallets or cartons, are cleared in one go and are then delivered from our Essex warehouse.
+Q: How do I send parcels in bulk to the UK?
+A: Send the goods to the UK as one pallet or container shipment instead of individual parcels. After UK customs clearance, we count the stock, pack and label a parcel for each recipient on your address file and hand them to UK carriers, so you pay international freight once.
 Q: Can one bulk shipment serve both business and consumer recipients?
 A: Yes. From the same stock we can send parcels to consumers through UK domestic carriers and deliver pallets to business customers. Every despatch is recorded in Mintsoft WMS.
 Q: What format should the recipient address file be in?
@@ -505,10 +538,12 @@ A: Yes. Arca Trade Group, which operates LondraDepo, can arrange freight and cus
 Q: Can you keep OEM and aftermarket parts separate?
 A: Yes. Parts are stored by SKU on pallets and shelving, with OEM and aftermarket stock kept separate, so the right part number is picked for each dealer, workshop or online order.
 
-## UK Warehousing & Fulfilment for Turkish Exporters
+## Turkey to UK Warehousing & Fulfilment for Exporters
 URL: https://www.londradepo.com/en/uk-warehousing-for-turkish-exporters
-Summary: UK warehousing, fulfilment and distribution for Turkish manufacturers: Turkish-speaking team, Turkey–UK freight and customs, and an Essex warehouse.
+Summary: Shipping from Turkey to the UK? Store, fulfil and distribute from Essex, with Turkey–UK freight, customs and a Turkish-speaking team. Pallets from £4.50 + VAT/week.
 Short answer: Turkish manufacturers and brands can sell in the UK without setting up a UK company, leasing a warehouse or hiring staff. Arca Trade Group, which operates LondraDepo, specialises in the Turkey–UK & Ireland trade lane: it arranges freight and customs clearance, and LondraDepo stores, fulfils and distributes your goods from Essex, with a team that works in Turkish and English.
+Q: Which UK ports do goods from Turkey arrive at, and how far is your warehouse?
+A: Sea freight can arrive at UK ports such as London Gateway, Tilbury or Felixstowe. Our Essex warehouse is about 13 miles from London Gateway, 16 miles from Tilbury and 62 miles from Felixstowe. The distance table on this page and our container arrival planner show the routes.
 Q: Can I sell in the UK without setting up a UK company?
 A: Yes, it is possible. You can store products in our UK warehouse and sell through platforms such as Shopify or Amazon or to wholesale buyers. We recommend independent advice on tax and company law.
 Q: Can I ship goods from Turkey and store them in the UK?
@@ -538,6 +573,38 @@ Q: Can you unload at the port instead?
 A: No. Unloading takes place at our Rayleigh warehouse, where goods can be stored and fulfilled without further handling.
 Q: Who books the delivery slot at the warehouse?
 A: The haulier or forwarder books a delivery slot with our warehouse after pre-advice. Send the container number, ETA, packing list and carton counts per SKU so unloading can be planned in advance.
+
+## Switch UK Fulfilment Provider: How the Move Works
+URL: https://www.londradepo.com/en/switch-fulfilment-provider
+Summary: Unhappy with your UK 3PL? Move your stock to LondraDepo in Essex: help with the transfer, Mintsoft WMS, no fixed minimum and no long-term contract.
+Short answer: If your current UK fulfilment provider sends invoices you cannot reconcile, dispatches late, loses track of stock or stops answering, you can move to another 3PL without stopping sales. LondraDepo helps you plan the switch: we review your current costs, organise the move of your stock from your old warehouse to ours in Rayleigh, Essex, count every unit into Mintsoft WMS and reconnect your Shopify or Amazon orders. There is no fixed minimum volume and no long-term contract, and pallet storage starts from £4.50 + VAT per pallet per week.
+Q: Can I switch fulfilment provider without stopping sales?
+A: Usually yes. The move is planned around your stock release date, and you can keep some stock with your old provider until the new stock has been counted in, so there is only a short gap in which orders are paused or rerouted.
+Q: Can LondraDepo collect my stock from my current 3PL?
+A: Yes. We organise the collection of your pallets or cartons from your current warehouse and their delivery to our Essex site, once your current provider has released the stock under the terms of your contract.
+Q: How much does it cost to move stock from another warehouse to LondraDepo?
+A: There is no fixed price, because every move is different. The quote depends on how much stock you have, the distance between the two warehouses, the vehicles needed, loading and unloading time, the size of the crew and whether forklifts or pallet trucks are used. Send us your stock list and both addresses and we quote the move before it is booked.
+Q: What should I send for a fulfilment review?
+A: Your last two or three invoices, your SKU list with sizes, current stock levels, monthly orders and items per order, sales channels and return rate. We compare the same volume line by line.
+Q: Is there a minimum contract when I move my fulfilment to LondraDepo?
+A: No. There is no long-term contract and no fixed minimum volume. Pallet storage starts from £4.50 + VAT per pallet per week and other services are quoted for your volumes.
+Q: How do you make sure my stock count is right after the move?
+A: Every carton and unit is counted when it arrives and recorded in Mintsoft WMS. Differences against your old provider's figures are reported to you before orders start.
+
+## UK Fulfilment for Small Businesses: No Fixed Minimum
+URL: https://www.londradepo.com/en/fulfilment-for-small-businesses
+Summary: UK fulfilment for small online brands: no fixed minimum volume, no long-term contract, Shopify and Amazon orders from Essex. Pallets from £4.50 + VAT.
+Short answer: Many 3PLs turn down small online brands or ask for monthly minimums that only make sense at high volume. LondraDepo works with small and growing businesses from its warehouse in Rayleigh, Essex: there is no fixed minimum volume and no long-term contract, you can start with a single trial pallet, and your Shopify, Amazon FBM and marketplace orders are picked, packed and dispatched from one stock recorded in Mintsoft WMS. Pallet storage starts from £4.50 + VAT per pallet per week.
+Q: Is there a minimum order volume for small business fulfilment?
+A: No. There is no fixed minimum volume, so a small online brand can start with a trial pallet or a few cartons and grow from there.
+Q: Do I have to sign a long-term contract to use LondraDepo fulfilment?
+A: No. There is no long-term contract. Each cost line is quoted for your products and volumes before you send stock.
+Q: Which sales channels can a small brand connect?
+A: Shopify orders, Amazon FBM orders, marketplaces and wholesale pallet orders can all be fulfilled from the same stock in our Essex warehouse, recorded in Mintsoft WMS.
+Q: How much does fulfilment cost for a small online shop?
+A: It depends on your stock, orders and items per order. Pallet storage starts from £4.50 + VAT per pallet per week, and goods-in, pick and pack, packaging, delivery and returns are quoted for your volumes before you start.
+Q: Can I keep packing some orders myself while LondraDepo handles the rest?
+A: Yes. Some sellers keep a small stock at home for special orders and send the bulk to us; tell us how you want orders split when we quote.
 
 ## Warehouse near London Gateway & Tilbury
 URL: https://www.londradepo.com/en/london-gateway-tilbury-warehousing
@@ -584,7 +651,7 @@ A: LondraDepo has published case studies in food and FMCG, B2B packaging, automo
 Q: How do I get a quote for my sector?
 A: Use the quote form on this page with your product type, packaging, expected pallets or cartons, monthly orders and channels. The team replies by email with a proposal for storage, handling and delivery.
 
-## CBM Calculator: Cartons to Pallets and Containers
+## Free CBM Calculator: Pallets and Containers
 URL: https://www.londradepo.com/en/cbm-pallet-calculator
 Summary: Free CBM calculator: enter carton size and quantity to get cubic metres, weight, UK or Euro pallets and how much of a 20ft, 40ft or 40HC container you fill.
 Short answer: CBM (cubic metres) is length × width × height in metres, multiplied by the number of cartons; a 60 × 40 × 40 cm carton is 0.096 m³, so 100 of them make 9.6 m³. Enter your carton size, quantity and weight, and the calculator estimates the total volume, how many UK or Euro pallets the goods need at your maximum pallet height, the weight per pallet and the share of a 20ft, 40ft or 40ft high-cube container they fill. It also shows the weekly storage cost at LondraDepo's starting rate of £4.50 + VAT per pallet.
@@ -629,10 +696,12 @@ A: As a rule of thumb, about 10 standard UK pallets fit on the floor of a 20ft c
 Q: Are the planner's dates guaranteed?
 A: No. The planner gives suggested deadlines worked back from your ETA. Vessel arrival times, port release and customs checks can change, so the steps after arrival are shown as happening once the container is released.
 
-## Shipping Container Types: 20ft, 40ft and 40ft HC
+## Shipping Container Sizes UK: 20ft, 40ft, 40ft HC
 URL: https://www.londradepo.com/en/shipping-container-types
 Summary: 20ft, 40ft and 40ft high-cube shipping containers compared: typical volume, pallets per container, FCL versus LCL, and unloading at our Essex warehouse.
 Short answer: Most sea freight to the UK travels in three dry container sizes: the 20ft, the 40ft and the 40ft high-cube (40HC). A 20ft container has a typical internal volume of about 33 m³ and takes roughly 10 standard UK pallets on the floor; a 40ft has about 67 m³ and takes roughly 20 pallets; a 40ft high-cube has the same floor but is about 30 cm taller, giving about 76 m³, which suits light, bulky cartons.
+Q: What shipping container sizes are used for imports to the UK?
+A: Three dry container sizes carry most sea freight to the UK: the 20ft (about 33 m³, roughly 10 standard UK pallets), the 40ft (about 67 m³, roughly 20 pallets) and the 40ft high-cube (about 76 m³, the same floor but about 30 cm taller).
 Q: What is the difference between a 40ft and a 40ft high-cube container?
 A: A 40ft high-cube has the same floor as a standard 40ft but is about 30 cm taller, so its typical internal volume is about 76 m³ against about 67 m³. It suits light, bulky cartons that can use the extra height; heavy goods usually fill the weight limit first.
 Q: How many pallets fit in a 20ft container?
@@ -644,9 +713,9 @@ A: Yes. LondraDepo unloads loose-loaded (floor-loaded) and palletised 20ft, 40ft
 Q: How far is your warehouse from the container ports?
 A: LondraDepo's warehouse in Rayleigh, Essex is about 13 miles by road from DP World London Gateway, 16 miles from the Port of Tilbury and 62 miles from the Port of Felixstowe.
 
-## Amazon UK Fulfilment Centres: Codes and Distances
+## Amazon UK Fulfilment Centre Codes and Locations
 URL: https://www.londradepo.com/en/amazon-uk-fulfilment-centres
-Summary: Amazon UK fulfilment centre codes and locations, from LCY2 Tilbury and LCY1 London to MAN1, with distances from our Essex FBA prep warehouse.
+Summary: Amazon UK fulfilment centre codes in one table, from LCY2 Tilbury and LCY1 London to MAN1, with locations, road distances from Essex and FBA delivery rules.
 Short answer: Amazon runs fulfilment centres across the UK, each known by a code such as LCY2 (Tilbury, Essex), LCY1 (east London), LTN1 (Bedfordshire), BHX1 (Staffordshire) or MAN1 (Manchester Airport). You do not choose the centre: Amazon assigns it in your Seller Central shipment plan, sometimes splitting one plan across several sites.
 Q: What is the difference between an Amazon warehouse and a fulfilment centre?
 A: A fulfilment centre is Amazon's name for the warehouses that receive, store and ship FBA sellers' stock. Amazon's network also has other sites, such as sort centres and delivery stations, that do not take seller inventory, so ship FBA stock only to the centre named in your shipment plan.
@@ -676,10 +745,12 @@ A: The Amazon Prep UK guide explains the step-by-step process and the Amazon FBA
 Q: Are the guides written by warehouse operators?
 A: Yes. The guides are written from experience running LondraDepo's warehouse in Rayleigh, Essex, by Sertaç Yılmaz, founder and co-founder of Arca Trade Group, and reviewed by Operations Manager Yusuf Barış.
 
-## UK Warehousing Services Guide: How It Works
+## UK Warehousing and Distribution: How It Works
 URL: https://www.londradepo.com/en/blog/uk-warehousing-guide
-Summary: UK warehousing and logistics for overseas sellers: what warehousing services include, who needs them, how it works step by step and how to choose a partner.
+Summary: UK warehousing and distribution explained for overseas sellers: what each covers, who needs it, how it works step by step and how to choose a partner.
 Short answer: UK warehousing services store your goods securely once they arrive in the UK and prepare them for dispatch to customers or sales channels when needed; most providers combine warehousing and logistics (goods-in, storage, fulfilment and delivery) under one contract. Holding physical stock in the UK shortens delivery times, simplifies imports and supports sales on marketplaces such as Amazon and Etsy. This guide explains how it works and how to choose a partner.
+Q: What is warehousing and distribution?
+A: Warehousing and distribution means a provider receives your goods, stores them and then sends them on to customers, shops or marketplaces. In the UK this usually covers goods-in, pallet or carton storage, order picking and packing, and parcel or pallet delivery from the same warehouse.
 Q: Who is a UK warehouse service suitable for?
 A: Exporting brands, ecommerce sellers, wholesalers, food producers and importers that need stock in the UK.
 Q: Do you accept palletised goods?
@@ -721,9 +792,9 @@ A: Amazon can refuse stock that does not meet its labelling and packaging requir
 Q: How is Amazon prep priced at LondraDepo?
 A: Amazon FBA prep is quoted for your products, quantities and the tasks needed, such as FNSKU labelling, protective packing and carton preparation. Share your SKUs and volumes for a quote.
 
-## What Is a UK Transit Warehouse (Cross-Dock)?
+## Cross-Dock and Transit Warehouses in the UK
 URL: https://www.londradepo.com/en/blog/what-is-a-uk-transit-warehouse
-Summary: What a UK transit warehouse or cross-dock is, how it differs from standard storage, how the process works and which businesses benefit from it.
+Summary: What a cross-dock or transit warehouse in the UK is, how it differs from standard warehousing, how goods move from inbound truck to delivery, and who uses it.
 Short answer: A transit warehouse, also called a cross-dock, is a logistics point where goods are held for a short time before being split and sent on to different destinations, rather than stored long term. In a UK transit operation, goods arrive at the warehouse, are sorted and labelled, and are dispatched to UK customers, other warehouses or Amazon.
 Q: What is the difference between a transit warehouse and a standard warehouse?
 A: A transit warehouse holds goods temporarily before sending them on to another destination. A standard warehouse holds stock long term and distributes it order by order.
@@ -751,9 +822,9 @@ A: The storage rate covers storage only. Goods-in, container unloading, re-palle
 Q: How can I estimate my monthly warehousing cost?
 A: Multiply your pallets by the number of weeks and the per-pallet weekly rate, then add the handling and delivery lines for your order profile. The storage cost calculator does the storage part for you.
 
-## Pallet Storage UK: Costs per Pallet in 2026
+## Pallet Storage UK 2026: Cost per Pallet per Week
 URL: https://www.londradepo.com/en/blog/uk-pallet-storage-costs
-Summary: Pallet storage costs in the UK for 2026: from £4.50 + VAT per pallet per week, what changes the price, a 10-pallet worked example and ways to cut your bill.
+Summary: Pallet storage in the UK costs from £4.50 + VAT per pallet per week in 2026. What changes the price, a 10-pallet worked example and ways to cut your bill.
 Short answer: UK pallet storage is usually charged per pallet per week. At LondraDepo, the starting rate for a standard pallet is £4.50 + VAT per week, which covers storage only; goods-in, handling and pick and pack are charged separately. Pallet size and weight, product type, duration and access frequency all affect the final price.
 Q: What is the weekly cost of storing one pallet in the UK?
 A: At LondraDepo, standard pallet storage starts from £4.50 + VAT per pallet per week. This covers storage only; handling, loading, unloading, re-palletising and customs coordination are quoted separately.
@@ -763,8 +834,40 @@ Q: Is there a minimum number of pallets for UK storage?
 A: Minimum quantities and acceptance terms are confirmed at quotation stage, based on your products and operating needs.
 Q: How much do 10 pallets cost to store for a month?
 A: At LondraDepo, 10 standard pallets for 4 weeks start at £180 + VAT, or £216 including 20% VAT, based on the published rate of £4.50 + VAT per pallet per week.
+Q: How much do warehouses charge for storage?
+A: Most UK warehouses charge per pallet per week. Published UK cost indexes read in December 2026 put mid-market pallet storage at about £3 to £5 per pallet per week, about £1.50 for high-volume bulk space and up to about £6.50 for low volumes or short-term South East space. LondraDepo starts from £4.50 + VAT.
 Q: Is VAT charged on pallet storage?
 A: Yes. Prices are quoted excluding VAT, and VAT is added at the UK standard rate of 20%. VAT-registered businesses can usually reclaim it.
+
+## UK Pallet Storage Price Benchmark 2026
+URL: https://www.londradepo.com/en/blog/uk-pallet-storage-price-benchmark
+Summary: UK pallet storage prices published by providers and cost indexes, collected December 2026: about £1.50 to £6.50 per pallet per week, with methodology.
+Short answer: Two published UK cost indexes, both read in December 2026, put pallet storage at about £1.50 per pallet per week for high-volume bulk space, £3 to £5 for mid-market storage and up to about £6.50 for low volumes or short-term space in the South East. Handling in and out is charged on top. Most providers publish a starting rate only and quote handling separately, so compare the monthly total for your own volumes, not the headline rate.
+Q: How much does pallet storage cost per week in the UK?
+A: Published UK cost indexes read in December 2026 put pallet storage at about £1.50 per pallet per week for high-volume bulk space, £3 to £5 for mid-market storage and up to about £6.50 for low volumes or South East short-term space.
+Q: Why do pallet storage prices vary so much?
+A: Mainly volume, region and what the rate includes. The lowest published band is for high-volume bulk space, South East and short-term space costs more, and most rates exclude goods-in, handling and dispatch.
+Q: Is pallet storage cheaper outside London?
+A: Published indexes describe South East and short-term overflow space as the most expensive, and bulk ambient space as the cheapest. Location is only one factor: volume, term and what the rate includes matter as much.
+Q: What else should I budget for besides storage?
+A: Handling in and out, which one published index puts at £1.30 to £3.50 per pallet, plus pick and pack per order if you ship to consumers, packaging, delivery and any monthly minimum.
+Q: How was this benchmark compiled?
+A: We read two published UK cost indexes in December 2026, kept only weekly per-pallet prices in pounds with a named source and a link, and report them as published, without averaging.
+
+## UK Pallet Delivery Costs 2026: Published Prices
+URL: https://www.londradepo.com/en/blog/uk-pallet-delivery-costs
+Summary: How much it costs to ship a pallet in the UK: published prices from pallet network resellers by pallet size, speed and route, plus surcharges, collected December 2026.
+Short answer: Published starting prices for sending one pallet within mainland UK ran from £44.59 to £62.40 + VAT in December 2026, depending on pallet size, speed and the reseller. Route matters too: one broker's sample table shows a full 1,000 kg pallet from £60.98 + VAT between nearby English regions and £107.52 + VAT from the Scottish Central Belt to North West London. These are starting prices shown before a booking; your quote depends on postcodes, weight, access and extras such as a tail-lift or a failed delivery.
+Q: How much does it cost to ship a pallet in the UK?
+A: Published starting prices for one pallet within mainland UK ran from £44.59 to £62.40 + VAT in December 2026, depending on size and speed. Longer routes cost more: one broker's sample full-pallet price from the Scottish Central Belt to North West London was £107.52 + VAT.
+Q: Is a half pallet much cheaper than a full pallet?
+A: Usually only a little. One reseller shows a half pallet at £49.04 + VAT and a full pallet at £51.85 + VAT, and one broker's sample routes put the full pallet about £9 to £14 above the half pallet.
+Q: How long does UK pallet delivery take?
+A: Economy pallet services usually take 2–3 working days and premium services 1–2 working days. Timed next-day services, such as delivery by noon, cost more.
+Q: What extra charges apply to pallet delivery?
+A: Common extras are failed collections or deliveries, Highlands and islands surcharges, tail-lift or smaller vehicles, residential addresses, non-stackable pallets, waiting time and extra insurance. One national network's bookings through a UK reseller show a minimum £25.00 + VAT failed-visit charge.
+Q: Can LondraDepo deliver pallets from its warehouse?
+A: Yes. We store stock at our Essex warehouse and arrange pallet and parcel deliveries across the UK, quoted for your routes, volumes and delivery requirements.
 
 ## Amazon FBA vs UK 3PL Fulfilment: Which Is Better?
 URL: https://www.londradepo.com/en/blog/amazon-fba-vs-uk-fulfilment
@@ -808,10 +911,14 @@ Q: What is a 3PL warehouse?
 A: A 3PL (third-party logistics) warehouse stores your stock and handles goods-in, order picking, packing, delivery and returns for you, so you do not need your own warehouse or staff.
 Q: What should I send a 3PL to get an accurate quote?
 A: Your product type and sizes, number of SKUs, pallets or cartons in stock, monthly orders and average items per order, sales channels, expected return rate and delivery regions.
+Q: How do you find a good 3PL storage warehouse?
+A: Shortlist providers near your arrival port and customers, send each the same volumes, ask the 12 questions in this guide and compare the monthly total rather than the storage rate alone. Then visit the warehouse, check how stock is reported and ask for references from businesses like yours.
 Q: Is the cheapest storage rate the best deal?
 A: Not necessarily. Storage, goods-in, pick and pack, packaging, delivery and returns are usually priced separately, so compare the monthly total for your real volumes.
 Q: Should I visit a 3PL warehouse before choosing?
 A: Yes, if you can. A visit or video walk-through shows racking, cleanliness and security, and lets you meet the team who will handle your stock day to day.
+Q: How do I move my stock if I switch 3PL?
+A: Check the notice period and stock release terms in your current contract, agree a release date, then arrange collection to the new warehouse, where every unit should be counted in before orders restart. LondraDepo organises the transfer for clients moving to Essex, quoted per move.
 Q: What contract terms should I check with a 3PL?
 A: Check the contract length, the notice period and how stock is released if you leave, as well as any minimum monthly charges and what insurance applies to your goods.
 
@@ -830,9 +937,9 @@ A: At LondraDepo, storage starts from £4.50 + VAT per pallet per week. Unloadin
 Q: Who pays customs duty and import VAT?
 A: The importer of record pays customs duty and accounts for import VAT, not the warehouse. Using LondraDepo or Arca Trade Group's customs service does not make them the importer of record.
 
-## Amazon FBA Prep Checklist for UK Sellers
+## Amazon FBA Prep UK: Checklist for Sellers
 URL: https://www.londradepo.com/en/blog/amazon-fba-prep-checklist
-Summary: Amazon FBA prep checklist for UK sellers: shipment plan, FNSKU labels, covering old barcodes, packaging, bundles, carton labels and delivery to Amazon UK.
+Summary: Amazon FBA prep in the UK, step by step: shipment plan, FNSKU labels, covering old barcodes, packaging, bundles, carton labels and delivery to Amazon.
 Short answer: Before stock goes into Amazon's UK fulfilment centres, each unit must be identifiable and packed to Amazon's rules: create the shipment plan in Seller Central, label every unit with its FNSKU barcode, cover any other scannable barcodes, pack items so they arrive undamaged, mark sets and bundles, label every carton and deliver to the fulfilment centre Amazon assigns.
 Q: What does Amazon FBA prep involve?
 A: It is the labelling, packing and preparation products need before Amazon accepts them into its fulfilment centres, such as FNSKU labels, protective packaging and carton labels.
@@ -875,10 +982,12 @@ A: LondraDepo counts every delivery against the packing list when it arrives in 
 Q: Is there a free packing list template?
 A: Yes. LondraDepo offers a free packing list template as a CSV file with columns for carton number, SKU, units, dimensions, weights, pallet number and country of origin. It opens in Excel or Google Sheets, in English or Turkish.
 
-## Bonded Warehouse UK: Meaning and Duty-Paid Option
+## Bonded Warehouse UK: How Bonded Storage Works
 URL: https://www.londradepo.com/en/blog/bonded-warehouse-vs-duty-paid-storage
-Summary: What a bonded warehouse in the UK is, when duty and import VAT are suspended, and why duty-paid storage with postponed VAT is often simpler for importers.
+Summary: What a UK bonded warehouse is, how bonded storage suspends duty and import VAT, and why duty-paid storage with postponed VAT is often simpler for importers.
 Short answer: A bonded warehouse, which HMRC calls a customs warehouse, is an HMRC-authorised site where imported goods can be stored with customs duty and import VAT suspended; the charges fall due only when the goods are released into free circulation in the UK, and goods re-exported from the warehouse may never pay them.
+Q: What is bonded warehousing?
+A: Bonded warehousing is storing imported goods in a customs-approved warehouse with import duty and import VAT suspended until the goods leave for the UK market or are re-exported. LondraDepo is not a bonded warehouse; we store duty-paid goods, usually cleared with postponed VAT accounting.
 Q: What does bonded warehouse mean?
 A: A bonded warehouse, called a customs warehouse by HMRC, is an authorised site where imported goods are stored with customs duty and import VAT suspended. The charges become due when the goods are released into free circulation in the UK, and are not due if the goods are re-exported.
 Q: Is a bonded warehouse the same as a customs warehouse?
@@ -887,6 +996,10 @@ Q: Does LondraDepo offer bonded storage?
 A: No. LondraDepo in Rayleigh, Essex is a duty-paid warehouse: goods are cleared through UK customs before we store them. Arca Trade Group, which operates LondraDepo, can handle the import declaration and port collection.
 Q: Do I need a bonded warehouse to delay paying import VAT?
 A: Usually not. GOV.UK says VAT-registered importers in Great Britain can use postponed VAT accounting, declaring and recovering import VAT on the same VAT Return instead of paying it at the border, with no approval needed. A bonded warehouse is mainly about suspending duty.
+Q: How does a bonded warehouse work?
+A: Imported goods are declared into HMRC's customs warehousing procedure and stored in an HMRC-authorised warehouse with customs duty and import VAT suspended. The charges become due only when the goods are released into free circulation in the UK; goods re-exported from the warehouse may never pay them.
+Q: Who approves bonded warehouses in the UK?
+A: HMRC. A bonded or customs warehouse must be run by a warehousekeeper that HMRC has authorised and supervises, under conditions on record keeping and how goods are stored and handled. LondraDepo is a duty-paid warehouse and does not hold this authorisation.
 Q: When is a bonded warehouse worth it?
 A: A bonded warehouse is worth considering for goods with high duty rates, excise goods such as alcohol, stock stored for many months before sale, or goods that may be re-exported. For stock sold in the UK soon after arrival, duty-paid storage is usually simpler.
 
@@ -904,6 +1017,21 @@ Q: Which Incoterm is best for importing into the UK?
 A: Many UK importers prefer FOB for sea freight or FCA for containers handed over at a terminal, because they control the main freight, the arrival port and the customs broker. LondraDepo's operator Arca Trade Group can arrange freight and clearance on those terms.
 Q: Can I use FOB for air freight or road freight?
 A: No. Under the ICC's Incoterms 2020, FOB, FAS, CFR and CIF are for sea and inland waterway transport only. For air or road freight, use a term such as FCA, CPT, CIP, DAP or DDP.
+
+## UK Fulfilment Hidden Fees: 12 Charges to Check
+URL: https://www.londradepo.com/en/blog/uk-fulfilment-hidden-fees
+Summary: Why is your 3PL invoice higher than the quote? 12 UK fulfilment charges to check: minimums, goods-in, storage, picking, packaging, returns and exit fees.
+Short answer: A fulfilment invoice is usually higher than the headline rate because a 3PL charges many small lines on top of storage and picking: account or onboarding fees, monthly minimums, goods-in by the hour, extra items per order, packaging, labels, returns, stock counts, peak surcharges and fees for releasing stock when you leave.
+Q: Why is my fulfilment invoice higher than the quote?
+A: Usually because lines outside storage and picking were not in the quote you compared: goods-in, extra items per order, packaging, labels, returns, stock counts, peak surcharges or a monthly minimum. Ask your provider for an itemised invoice and match each line to the rate card.
+Q: What is a 3PL monthly minimum charge?
+A: It is the lowest amount a provider bills each month regardless of your actual activity. If your orders fall below it, you pay the minimum anyway, which makes a small start expensive.
+Q: Are exit fees common when leaving a fulfilment provider?
+A: Some providers charge to pick, pack and load out your stock when you leave, and contracts usually set a notice period. Check both before you sign, and again before you plan a move.
+Q: Should a fulfilment quote include packaging and labels?
+A: Ask for them to be priced explicitly. Boxes, mailers, void fill, carrier labels and inserts are often charged per order, and leaving them out makes one quote look cheaper than another.
+Q: How can I estimate my monthly UK fulfilment cost?
+A: Add storage (pallets × weeks × weekly rate), goods-in for your deliveries, pick and pack for your orders and items per order, packaging, delivery and returns. LondraDepo's storage cost calculator covers the storage line.
 
 ## UK Warehouse & Fulfilment Case Studies
 URL: https://www.londradepo.com/en/case-studies
@@ -1040,7 +1168,7 @@ A: Contact the team to ask about a visit or a video walk-through of the warehous
 ## Privacy Policy
 URL: https://www.londradepo.com/en/privacy-policy
 Summary: How LondraDepo.com (Arca Trade Group Ltd) collects, uses and protects personal data under UK GDPR and PECR, and how to exercise your rights.
-Short answer: This privacy policy explains how LondraDepo.com, operated by Arca Trade Group Ltd, collects and uses personal data when you visit our website or contact us, and the rights you have under UK GDPR. This policy is issued by LondraDepo.com, which provides logistics and warehousing services in the United Kingdom. LondraDepo.com operates on behalf of Arca Trade Group Ltd (company no. 13247691, VAT GB353315322), a company registered in England and Wales. Arca Trade Group Ltd is the data controller for the personal data described here and complies with UK GDPR, the Data Protection Act 2018 and the Privacy and Electronic Communications Regulations (PECR).
+Short answer: This privacy policy explains how LondraDepo.com, operated by Arca Trade Group Ltd, collects and uses personal data when you visit our website or contact us, and the rights you have under UK GDPR. This policy is issued by LondraDepo.com, which provides logistics and warehousing services in the United Kingdom. LondraDepo.com operates on behalf of Arca Trade Group Ltd (company no. 13247691, VAT GB3533153**), a company registered in England and Wales. Arca Trade Group Ltd is the data controller for the personal data described here and complies with UK GDPR, the Data Protection Act 2018 and the Privacy and Electronic Communications Regulations (PECR).
 
 ## Cookie Policy
 URL: https://www.londradepo.com/en/cookie-policy
@@ -1050,7 +1178,7 @@ Short answer: This policy explains what cookies are, which cookies LondraDepo.co
 ## Terms and Conditions
 URL: https://www.londradepo.com/en/terms-and-conditions
 Summary: General terms for storage, fulfilment, handling, customs coordination and distribution services provided by Arca Trade Group Ltd under the LondraDepo.com brand.
-Short answer: These terms set out the general conditions for the warehousing, fulfilment, handling, customs coordination and distribution services provided by Arca Trade Group Ltd under the LondraDepo.com brand. These terms govern the storage, fulfilment, handling, customs clearance coordination and distribution services provided under the LondraDepo.com brand by Arca Trade Group Ltd, registered in England and Wales (company no. 13247691, VAT GB353315322; registered office: Unit 19 Arterial Park, Arterial Road, Rayleigh, Essex SS6 7FY, United Kingdom).
+Short answer: These terms set out the general conditions for the warehousing, fulfilment, handling, customs coordination and distribution services provided by Arca Trade Group Ltd under the LondraDepo.com brand. These terms govern the storage, fulfilment, handling, customs clearance coordination and distribution services provided under the LondraDepo.com brand by Arca Trade Group Ltd, registered in England and Wales (company no. 13247691, VAT GB3533153**; registered office: Unit 19 Arterial Park, Arterial Road, Rayleigh, Essex SS6 7FY, United Kingdom).
 
 ## Imprint: Arca Trade Group Ltd, LondraDepo
 URL: https://www.londradepo.com/en/imprint
@@ -1379,6 +1507,22 @@ Q: Parçaları yurt dışından bizim için getirebilir misiniz?
 A: Evet. LondraDepo'yu işleten Arca Trade Group nakliye ve gümrüklemeyi ayarlayabilir; dilerseniz kendi nakliyeciniz de depoya teslim edebilir.
 Q: OEM ve yan sanayi parçaları ayrı tutuluyor mu?
 A: Evet. Parçalar palet ve raflarda SKU bazında depolanır, OEM ve yan sanayi stoğu ayrı tutulur; böylece her bayi, atölye veya online sipariş için doğru parça numarası toplanır.
+
+## Mobilya ve Ev Eşyası Depolama İngiltere
+URL: https://www.londradepo.com/mobilya-ev-esyasi-depolama
+English version: https://www.londradepo.com/en/industries/furniture-homeware
+Summary: Yurt dışında üretilen mobilya ve ev eşyası için İngiltere depo: Essex'te palet depolama, online sipariş fulfillment ve UK perakendecilere palet teslimat.
+Short answer: Mobilya ve ev eşyası hacimlidir, kolay hasar görür ve çok farklı kanallardan satılır: perakendeciler palet ister, online alıcılar tek bir koli. LondraDepo bu tür ürünleri Essex'te Rayleigh'deki depoda palet bazında depolar, online siparişleri kurye çıkışı için toplar ve aynı stoktan UK perakende zincirlerine toplu palet teslimatı yapar; bir yürüme bandı markası için zaten yaptığımız gibi.
+Q: Hacimli mobilya ve ev eşyalarını depoluyor musunuz?
+A: Evet. Kolili mobilya ve ev eşyası Essex deposunda paletlerde depolanır, SKU bazında kaydedilir; haftalık palet başına £4,50 + KDV'den başlar. Koli ölçülerini ve ağırlıklarını yazın, alan ve elleçlemeyi teyit edelim.
+Q: Aynı stok hem online müşterilere hem perakendecilere hizmet verebilir mi?
+A: Evet. Online siparişler toplanıp UK kuryelerine verilir, perakende ve toptan siparişler tam veya kısmi palet olarak çıkar; hepsi aynı UK stoğundan.
+Q: Mobilyayı tüketicilerin evine teslim ediyor musunuz?
+A: Kuryenin taşıyabileceği siparişler UK kuryesiyle müşteriye gönderilir. Çok büyük veya ağır ürünlerde ölçüleri ve müşterilerinizin beklediği teslimat hizmetini yazın; teklif vermeden önce neyi ayarlayabileceğimizi teyit edelim.
+Q: Türkiye, Polonya veya başka bir ülkede üretilen mobilyayı getirebilir misiniz?
+A: Evet. LondraDepo'yu işleten Arca Trade Group nakliye ve UK gümrüklemesini ayarlayabilir; dilerseniz kendi nakliyeciniz de depomuza teslim edebilir.
+Q: Yangın güvenliği etiketlerini kontrol ediyor musunuz?
+A: Mal kabulde etiketlerin varlığını kontrol edip eksikleri bildirebiliriz; ancak UK mobilya yangın güvenliği kurallarına uygunluk üretici veya ithalatçının sorumluluğundadır. Mobilyayı test etmez ve belgelendirmez.
 
 ## Sektörlere Göre İngiltere Depo ve Fulfillment
 URL: https://www.londradepo.com/sektorler
@@ -1732,7 +1876,7 @@ A: Genel kural olarak tek katlı yüklemede 20ft konteynerin tabanına yaklaşı
 Q: Planlayıcıdaki tarihler kesin mi?
 A: Hayır. Planlayıcı ETA'dan geriye doğru önerilen son tarihleri verir. Gemi varışı, liman tahliyesi ve gümrük kontrolleri değişebileceği için varıştan sonraki adımlar konteyner tahliye edildikten sonra olacak şekilde gösterilir.
 
-## CBM Hesaplama: Koliden Palete ve Konteynere
+## Ücretsiz CBM Hesaplama: Koli, Palet ve Konteyner
 URL: https://www.londradepo.com/cbm-palet-hesaplama
 English version: https://www.londradepo.com/en/cbm-pallet-calculator
 Summary: Ücretsiz CBM hesaplama: koli ölçüsü ve adedini girin; metreküp, ağırlık, UK veya Euro palet sayısı ve 20ft, 40ft, 40HC konteyner doluluğunu görün.
@@ -1946,7 +2090,7 @@ A: Mümkünse evet. Ziyaret veya görüntülü tur raf düzenini, temizliği ve 
 Q: 3PL ile hangi sözleşme şartlarını kontrol etmeliyim?
 A: Sözleşme süresini, fesih bildirim süresini ve ayrılırken stoğun nasıl teslim edileceğini, ayrıca aylık minimum ücret olup olmadığını ve ürünleriniz için hangi sigortanın geçerli olduğunu kontrol edin.
 
-## İngiltere İthalat Maliyetleri: Vergi, KDV, Lojistik
+## İngiltere İthalat Maliyetleri 2026: Vergi, KDV, Örnek Hesap
 URL: https://www.londradepo.com/blog/ingiltere-ithalat-maliyetleri
 English version: https://www.londradepo.com/en/blog/uk-import-costs
 Summary: İngiltere'ye ithalat maliyeti: nakliye, gümrükleme, gümrük vergisi, %20 ithalat KDV'si, taşıma, boşaltma, depolama ve fulfillment; örnek hesapla.
@@ -2224,7 +2368,7 @@ A: Evet. WhatsApp'tan +44 7554 195190'a yazabilir, İngiltere saatiyle 07:45–1
 URL: https://www.londradepo.com/privacy-policy
 English version: https://www.londradepo.com/en/privacy-policy
 Summary: LondraDepo.com gizlilik politikası. Kişisel verilerinizin nasıl toplandığı, kullanıldığı, korunduğu ve UK GDPR kapsamındaki haklarınız hakkında bilgi.
-Short answer: Bu gizlilik politikası, İngiltere merkezli lojistik ve depolama hizmetleri sunan LondraDepo.com tarafından hazırlanmıştır. LondraDepo.com, Arca Trade Group Ltd (şirket no: 13247691, VAT: GB353315322) adına faaliyet göstermekte olup İngiltere'de kayıtlı bir şirkettir. Kişisel verilerinizin işlenmesinden sorumlu veri sorumlusu (data controller) olarak UK GDPR, Data Protection Act 2018 ve PECR kapsamındaki yükümlülüklere uymaktayız.
+Short answer: Bu gizlilik politikası, İngiltere merkezli lojistik ve depolama hizmetleri sunan LondraDepo.com tarafından hazırlanmıştır. LondraDepo.com, Arca Trade Group Ltd (şirket no: 13247691, VAT: GB3533153**) adına faaliyet göstermekte olup İngiltere'de kayıtlı bir şirkettir. Kişisel verilerinizin işlenmesinden sorumlu veri sorumlusu (data controller) olarak UK GDPR, Data Protection Act 2018 ve PECR kapsamındaki yükümlülüklere uymaktayız.
 
 ## Çerez Politikası
 URL: https://www.londradepo.com/cookie-policy
@@ -2236,7 +2380,7 @@ Short answer: Çerezler (cookies), bir web sitesini ziyaret ettiğinizde tarayı
 URL: https://www.londradepo.com/sozlesme-kosullari
 English version: https://www.londradepo.com/en/terms-and-conditions
 Summary: LondraDepo.com hizmet sözleşmesi koşulları. Hizmet kapsamı, ödeme koşulları, sorumluluk sınırlamaları ve uygulanacak hukuk hakkında bilgi.
-Short answer: Bu sözleşme koşulları, Arca Trade Group Ltd (İngiltere ve Galler'de kayıtlı, şirket no: 13247691, KDV: GB353315322; kayıtlı ofis: Unit 19 Arterial Park, Arterial Road, Rayleigh, Essex SS6 7FY, İngiltere) tarafından LondraDepo.com markası altında sunulan depolama, fulfillment, elleçleme, gümrükleme koordinasyonu ve dağıtım hizmetlerine ilişkin genel koşulları düzenler.
+Short answer: Bu sözleşme koşulları, Arca Trade Group Ltd (İngiltere ve Galler'de kayıtlı, şirket no: 13247691, KDV: GB3533153**; kayıtlı ofis: Unit 19 Arterial Park, Arterial Road, Rayleigh, Essex SS6 7FY, İngiltere) tarafından LondraDepo.com markası altında sunulan depolama, fulfillment, elleçleme, gümrükleme koordinasyonu ve dağıtım hizmetlerine ilişkin genel koşulları düzenler.
 
 ## Künye: Arca Trade Group Ltd ve LondraDepo
 URL: https://www.londradepo.com/kunye
@@ -2672,6 +2816,22 @@ Q: Czy możecie prowadzić stany opakowań na poziomie partii?
 A: Tak. Stany opakowań mogą być prowadzone na poziomie partii w Mintsoft WMS, co wspiera identyfikowalność i scenariusze wycofania, a alerty niskiego stanu pomagają uzupełnić zapas, zanim restauracjom zabraknie towaru.
 Q: Czy możecie zaimportować opakowania wyprodukowane za granicą?
 A: Tak. Arca Trade Group, operator LondraDepo, może zorganizować transport i brytyjską odprawę celną opakowań wyprodukowanych za granicą, a następnie towar jest składowany na paletach w Essex.
+
+## Magazyn dla mebli i wyposażenia domu w UK
+URL: https://www.londradepo.com/pl/branze/meble-i-wyposazenie-domu
+English version: https://www.londradepo.com/en/industries/furniture-homeware
+Summary: Magazyn w UK dla mebli, wyposażenia domu i towarów gabarytowych: składowanie palet w Essex, zamówienia online i dostawy paletowe do sklepów w UK.
+Short answer: Meble i wyposażenie domu są duże, łatwo je uszkodzić i sprzedaje się je różnymi kanałami: sklepy chcą palet, klienci internetowi pojedynczego kartonu. LondraDepo składuje takie towary na paletach w Rayleigh w Essex, kompletuje zamówienia online do wysyłki kurierskiej i wysyła dostawy paletowe do sieci handlowych w UK z tego samego zapasu, tak jak już robimy to dla marki bieżni do chodzenia.
+Q: Czy składujecie meble i wyposażenie domu o dużych gabarytach?
+A: Tak. Meble i wyposażenie w kartonach składujemy na paletach w naszym magazynie w Essex, z ewidencją SKU, od 4,50 £ + VAT za paletę tygodniowo. Podaj wymiary i wagę kartonów, a potwierdzimy miejsce i sposób obsługi.
+Q: Czy ten sam zapas może obsługiwać klientów online i sklepy?
+A: Tak. Zamówienia online kompletujemy i przekazujemy brytyjskim kurierom, a zamówienia sklepów i klientów branżowych wychodzą jako pełne lub częściowe palety, wszystko z tego samego zapasu w UK.
+Q: Czy dostarczacie meble do domów konsumentów?
+A: Zamówienia, które może przewieźć kurier, wysyłamy do klienta brytyjskim kurierem. W przypadku bardzo dużych lub ciężkich towarów podaj wymiary i usługę dostawy, jakiej oczekują Twoi klienci, a przed wyceną potwierdzimy, co możemy zorganizować.
+Q: Czy możecie zaimportować meble wyprodukowane w Polsce, Turcji lub gdzie indziej?
+A: Tak. Arca Trade Group, operator LondraDepo, może zorganizować transport i brytyjską odprawę celną, a Twój własny spedytor może też dostarczyć towar do naszego magazynu.
+Q: Czy sprawdzacie etykiety wymagane przepisami przeciwpożarowymi?
+A: Możemy sprawdzić, czy etykiety są obecne przy przyjęciu towaru, i zgłosić brakujące, ale zgodność z brytyjskimi przepisami przeciwpożarowymi dla mebli leży po stronie producenta lub importera. Nie testujemy ani nie certyfikujemy mebli.
 
 ## Magazyn i dystrybucja części samochodowych w UK
 URL: https://www.londradepo.com/pl/branze/czesci-samochodowe
@@ -3331,7 +3491,7 @@ A: Możesz napisać po polsku lub po angielsku. Zespół w Wielkiej Brytanii pra
 URL: https://www.londradepo.com/pl/polityka-prywatnosci
 English version: https://www.londradepo.com/en/privacy-policy
 Summary: Jak LondraDepo.com (Arca Trade Group Ltd) zbiera, wykorzystuje i chroni dane osobowe zgodnie z UK GDPR i PECR oraz jak skorzystać ze swoich praw.
-Short answer: Niniejsza polityka wyjaśnia, jak LondraDepo.com, prowadzone przez Arca Trade Group Ltd, zbiera i wykorzystuje dane osobowe, gdy odwiedzasz naszą stronę lub kontaktujesz się z nami, oraz jakie prawa przysługują Ci na podstawie UK GDPR. Wersją wiążącą jest wersja angielska. Administratorem danych jest Arca Trade Group Ltd (nr firmy 13247691, VAT GB353315322), spółka zarejestrowana w Anglii i Walii, prowadząca markę LondraDepo.com. Przestrzegamy UK GDPR, Data Protection Act 2018 oraz PECR.
+Short answer: Niniejsza polityka wyjaśnia, jak LondraDepo.com, prowadzone przez Arca Trade Group Ltd, zbiera i wykorzystuje dane osobowe, gdy odwiedzasz naszą stronę lub kontaktujesz się z nami, oraz jakie prawa przysługują Ci na podstawie UK GDPR. Wersją wiążącą jest wersja angielska. Administratorem danych jest Arca Trade Group Ltd (nr firmy 13247691, VAT GB3533153**), spółka zarejestrowana w Anglii i Walii, prowadząca markę LondraDepo.com. Przestrzegamy UK GDPR, Data Protection Act 2018 oraz PECR.
 
 ## Polityka cookies
 URL: https://www.londradepo.com/pl/polityka-cookies
@@ -3343,7 +3503,7 @@ Short answer: Ta polityka wyjaśnia, czym są pliki cookie, jakich plików cooki
 URL: https://www.londradepo.com/pl/regulamin
 English version: https://www.londradepo.com/en/terms-and-conditions
 Summary: Ogólne warunki usług magazynowania, fulfillmentu, obsługi towaru, odprawy celnej i dystrybucji świadczonych przez Arca Trade Group Ltd (marka LondraDepo).
-Short answer: Niniejsze warunki określają ogólne zasady usług magazynowania, fulfillmentu, obsługi towaru, koordynacji odprawy celnej i dystrybucji świadczonych przez Arca Trade Group Ltd pod marką LondraDepo.com. Wersją wiążącą jest wersja angielska (Terms and Conditions). Usługi świadczy Arca Trade Group Ltd, spółka zarejestrowana w Anglii i Walii (nr firmy 13247691, VAT GB353315322; siedziba: Unit 19 Arterial Park, Arterial Road, Rayleigh, Essex SS6 7FY, Wielka Brytania).
+Short answer: Niniejsze warunki określają ogólne zasady usług magazynowania, fulfillmentu, obsługi towaru, koordynacji odprawy celnej i dystrybucji świadczonych przez Arca Trade Group Ltd pod marką LondraDepo.com. Wersją wiążącą jest wersja angielska (Terms and Conditions). Usługi świadczy Arca Trade Group Ltd, spółka zarejestrowana w Anglii i Walii (nr firmy 13247691, VAT GB3533153**; siedziba: Unit 19 Arterial Park, Arterial Road, Rayleigh, Essex SS6 7FY, Wielka Brytania).
 
 ## Dane firmy: Arca Trade Group Ltd i LondraDepo
 URL: https://www.londradepo.com/pl/dane-firmy
@@ -3865,6 +4025,22 @@ Q: Können Sie Verpackungsbestände auf Chargenebene führen?
 A: Ja. Verpackungsbestände können im Mintsoft WMS auf Chargenebene erfasst werden. Das unterstützt Rückverfolgbarkeit und Rückrufszenarien, und Mindestbestandswarnungen helfen, rechtzeitig nachzuliefern, bevor Restaurants die Ware ausgeht.
 Q: Können Sie im Ausland hergestellte Verpackungen importieren?
 A: Ja. Arca Trade Group, der Betreiber von LondraDepo, kann den Transport und die britische Zollabfertigung für im Ausland produzierte Verpackungen organisieren; anschließend lagern wir die Ware auf Paletten in Essex.
+
+## Lager für Möbel und Wohnartikel in UK
+URL: https://www.londradepo.com/de/branchen/moebel-und-wohnen
+English version: https://www.londradepo.com/en/industries/furniture-homeware
+Summary: UK-Lager für Möbel, Wohnartikel und sperrige Waren aus dem Ausland: Palettenlagerung in Essex, Online-Bestellungen und Palettenlieferungen an britische Händler.
+Short answer: Möbel und Wohnartikel sind sperrig, schadensanfällig und werden über sehr unterschiedliche Kanäle verkauft: Händler wollen Paletten, Online-Kunden einen einzelnen Karton. LondraDepo lagert solche Ware palettenweise in Rayleigh, Essex, kommissioniert Online-Bestellungen für den Kurierversand und liefert Paletten aus demselben Bestand an britische Handelsketten, wie wir es bereits für eine Marke von Walking-Pad-Laufbändern tun.
+Q: Können Sie sperrige Möbel und Wohnartikel lagern?
+A: Ja. Verpackte Möbel und Wohnartikel lagern wir auf Paletten in unserem Lager in Essex, SKU-genau erfasst, ab 4,50 £ zzgl. MwSt. pro Palette und Woche. Nennen Sie uns Kartonmaße und Gewichte, dann bestätigen wir Platz und Handling.
+Q: Kann derselbe Bestand Online-Kunden und den Handel bedienen?
+A: Ja. Online-Bestellungen werden kommissioniert und britischen Kurierdiensten übergeben, Handels- und B2B-Aufträge gehen als Voll- oder Teilpaletten hinaus, alles aus demselben UK-Bestand.
+Q: Liefern Sie Möbel an Endkunden nach Hause?
+A: Bestellungen, die ein Kurier tragen kann, versenden wir per britischem Kurier an den Kunden. Nennen Sie uns bei sehr großen oder schweren Artikeln die Maße und den von Ihren Kunden erwarteten Lieferservice, dann bestätigen wir vor dem Angebot, was wir organisieren können.
+Q: Können Sie in Deutschland, Polen, der Türkei oder anderswo gefertigte Möbel importieren?
+A: Ja. Arca Trade Group, die LondraDepo betreibt, kann Fracht und britische Zollabfertigung organisieren, oder Ihr eigener Spediteur liefert die Ware an unser Lager.
+Q: Prüfen Sie die Brandschutzetiketten?
+A: Wir können bei Wareneingang prüfen, ob Etiketten vorhanden sind, und fehlende melden. Für die Einhaltung der britischen Brandschutzvorschriften für Möbel ist jedoch der Hersteller oder Importeur verantwortlich. Wir prüfen oder zertifizieren keine Möbel.
 
 ## Lager und Distribution für Kfz-Teile in UK
 URL: https://www.londradepo.com/de/branchen/kfz-teile
@@ -4543,7 +4719,7 @@ A: Oui. Les procédures s'appliquent aux livraisons depuis l'ensemble de l'UE, y
 Q: Puis-je écrire en français ?
 A: Oui, vous pouvez nous écrire en français ou en anglais. Notre équipe au Royaume-Uni travaille en anglais et en turc ; l'offre et les échanges suivants se font donc en anglais.
 
-## Entrepôt au Royaume-Uni près de Londres | Essex
+## Entrepôt logistique près de Londres, Royaume-Uni
 URL: https://www.londradepo.com/fr/entrepot-royaume-uni
 English version: https://www.londradepo.com/en/uk-warehousing
 Summary: Entrepôt au Royaume-Uni à Rayleigh, Essex : réception, stockage, Mintsoft WMS, préparation de commandes et distribution. Palettes dès 4,50 £ HT par semaine.
@@ -4683,7 +4859,23 @@ A: Oui. Nous pouvons conserver le solde de votre stock à Essex, à partir de 4,
 Q: Dois-je envoyer mon stock à Amazon par colis ou par palette ?
 A: Cela dépend du volume. Quelques cartons partent généralement en small parcel delivery (SPD). Amazon Freight décrit le LTL comme un envoi de généralement une à six palettes ; des envois réguliers plus importants peuvent justifier un camion complet. Nous vous conseillons sur l'option adaptée à chaque plan d'expédition.
 
-## Calculateur CBM : cartons, palettes et conteneurs
+## Fulfillment Amazon UK : FBA ou FBM depuis Essex
+URL: https://www.londradepo.com/fr/fulfillment-amazon-royaume-uni
+English version: https://www.londradepo.com/en/amazon-fulfilment-uk
+Summary: Fulfillment Amazon au Royaume-Uni : préparation FBA, expédition FBM, stockage dès 4,50 £ HT par palette et par semaine, Mintsoft WMS. Sans minimum fixe.
+Short answer: Les vendeurs Amazon au Royaume-Uni utilisent l'un de deux modèles : Fulfilled by Amazon (FBA), où Amazon stocke et expédie votre stock, ou Fulfilled by Merchant (FBM), où vous ou votre entrepôt expédiez chaque commande. LondraDepo accompagne les vendeurs Amazon avec le stockage, la gestion des commandes, la préparation, l'étiquetage et la livraison au Royaume-Uni depuis Essex. LondraDepo n'est pas un partenaire Amazon officiel. Nous assurons un stockage et un fulfillment indépendants pour les entreprises qui vendent sur Amazon.
+Q: LondraDepo est-il un partenaire Amazon officiel ?
+A: Non. LondraDepo n'est pas un partenaire Amazon officiel. Nous assurons le stockage du stock et un accompagnement de fulfillment, de manière indépendante, pour les entreprises qui vendent sur Amazon.
+Q: Proposez-vous aussi la préparation Amazon FBA ?
+A: Oui. Notre service de préparation Amazon FBA est décrit en détail sur la page dédiée : étiquetage FNSKU, contrôles, emballage et préparation des palettes avant l'envoi vers les centres Amazon UK.
+Q: Quelle est la différence entre Amazon FBA et FBM ?
+A: Avec FBA, Amazon stocke votre stock et expédie les commandes ; les produits doivent donc être préparés selon ses règles au préalable. Avec FBM, vous ou votre entrepôt expédiez chaque commande. LondraDepo prend en charge les deux : préparation FBA à Essex et fulfillment FBM.
+Q: Pouvez-vous envoyer du stock préparé dans les centres Amazon UK ?
+A: Oui. LondraDepo étiquette et emballe votre stock selon les exigences d'Amazon à Essex, puis le livre au centre de traitement Amazon UK indiqué dans votre plan d'expédition.
+Q: Puis-je utiliser FBA et FBM en même temps ?
+A: Oui. Vous pouvez conserver une partie de votre stock chez LondraDepo pour le FBM et d'autres canaux, et envoyer des lots préparés vers Amazon FBA. Vous ne dépendez ainsi pas d'un seul modèle de fulfillment.
+
+## Calcul CBM et volume d'une palette en m³
 URL: https://www.londradepo.com/fr/calculateur-cbm-palettes
 English version: https://www.londradepo.com/en/cbm-pallet-calculator
 Summary: Calculateur CBM gratuit : dimensions et cartons donnent le volume en m³, le poids, les palettes UK ou Euro et le remplissage d'un conteneur.
@@ -4800,3 +4992,288 @@ Q: Le devis peut-il inclure le transport et le dédouanement ?
 A: Oui. Arca Trade Group, exploitant de LondraDepo et membre de la BIFA, peut proposer le transport international par mer, air, route ou rail et le dédouanement britannique avec l'entrepôt. Vous pouvez aussi ne demander que le stockage.
 Q: Dans quelle langue puis-je remplir le formulaire ?
 A: Vous pouvez rédiger votre demande en français ou en anglais. Notre équipe au Royaume-Uni travaille en anglais et en turc ; nous établissons donc le devis en anglais.
+
+# Italian pages (Pagine in italiano)
+
+## Magazzino nel Regno Unito, fulfillment e logistica
+URL: https://www.londradepo.com/it
+English version: https://www.londradepo.com/en
+Summary: Magazzino 3PL a Rayleigh, Essex: pallet da 4,50 £ + IVA a settimana, scarico container, fulfillment e-commerce e distribuzione in tutto il Regno Unito.
+Short answer: LondraDepo è un magazzino 3PL (operatore logistico terzo) situato a Unit 19 Arterial Park, Rayleigh, nell'Essex. Gestito da Arca Trade Group Ltd, scarichiamo i container, stocchiamo la merce su pallet o a scaffale da 4,50 £ + IVA per pallet a settimana, prepariamo gli ordini e consegniamo in tutto il Regno Unito.
+Q: Dove si trova il magazzino LondraDepo?
+A: Il nostro magazzino si trova a Unit 19 Arterial Park, Arterial Road, Rayleigh, Essex SS6 7FY, Regno Unito. Su strada dista circa 13 miglia da London Gateway, 16 miglia da Tilbury, 37 miglia dal centro di Londra e 62 miglia da Felixstowe.
+Q: Qual è il prezzo di partenza per stoccare pallet da LondraDepo?
+A: Lo stoccaggio standard di pallet parte da 4,50 £ + IVA per pallet a settimana, cioè 180 £ + IVA per 10 pallet per quattro settimane. Scarico, preparazione, fulfillment e consegna sono preventivati a parte in base ai vostri prodotti e volumi.
+Q: Potete portare la merce dall'estero fino al Regno Unito?
+A: Il servizio di magazzino di LondraDepo inizia all'arrivo della merce nel Regno Unito. Il trasporto internazionale via mare, aria, strada e ferrovia e lo sdoganamento sono offerti dalla nostra capogruppo Arca Trade Group, che permette di preventivare insieme trasporto e stoccaggio. Potete anche servirvi del vostro spedizioniere.
+Q: Potete gestire ordini Shopify e Amazon?
+A: Sì. Stocchiamo la merce e prepariamo gli ordini per le aziende che vendono su Shopify e Amazon (FBM), e prepariamo le scorte per Amazon FBA. LondraDepo non è un partner ufficiale di Shopify né di Amazon.
+Q: Esiste un volume minimo?
+A: Non c'è una quantità minima fissa di pallet. Le aziende possono iniziare con un piccolo volume di prova e crescere gradualmente; le condizioni di accettazione vengono confermate in fase di preventivo.
+Q: LondraDepo è un magazzino doganale?
+A: No. LondraDepo non è un magazzino doganale (bonded warehouse) né ha lo status di magazzino autorizzato da HMRC. La merce viene stoccata dopo essere stata sdoganata e immessa in libera pratica nel Regno Unito.
+
+## Magazzino nel Regno Unito per aziende italiane
+URL: https://www.londradepo.com/it/magazzino-per-aziende-italiane
+Summary: Magazzino nel Regno Unito per aziende italiane: sdoganamento, stoccaggio in Essex e distribuzione. Pallet da 4,50 £ + IVA a settimana, senza minimo fisso.
+Short answer: L'Italia è tra i primi dieci mercati di provenienza delle importazioni di beni del Regno Unito, con 23,9 miliardi di sterline nel 2025 secondo il GOV.UK. Dopo la Brexit, ogni spedizione dall'Italia deve essere sdoganata: invece di inviare ogni ordine separatamente, potete portare un lotto più ampio, sdoganarlo una volta e conservarlo in un magazzino britannico.
+Q: Perché un magazzino nel Regno Unito è utile a un'azienda italiana?
+A: Dopo la Brexit, ogni spedizione dall'Italia richiede una dichiarazione doganale. Se spedite un lotto più ampio e tenete la scorta nel Regno Unito, sdoganate una volta sola e poi consegnate ai clienti da un magazzino locale.
+Q: Occorre costituire una società nel Regno Unito?
+A: Non sempre. Molte aziende dell'UE importano come impresa estera dotata di numero GB EORI. Gli aspetti di IVA e di ruolo di importatore vanno chiariti con un consulente fiscale prima della prima spedizione.
+Q: Come arriva la merce dall'Italia al vostro magazzino?
+A: Arca Trade Group organizza l'autotrasporto dall'Europa, a groupage o a carico completo, e la dichiarazione doganale. Potete anche incaricare il vostro spedizioniere, che si occuperà del trasporto fino a Rayleigh e della dichiarazione doganale.
+Q: Il servizio è adatto anche ad aziende di altri paesi dell'UE?
+A: Sì. Le procedure valgono per le consegne da tutta l'UE, compresi produttori, marchi e venditori Amazon con sede in Italia o in altri paesi dell'Unione che vendono a clienti britannici senza un proprio magazzino.
+Q: Posso scrivere in italiano?
+A: Sì, potete scriverci in italiano o in inglese. Il nostro team nel Regno Unito lavora in inglese e in turco; offerta e comunicazioni successive avvengono quindi in inglese.
+
+## Magazzino nel Regno Unito vicino a Londra | Essex
+URL: https://www.londradepo.com/it/magazzino-regno-unito
+English version: https://www.londradepo.com/en/uk-warehousing
+Summary: Magazzino nel Regno Unito a Rayleigh, Essex: ricezione, stoccaggio, Mintsoft WMS, preparazione ordini e distribuzione. Pallet da 4,50 £ + IVA a settimana.
+Short answer: LondraDepo, gestito da Arca Trade Group, mette a disposizione un magazzino nel Regno Unito a Rayleigh, Essex, vicino a Londra. Le aziende estere vi fanno ricevere la merce, la stoccano su pallet o in cartoni, seguono le giacenze in Mintsoft WMS, fanno preparare gli ordini e distribuire in tutto il Regno Unito, senza affittare un sito né assumere personale in loco. Lo stoccaggio parte da 4,50 £ + IVA per pallet a settimana.
+Q: Quali zone serve il vostro magazzino nel Regno Unito?
+A: Il nostro magazzino di Rayleigh, nell'Essex, serve tutto il Regno Unito. Coordiniamo le consegne verso Londra, Birmingham, Manchester e tutte le altre regioni, partendo da un'unica giacenza centralizzata in un solo magazzino.
+Q: Posso far consegnare direttamente al vostro magazzino merce proveniente dall'estero?
+A: Sì. Il suo fornitore o spedizioniere può consegnare direttamente al nostro indirizzo di Rayleigh. Trasporto e sdoganamento sono disponibili anche tramite la nostra capogruppo, Arca Trade Group, membro della BIFA.
+Q: Quanto costa un magazzino nel Regno Unito?
+A: Lo stoccaggio di pallet parte da 4,50 £ + IVA per pallet a settimana. Ricezione, movimentazione, ripallettizzazione, coordinamento doganale e distribuzione sono quotati in base alla portata dell'attività. Non esiste un minimo fisso.
+Q: Offrite solo lo stoccaggio o anche la preparazione degli ordini?
+A: Entrambi. Offriamo stoccaggio e preparazione completa degli ordini: a ogni ordine ricevuto prelevamo, imballiamo, etichettiamo e spediamo il collo al suo cliente britannico, dalla stessa giacenza.
+Q: Quanto tempo serve per iniziare a usare il magazzino?
+A: Una volta accettato il preventivo, può spedire la merce a Unit 19 Arterial Park, Rayleigh. Ci invii packing list e codici SKU prima dell'arrivo, così da pianificare la ricezione e registrare la giacenza in Mintsoft WMS appena la merce arriva.
+Q: Posso inviare la richiesta di magazzino in italiano?
+A: Può scriverci in italiano o in inglese; rispondiamo in inglese. Il nostro team lavora in inglese e in turco. Per un preventivo indichi il numero di pallet, il tipo di prodotti e i canali di vendita che utilizza.
+
+## Logistica 3PL nel Regno Unito | Magazzino Essex
+URL: https://www.londradepo.com/it/logistica-3pl-regno-unito
+English version: https://www.londradepo.com/en/3pl-uk
+Summary: Logistica 3PL nel Regno Unito da Rayleigh, Essex: ricezione, stoccaggio, preparazione ordini e consegna. Pallet da 4,50 £ + IVA a settimana, senza minimo.
+Short answer: Un operatore logistico 3PL (third-party logistics) riceve la sua merce nel proprio magazzino britannico, la stocca, prepara gli ordini e-commerce e B2B e li consegna in tutto il Regno Unito, così che lei venda su quel mercato senza gestire un magazzino. LondraDepo, gestito da Arca Trade Group, membro della BIFA, è un 3PL a Rayleigh, Essex. Lo stoccaggio di pallet parte da 4,50 £ + IVA per pallet a settimana, senza minimo fisso.
+Q: Che cos'è un 3PL nel Regno Unito?
+A: Un 3PL (third-party logistics provider) nel Regno Unito è un'azienda che stocca la sua merce nel proprio magazzino britannico e si occupa di ricezione, preparazione degli ordini e consegna al suo posto. Lei resta proprietario della merce e paga lo spazio e i servizi utilizzati.
+Q: Quanto costa un 3PL nel Regno Unito?
+A: Il costo si compone di stoccaggio, ricezione, preparazione ordini, imballaggio e trasporto. Da LondraDepo lo stoccaggio di pallet parte da 4,50 £ + IVA per pallet a settimana; le altre voci sono quotate in base ai suoi prodotti e ai suoi volumi.
+Q: Il vostro servizio 3PL nel Regno Unito prevede un volume minimo?
+A: No, non c'è un minimo fisso. Molti clienti iniziano con un solo pallet di prova e passano poi a container regolari man mano che le vendite crescono. Paga solo lo spazio e i servizi che utilizza.
+Q: Potete gestire sia ordini e-commerce sia ordini B2B?
+A: Sì. Prepariamo gli ordini Shopify e Amazon FBM come colli, e gli ordini B2B su pallet e in cartoni per rivenditori, grossisti e officine, dalla stessa giacenza.
+Q: Dove si trova il vostro magazzino 3PL?
+A: A Unit 19 Arterial Park, Rayleigh, Essex SS6 7FY. Il magazzino si trova a 13 miglia da London Gateway, a 16 miglia da Tilbury e a circa 62 miglia da Felixstowe.
+Q: Potete organizzare anche trasporto e sdoganamento?
+A: Sì. Arca Trade Group, che gestisce LondraDepo, organizza trasporto marittimo, aereo, stradale e ferroviario e le dichiarazioni doganali britanniche. Può anche usare il suo spedizioniere e rivolgersi a noi solo per il magazzino.
+Q: Cosa comprendono di solito i servizi 3PL nel Regno Unito?
+A: Comprendono in genere ricezione, stoccaggio su pallet e in cartoni, controllo delle giacenze, prelievo e imballaggio degli ordini, preparazione Amazon FBA, resi e consegna nel Regno Unito. LondraDepo offre questi servizi dall'Essex, con giacenze seguite in Mintsoft WMS.
+
+## Stoccaggio pallet nel Regno Unito | Essex
+URL: https://www.londradepo.com/it/stoccaggio-pallet-regno-unito
+English version: https://www.londradepo.com/en/pallet-storage
+Summary: Stoccaggio di pallet nel Regno Unito a Rayleigh, Essex: 4,50 £ + IVA per pallet a settimana, ricezione di container, report di giacenza e spedizioni B2B.
+Short answer: LondraDepo, gestito da Arca Trade Group, offre stoccaggio di pallet nel Regno Unito da Rayleigh, Essex, vicino a Londra, a partire da 4,50 £ + IVA per pallet standard a settimana. Riceviamo consegne in container e in lotti parziali, stocchiamo i pallet in un magazzino chiuso a chiave e videosorvegliato, comunichiamo i movimenti di giacenza e prepariamo i pallet per la distribuzione B2B.
+Q: Come ottengo un preventivo per 10 pallet nel Regno Unito?
+A: Indichi il numero di pallet, le dimensioni e il peso approssimativo, il tipo di prodotti, la durata dello stoccaggio, il luogo di consegna e i servizi di ricezione o distribuzione di cui ha bisogno. Il prezzo viene definito in base alla portata dell'operazione.
+Q: Come viene tariffato lo stoccaggio di pallet nel Regno Unito?
+A: Lo stoccaggio standard parte da 4,50 £ + IVA per pallet a settimana. Il formato dei pallet, le caratteristiche dei prodotti e le condizioni di stoccaggio possono far variare il prezzo. Movimentazione, scarico, ripallettizzazione e coordinamento doganale sono valutati separatamente.
+Q: Qual è il numero minimo di pallet?
+A: Non c'è un minimo fisso. Lavoriamo sia con piccole aziende sia con importatori di grandi volumi, che si tratti di pochi pallet o di diverse decine.
+Q: Come sono protetti i pallet?
+A: Il magazzino è chiuso a chiave e l'accesso è controllato, con videosorveglianza. Ogni pallet è numerato e tracciato nel sistema di gestione delle giacenze, così da poterlo ritrovare in qualsiasi momento.
+Q: È possibile stoccare pallet a breve termine?
+A: Sì. Lo stoccaggio dei pallet è fatturato a settimana a partire da 4,50 £ + IVA per pallet, quindi si può stoccare per qualche settimana o per lungo tempo. Sono possibili anche soste brevi, ad esempio in cross-dock prima di una consegna.
+Q: Cosa comprende la tariffa di stoccaggio settimanale?
+A: La tariffa a partire da 4,50 £ + IVA per pallet standard a settimana copre il solo stoccaggio. Ricezione, scarico di container, movimentazione, preparazione e consegna sono quotati separatamente, in base ai suoi prodotti e ai suoi volumi.
+
+## Prezzi del magazzino nel Regno Unito 2026
+URL: https://www.londradepo.com/it/prezzi-magazzino-regno-unito
+English version: https://www.londradepo.com/en/uk-warehousing-pricing
+Summary: Prezzi del magazzino nel Regno Unito: 4,50 £ + IVA per pallet a settimana, esempi per 5, 10 e 20 pallet e tutte le voci di un preventivo 3PL.
+Short answer: Dal nostro magazzino di Rayleigh, Essex, gestito da Arca Trade Group, lo stoccaggio standard di pallet parte da 4,50 £ + IVA per pallet a settimana. Per 10 pallet standard stoccati per quattro settimane, il costo parte quindi da 180 £ + IVA. Ricezione, movimentazione, preparazione ordini, etichettatura, resi, consegna e coordinamento doganale sono quotati separatamente, perché dipendono dai suoi prodotti e dal suo profilo di ordini.
+Q: Come vengono calcolati i prezzi del magazzino nel Regno Unito?
+A: Lo stoccaggio standard di pallet parte da 4,50 £ + IVA per pallet a settimana. Formato dei pallet, durata dello stoccaggio, tipo di prodotti e qualsiasi servizio di movimentazione, carico, ripallettizzazione, coordinamento doganale o preparazione ordini modificano il totale del preventivo.
+Q: Quanto costa lo stoccaggio di pallet nel Regno Unito?
+A: Lo stoccaggio standard parte da 4,50 £ + IVA per pallet a settimana. Ad esempio, 10 pallet standard stoccati per 4 settimane costano da 180 £ + IVA per il solo stoccaggio. Gli altri servizi sono quotati separatamente.
+Q: Quanto costa la preparazione degli ordini nel Regno Unito?
+A: La preparazione degli ordini è fatturata per ordine e dipende dal prodotto, dal numero di articoli per ordine e dall'imballaggio. Indichi il suo volume mensile di ordini per ricevere un preventivo personalizzato.
+Q: Quali informazioni servono per preparare un preventivo?
+A: Il tipo di prodotti, il numero stimato di pallet o cartoni, il volume mensile di ordini, i servizi desiderati e i suoi canali di vendita, che si tratti di Shopify, Amazon o vendita all'ingrosso.
+Q: Esiste un minimo mensile fatturato?
+A: LondraDepo non impone un volume minimo fisso e può iniziare anche con un solo pallet di prova. Lo stoccaggio parte da 4,50 £ + IVA per pallet a settimana; gli altri servizi sono quotati in base ai suoi prodotti e al suo profilo di ordini.
+
+## Entrare nel mercato britannico senza magazzino
+URL: https://www.londradepo.com/it/ingresso-mercato-regno-unito
+English version: https://www.londradepo.com/en/uk-market-entry
+Summary: Come i brand internazionali entrano nel mercato britannico con un magazzino in outsourcing: scelta del modello di vendita, import, primo pallet e container.
+Short answer: Per vendere nel Regno Unito non servono un magazzino, personale o una flotta propri. Le aziende internazionali possono spedire la merce a LondraDepo, nell'Essex, farla sdoganare e stoccare, e servire fin dal primo giorno clienti all'ingrosso britannici, acquirenti online o Amazon. Uno dei nostri clienti del settore alimentare è partito con un solo pallet di prova e oggi spedisce sei container high-cube da 40 piedi al mese.
+Q: Ho bisogno di una società britannica per vendere nel Regno Unito?
+A: Non necessariamente. Molte aziende estere vendono nel Regno Unito con un numero EORI GB e un magazzino in outsourcing. La struttura giusta dipende dal modello di vendita e dalla posizione IVA, quindi è opportuno rivolgersi a un consulente.
+Q: Qual è il volume più piccolo con cui posso iniziare?
+A: Non c'è un minimo fisso. Un test su pallet o a carico parziale è spesso il primo passo prima di passare ai container completi.
+Q: Potete aiutarmi con etichettatura britannica e codici merceologici?
+A: Sì. Forniamo indicazioni operative sull'etichettatura britannica e sulla verifica preliminare dei codici merceologici, e il team doganale di Arca Trade Group offre consulenza sulla classificazione. La conformità finale resta responsabilità dell'importatore.
+Q: Offrite consulenza per l'ingresso nel mercato?
+A: Sì. È disponibile, con preventivo separato, il supporto per un piano operativo iniziale, il modello di magazzino e fulfillment, l'avvio sui marketplace e la distribuzione nel Regno Unito.
+Q: Posso testare il mercato britannico prima di impegnarmi su grandi volumi?
+A: Sì. Non c'è un minimo fisso, quindi può iniziare con un solo pallet di prova. Il produttore di tortillas dei nostri casi di studio è entrato nel Regno Unito in questo modo e oggi spedisce sei container high-cube da 40 piedi al mese.
+Q: Posso parlare del mio ingresso nel mercato britannico in italiano?
+A: Può scriverci in italiano o in inglese; rispondiamo in inglese. Il nostro team lavora in inglese e in turco.
+
+## Magazzino per arredamento e casa nel Regno Unito
+URL: https://www.londradepo.com/it/settori/arredamento-e-casa
+English version: https://www.londradepo.com/en/industries/furniture-homeware
+Summary: Magazzino nel Regno Unito per arredamento e articoli per la casa: stoccaggio pallet in Essex, evasione ordini online e consegne a pallet ai rivenditori.
+Short answer: Settore · arredamento, articoli per la casa e merce ingombrante
+Q: Potete stoccare mobili e articoli per la casa ingombranti?
+A: Sì. Mobili e articoli per la casa imballati vengono stoccati su pallet nel nostro magazzino dell'Essex, registrati per SKU, a partire da 4,50 £ + IVA per pallet a settimana. Ci indichi dimensioni e pesi dei cartoni per confermare spazio e movimentazione.
+Q: La stessa giacenza può servire clienti online e rivenditori?
+A: Sì. Gli ordini online vengono preparati e consegnati ai corrieri britannici, mentre gli ordini dei rivenditori o professionali partono come pallet interi o parziali, tutti dalla stessa giacenza nel Regno Unito.
+Q: Consegnate i mobili a casa dei consumatori?
+A: Gli ordini che un corriere può trasportare vengono spediti al cliente tramite corriere britannico. Per articoli molto grandi o pesanti, ci indichi le dimensioni e il servizio di consegna che i suoi clienti si aspettano: confermeremo cosa possiamo organizzare prima di preparare il preventivo.
+Q: Potete importare mobili prodotti in Italia, Polonia, Turchia o altrove?
+A: Sì. Arca Trade Group, che gestisce LondraDepo, può organizzare trasporto e sdoganamento britannico, oppure il suo spedizioniere può consegnare al nostro magazzino. Per le aziende italiane abbiamo una pagina dedicata.
+Q: Controllate le etichette antincendio?
+A: Possiamo verificare la presenza delle etichette all'arrivo della merce e segnalare quelle mancanti, ma la conformità alle norme britanniche antincendio sui mobili è responsabilità del produttore o dell'importatore. Non testiamo né certifichiamo i mobili.
+
+## Fulfillment nel Regno Unito per marchi importatori
+URL: https://www.londradepo.com/it/fulfillment-regno-unito
+English version: https://www.londradepo.com/en/uk-fulfilment
+Summary: Fulfillment nel Regno Unito da Essex: picking, imballaggio personalizzato, prep Amazon FBA, ordini Shopify, resi e stock in Mintsoft WMS. Senza minimo.
+Short answer: Il fulfillment nel Regno Unito consiste nel tenere la merce in un magazzino britannico e nel far prelevare, imballare e spedire ogni ordine cliente per Suo conto. LondraDepo, gestito da Arca Trade Group, offre questo servizio dal magazzino di Rayleigh, nell'Essex, ai marchi che importano nel Regno Unito: picking, imballaggio, preparazione Amazon FBA, ordini multicanale e resi. Lo stoccaggio dei pallet parte da 4,50 £ + IVA a pallet a settimana.
+Q: Posso gestire ordini Shopify e Amazon da un unico magazzino britannico?
+A: Sì. Gli ordini Shopify e le spedizioni Amazon FBM possono essere preparati dallo stesso magazzino, a condizione che l'integrazione e la gestione dello stock siano impostate correttamente. La preparazione Amazon FBA, cioè l'etichettatura e l'invio ad Amazon, è un processo distinto. L'idoneità viene confermata in base ai Suoi prodotti e alla Sua organizzazione.
+Q: Che cos'è il fulfillment nel Regno Unito?
+A: È il processo con cui gli ordini dei clienti vengono prelevati, imballati e spediti da un magazzino britannico. Conserviamo la Sua merce nel nostro magazzino di Rayleigh, nell'Essex, prepariamo gli ordini e li inviamo ai Suoi clienti.
+Q: Offrite la preparazione Amazon FBA?
+A: Sì. Con il nostro servizio di prep Amazon rendiamo i prodotti conformi ai requisiti FBA, li etichettiamo e li spediamo al centro logistico Amazon nel Regno Unito. Il dettaglio del servizio è nella pagina dedicata alla preparazione Amazon FBA.
+Q: Esiste un minimo di stock per il fulfillment?
+A: No, non c'è un minimo di stock fisso. Proponiamo soluzioni flessibili, adatte alle Sue esigenze e ai Suoi volumi. Può quindi iniziare con una quantità ridotta e far crescere l'attività nel Regno Unito man mano che le vendite aumentano.
+Q: Quanto costa il fulfillment nel Regno Unito?
+A: Lo stoccaggio parte da 4,50 £ + IVA a pallet a settimana. Ricevimento merce, picking e imballaggio, materiali, consegna e resi vengono quotati in base ai Suoi prodotti, al volume mensile di ordini e al numero medio di articoli per ordine.
+Q: Posso chiedere un preventivo di fulfillment in italiano?
+A: Può inviare la richiesta in italiano o in inglese. Il nostro team lavora in inglese e in turco, quindi Le rispondiamo in inglese.
+
+## Fulfillment Shopify nel Regno Unito, stock in Essex
+URL: https://www.londradepo.com/it/fulfillment-shopify-regno-unito
+English version: https://www.londradepo.com/en/shopify-fulfilment-uk
+Summary: Fulfillment Shopify nel Regno Unito: stoccaggio in Essex, picking, imballaggio, spedizione ai clienti britannici e resi. Pallet da 4,50 £ + IVA a settimana.
+Short answer: Il fulfillment Shopify nel Regno Unito significa che un magazzino terzo britannico conserva il Suo stock e spedisce per Lei gli ordini del Suo negozio Shopify ai clienti britannici. LondraDepo lo fa da Rayleigh, nell'Essex, vicino a Londra: riceviamo e stocchiamo la merce, prepariamo e imballiamo ogni ordine, lo spediamo al cliente e gestiamo i resi, così può vendere nel Regno Unito dall'Italia o da qualsiasi altro Paese senza aprire un magazzino proprio.
+Q: Come si gestiscono i resi Shopify in un magazzino britannico?
+A: I clienti britannici inviano i resi al magazzino LondraDepo di Rayleigh, in Essex. Abbiniamo ogni reso al suo ordine, controlliamo le condizioni, rimettiamo in stock in Mintsoft WMS gli articoli rivendibili e mettiamo da parte quelli danneggiati, poi Le comunichiamo l'esito così può rimborsare su Shopify.
+Q: Posso evadere ordini Shopify per l'UE da un magazzino britannico?
+A: Si può fare, ma ogni collo dalla Gran Bretagna all'UE è un'esportazione, con documenti doganali, dazi e IVA a carico del lato UE. La maggior parte dei marchi che vendono su entrambi i mercati tiene lo stock britannico in un magazzino nel Regno Unito come LondraDepo e uno stock separato nell'UE.
+Q: Che cos'è il fulfillment Shopify nel Regno Unito?
+A: È un servizio in cui un magazzino britannico conserva il Suo stock e preleva, imballa e spedisce gli ordini Shopify ai clienti nel Regno Unito. LondraDepo lo offre da Rayleigh, nell'Essex, vicino a Londra, inclusa la gestione dei resi.
+Q: Quanto costa il fulfillment Shopify nel Regno Unito?
+A: Da LondraDepo lo stoccaggio parte da 4,50 £ + IVA a pallet a settimana. Ricevimento merce, picking e imballaggio, consegna e resi vengono quotati separatamente in base ai Suoi prodotti e al volume mensile di ordini.
+Q: Posso trovare un magazzino britannico per il mio negozio Shopify?
+A: Sì. LondraDepo offre stoccaggio e fulfillment degli ordini in Essex alle aziende che vendono su Shopify. Quando arriva un ordine, il nostro team lo preleva, lo imballa e lo spedisce al Suo cliente britannico.
+Q: LondraDepo è un partner ufficiale di Shopify?
+A: No. LondraDepo non è un partner ufficiale di Shopify. Offriamo supporto di fulfillment e stoccaggio alle aziende che vendono tramite Shopify.
+Q: Gli ordini Shopify vengono elaborati automaticamente?
+A: Consigliamo di discutere con noi le opzioni di importazione degli ordini e di integrazione. Pianifichiamo insieme il processo operativo e confermiamo l'ambito di automazione prima del preventivo.
+Q: Potete evadere ordini Shopify e Amazon dallo stesso stock?
+A: Sì. Lo stesso stock britannico può servire gli ordini Shopify, la prep Amazon FBA o gli ordini FBM e gli ordini all'ingrosso su pallet, quindi non servono magazzini separati per ogni canale.
+Q: Esiste un volume minimo di ordini per il fulfillment Shopify?
+A: No. LondraDepo non ha un minimo fisso per il fulfillment Shopify: alcuni clienti partono da un solo pallet di prova nel nostro magazzino in Essex e poi crescono, con stoccaggio da 4,50 £ + IVA a pallet a settimana e fulfillment quotato in base al profilo degli ordini.
+Q: Perché tenere lo stock Shopify nel Regno Unito invece di spedire dall'estero?
+A: Con lo stock nel magazzino LondraDepo in Essex, la merce passa la dogana britannica una sola volta in blocco, gli ordini partono con i corrieri nazionali britannici e i resi tornano in Essex, invece di far attraversare la frontiera a ogni collo con la propria documentazione doganale.
+Q: Il mio negozio Shopify è registrato fuori dal Regno Unito. Posso vendere ai clienti britannici?
+A: Sì. Può vendere nel Regno Unito con un negozio registrato in un altro Paese, per esempio in Italia. Deve però tenere lo stock in un magazzino nel Regno Unito e rispettare i requisiti doganali per l'importazione di merci nel Paese.
+Q: Posso descrivere il mio negozio Shopify in italiano?
+A: Può inviare la richiesta in italiano o in inglese. Il nostro team lavora in inglese e in turco, quindi Le rispondiamo in inglese.
+
+## Prep center Amazon FBA nel Regno Unito, senza minimo
+URL: https://www.londradepo.com/it/preparazione-amazon-fba-regno-unito
+English version: https://www.londradepo.com/en/amazon-prep-uk
+Summary: Prep center Amazon FBA nel Regno Unito, in Essex: etichette FNSKU, controlli, imballaggio e consegna ai centri Amazon UK. Nessun minimo fisso.
+Short answer: La preparazione Amazon FBA (prep) è il lavoro di etichettatura, imballaggio e preparazione che i prodotti richiedono prima che Amazon li accetti nei propri centri logistici. LondraDepo, gestito da Arca Trade Group, la svolge dall'Essex: etichette FNSKU, controlli di conformità, imballaggio, supporto per il piano di spedizione e consegna al centro Amazon del Regno Unito assegnato da Amazon. È la soluzione per chi vende su Amazon dall'Italia e cerca un prep center Amazon UK vicino ai centri logistici britannici. LondraDepo non è un partner ufficiale di Amazon.
+Q: La prep Amazon FBA è gratuita e come viene tariffata?
+A: No. Etichettatura FNSKU, controlli sui prodotti, polybagging, imballaggio e preparazione di cartoni e pallet vengono addebitati in base alle necessità. Nel mercato britannico la prep standard si colloca spesso intorno a 0,30-0,60 £ per unità; è un riferimento indicativo e non un preventivo LondraDepo. Fissiamo la tariffa esatta in base a tipo di prodotto, quantità e ambito.
+Q: Che cos'è la prep Amazon FBA?
+A: La prep Amazon FBA comprende l'etichettatura, l'imballaggio e la preparazione necessari affinché i Suoi prodotti vengano accettati in un centro logistico Amazon UK.
+Q: Quanto tempo serve per far arrivare lo stock ad Amazon UK?
+A: Terminata la prep nel nostro magazzino in Essex, i prodotti raggiungono di norma il centro logistico Amazon in 2-5 giorni lavorativi. Questo tempo non comprende la prep stessa, che dipende dal volume e dalle attività richieste.
+Q: Quali marketplace Amazon servite?
+A: Il nostro focus principale è la prep e la spedizione per Amazon UK (amazon.co.uk). Offriamo anche supporto per i marketplace Amazon dell'Unione europea, dal nostro magazzino in Essex.
+Q: Fate l'etichettatura FNSKU?
+A: Sì. L'etichettatura FNSKU e dei codici a barre secondo i requisiti di Amazon fa parte del nostro servizio di prep Amazon in Essex, insieme alla copertura dei vecchi codici a barre, all'imballaggio protettivo e alla preparazione dei cartoni prima della consegna ad Amazon UK.
+Q: Quali dimensioni e altezza di pallet accetta Amazon UK?
+A: Le linee guida di Amazon Freight per il Regno Unito indicano che la maggior parte dei centri Amazon accetta il pallet britannico standard (1200 × 1000 mm) e l'europallet (1200 × 800 mm), con altezza di norma limitata a 1,8 metri pallet incluso e peso fino a circa 1.000 kg. Costruiamo i pallet entro questi limiti in Essex.
+Q: Potete tenere il mio stock e inviarlo ad Amazon a lotti più piccoli?
+A: Sì. Possiamo conservare il resto del Suo stock in Essex da 4,50 £ + IVA a pallet a settimana e preparare i lotti successivi per Amazon man mano che l'inventario si vende, così le unità a bassa rotazione non restano nei magazzini Amazon.
+Q: Devo inviare lo stock ad Amazon per pacco o per pallet?
+A: Dipende dal volume. Pochi cartoni di solito partono in small parcel delivery (SPD); Amazon Freight descrive il LTL come un invio di norma da uno a sei pallet; carichi regolari più grandi possono giustificare un camion completo. La consigliamo sull'opzione adatta a ogni piano di spedizione.
+Q: Vendo su Amazon dall'Italia: potete fare da prep center nel Regno Unito?
+A: Sì. Può inviare la merce al nostro magazzino in Essex, dove la riceviamo, la controlliamo, applichiamo le etichette FNSKU e la prepariamo per il centro Amazon UK assegnato. LondraDepo non è un partner ufficiale di Amazon: offriamo prep e stoccaggio indipendenti. Può scriverci in italiano o in inglese; rispondiamo in inglese.
+
+## Chi siamo: LondraDepo, magazzino nel Regno Unito
+URL: https://www.londradepo.com/it/chi-siamo
+English version: https://www.londradepo.com/en/about-us
+Summary: Scoprite LondraDepo, magazzino nel Regno Unito gestito da Arca Trade Group Ltd, membro BIFA, a Rayleigh (Essex), per i marchi e le aziende internazionali.
+Short answer: LondraDepo.com è il marchio di magazzino e fulfillment di Arca Trade Group Ltd, società registrata in Inghilterra e Galles (n. 13247691) e attiva dal 2021. Gestiamo un magazzino fisico a Rayleigh, nell'Essex, e ci occupiamo dell'intero percorso, dal ricevimento dei container alla consegna nel Regno Unito, per i marchi che vendono nel Regno Unito dall'estero.
+Q: Chi gestisce LondraDepo?
+A: LondraDepo è il marchio di magazzino di Arca Trade Group Ltd, società britannica (n. 13247691) e membro BIFA. È stato fondato da Sertaç Yılmaz, con 18 anni di esperienza in logistica; le operazioni quotidiane del magazzino sono dirette da Yusuf Barış, Operations Manager.
+Q: Dove si trova LondraDepo?
+A: Il magazzino si trova a Unit 19 Arterial Park, Arterial Road, Rayleigh, Essex SS6 7FY. Dista circa 13 miglia su strada da London Gateway, 16 miglia dal porto di Tilbury e 37 miglia dal centro di Londra.
+Q: Quali servizi offre LondraDepo?
+A: LondraDepo si occupa di ricevimento e scarico dei container, stoccaggio di pallet e cartoni, gestione delle scorte in Mintsoft WMS, preparazione degli ordini, preparazione Amazon FBA e distribuzione nel Regno Unito. Il trasporto internazionale e lo sdoganamento britannico sono disponibili tramite Arca Trade Group.
+Q: Qual è la differenza tra LondraDepo e Arca Trade Group?
+A: LondraDepo è il marchio di magazzino e fulfillment; Arca Trade Group Ltd è la società che lo gestisce. Arca Trade Group offre anche trasporto internazionale e sdoganamento, che potete usare insieme al magazzino o sostituire con il vostro spedizioniere.
+Q: Posso verificare LondraDepo prima di lavorare con voi?
+A: Sì. Arca Trade Group Ltd è iscritta al registro di Companies House con il numero 13247691 e compare nell'elenco dei membri BIFA e su LinkedIn. Potete anche prenotare una chiamata di 15 minuti con il team prima di spedire la merce.
+
+## Contatti: magazzino nel Regno Unito, LondraDepo
+URL: https://www.londradepo.com/it/contatti
+English version: https://www.londradepo.com/en/contact
+Summary: Contattate un magazzino nel Regno Unito: LondraDepo, WhatsApp o telefono al +44 7554 195190. Magazzino a Rayleigh, Essex SS6 7FY, per preventivi e richieste.
+Short answer: Il modo più rapido per raggiungerci è WhatsApp o il telefono al +44 7554 195190. Indicateci il tipo di prodotto, i volumi e i servizi desiderati; vi risponderemo con un'offerta personalizzata. Potete scriverci in italiano o in inglese; il nostro team lavora in inglese e turco e risponde in inglese.
+Q: Qual è il modo più rapido per contattare LondraDepo?
+A: WhatsApp al +44 7554 195190 è in genere il modo più rapido per raggiungere il team. Potete anche chiamare lo stesso numero, telefonare all'ufficio al +44 1268 203 283, usare il modulo di preventivo o prenotare una chiamata di 15 minuti.
+Q: Quali sono i vostri orari di apertura?
+A: L'ufficio è aperto dalle 07:45 alle 17:30, ora del Regno Unito. I messaggi e le richieste di preventivo inviati fuori orario vengono gestiti dal team alla riapertura dell'ufficio, secondo l'orario indicato sopra.
+Q: Il team parla italiano?
+A: No. Il team LondraDepo lavora in inglese e in turco. Può scriverci in italiano o in inglese, ma rispondiamo in inglese; offerta e comunicazioni successive avvengono quindi in inglese.
+Q: Posso visitare il magazzino prima di inviare la merce?
+A: Chiedete al team una visita o una presentazione in video del magazzino a Unit 19 Arterial Park, Arterial Road, Rayleigh, Essex SS6 7FY. Potete anche prenotare una chiamata di 15 minuti per presentare in anticipo la vostra attività.
+Q: Quali informazioni servono per ottenere un preventivo preciso?
+A: Servono il tipo di prodotto, il numero di pallet o cartoni con dimensioni e pesi, il volume mensile di ordini, il numero di referenze, i canali di vendita e la modalità di arrivo della merce. Per trasporto o sdoganamento indicate anche paese di origine e Incoterms.
+
+## Informativa sulla privacy
+URL: https://www.londradepo.com/it/privacy
+English version: https://www.londradepo.com/en/privacy-policy
+Summary: Come LondraDepo.com (Arca Trade Group Ltd) raccoglie, utilizza e protegge i dati personali ai sensi di UK GDPR e PECR e come esercitare i vostri diritti.
+Short answer: Questa informativa spiega come LondraDepo.com, gestito da Arca Trade Group Ltd, raccoglie e utilizza i dati personali quando visitate il nostro sito o ci contattate, e i diritti di cui disponete ai sensi dell'UK GDPR. La versione inglese (Privacy Policy) è l'unica che fa fede; la presente versione italiana è fornita a titolo informativo.
+
+## Cookie policy
+URL: https://www.londradepo.com/it/cookie-policy
+English version: https://www.londradepo.com/en/cookie-policy
+Summary: Cookie utilizzati da LondraDepo.com (necessari, di analisi, di marketing), conservazione del consenso e modo di modificare le vostre preferenze.
+Short answer: Questa policy spiega che cosa sono i cookie, quali cookie utilizza LondraDepo.com e come potete modificare le vostre preferenze in qualsiasi momento. La versione inglese (Cookie Policy) è l'unica che fa fede; la presente versione italiana è fornita a titolo informativo. I cookie sono piccoli file di testo che il browser salva sul vostro dispositivo quando visitate un sito. Servono a ricordare le vostre preferenze, a far funzionare correttamente il sito e ad analizzarne l'utilizzo.
+
+## Termini e condizioni
+URL: https://www.londradepo.com/it/termini-e-condizioni
+English version: https://www.londradepo.com/en/terms-and-conditions
+Summary: Condizioni generali di stoccaggio, fulfillment, movimentazione, coordinamento doganale e distribuzione di Arca Trade Group Ltd (LondraDepo.com).
+Short answer: Questi termini stabiliscono le condizioni generali dei servizi di magazzinaggio, fulfillment, movimentazione, coordinamento dello sdoganamento e distribuzione forniti da Arca Trade Group Ltd con il marchio LondraDepo.com. La versione inglese (Terms and Conditions) è l'unica che fa fede; la presente versione italiana è fornita a titolo informativo.
+
+## Note legali: Arca Trade Group Ltd
+URL: https://www.londradepo.com/it/note-legali
+English version: https://www.londradepo.com/en/imprint
+Summary: Note legali di LondraDepo.com: Arca Trade Group Ltd, sede, numero di registrazione e partita IVA, amministratore, contatti e magazzino nell'Essex.
+Short answer: LondraDepo.com è gestito da Arca Trade Group Ltd, società registrata in Inghilterra e Galles. Di seguito trovi i dati societari, i nostri contatti e le caratteristiche tecniche del magazzino di Rayleigh, nell'Essex. Le superfici sono superfici interne lorde, secondo la brochure di locazione dell'edificio.
+
+## Richiesta di preventivo: magazzino nel Regno Unito
+URL: https://www.londradepo.com/it/richiesta-preventivo
+English version: https://www.londradepo.com/en/request-a-quote
+Summary: Preventivo per stoccaggio, scarico container, fulfillment, Amazon FBA o distribuzione nel Regno Unito. Pallet da 4,50 £ + IVA a settimana.
+Short answer: Descriva cosa vuole stoccare, spedire o distribuire nel Regno Unito. LondraDepo gestisce un magazzino a Unit 19 Arterial Park, Rayleigh, Essex. Lo stoccaggio di un pallet standard parte da 4,50 £ + IVA a settimana; ricevimento, movimentazione, fulfillment e consegna sono quotati in base alla Sua attività. Può scrivere in italiano o in inglese: rispondiamo in inglese.
+Q: Il preventivo è gratuito?
+A: Sì. Il preventivo LondraDepo è gratuito e senza impegno. Compili il modulo indicando prodotti, volumi e servizi richiesti e il nostro team Le risponde via e-mail con una proposta.
+Q: Quali informazioni servono per un preventivo?
+A: Tipo di prodotto e dimensioni, numero stimato di pallet o cartoni, ordini al mese, canali di vendita e paese di spedizione. Più dettagli fornisce, più il preventivo è preciso.
+Q: C'è un volume minimo per ricevere un preventivo?
+A: Non c'è un minimo fisso. Può iniziare con un solo pallet di prova, vedere come lavoriamo in magazzino e poi aumentare gradualmente i volumi.
+Q: Il preventivo può includere trasporto e sdoganamento?
+A: Sì. Arca Trade Group, che gestisce LondraDepo ed è membro della BIFA, può offrire trasporto internazionale via mare, aereo, strada o ferrovia e sdoganamento nel Regno Unito insieme al magazzino. Può anche chiedere solo lo stoccaggio.
+Q: In che lingua posso compilare il modulo?
+A: Può scrivere la richiesta in italiano o in inglese. Il nostro team nel Regno Unito lavora in inglese e in turco, quindi rispondiamo e prepariamo il preventivo in inglese.

@@ -7,6 +7,7 @@ import StickyWhatsappCta from "@/components/StickyWhatsappCta";
 
 import { SITE_URL } from "@/lib/site";
 import { trAlternates } from "@/lib/i18n";
+import { ogLocale } from "@/lib/locales";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -14,6 +15,8 @@ export const metadata: Metadata = {
   description:
     "LondraDepo.com gizlilik politikası. Kişisel verilerinizin nasıl toplandığı, kullanıldığı, korunduğu ve UK GDPR kapsamındaki haklarınız hakkında bilgi.",
   alternates: trAlternates("/privacy-policy"),
+  openGraph: { title: "Gizlilik Politikası | LondraDepo", description:
+    "LondraDepo.com gizlilik politikası. Kişisel verilerinizin nasıl toplandığı, kullanıldığı, korunduğu ve UK GDPR kapsamındaki haklarınız hakkında bilgi.", url: `${SITE_URL}/privacy-policy`, siteName: "LondraDepo.com", ...ogLocale("tr"), type: "website" },
   robots: { index: true, follow: true },
 };
 
@@ -53,7 +56,7 @@ export default function PrivacyPolicyPage() {
               <p className="text-slate-600 leading-relaxed">
                 Bu gizlilik politikası, İngiltere merkezli lojistik ve depolama hizmetleri sunan
                 <strong> LondraDepo.com</strong> tarafından hazırlanmıştır. LondraDepo.com,
-                <strong> Arca Trade Group Ltd</strong> (şirket no: 13247691, VAT: GB353315322) adına faaliyet
+                <strong> Arca Trade Group Ltd</strong> (şirket no: 13247691, VAT: GB3533153**) adına faaliyet
                 göstermekte olup İngiltere&apos;de kayıtlı bir şirkettir. Kişisel verilerinizin
                 işlenmesinden sorumlu <strong>veri sorumlusu</strong> (data controller) olarak UK GDPR, Data
                 Protection Act 2018 ve PECR kapsamındaki yükümlülüklere uymaktayız.

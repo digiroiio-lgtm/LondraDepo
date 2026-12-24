@@ -53,7 +53,7 @@ export const servicePages: EnPage[] = [
     tr: "/ingiltere-depo",
     kind: "service",
     serviceType: "Warehousing",
-    title: "UK Warehousing Services near London | Essex 3PL",
+    title: "UK Warehouse near London: Storage and Fulfilment",
     description:
       "UK warehousing from Essex: goods-in, pallet and carton storage, Mintsoft WMS stock control, fulfilment and UK distribution. Pallets from £4.50 + VAT a week.",
     label: "UK Warehousing",
@@ -197,7 +197,7 @@ export const servicePages: EnPage[] = [
     tr: "/siparis-toplama-paketleme",
     kind: "service",
     serviceType: "Pick and pack",
-    title: "Pick and Pack Services UK: Priced per Order",
+    title: "Pick and Pack Fulfilment Centre UK: Per Order",
     description:
       "Pick and pack services from our Essex 3PL warehouse: picking, packing, shipping labels, order checks, returns and Mintsoft stock sync, priced per order.",
     label: "Pick and Pack",
@@ -497,11 +497,11 @@ export const servicePages: EnPage[] = [
       { q: "Is there a minimum stock level for fulfilment?", a: "There is no fixed minimum stock requirement. We offer flexible solutions based on your needs." },
       { q: "How is UK fulfilment priced?", a: "Storage starts from £4.50 + VAT per pallet per week. Goods-in, pick and pack, packaging, delivery and returns are quoted for your products, monthly orders and average items per order." },
     ],
-    related: ["/en/3pl-uk", "/en/shopify-fulfilment-uk", "/en/blog/how-to-choose-a-uk-3pl", "/en/pallet-storage", "/en/amazon-prep-uk", "/en/uk-warehousing-benefits", "/en/blog/what-is-uk-fulfilment", "/en/corporate-gift-fulfilment-uk"],
+    related: ["/en/3pl-uk", "/en/shopify-fulfilment-uk", "/en/blog/how-to-choose-a-uk-3pl", "/en/pallet-storage", "/en/amazon-prep-uk", "/en/uk-warehousing-benefits", "/en/blog/what-is-uk-fulfilment", "/en/corporate-gift-fulfilment-uk", "/en/switch-fulfilment-provider", "/en/fulfilment-for-small-businesses"],
   },
   {
     slug: "/en/pallet-storage",
-    modified: "2026-11-28",
+    modified: "2026-12-10",
     tr: "/palet-depolama",
     kind: "service",
     serviceType: "Pallet storage",
@@ -532,6 +532,11 @@ export const servicePages: EnPage[] = [
         ],
       },
       {
+        type: "calculator",
+        h2: "Pallet storage cost calculator",
+        intro: "Enter pallets and weeks to see the storage-only cost at £4.50 + VAT per pallet per week. Pallet size, handling and delivery can change the final quote.",
+      },
+      {
         type: "text",
         h2: "Costs, acceptance and B2B dispatch",
         paras: [
@@ -544,12 +549,13 @@ export const servicePages: EnPage[] = [
     faqs: [
       { q: "How do I get a quote for 10 pallets in the UK?", a: "Share the number of pallets, pallet dimensions and approximate weights, product type, storage duration, delivery location and any goods-in or distribution services you need. Pricing is set according to the scope of the operation." },
       { q: "How is UK pallet storage priced?", a: "Our standard pallet storage starts from £4.50 + VAT per pallet per week. Quotes may vary with pallet size, product characteristics and storage conditions. Handling, loading, unloading, re-palletising and customs coordination are assessed separately." },
+      { q: "How much does it cost to store one pallet for a month in the UK?", a: "One standard pallet for four weeks starts from £18 + VAT for storage only, at £4.50 + VAT per pallet per week. Pallet size, product type, goods-in and delivery are assessed and quoted separately." },
       { q: "What is the minimum number of pallets?", a: "There is no fixed minimum. We work with everyone from small businesses to large-volume importers." },
       { q: "How are pallets kept secure?", a: "The warehouse is locked with controlled access. Every pallet is numbered and tracked in the stock system." },
       { q: "Can you store pallets short term?", a: "Yes. Pallet storage is charged weekly from £4.50 + VAT per pallet, so you can store for a few weeks or long term. Short stays such as cross-dock before delivery are also possible." },
       { q: "What does the weekly pallet storage price include?", a: "The rate from £4.50 + VAT per standard pallet per week covers storage only. Goods-in, container unloading, handling, pick and pack and delivery are quoted separately, based on your products and volumes." },
     ],
-    related: ["/en/uk-warehousing-pricing", "/en/container-unloading", "/en/blog/uk-pallet-storage-costs", "/en/uk-fulfilment", "/en/essex-warehouse", "/en/industries/food-packaging", "/en/blog/uk-warehousing-guide", "/en/call-off-stock-uk"],
+    related: ["/en/uk-warehousing-pricing", "/en/container-unloading", "/en/blog/uk-pallet-storage-costs", "/en/uk-fulfilment", "/en/essex-warehouse", "/en/industries/food-packaging", "/en/blog/uk-warehousing-guide", "/en/call-off-stock-uk", "/en/fulfilment-for-small-businesses", "/en/uk-storage-cost-calculator", "/en/cbm-pallet-calculator", "/en/blog/uk-pallet-storage-price-benchmark"],
   },
   {
     slug: "/en/amazon-prep-uk",
@@ -768,45 +774,99 @@ export const servicePages: EnPage[] = [
       { q: "How is distribution priced?", a: "Pricing depends on shipment volume, distance and service scope. Message us on WhatsApp for a bespoke quote." },
       { q: "Do you offer pallet and parcel delivery?", a: "Yes. From Essex we coordinate pallet deliveries to wholesale and trade customers and parcel deliveries to online shoppers across the UK, including regular delivery programmes for repeat B2B customers." },
     ],
-    related: ["/en/cargo-handling", "/en/uk-warehousing", "/en/essex-warehouse", "/en/industries/food-packaging", "/en/industries/automotive-parts", "/en/industries", "/en/call-off-stock-uk", "/en/bulk-shipping-uk-distribution"],
+    related: ["/en/cargo-handling", "/en/uk-warehousing", "/en/essex-warehouse", "/en/industries/food-packaging", "/en/industries/automotive-parts", "/en/industries", "/en/call-off-stock-uk", "/en/bulk-shipping-uk-distribution", "/en/blog/uk-pallet-delivery-costs"],
   },
   {
     slug: "/en/ecommerce-fulfilment",
     tr: "/e-ticaret-fulfillment",
-    modified: "2026-11-10",
+    modified: "2026-12-18",
     kind: "service",
     serviceType: "Ecommerce fulfilment",
-    title: "Ecommerce Fulfilment UK: Essex 3PL near London",
+    title: "Ecommerce Fulfilment UK: Essex 3PL Services",
     description:
-      "Ecommerce fulfilment services in the UK from our Essex 3PL warehouse: Mintsoft WMS, pick and pack, packing, shipping labels, UK dispatch and returns handling.",
+      "Ecommerce fulfilment services UK from our Essex 3PL: Mintsoft WMS, pick and pack, labelling, UK dispatch and returns. Storage from £4.50 + VAT per pallet a week.",
     label: "Ecommerce Fulfilment",
-    h1: "Ecommerce Fulfilment in the UK: From Order to Doorstep",
+    h1: "Ecommerce Fulfilment UK: From Order to Doorstep",
     lead:
-      "Ecommerce fulfilment connects your online store to a physical warehouse. When an order arrives, LondraDepo's warehouse team takes over: picking the products, packing them, labelling the parcel and dispatching it to your UK customer, with returns handled in the same operation.",
+      "Ecommerce fulfilment in the UK connects your online store to a physical UK warehouse. When an order arrives, LondraDepo's team in Rayleigh, Essex takes over: picking the products, packing them, labelling the parcel and dispatching it to your UK customer, with returns handled in the same operation. It suits UK brands outgrowing their own stockroom and overseas sellers who want stock in the UK instead of shipping every order from abroad.",
+    facts: [
+      "Warehouse in Rayleigh, Essex (SS6 7FY), about 40 minutes from east London",
+      "Storage from £4.50 + VAT per pallet per week",
+      "Stock and orders managed in Mintsoft WMS",
+      "Shopify, Amazon FBM, your own website and other online channels",
+      "No fixed minimum stock requirement",
+      "Returns received and checked in the same warehouse",
+    ],
     sections: [
-      { type: "steps", h2: "From online order to customer delivery", items: ORDER_STEPS },
+      { type: "steps", h2: "How ecommerce fulfilment works, from order to delivery", items: ORDER_STEPS },
       {
         type: "cards",
-        h2: "Fulfilment scope",
+        h2: "What our UK ecommerce fulfilment service covers",
         items: [
-          { title: "Order management", text: "Incoming orders are managed systematically." },
-          { title: "Stock tracking", text: "Real-time stock levels in Mintsoft WMS." },
-          { title: "Pick and pack", text: "Picking and packing by order." },
-          { title: "Shipping labels", text: "Creating and applying carrier labels." },
-          { title: "Packing", text: "Packaging suited to transit." },
-          { title: "Dispatch", text: "UK-wide dispatch of completed orders." },
-          { title: "Returns", text: "Receiving and processing customer returns." },
+          { title: "Goods-in", text: "Pallets, cartons or containers are received in Essex, counted and booked into stock." },
+          { title: "Order management", text: "Online orders flow into Mintsoft WMS so nothing is keyed in by hand." },
+          { title: "Stock tracking", text: "Live stock levels per SKU, so you know what is available to sell." },
+          { title: "Pick and pack", text: "Each order is picked from stock and packed for transit." },
+          { title: "Shipping labels", text: "Carrier labels are created and applied to every parcel." },
+          { title: "UK dispatch", text: "Completed orders are handed to carriers for delivery across the UK." },
+          { title: "Returns", text: "Customer returns come back to Essex and are checked before restocking." },
+        ],
+      },
+      {
+        type: "list",
+        h2: "Who our ecommerce fulfilment is for",
+        items: [
+          "Shopify and website brands that have outgrown packing orders themselves",
+          "Amazon sellers fulfilling orders themselves (FBM) who want a UK warehouse to do it",
+          "Overseas brands from Europe and Turkey that want UK stock instead of shipping each order from abroad",
+          "Importers who already bring pallets or containers into the UK and want online orders served from the same stock",
+          "Businesses selling to both online shoppers and trade customers from one stock pool",
+        ],
+      },
+      {
+        type: "table",
+        h2: "Ecommerce fulfilment UK: own stockroom vs shipping from abroad vs a UK 3PL",
+        head: ["", "Own stockroom", "Ship from abroad", "UK 3PL (LondraDepo)"],
+        rows: [
+          ["Delivery time to UK customers", "Depends on your team", "Longer, cross-border", "Domestic UK delivery from Essex"],
+          ["Space and staff", "Yours to rent and hire", "Overseas warehouse", "Included in the service"],
+          ["Returns", "Handled by you", "Sent back abroad or written off", "Returned to Essex and checked"],
+          ["Scaling up for peaks", "Limited by space", "Limited by shipping cost", "More pallets and pickers as volume grows"],
+        ],
+      },
+      {
+        type: "text",
+        h2: "How much does ecommerce fulfilment cost in the UK?",
+        paras: [
+          "Ecommerce fulfilment pricing has two parts. Storage at LondraDepo starts from £4.50 + VAT per pallet per week. Order handling (pick and pack, packaging, labels, delivery and returns) is quoted per order and per item, because it depends on your product size, how many items are in an average order and your monthly order volume.",
+          "To get an accurate quote, share your products, average order size, expected monthly orders and the channels you sell on. You can also estimate storage costs with our pricing page before you ask for a quote.",
+        ],
+      },
+      {
+        type: "links",
+        h2: "Related fulfilment services and guides",
+        items: [
+          { href: "/en/shopify-fulfilment-uk", title: "Shopify fulfilment UK", text: "Fulfilling Shopify orders from our Essex warehouse.", tag: "Service" },
+          { href: "/en/amazon-fulfilment-uk", title: "Amazon fulfilment UK", text: "FBM order fulfilment and FBA prep for Amazon sellers.", tag: "Service" },
+          { href: "/en/pick-and-pack", title: "Pick and pack", text: "How orders are picked, packed and labelled.", tag: "Service" },
+          { href: "/en/uk-warehousing-pricing", title: "UK warehousing pricing", text: "Storage prices and what affects your quote.", tag: "Pricing" },
+          { href: "/en/blog/how-to-choose-a-uk-3pl", title: "How to choose a UK 3PL", text: "Questions to ask before you pick a fulfilment partner.", tag: "Guide" },
+          { href: "/en/switch-fulfilment-provider", title: "Switch fulfilment provider", text: "Moving your stock from another UK 3PL.", tag: "Guide" },
         ],
       },
     ],
     faqs: [
-      { q: "What does ecommerce fulfilment include?", a: "Order management, stock tracking in Mintsoft WMS, pick and pack, shipping labels, packing, UK dispatch and returns handling." },
+      { q: "What is ecommerce fulfilment?", a: "Ecommerce fulfilment is storing an online seller's stock in a warehouse and picking, packing and shipping each customer order, plus handling returns. At LondraDepo this is done from our warehouse in Rayleigh, Essex." },
+      { q: "What does ecommerce fulfilment include?", a: "Goods-in, order management and stock tracking in Mintsoft WMS, pick and pack, shipping labels, packing, UK dispatch and returns handling." },
       { q: "Which sales channels can you fulfil?", a: "Orders from Shopify, Amazon FBM, your own website and other online platforms. The order import method is agreed with you before go-live." },
       { q: "How does ecommerce fulfilment work at LondraDepo?", a: "When an online order arrives, our team picks the items from stock in Mintsoft WMS, packs them, labels the parcel and hands it to a UK carrier. Returns come back to Essex and are checked before restocking." },
       { q: "How much does ecommerce fulfilment cost?", a: "Storage starts from £4.50 + VAT per pallet per week. Pick and pack, packaging, delivery and returns are quoted per order and item, based on your products and monthly order volume." },
+      { q: "Is there a minimum order volume?", a: "There is no fixed minimum stock requirement. We look at your products and expected order volume when we prepare a quote." },
+      { q: "Can overseas brands use a UK ecommerce fulfilment warehouse?", a: "Yes. Many brands from Europe and Turkey hold stock in our Essex warehouse so UK orders ship domestically instead of crossing a border. Imports can be cleared through our partner Arca Trade Group." },
       { q: "Do I need my own UK company for ecommerce fulfilment?", a: "Not necessarily. Many overseas sellers hold stock in a UK warehouse and sell to UK customers with their existing company and a GB EORI number. Take tax advice on the right structure for your business." },
+      { q: "What is the difference between ecommerce fulfilment and a 3PL?", a: "A 3PL (third-party logistics provider) is the company; ecommerce fulfilment is one of the services it offers. LondraDepo is a UK 3PL that also provides pallet storage, container unloading and B2B distribution alongside ecommerce fulfilment." },
     ],
-    related: ["/en/3pl-uk", "/en/pick-and-pack", "/en/uk-ecommerce-logistics", "/en/shopify-fulfilment-uk", "/en/uk-warehousing-pricing", "/en/blog/how-to-choose-a-uk-3pl", "/en/bulk-shipping-uk-distribution", "/en/uk-sample-distribution"],
+    related: ["/en/3pl-uk", "/en/pick-and-pack", "/en/uk-ecommerce-logistics", "/en/shopify-fulfilment-uk", "/en/uk-warehousing-pricing", "/en/blog/how-to-choose-a-uk-3pl", "/en/bulk-shipping-uk-distribution", "/en/uk-sample-distribution", "/en/switch-fulfilment-provider", "/en/fulfilment-for-small-businesses"],
   },
   {
     slug: "/en/amazon-fulfilment-uk",
@@ -860,11 +920,11 @@ export const servicePages: EnPage[] = [
     tr: "/essex-depo",
     kind: "service",
     serviceType: "Warehousing",
-    title: "Essex Warehouse near London – Rayleigh, SS6 7FY",
+    title: "3PL Warehouse in Essex: Storage & Fulfilment",
     description:
       "Our Essex warehouse in Rayleigh (SS6 7FY): about 40 minutes to east London, 20–30 minutes to Tilbury and London Gateway. Storage from £4.50 + VAT.",
     label: "Essex Warehouse",
-    h1: "Essex Warehouse near London",
+    h1: "Essex 3PL Warehouse near London: Storage, Fulfilment and Distribution",
     lead:
       "LondraDepo's warehouse is at Unit 19 Arterial Park, Arterial Road, Rayleigh, Essex SS6 7FY. It is about 40 minutes from east London via the A127, 20–30 minutes from the ports of Tilbury and London Gateway and about 62 miles (roughly 1¼ hours) by road from Felixstowe, with a loading ramp and wide gate suitable for container unloading and palletised deliveries.",
     facts: [
@@ -885,6 +945,14 @@ export const servicePages: EnPage[] = [
         ],
       },
       {
+        type: "text",
+        h2: "Warehousing and distribution from Essex",
+        paras: [
+          "Goods arrive by container from Felixstowe, London Gateway or Tilbury, or as pallets and part loads, and are counted, checked and booked into Mintsoft WMS on the day of delivery.",
+          "From the same warehouse, stock goes out as ecommerce orders, Amazon FBA shipments or pallet deliveries to UK retailers and wholesalers, so storage, fulfilment and distribution sit with one Essex 3PL instead of several providers.",
+        ],
+      },
+      {
         type: "cards",
         h2: "Services at the Essex warehouse",
         items: [
@@ -899,6 +967,7 @@ export const servicePages: EnPage[] = [
     ],
     faqs: [
       { q: "Where is the Essex warehouse?", a: "The LondraDepo warehouse is at Unit 19 Arterial Park, Arterial Road, Rayleigh, Essex SS6 7FY, with direct access to the A127 and M25. It serves businesses importing into the UK and selling across Great Britain." },
+      { q: "Is there a 3PL warehouse in Essex near London?", a: "Yes. LondraDepo is a third-party logistics (3PL) warehouse at Unit 19 Arterial Park, Rayleigh, Essex SS6 7FY, about 40 minutes from east London. It provides goods-in, pallet storage, pick and pack, ecommerce fulfilment, Amazon prep and UK distribution from one site." },
       { q: "How far is the Essex warehouse from London?", a: "The warehouse is about 37 miles by road from central London and around 40 minutes from east London via the A127. It is not inside London, but it is well placed to serve London and the South East." },
       { q: "Which ports are closest to the Essex warehouse?", a: "DP World London Gateway is about 13 miles by road and the Port of Tilbury about 16 miles, both around 20 minutes by car. The Port of Felixstowe is about 62 miles away." },
       { q: "Can the Essex warehouse receive full containers?", a: "Yes. The warehouse receives 20ft, 40ft and 40ft high-cube FCL containers as well as LCL and palletised part loads. Each delivery is counted, checked for visible damage and booked into Mintsoft WMS." },

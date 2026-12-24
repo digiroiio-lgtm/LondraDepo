@@ -26,6 +26,7 @@ export const LOCALES = {
   pl: { htmlLang: "pl", hreflang: "pl", og: "pl_PL", prefix: "/pl", home: "/pl", label: "Polski", short: "PL" },
   de: { htmlLang: "de", hreflang: "de", og: "de_DE", prefix: "/de", home: "/de", label: "Deutsch", short: "DE" },
   fr: { htmlLang: "fr", hreflang: "fr", og: "fr_FR", prefix: "/fr", home: "/fr", label: "Français", short: "FR" },
+  it: { htmlLang: "it", hreflang: "it", og: "it_IT", prefix: "/it", home: "/it", label: "Italiano", short: "IT" },
 } as const satisfies Record<string, LocaleInfo>;
 
 export type Locale = keyof typeof LOCALES;
@@ -55,6 +56,9 @@ export const OG_IMAGE = {
 } as const;
 
 /** Open Graph locale plus every other language as og:locale:alternate, and the default share image. */
-export function ogLocale(l: Locale): { locale: string; alternateLocale: string[]; images: (typeof OG_IMAGE)[] } {
-  return { locale: LOCALES[l].og, alternateLocale: LOCALE_ORDER.filter((x) => x !== l).map((x) => LOCALES[x].og), images: [OG_IMAGE] };
+export function ogLocale(
+  l: Locale,
+  image?: { url: string; width: number; height: number; alt: string },
+): { locale: string; alternateLocale: string[]; images: { url: string; width: number; height: number; alt: string }[] } {
+  return { locale: LOCALES[l].og, alternateLocale: LOCALE_ORDER.filter((x) => x !== l).map((x) => LOCALES[x].og), images: [image ?? OG_IMAGE] };
 }

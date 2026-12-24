@@ -250,6 +250,37 @@ export default function TurkSirketleri() {
           </div>
         </section>
 
+        {/* UK imports from Türkiye (ONS) */}
+        <section className="py-16 px-4 bg-[#f6f8fb]">
+          <div className="max-w-5xl mx-auto">
+            <h2 className="text-2xl font-extrabold text-[#0b2545] mb-2 text-center">Türkiye&apos;nin İngiltere&apos;ye ihracatı rakamlarla</h2>
+            <p className="text-slate-500 text-center text-sm mb-8">Ekim 2026&apos;ya kadar son 12 ay, ONS verisi.</p>
+            <dl className="grid gap-4 grid-cols-2 lg:grid-cols-4">
+              {[
+                { v: "£12,9 mlr", l: "Türkiye'den UK'ye mal ithalatı (önceki 12 aya göre −%5,8)" },
+                { v: "£842 mln", l: "bunun giyim kalemi" },
+                { v: "£546 mln", l: "bunun tekstil kumaşı kalemi" },
+                { v: "£123 mln", l: "bunun mobilya kalemi (−%3,6)" },
+              ].map((x) => (
+                <div key={x.l} className="flex flex-col-reverse rounded-xl bg-[#0b2545] text-white p-5">
+                  <dt className="text-sm text-white/75 mt-1">{x.l}</dt>
+                  <dd className="text-2xl font-extrabold">{x.v}</dd>
+                </div>
+              ))}
+            </dl>
+            <p className="text-sm text-slate-600 mt-5 max-w-3xl mx-auto">
+              Bu rakamlar Türkiye&apos;den UK&apos;ye giden tüm ithalatı gösterir; depo ihtiyacı olan firma sayısını göstermez. Değerler cari fiyatlıdır,
+              mevsimsellikten arındırılmamıştır ve ONS tarafından revize edilebilir.
+            </p>
+            <p className="text-xs text-slate-500 mt-2 max-w-3xl mx-auto">
+              Kaynak:{" "}
+              <a href="https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/datasets/uktradecountrybycommodityimports" target="_blank" rel="noopener noreferrer" className="underline hover:text-[#0b2545]">
+                ONS, Trade in goods: country by commodity imports (Ekim 2026 sürümü, 11.12.2026&apos;da yayımlandı)
+              </a>
+            </p>
+          </div>
+        </section>
+
         {/* Proof */}
         <section className="py-16 px-4 bg-white">
           <div className="max-w-5xl mx-auto">

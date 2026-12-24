@@ -4,14 +4,14 @@ import ImportPreview from "@/components/panel/ImportPreview";
 import TargetForm from "@/components/panel/TargetForm";
 import { kvConfigured } from "@/lib/panel/kv";
 import {
-  ACTIONS, ACTION_ORDER, PERIODS, REPORT_METRICS, backlogLines, buildReport, funnel, deliveryOf, eventLabel, eventsOf, groupByAction, lastTouchAt, mailtoFor, nextAction, reachedAt, reportSummary, sortByPriority, statusLine, today,
+  ACTIONS, ACTION_ORDER, DELIVERY, PERIODS, REPORT_METRICS, backlogLines, buildReport, funnel, deliveryOf, eventLabel, eventsOf, groupByAction, lastTouchAt, mailtoFor, nextAction, reachedAt, reportSummary, sortByPriority, statusLine, today,
   type ActionKey, type Period,
 } from "@/lib/panel/outreach";
 import { fmtDate, safe } from "@/lib/panel/safe";
 import {
-  APPROVAL, BLOCK_TYPES, CLOSE_REASONS, FORM_STATUSES, PHONE_FORMATS, REPLIES, SENDER, SIGNATURE,
+  BLOCK_TYPES, MAX_FORMS, CLOSE_REASONS, FORM_STATUSES, PHONE_FORMATS, REPLIES, SENDER, SIGNATURE,
   buildBlockedPrompt, buildContactPromptFromLeads, channelPlan, recommendService, ukSignal, buildContactPromptResearch, contactTemplate, isBlocked,
-  type Approval, type BlockType, type Contact, type FormStatus, type Reply,
+  type BlockType, type Contact, type FormStatus, type Reply,
 } from "@/lib/panel/webcontact";
 import { listContactRuns, listContacts } from "@/lib/panel/webcontact-store";
 import { TEMPLATE_GROUPS, countryInfo, segmentById, shuffleTarget, targetFrom } from "@/lib/panel/wizard";
@@ -52,28 +52,32 @@ const link = (href: string, text: string) =>
 
 const msgOf = (c: Contact) => c.message || contactTemplate(segmentById(c.segment)?.group, c.language === "tr" ? "tr" : "en");
 
+const MAIN_PHONES = ["+44 7554 195190", "+447554195190", "07554 195190"];
+
 function PhoneChips() {
   return (
     <div className="mt-3">
-      <div className="text-xs font-semibold text-[var(--pnl-muted)] mb-1.5">Telefon formatları (form kabul etmezse sırayla deneyin; tıklayınca kopyalanır)</div>
+      <div className="text-xs font-semibold text-[var(--pnl-muted)] mb-1.5">Telefon (tıklayınca kopyalanır)</div>
       <div className="flex flex-wrap gap-1.5">
-        {PHONE_FORMATS.map((f) => <CopyButton key={f.value} value={f.value} label={f.value} variant="chip" title={f.when} />)}
+        {PHONE_FORMATS.filter((f) => MAIN_PHONES.includes(f.value)).map((f) => <CopyButton key={f.value} value={f.value} label={f.value} variant="chip" title={f.when} />)}
       </div>
-      <p className="text-xs text-[var(--pnl-muted)] mt-1.5">Ülke kodu ayrı seçiliyorsa: United Kingdom (+44) seçin, numaraya 7554195190 yazın. Yalnız Türkiye numarası kabul eden zorunlu alanlarda numara uydurmayın.</p>
+      <details className="mt-1.5 text-xs">
+        <summary className="cursor-pointer text-[var(--pnl-muted)]">Diğer formatlar</summary>
+        <div className="flex flex-wrap gap-1.5 mt-1.5">
+          {PHONE_FORMATS.filter((f) => !MAIN_PHONES.includes(f.value)).map((f) => <CopyButton key={f.value} value={f.value} label={f.value} variant="chip" title={f.when} />)}
+        </div>
+      </details>
+      <p className="text-xs text-[var(--pnl-muted)] mt-1.5">Ülke kodu ayrıysa United Kingdom (+44) + 7554195190.</p>
     </div>
   );
 }
 
-function SettingsFields({ n, ap }: { n: number; ap: Approval }) {
+/** How many forms the agent fills in this run; it sends without asking for approval. */
+function CountField({ n }: { n: number }) {
   return (
-    <div className="grid sm:grid-cols-2 gap-4">
-      <label className="text-sm">Bu çalışmada en fazla kaç form
-        <select name="n" defaultValue={String(n)} className="pnl-input">{[10, 20, 30].map((x) => <option key={x} value={x}>{x}</option>)}</select>
-      </label>
-      <label className="text-sm">Onay
-        <select name="ap" defaultValue={ap} className="pnl-input">{Object.entries(APPROVAL).map(([k, v]) => <option key={k} value={k}>{v}</option>)}</select>
-      </label>
-    </div>
+    <label className="text-sm block max-w-[14rem]">Kaç form doldurulsun?
+      <input type="number" name="n" min={1} max={MAX_FORMS} defaultValue={n} required className="pnl-input" />
+    </label>
   );
 }
 
@@ -88,10 +92,23 @@ function Company({ c }: { c: Contact }) {
 }
 
 /** Where the company stands: one status line, then last contact, channel, confirmation source and follow-up date. */
-function Where({ c }: { c: Contact }) {
+function Where({ c, notes = false, compact = false }: { c: Contact; notes?: boolean; compact?: boolean }) {
   const d = deliveryOf(c);
   const a = nextAction(c);
   const touch = lastTouchAt(c);
+  if (compact) {
+    const head = d.key === "none" || c.reply !== "yok" ? statusLine(c) : DELIVERY[d.key];
+    return (
+      <div className="min-w-[11rem] text-xs">
+        <div className="font-semibold text-sm">{head}</div>
+        <div className="mt-0.5 text-[var(--pnl-muted)]">{touch ? `Son temas: ${fmtDate(touch)}` : "Henüz temas yok"}</div>
+        {a.due && a.key === "wait" && <div className="mt-0.5">Takip tarihi: {fmtDate(a.due)}</div>}
+        {a.reason && a.key !== "verify" && <div className="mt-0.5 text-amber-800">{a.reason}</div>}
+        {d.key === "none" && a.key !== "closed" && <div className="mt-1"><span className={`inline-block rounded-full px-2 py-0.5 ${STATUS_CLASS[c.form_status]}`}>Form: {FORM_STATUSES[c.form_status]}</span></div>}
+        {notes && c.notes && <div className="mt-0.5 text-amber-800">{c.notes}</div>}
+      </div>
+    );
+  }
   return (
     <div className="min-w-[12rem] text-xs">
       <div className="font-semibold text-sm">{statusLine(c)}</div>
@@ -102,8 +119,8 @@ function Where({ c }: { c: Contact }) {
       {d.source && <div className="mt-1 text-[var(--pnl-muted)]">Teyit: {d.source}</div>}
       {a.due && (a.key === "wait" || a.key === "followup") && <div className="mt-1">Takip tarihi: {fmtDate(a.due)}</div>}
       {a.reason && a.key !== "verify" && <div className="mt-1 text-amber-800">{a.reason}</div>}
-      <div className="mt-1"><span className={`inline-block rounded-full px-2 py-0.5 ${STATUS_CLASS[c.form_status]}`}>Form: {FORM_STATUSES[c.form_status]}</span></div>
-      {c.notes && <div className="mt-1 text-amber-800">{c.notes}</div>}
+      {d.key === "none" && a.key !== "closed" && <div className="mt-1"><span className={`inline-block rounded-full px-2 py-0.5 ${STATUS_CLASS[c.form_status]}`}>Form: {FORM_STATUSES[c.form_status]}</span></div>}
+      {notes && c.notes && <div className="mt-1 text-amber-800">{c.notes}</div>}
     </div>
   );
 }
@@ -134,11 +151,25 @@ function CloseForm({ c, ret }: { c: Contact; ret: string }) {
   );
 }
 
+/** Every detail of one company, folded: channel, confirmation, phone, follow-up date, agent note, then the timeline. */
 function History({ c }: { c: Contact }) {
   const ev = eventsOf(c);
+  const d = deliveryOf(c);
+  const a = nextAction(c);
+  const facts: [string, string][] = [
+    ["Kanal", d.key === "none" ? "" : c.channel === "email" ? "e-posta" : "form"],
+    ["Teyit", d.source],
+    ["Sayfadaki teyit metni", c.confirmation_text && !d.source.includes(c.confirmation_text.slice(0, 80)) ? c.confirmation_text : ""],
+    ["Telefon", c.phone_used ?? ""],
+    ["Takip tarihi", a.due ? fmtDate(a.due) : ""],
+    ["Ajan notu (ilk deneme)", c.notes ?? ""],
+  ];
   return (
     <details className="text-xs min-w-[12rem]">
-      <summary className="cursor-pointer">Geçmiş ({ev.length})</summary>
+      <summary className="cursor-pointer">Ayrıntı ve geçmiş ({ev.length})</summary>
+      <dl className="mt-2 grid gap-0.5 text-[var(--pnl-muted)]">
+        {facts.filter(([, v]) => v).map(([k, v]) => <div key={k}><dt className="inline font-semibold">{k}:</dt> <dd className="inline">{v}</dd></div>)}
+      </dl>
       <ol className="mt-2 space-y-1 border-l-2 border-[var(--pnl-line-strong)] pl-3">
         {ev.map((e, i) => (
           <li key={i}><span className="text-[var(--pnl-muted)]">{fmtDate(e.at)}</span> · <strong>{eventLabel(e.type)}</strong>{e.note ? ` · ${e.note}` : ""}</li>
@@ -172,6 +203,16 @@ function NoteForm({ c, ret }: { c: Contact; ret: string }) {
   );
 }
 
+/** Rarely needed edits (reply status by hand, a free note), folded away. */
+function More({ c, ret }: { c: Contact; ret: string }) {
+  return (
+    <details className="mt-2 text-xs">
+      <summary className="cursor-pointer text-[var(--pnl-muted)]">Diğer</summary>
+      <div className="mt-2"><ReplyForm c={c} ret={ret} /><NoteForm c={c} ret={ret} /></div>
+    </details>
+  );
+}
+
 const Hidden = ({ d, ret }: { d: string; ret: string }) => (
   <>
     <input type="hidden" name="d" value={d} />
@@ -183,8 +224,8 @@ export default async function WebContactPage({ searchParams }: { searchParams: P
   const sp = await searchParams;
   const go = one(sp.go);
   const tab = one(sp.tab) || (go ? "calistir" : "is");
-  const n = [10, 20, 30].includes(Number(one(sp.n))) ? Number(one(sp.n)) : 20;
-  const ap: Approval = one(sp.ap) === "each" ? "each" : "first2";
+  const nRaw = Math.round(Number(one(sp.n)));
+  const n = nRaw >= 1 && nRaw <= MAX_FORMS ? nRaw : 10;
   const t = targetFrom((k) => sp[k]);
   const m = one(sp.m);
   const db = kvConfigured();
@@ -206,18 +247,18 @@ export default async function WebContactPage({ searchParams }: { searchParams: P
       {m && (m.startsWith("ok:") ? <p role="status" className="mb-4 rounded-2xl bg-[var(--pnl-success-soft)] border border-[#b2f2bb] text-[#1b6b3a] text-sm p-3">{m.slice(3)}</p> : <ErrorBox message={m} />)}
 
       <p className="text-sm text-[var(--pnl-muted)] mb-5 max-w-3xl">
-        Ajan, şirketlerin iletişim formunu <strong>{SENDER.name}</strong> adına şirkete özel bir mesajla doldurur; yanıtlar <strong>{SENDER.email}</strong> adresine gelir. Her şirketin ne durumda olduğu, sıradaki işi ve geçmişi burada tutulur.
+        Ajan formları <strong>{SENDER.name}</strong> adına doldurur; yanıtlar <strong>{SENDER.email}</strong> adresine gelir.
       </p>
 
       {db && contactsR?.ok && (
         <>
         <p className="text-xs uppercase tracking-wide text-[var(--pnl-muted)] mb-2">Tüm kayıtlar · {contacts.length} şirket</p>
-        <div className="grid grid-cols-2 lg:grid-cols-5 gap-4 mb-6">
+        <div className={`grid grid-cols-2 ${groups.email.length ? "lg:grid-cols-5" : "lg:grid-cols-4"} gap-4 mb-6`}>
           <Stat label="Ulaşılan şirket" value={reachedCount} hint={`teyitli ${contacts.filter((c) => deliveryOf(c).key === "confirmed").length} · bildirilen ${contacts.filter((c) => deliveryOf(c).key === "user_reported").length} · e-posta ${contacts.filter((c) => deliveryOf(c).key === "email_sent").length} · belirsiz ${groups.verify.length}`} />
           <Stat label="Açık iş" value={openCount} hint="yapılması gereken" />
           <Stat label="Doğrulama engeli" value={blocked.length} hint="CAPTCHA / güvenlik kodu" />
-          <Stat label="E-posta bekleyen" value={groups.email.length} hint="form yok, adres kayıtlı" />
-          <Stat label="Yanıt geldi" value={contacts.filter((c) => c.reply === "yanit" || c.reply === "olumlu").length} hint={`olumlu: ${contacts.filter((c) => c.reply === "olumlu").length}`} />
+          {groups.email.length > 0 && <Stat label="E-posta bekleyen" value={groups.email.length} hint="form yok, adres kayıtlı" />}
+          <Stat label="Yanıt geldi" value={contacts.filter((c) => c.reply !== "yok").length} hint={`olumlu: ${contacts.filter((c) => ["olumlu", "gorusme", "teklif"].includes(c.reply)).length}`} />
         </div>
         </>
       )}
@@ -233,7 +274,7 @@ export default async function WebContactPage({ searchParams }: { searchParams: P
       {tab === "rapor" && <ReportTab contacts={contacts} groups={groups} sp={sp} />}
       {tab === "calistir" && (
         <RunTab
-          go={go} n={n} ap={ap} t={t} db={db} candidates={candidates} blocked={blocked}
+          go={go} n={n} t={t} db={db} candidates={candidates} blocked={blocked}
           runs={runsR?.ok ? runsR.data : []}
           known={go === "b" && db ? await safe(allDomains).then((r) => (r.ok ? r.data : [])) : []}
           touched={[...touched]}
@@ -261,7 +302,7 @@ function TaskTab({ contacts, groups, sp, ok, error }: { contacts: Contact[]; gro
       <Card title="Yapılacaklar">
         <div id="isler" />
         <div className="flex flex-wrap gap-2">
-          {ACTION_ORDER.map((k) => (
+          {ACTION_ORDER.filter((k) => k === g || (ACTIONS[k].open && groups[k].length > 0)).map((k) => (
             <a key={k} href={`/panel/webcontact?tab=is&g=${k}#isler`} aria-current={g === k ? "true" : undefined}
               className={`inline-flex items-center gap-2 rounded-full border px-3.5 py-1.5 text-sm ${g === k ? "border-[var(--pnl-primary)] bg-[var(--pnl-primary-soft)] text-[var(--pnl-primary-ink)] font-semibold" : "border-[var(--pnl-line-strong)] bg-white"}`}>
               {ACTIONS[k].label}
@@ -270,6 +311,9 @@ function TaskTab({ contacts, groups, sp, ok, error }: { contacts: Contact[]; gro
           ))}
         </div>
         <p className="text-sm text-[var(--pnl-muted)] mt-3">{ACTIONS[g].hint}</p>
+        <p className="text-xs text-[var(--pnl-muted)] mt-2">
+          {(["wait", "closed"] as const).filter((k) => k !== g).map((k, i) => <span key={k}>{i ? " · " : ""}<a href={`/panel/webcontact?tab=is&g=${k}#isler`} className="underline">{ACTIONS[k].label} {groups[k].length}</a></span>)}
+        </p>
       </Card>
 
       <Card title={`${ACTIONS[g].label} (${list.length})`}>
@@ -285,7 +329,7 @@ function BlockedList({ list, ret }: { list: Contact[]; ret: string }) {
   return (
     <>
       <div className="flex flex-wrap gap-2 mb-3">
-        <a href={`/panel/webcontact?tab=calistir&go=c&n=${Math.min(30, Math.max(10, list.length))}#gorev`} className="pnl-btn-primary">Birlikte gönderme görev metni</a>
+        <a href={`/panel/webcontact?tab=calistir&go=c&n=${Math.min(MAX_FORMS, Math.max(1, list.length))}#gorev`} className="pnl-btn-primary">Birlikte gönderme görev metni</a>
         <a href="/api/panel/webcontact/csv?f=blocked" className="pnl-btn-ghost">CSV indir</a>
       </div>
       <p className="text-sm text-[var(--pnl-muted)] mb-3">Ajan bu formları doldurdu ama doğrulama yüzünden göndermedi. Görev metniyle ajan her formu yeniden doldurur, doğrulamada durup kontrolü size verir; siz çözünce gönderir.</p>
@@ -394,26 +438,42 @@ function EmailList({ list, ret }: { list: Contact[]; ret: string }) {
 }
 
 function FollowList({ list, ret }: { list: Contact[]; ret: string }) {
+  const withMail = list.filter((c) => c.email_fallback || c.thread_id);
+  const noMail = list.filter((c) => !(c.email_fallback || c.thread_id));
   return (
     <>
-      <p className="text-sm text-[var(--pnl-muted)] mb-3">Mesaj en az 5 iş günü önce ulaştı, yanıt yok. Adresi kayıtlı şirketlere &quot;Takip e-postası hazırla&quot; ile kısa, kişiselleştirilmiş bir takip (görüşme linkiyle) panelden gider ve geçmişe işlenir. Adres yoksa Apollo&apos;da takip görevi açın ya da telefonla takip edip not düşün.</p>
+      <p className="text-sm text-[var(--pnl-muted)] mb-4">Mesaj en az 5 iş günü önce ulaştı, yanıt yok. Adresi olanlara panelden kısa bir takip e-postası gider; adresi olmayanları Apollo&apos;da ya da telefonla takip edin.</p>
+      <h3 className="text-sm font-semibold mb-2">E-postayla takip ({withMail.length})</h3>
       <Table
-        head={["Şirket", "Ulaşıldı", "Yedek e-posta", "Not / yanıt"]}
-        rows={list.slice(0, 50).map((c) => [
+        head={["Şirket", "Durum", "İşlem"]}
+        rows={withMail.map((c) => [
           <Company key="c" c={c} />,
-          <Where key="w" c={c} />,
-          <div key="e" className="text-xs min-w-[9rem]">{c.email_fallback || "—"}<div className="mt-1"><History c={c} /></div></div>,
+          <div key="w"><Where c={c} compact /><div className="mt-1"><History c={c} /></div></div>,
           <div key="n" className="min-w-[12rem]">
-            {c.email_fallback || c.thread_id ? <a href={`/panel/posta?d=${encodeURIComponent(c.domain)}&t=followup#yaz`} className="pnl-btn-primary !py-1.5 !px-3 text-xs inline-block mb-2">Takip e-postası hazırla</a> : <span className="text-xs text-[var(--pnl-muted)] block mb-2">E-posta adresi yok</span>}
-            <ReplyForm c={c} ret={ret} /><NoteForm c={c} ret={ret} />
+            <a href={`/panel/posta?d=${encodeURIComponent(c.domain)}&t=followup#yaz`} className="pnl-btn-primary !py-1.5 !px-3 text-xs inline-block">Takip e-postası hazırla</a>
+            {c.email_fallback && <div className="mt-1 text-xs font-mono break-all text-[var(--pnl-muted)]">{c.email_fallback}</div>}
+            <More c={c} ret={ret} />
           </div>,
         ])}
+        empty="Adresi kayıtlı şirket yok."
       />
-      <form action={followUp} className="mt-3">
-        {list.slice(0, 25).map((c) => <input key={c.domain} type="hidden" name="d" value={c.domain} />)}
-        <input type="hidden" name="ret" value={ret} />
-        <button className="pnl-btn-primary">Bu {Math.min(list.length, 25)} şirket için Apollo takip görevi aç</button>
-      </form>
+      <h3 className="text-sm font-semibold mt-6 mb-2">Adresi olmayanlar ({noMail.length})</h3>
+      <Table
+        head={["Şirket", "Durum", "İşlem"]}
+        rows={noMail.map((c) => [
+          <Company key="c" c={c} />,
+          <div key="w"><Where c={c} compact /><div className="mt-1"><History c={c} /></div></div>,
+          <div key="n" className="min-w-[10rem]"><More c={c} ret={ret} /></div>,
+        ])}
+        empty="Adresi olmayan şirket yok."
+      />
+      {noMail.length > 0 && (
+        <form action={followUp} className="mt-3">
+          {noMail.slice(0, 25).map((c) => <input key={c.domain} type="hidden" name="d" value={c.domain} />)}
+          <input type="hidden" name="ret" value={ret} />
+          <button className="pnl-btn-primary">Bu {Math.min(noMail.length, 25)} şirket için Apollo takip görevi aç</button>
+        </form>
+      )}
     </>
   );
 }
@@ -428,9 +488,9 @@ function ReplyList({ list, ret }: { list: Contact[]; ret: string }) {
           const lastReply = [...eventsOf(c)].reverse().find((e) => e.type === "reply");
           return [
             <Company key="c" c={c} />,
-            <Where key="w" c={c} />,
+            <Where key="w" c={c} compact />,
             <div key="h" className="min-w-[14rem] text-xs">{lastReply?.note && <p className="mb-2 whitespace-pre-line">{lastReply.note}</p>}<History c={c} /></div>,
-            <div key="r" className="min-w-[14rem]"><StageButtons c={c} ret={ret} /><ReplyForm c={c} ret={ret} /><CloseForm c={c} ret={ret} /><NoteForm c={c} ret={ret} /></div>,
+            <div key="r" className="min-w-[14rem]"><StageButtons c={c} ret={ret} /><CloseForm c={c} ret={ret} /><More c={c} ret={ret} /></div>,
           ];
         })}
       />
@@ -468,9 +528,9 @@ function GenericList({ list, ret }: { list: Contact[]; ret: string }) {
       head={["Şirket", "Durum", "Geçmiş", "Yanıt / not"]}
       rows={list.slice(0, 200).map((c) => [
         <Company key="c" c={c} />,
-        <Where key="w" c={c} />,
+        <Where key="w" c={c} compact notes={nextAction(c).key === "channel"} />,
         <History key="h" c={c} />,
-        <div key="r"><StageButtons c={c} ret={ret} /><ReplyForm c={c} ret={ret} />{["meeting", "quote"].includes(nextAction(c).key) && <CloseForm c={c} ret={ret} />}<NoteForm c={c} ret={ret} /></div>,
+        <div key="r"><StageButtons c={c} ret={ret} />{["meeting", "quote"].includes(nextAction(c).key) && <CloseForm c={c} ret={ret} />}<More c={c} ret={ret} /></div>,
       ])}
     />
   );
@@ -484,10 +544,13 @@ function AllContacts({ contacts, sp }: { contacts: Contact[]; sp: SP }) {
   const shown = contacts
     .filter((c) => (!fs || c.form_status === fs) && (!fr || c.reply === fr) && (!fa || nextAction(c).key === fa))
     .filter((c) => !fq || [c.company, c.domain, c.country, c.message, c.reason, c.email_fallback, c.notes].join(" ").toLowerCase().includes(fq));
-  const ret = `tab=is&${new URLSearchParams(Object.entries({ fs, fr, fa, fq }).filter(([, v]) => v) as [string, string][]).toString()}`;
+  const filtered = Boolean(fs || fr || fa || fq);
   return (
-    <Card title={`Tüm temaslar (${shown.length})`}>
+    <Card>
       <div id="temaslar" />
+      <details open={filtered}>
+      <summary className="cursor-pointer text-sm font-semibold">Tüm şirketler ({filtered ? `${shown.length} / ${contacts.length}` : contacts.length}): ara ve filtrele</summary>
+      <div className="mt-4">
       <form method="get" className="grid sm:grid-cols-5 gap-3 mb-4 items-end" role="search">
         <input type="hidden" name="tab" value="is" />
         <label className="text-sm sm:col-span-2">Ara<input name="fq" defaultValue={fq} placeholder="Şirket, ülke, e-posta, not…" className="pnl-input" /></label>
@@ -500,7 +563,7 @@ function AllContacts({ contacts, sp }: { contacts: Contact[]; sp: SP }) {
         </div>
       </form>
       <Table
-        head={["Şirket", "Sıradaki iş", "Durum", "Mesaj ve geçmiş", "Yanıt"]}
+        head={["Şirket", "Sıradaki iş", "Durum", "Mesaj ve geçmiş"]}
         rows={shown.slice(0, 300).map((c) => {
           const na = nextAction(c).key;
           return [
@@ -511,16 +574,15 @@ function AllContacts({ contacts, sp }: { contacts: Contact[]; sp: SP }) {
               <details>
                 <summary className="cursor-pointer">{c.subject || (c.message ? `${c.message.slice(0, 60)}…` : "Mesaj yok")}</summary>
                 <p className="whitespace-pre-line mt-2">{c.message}</p>
-                {c.confirmation_text && <p className="mt-2 text-green-800">✓ {c.confirmation_text}</p>}
-                {c.phone_used && <p className="mt-1 text-[var(--pnl-muted)]">Tel: <span className="font-mono">{c.phone_used}</span></p>}
               </details>
               <div className="mt-1"><History c={c} /></div>
             </div>,
-            <ReplyForm key="r" c={c} ret={ret} />,
           ];
         })}
         empty="Henüz kayıt yok."
       />
+      </div>
+      </details>
     </Card>
   );
 }
@@ -593,83 +655,52 @@ function ReportTab({ contacts, groups, sp }: { contacts: Contact[]; groups: Reco
 
 // ---------- Run (agent tasks + import) ----------
 
-function RunTab({ go, n, ap, t, db, candidates, blocked, runs, known, touched, existing, leadStatus, shuffle }: {
-  go: string; n: number; ap: Approval; t: ReturnType<typeof targetFrom>; db: boolean; existing: Contact[]; leadStatus: Record<string, string>;
+function RunTab({ go, n, t, db, candidates, blocked, runs, known, touched, existing, leadStatus, shuffle }: {
+  go: string; n: number; t: ReturnType<typeof targetFrom>; db: boolean; existing: Contact[]; leadStatus: Record<string, string>;
   shuffle: { countries: string[]; segments: string[] };
   candidates: Awaited<ReturnType<typeof listLeads>>; blocked: Contact[];
   runs: Awaited<ReturnType<typeof listContactRuns>>; known: string[]; touched: string[];
 }) {
   let prompt = "";
   let chosen: typeof candidates = [];
-  const sq = new URLSearchParams({ tab: "calistir", go: "b", region: "global", n: String(n), ap });
-  shuffle.segments.forEach((s) => sq.append("s", s));
-  shuffle.countries.forEach((c) => sq.append("c", c));
-  const shuffleHref = `/panel/webcontact?${sq.toString()}#gorev`;
   if (go === "a") {
     chosen = candidates.slice(0, n);
-    prompt = chosen.length ? buildContactPromptFromLeads(chosen, { count: n, approval: ap }) : "";
+    prompt = chosen.length ? buildContactPromptFromLeads(chosen, { count: n }) : "";
   } else if (go === "c") {
     prompt = blocked.length ? buildBlockedPrompt(blocked.slice(0, n)) : "";
   } else if (go === "b") {
-    prompt = buildContactPromptResearch(t, [...new Set([...known, ...touched])], { count: n, approval: ap });
+    prompt = buildContactPromptResearch(t, [...new Set([...known, ...touched])], { count: n });
   }
+  const importStep = go ? 3 : 2;
   return (
     <>
-      <Card title="1a. Müşteri sihirbazı listesinden (önerilen)">
-        <p className="text-sm text-[var(--pnl-muted)] mb-3">
-          Araştırması yapılmış, henüz temas edilmemiş A ve B öncelikli şirketler, en değerliden başlayarak. Şu an <strong>{candidates.length}</strong> uygun şirket var.
-        </p>
+      <Card title="1. Görev oluştur">
+        <div id="karisik" />
+        <p className="text-sm text-[var(--pnl-muted)] mb-3">Ajan, yazdığınız sayıda formu onay sormadan doldurup gönderir.</p>
         <form method="get" className="grid gap-4">
           <input type="hidden" name="tab" value="calistir" />
-          <input type="hidden" name="go" value="a" />
-          <SettingsFields n={n} ap={ap} />
-          <div><button className="pnl-btn-primary" disabled={!candidates.length}>Görev metnini oluştur</button></div>
+          <input type="hidden" name="region" value="global" />
+          {shuffle.segments.map((x) => <input key={x} type="hidden" name="s" value={x} />)}
+          {shuffle.countries.map((x) => <input key={x} type="hidden" name="c" value={x} />)}
+          <CountField n={n} />
+          <div>
+            <div className="text-xs font-semibold text-[var(--pnl-muted)] mb-1.5">Karışık yeni araştırma (listedeki şirketler hariç)</div>
+            <div className="flex flex-wrap gap-1.5">
+              {shuffle.countries.map((c) => <span key={c} className="pnl-chip">{countryInfo(c)?.flag} {c}</span>)}
+              {shuffle.segments.map((x) => <span key={x} className="pnl-chip">{segmentById(x)?.label ?? x}</span>)}
+            </div>
+          </div>
+          <div className="flex flex-wrap gap-2">
+            <button name="go" value="b" className="pnl-btn-primary">Karışık araştırma görevi oluştur</button>
+            {candidates.length > 0 && <button name="go" value="a" className="pnl-btn">Müşteri listesinden ({candidates.length} hazır)</button>}
+            <a href={`/panel/webcontact?tab=calistir&n=${n}&r=${Date.now().toString(36)}#karisik`} className="pnl-btn-ghost">Yeniden karıştır 🎲</a>
+          </div>
+          {candidates.length === 0 && db && <p className="text-xs text-[var(--pnl-muted)]">Müşteri listesinde hazır aday yok. <a href="/panel/sihirbaz" className="underline">Aday bul →</a></p>}
         </form>
-        {!candidates.length && db && (
-          <div className="pnl-callout mt-3 flex flex-wrap items-center justify-between gap-3 !py-3">
-            <span className="text-sm">Temas edilmemiş uygun aday kalmadı.</span>
-            <a href="/panel/sihirbaz" className="rounded-full bg-white/20 px-3 py-1 text-sm font-semibold">Aday bul →</a>
-          </div>
-        )}
-        {candidates.length > 0 && (
+        <details className="mt-4 border-t border-[var(--pnl-line)] pt-4">
+          <summary className="cursor-pointer text-sm font-semibold">Hedefi kendim seçeyim</summary>
           <div className="mt-4">
-            <h3 className="text-sm font-semibold mb-2">Önizleme: sıradaki {Math.min(n, candidates.length)} şirket ve kanal</h3>
-            <Table
-              head={["Şirket", "UK satış sinyali", "Önerilen hizmet", "Alıcı ve kanal"]}
-              rows={(chosen.length ? chosen : candidates.slice(0, n)).map((l) => {
-                const sig = ukSignal(l);
-                const svc = recommendService(l, segmentById(l.segment)?.group);
-                return [
-                  <div key="c" className="min-w-[9rem] text-sm"><div className="font-semibold">{l.company}</div><div className="text-xs text-[var(--pnl-muted)]">{l.tier} · {l.priority} · {l.country}</div></div>,
-                  <div key="s" className="min-w-[10rem] text-xs">{sig ? <>{sig.signal}{sig.source && <> · <a href={sig.source} target="_blank" rel="noopener noreferrer" className="underline">kaynak ↗</a></>}</> : <span className="text-amber-800">Sinyal yok · önce doğrulayın</span>}</div>,
-                  <div key="h" className="min-w-[10rem] text-xs"><strong>{svc.service}</strong>{svc.note && <div className="text-[var(--pnl-muted)]">{svc.note}</div>}</div>,
-                  <div key="k" className="min-w-[10rem] text-xs">{channelPlan(l)}</div>,
-                ];
-              })}
-            />
-            <p className="text-xs text-[var(--pnl-muted)] mt-2">Ajan ilk iki onayda her şirket için kullandığı kanalı ve formun satışa uygun olup olmadığını gösterir; vergi numarası, üyelik veya yalnız destek isteyen formları göndermez.</p>
-          </div>
-        )}
-      </Card>
-
-      <Card title="1c. Karışık form görevi (shuffle)">
-        <div id="karisik" />
-        <p className="text-sm text-[var(--pnl-muted)] mb-3">Ajan, rastgele ama mantıklı seçilmiş ülke ve segmentlerde yeni şirket bulur, doğrular ve formlarını doldurur. Seçim her seferinde değişir: 6 P1 + 3 P2 + 1 P3 ülke ve 2 segment; yüksek skorlu ve şimdiye kadar az aranan ülke/segmentler daha sık gelir. Listede olan şirketler otomatik hariç tutulur.</p>
-        <div className="grid sm:grid-cols-2 gap-3 text-sm mb-3">
-          <div><div className="text-xs font-semibold text-[var(--pnl-muted)] mb-1">Ülkeler</div><div className="flex flex-wrap gap-1.5">{shuffle.countries.map((c) => <span key={c} className="pnl-chip">{countryInfo(c)?.flag} {c}</span>)}</div></div>
-          <div><div className="text-xs font-semibold text-[var(--pnl-muted)] mb-1">Segmentler</div><div className="flex flex-wrap gap-1.5">{shuffle.segments.map((s) => <span key={s} className="pnl-chip">{segmentById(s)?.label ?? s}</span>)}</div></div>
-        </div>
-        <div className="flex flex-wrap gap-2">
-          <a href={shuffleHref} className="pnl-btn-primary">Bu karışımla görev metni oluştur ({n} şirket)</a>
-          <a href={`/panel/webcontact?tab=calistir&n=${n}&ap=${ap}&r=${Date.now().toString(36)}#karisik`} className="pnl-btn">Yeniden karıştır 🎲</a>
-        </div>
-      </Card>
-
-      <Card title="1b. Yeni araştırma + form">
-        <details>
-          <summary className="cursor-pointer text-sm font-semibold">Hedef seçimini aç</summary>
-          <div className="mt-4">
-            <TargetForm t={t} hidden={<><input type="hidden" name="tab" value="calistir" /><input type="hidden" name="go" value="b" /></>} count={<SettingsFields n={n} ap={ap} />} />
+            <TargetForm t={t} hidden={<><input type="hidden" name="tab" value="calistir" /><input type="hidden" name="go" value="b" /></>} count={<CountField n={n} />} />
           </div>
         </details>
       </Card>
@@ -680,17 +711,26 @@ function RunTab({ go, n, ap, t, db, candidates, blocked, runs, known, touched, e
           {go === "a" && chosen.length > 0 && (
             <details className="mb-3">
               <summary className="cursor-pointer text-sm">Seçilen {chosen.length} şirket</summary>
-              <ul className="text-xs mt-2 grid sm:grid-cols-2 gap-1">{chosen.map((l) => <li key={l.domain}>{l.tier} · {l.priority} — {l.company} ({segmentById(l.segment)?.label ?? "segmentsiz"})</li>)}</ul>
+              <div className="mt-2">
+                <Table
+                  head={["Şirket", "UK satış sinyali", "Önerilen hizmet", "Alıcı ve kanal"]}
+                  rows={chosen.map((l) => {
+                    const sig = ukSignal(l);
+                    const svc = recommendService(l, segmentById(l.segment)?.group);
+                    return [
+                      <div key="c" className="min-w-[9rem] text-sm"><div className="font-semibold">{l.company}</div><div className="text-xs text-[var(--pnl-muted)]">{l.tier} · {l.priority} · {l.country}</div></div>,
+                      <div key="s" className="min-w-[10rem] text-xs">{sig ? <>{sig.signal}{sig.source && <> · <a href={sig.source} target="_blank" rel="noopener noreferrer" className="underline">kaynak ↗</a></>}</> : <span className="text-amber-800">Sinyal yok · önce doğrulayın</span>}</div>,
+                      <div key="h" className="min-w-[10rem] text-xs"><strong>{svc.service}</strong>{svc.note && <div className="text-[var(--pnl-muted)]">{svc.note}</div>}</div>,
+                      <div key="k" className="min-w-[10rem] text-xs">{channelPlan(l)}</div>,
+                    ];
+                  })}
+                />
+              </div>
             </details>
           )}
           {prompt ? (
             <>
-              <ol className="list-decimal pl-5 text-sm mb-4 space-y-1">
-                <li>Metni <strong>Kopyala</strong> ile kopyalayın.</li>
-                <li>ChatGPT&apos;de yeni sohbet açın, <strong>Agent</strong> modunu seçin, metni yapıştırıp gönderin.</li>
-                <li>Ajan ilk formları göstermeden önce onayınızı isteyecek; mesajı kontrol edip onaylayın.</li>
-                <li>Bitince verdiği CSV kaydının tamamını 3. adıma yapıştırın.</li>
-              </ol>
+              <p className="text-sm text-[var(--pnl-muted)] mb-3">Kopyala → ChatGPT <strong>Agent</strong>&apos;a yapıştır → bitince verdiği CSV&apos;yi aşağıya yapıştır.</p>
               <textarea id="prompt" readOnly value={prompt} rows={16} className="pnl-input font-mono text-xs" aria-label="Görev metni" />
               <div className="mt-3"><CopyButton target="prompt" label="Görev metnini kopyala" /></div>
             </>
@@ -698,7 +738,7 @@ function RunTab({ go, n, ap, t, db, candidates, blocked, runs, known, touched, e
         </Card>
       )}
 
-      <Card title="3. Ajanın kaydını içeri al">
+      <Card title={`${importStep}. Ajanın kaydını içeri al`}>
         <div id="ice-aktar" />
         {db ? (
           <form action={importLog} className="grid gap-3">
@@ -713,14 +753,16 @@ function RunTab({ go, n, ap, t, db, candidates, blocked, runs, known, touched, e
               </>
             )}
             <ImportPreview existing={existing} leadStatus={leadStatus} />
-            <p className="text-xs text-[var(--pnl-muted)]">İçe aktarınca her şirket İş listesinde sıradaki işine göre yerini alır ve geçmişine işlenir. Herhangi bir kanaldan (form, e-posta, yanıt) zaten ulaşılmış şirketlerin kaydı değişmez; Müşteri sihirbazı, WebContact ve E-posta aynı şirket kaydını kullanır.</p>
+            <p className="text-xs text-[var(--pnl-muted)]">Zaten ulaşılmış şirketlerin kaydı değişmez.</p>
             <div><button className="pnl-btn-primary">İçeri al</button></div>
           </form>
         ) : <p className="text-sm text-[var(--pnl-muted)]">Önce veritabanını bağlayın.</p>}
       </Card>
 
-      <Card title="Örnek form mesajları ve imza">
-        <p className="text-sm text-[var(--pnl-muted)] mb-3">Ajan bu yapıyı her şirkete göre kişiselleştirir. Elle gönderirken de kullanabilirsiniz.</p>
+      <Card>
+        <details>
+        <summary className="cursor-pointer text-sm font-semibold">Örnek mesajlar, imza, telefon formatları</summary>
+        <div className="mt-3">
         <pre className="text-xs bg-[var(--pnl-main)] rounded-2xl p-4 mb-3 whitespace-pre-wrap">{SIGNATURE}</pre>
         <PhoneChips />
         <div className="mb-3" />
@@ -738,14 +780,21 @@ function RunTab({ go, n, ap, t, db, candidates, blocked, runs, known, touched, e
             </div>
           </details>
         ))}
+        </div>
+        </details>
       </Card>
 
       {runs.length > 0 && (
-        <Card title="Son çalışmalar">
-          <Table
-            head={["Tarih", "Kaynak", "Gönderildi", "Doğrulama", "Elle", "Formsuz", "Atlandı", "Tekrar"]}
-            rows={runs.map((r) => [fmtDate(r.at), r.mode === "a" ? "Müşteri listesi" : r.mode === "c" ? "Doğrulama engelleri" : "Yeni araştırma", r.sent, r.blocked ?? "—", r.manual, r.noForm, r.skipped, r.duplicates])}
-          />
+        <Card>
+          <details>
+            <summary className="cursor-pointer text-sm font-semibold">Son çalışmalar ({runs.length})</summary>
+            <div className="mt-3">
+              <Table
+                head={["Tarih", "Kaynak", "Gönderildi", "Doğrulama", "Elle", "Formsuz", "Atlandı", "Tekrar"]}
+                rows={runs.map((r) => [fmtDate(r.at), r.mode === "a" ? "Müşteri listesi" : r.mode === "c" ? "Doğrulama engelleri" : "Yeni araştırma", r.sent, r.blocked ?? "—", r.manual, r.noForm, r.skipped, r.duplicates])}
+              />
+            </div>
+          </details>
         </Card>
       )}
     </>

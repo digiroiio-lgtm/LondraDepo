@@ -1,6 +1,6 @@
 import RouteMap from "@/components/visual/RouteMap";
 
-type Lang = "tr" | "en" | "pl" | "de" | "fr";
+type Lang = "tr" | "en" | "pl" | "de" | "fr" | "it";
 
 /**
  * "Road distances from the warehouse": the distance/drive-time table plus the schematic route map, identical in every
@@ -67,6 +67,18 @@ const T: Record<Lang, { h2: string; intro: string; head: [string, string, string
       ["Port de Felixstowe (IP11)", "62 miles / 99 km", "environ 1 h 15"],
     ],
     note: "Les trajets en poids lourd et aux heures de pointe sont plus longs.",
+  },
+  it: {
+    h2: "Distanze stradali dal magazzino",
+    intro: "Calcolate con un percorso stradale da SS6 7FY al codice postale di ogni destinazione (novembre 2026). I tempi sono di viaggio in auto, senza traffico intenso.",
+    head: ["Destinazione", "Distanza stradale", "Tempo in auto"],
+    rows: [
+      ["DP World London Gateway (SS17)", "13 miglia / 21 km", "circa 20 minuti"],
+      ["Porto di Tilbury (RM18)", "16 miglia / 26 km", "circa 20 minuti"],
+      ["Centro di Londra (Charing Cross)", "37 miglia / 59 km", "circa 1 ora"],
+      ["Porto di Felixstowe (IP11)", "62 miglia / 99 km", "circa 1 ora e 15"],
+    ],
+    note: "I viaggi con mezzi pesanti e nelle ore di punta richiedono più tempo.",
   },
 };
 

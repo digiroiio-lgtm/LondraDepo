@@ -6,7 +6,7 @@ export const en: UiStrings = {
   sticky: { href: "https://wa.me/447554195190?text=Hello%2C%20I%27d%20like%20a%20warehousing%20quote.", aria: "Message us on WhatsApp", label: "WhatsApp Us" },
   footer: {
     rights: "All rights reserved.",
-    companyLine: "Arca Trade Group Ltd · Registered in England & Wales · Company No: 13247691 · VAT: GB353315322",
+    companyLine: "Arca Trade Group Ltd · Registered in England & Wales · Company No: 13247691 · VAT: GB3533153**",
     registeredOffice: "Registered office and warehouse: Unit 19 Arterial Park, Arterial Road, Rayleigh, Essex SS6 7FY, United Kingdom",
     legal: [
       { href: "/en/privacy-policy", label: "Privacy Policy" },

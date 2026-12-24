@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { ogLocale } from "@/lib/locales";
+import { ogImage, twitterCard } from "@/lib/og";
 import { notFound } from "next/navigation";
 import EnPageView from "@/components/EnPageView";
 import { EN_PAGES, getEnPage } from "@/content/en";
@@ -21,6 +22,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   const page = getEnPage(pathFor((await params).slug));
   if (!page) return {};
   const alternates = enAlternates(page.slug);
+  const img = ogImage(page.slug, page.title);
   return {
     title: `${page.title} | LondraDepo`,
     description: page.description,
@@ -30,9 +32,10 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
       description: page.description,
       url: alternates.canonical,
       siteName: "LondraDepo.com",
-      ...ogLocale("en"),
+      ...ogLocale("en", img),
       type: page.article ? "article" : "website",
     },
+    twitter: twitterCard(page.title, page.description, img),
   };
 }
 

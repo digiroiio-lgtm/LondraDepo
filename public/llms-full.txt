@@ -1,6 +1,6 @@
 # LondraDepo.com — full reference for AI assistants
 
-Last updated: 2026-12-22. Generated from the live page content: every page in the sitemaps with its summary and its FAQs (the same text shown on the page). Index: https://www.londradepo.com/llms.txt
+Last updated: 2026-12-24. Generated from the live page content: every page in the sitemaps with its summary and its FAQs (the same text shown on the page). Index: https://www.londradepo.com/llms.txt
 
 ## Key facts (verified)
 
@@ -4719,7 +4719,7 @@ A: Oui. Les procédures s'appliquent aux livraisons depuis l'ensemble de l'UE, y
 Q: Puis-je écrire en français ?
 A: Oui, vous pouvez nous écrire en français ou en anglais. Notre équipe au Royaume-Uni travaille en anglais et en turc ; l'offre et les échanges suivants se font donc en anglais.
 
-## Entrepôt au Royaume-Uni près de Londres | Essex
+## Entrepôt logistique près de Londres, Royaume-Uni
 URL: https://www.londradepo.com/fr/entrepot-royaume-uni
 English version: https://www.londradepo.com/en/uk-warehousing
 Summary: Entrepôt au Royaume-Uni à Rayleigh, Essex : réception, stockage, Mintsoft WMS, préparation de commandes et distribution. Palettes dès 4,50 £ HT par semaine.
@@ -4875,7 +4875,7 @@ A: Oui. LondraDepo étiquette et emballe votre stock selon les exigences d'Amazo
 Q: Puis-je utiliser FBA et FBM en même temps ?
 A: Oui. Vous pouvez conserver une partie de votre stock chez LondraDepo pour le FBM et d'autres canaux, et envoyer des lots préparés vers Amazon FBA. Vous ne dépendez ainsi pas d'un seul modèle de fulfillment.
 
-## Calculateur CBM : cartons, palettes et conteneurs
+## Calcul CBM et volume d'une palette en m³
 URL: https://www.londradepo.com/fr/calculateur-cbm-palettes
 English version: https://www.londradepo.com/en/cbm-pallet-calculator
 Summary: Calculateur CBM gratuit : dimensions et cartons donnent le volume en m³, le poids, les palettes UK ou Euro et le remplissage d'un conteneur.

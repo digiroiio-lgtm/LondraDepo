@@ -14,12 +14,12 @@ export const frTools: EnPage[] = [
     kind: "service",
     serviceType: "Calculateur CBM et palettes",
     modified: MODIFIED,
-    title: "Calculateur CBM : cartons, palettes et conteneurs",
+    title: "Calcul CBM et volume d'une palette en m³",
     description:
       "Calculateur CBM gratuit : dimensions et cartons donnent le volume en m³, le poids, les palettes UK ou Euro et le remplissage d'un conteneur.",
     label: "Calculateur CBM et palettes",
     eyebrow: "Outil gratuit",
-    h1: "Calculateur CBM : cartons, palettes et conteneurs",
+    h1: "Calculateur CBM : volume de cartons, palettes, conteneurs",
     lead:
       "Le CBM (mètre cube) se calcule : longueur × largeur × hauteur en mètres, multipliées par le nombre de cartons. Un carton de 60 × 40 × 40 cm fait 0,096 m³, donc 100 cartons font 9,6 m³. Le calculateur gratuit de LondraDepo, entrepôt de Rayleigh (Essex) exploité par Arca Trade Group, estime palettes, poids et remplissage d'un conteneur 20ft, 40ft ou 40ft High Cube. Le stockage démarre à 4,50 £ HT par palette et par semaine.",
     facts: [

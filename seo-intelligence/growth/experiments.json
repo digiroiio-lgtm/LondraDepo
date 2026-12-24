@@ -67,6 +67,12 @@
    "pr": 92,
    "status": "merged 2026-12-24 (owner request)",
    "check": "GA4 page_group '(not set)' share should drop to ~0 within ~1 week (check 2027-01-01+)"
+  },
+  {
+   "id": "g-006",
+   "pr": 73,
+   "status": "merged 2026-12-24 (owner request)",
+   "check": "watch engagement/CWV (LCP) and generate_lead on photo-card pages for 28 days; baseline lead rate in lead-performance.json"
   }
  ]
 }

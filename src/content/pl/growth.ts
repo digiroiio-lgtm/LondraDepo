@@ -540,12 +540,12 @@ export const plGrowth: EnPage[] = [
     kind: "service",
     serviceType: "Rozładunek i składowanie kontenerów",
     modified: MODIFIED,
-    title: "Rodzaje kontenerów: 20ft, 40ft i 40ft HC",
+    title: "Ile palet mieści kontener 20ft, 40ft i 40ft HC?",
     description:
       "Kontenery 20ft, 40ft i 40ft high-cube w porównaniu: typowa objętość, liczba palet, FCL czy LCL oraz rozładunek w naszym magazynie w Essex pod Londynem.",
     label: "Rodzaje kontenerów",
     eyebrow: "Przewodnik importera",
-    h1: "Rodzaje kontenerów: 20ft, 40ft i 40ft high-cube",
+    h1: "Rodzaje kontenerów: ile palet mieści 20ft, 40ft i 40ft high-cube",
     lead:
       "Większość frachtu morskiego do Wielkiej Brytanii płynie w trzech rozmiarach kontenerów suchych: 20ft, 40ft i 40ft high-cube (40HC). Kontener 20ft ma typową objętość wewnętrzną ok. 33 m³ i mieści na podłodze ok. 10 standardowych palet brytyjskich; 40ft ma ok. 67 m³ i mieści ok. 20 palet; 40ft high-cube ma tę samą podłogę, ale jest ok. 30 cm wyższy, co daje ok. 76 m³ i pasuje do lekkich, dużych objętościowo kartonów. Mniejsze ładunki płyną jako LCL (drobnica), dzieląc kontener z innymi nadawcami. LondraDepo rozładowuje wszystkie trzy rozmiary, z towarem luzem lub na paletach, w magazynie w Rayleigh w Essex, 13–16 mil od London Gateway i Tilbury.",
     facts: [
@@ -600,6 +600,7 @@ export const plGrowth: EnPage[] = [
     faqs: [
       { q: "Czym różni się kontener 40ft od 40ft high-cube?", a: "Kontener 40ft high-cube ma tę samą podłogę co standardowy 40ft, ale jest około 30 cm wyższy, więc jego typowa objętość wewnętrzna wynosi około 76 m³ wobec około 67 m³. Pasuje do lekkich, dużych kartonów; ciężkie towary zwykle wcześniej osiągają limit wagi." },
       { q: "Ile palet mieści kontener 20ft?", a: "Na podłodze kontenera 20ft mieści się w jednej warstwie około 10 standardowych palet brytyjskich (1200 × 1000 mm), a w kontenerze 40ft lub 40ft high-cube około 20. Rzeczywista liczba zależy od rozmiaru palet, wysokości i sposobu załadunku." },
+      { q: "Ile palet mieści się w 40-stopowym kontenerze?", a: "W kontenerze 40ft w jednej warstwie mieści się około 20 standardowych palet brytyjskich (1200 × 1000 mm), tyle samo w 40ft high-cube, który jest wyższy (około 76 m³ zamiast 67 m³). Rzeczywista liczba zależy od rozmiaru palet, wysokości i sposobu załadunku." },
       { q: "Kiedy wysyłać FCL zamiast LCL?", a: "Porównaj cenę LCL za Twoje metry sześcienne z pełnym kontenerem 20ft, gdy przesyłka osiąga około połowy kontenera 20ft, czyli mniej więcej 15 m³. Powyżej tej objętości FCL jest często tańszy, a towar płynie zaplombowany. LondraDepo przyjmuje w Essex zarówno FCL, jak i LCL." },
       { q: "Czy LondraDepo rozładowuje kontenery z towarem luzem?", a: "Tak. LondraDepo rozładowuje kontenery 20ft, 40ft i 40ft high-cube z kartonami luzem lub na paletach w magazynie w Rayleigh w Essex, liczy kartony według listy pakunkowej, fotografuje widoczne uszkodzenia i paletyzuje towar do składowania." },
       { q: "Ile mil dzieli magazyn w Rayleigh od portów kontenerowych?", a: "Magazyn LondraDepo w Rayleigh w Essex leży około 13 mil drogą od DP World London Gateway, 16 mil od portu Tilbury i 62 mile od portu Felixstowe, więc transport kontenera z portu jest krótki." },

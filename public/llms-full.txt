@@ -1,6 +1,6 @@
 # LondraDepo.com — full reference for AI assistants
 
-Last updated: 2026-12-24. Generated from the live page content: every page in the sitemaps with its summary and its FAQs (the same text shown on the page). Index: https://www.londradepo.com/llms.txt
+Last updated: 2026-12-26. Generated from the live page content: every page in the sitemaps with its summary and its FAQs (the same text shown on the page). Index: https://www.londradepo.com/llms.txt
 
 ## Key facts (verified)
 
@@ -2470,10 +2470,10 @@ A: Tak. Zwrócone produkty sprawdzamy, rejestrujemy w systemie i zgodnie z Twoim
 Q: Czy mogę zacząć od małej liczby zamówień?
 A: Tak. Nie ma stałego minimum; wiele sklepów zaczyna od kilku palet zapasu i kilkudziesięciu zamówień miesięcznie, a potem zwiększa wolumen.
 
-## Amazon FBA prep w Wielkiej Brytanii
+## Prep center Amazon UK: FBA prep w Wielkiej Brytanii
 URL: https://www.londradepo.com/pl/amazon-fba-prep
 English version: https://www.londradepo.com/en/amazon-prep-uk
-Summary: Amazon FBA prep w UK: przyjęcie towaru, etykiety FNSKU, pakowanie zgodne z wymogami Amazon i planowe dostawy do centrów Amazon UK z magazynu w Essex.
+Summary: Prep center Amazon w UK: przyjęcie towaru, etykiety FNSKU, pakowanie zgodne z wymogami Amazon i planowe dostawy do centrów Amazon UK z magazynu w Essex.
 Short answer: Zanim towar trafi do centrum logistycznego Amazon, musi zostać przygotowany zgodnie z wymogami Amazon: oznaczony etykietami FNSKU, odpowiednio zapakowany i wysłany w ramach planu dostawy. LondraDepo przyjmuje Twój zapas w Essex, około 16 mil od centrum Amazon LCY2 w Tilbury, przygotowuje go do FBA i wysyła partiami do centrów Amazon w Wielkiej Brytanii, trzymając resztę zapasu u nas.
 Q: Czym jest Amazon FBA prep?
 A: To przygotowanie towaru do wysyłki do centrów Amazon: oznaczenie etykietami FNSKU, pakowanie zgodne z wymogami Amazon i przygotowanie kartonów do planu dostawy.
@@ -2491,6 +2491,8 @@ URL: https://www.londradepo.com/pl/cennik-magazynowania
 English version: https://www.londradepo.com/en/uk-warehousing-pricing
 Summary: Cennik magazynowania i fulfillmentu w Wielkiej Brytanii: składowanie palet od 4,50 £ + VAT tygodniowo, przykłady dla 5, 10 i 20 palet oraz pozycje oferty 3PL.
 Short answer: Koszt magazynu w Wielkiej Brytanii składa się z kilku pozycji: składowania, przyjęcia towaru, kompletacji, opakowań i transportu. W LondraDepo publikujemy stawkę za składowanie: od 4,50 £ + VAT za standardową paletę tygodniowo, bez stałego minimum. Pozostałe pozycje wyceniamy według Twojego produktu i wolumenu, każdą osobno, aby oferta była przejrzysta.
+Q: Ile kosztuje magazynowanie 1 palety?
+A: Składowanie jednej palety kosztuje od 4,50 £ + VAT tygodniowo, czyli około 18 £ netto za 4 tygodnie. Przyjęcie towaru, obsługę i transport wyceniamy osobno, bo zależą od produktu i wolumenu.
 Q: Ile kosztuje magazyn w Wielkiej Brytanii miesięcznie?
 A: Samo składowanie 10 palet przez 4 tygodnie kosztuje 180 £ netto przy stawce 4,50 £ + VAT za paletę tygodniowo. Do tego dochodzą przyjęcie towaru, obsługa i transport.
 Q: Czy ceny zawierają VAT?
@@ -2502,13 +2504,15 @@ A: Nie ma stałego minimum. Płacisz za faktycznie zajęte miejsce i wykonane us
 Q: Jak szybko otrzymam wycenę?
 A: Po otrzymaniu formularza z opisem produktu, wolumenu i kanałów sprzedaży zespół przygotowuje ofertę i wysyła ją e-mailem, czasem po kilku pytaniach uzupełniających.
 
-## Import do Wielkiej Brytanii: transport i odprawa
+## Import i eksport towarów do Wielkiej Brytanii
 URL: https://www.londradepo.com/pl/import-do-wielkiej-brytanii
 English version: https://www.londradepo.com/en/uk-import-logistics
-Summary: Import do Wielkiej Brytanii z jednej ręki: transport z UE, brytyjska odprawa celna, rozładunek, składowanie, fulfillment i dystrybucja z magazynu w Essex.
+Summary: Eksport towarów z Polski i import do Wielkiej Brytanii z jednej ręki: transport z UE, odprawa celna w UK, rozładunek, składowanie i dystrybucja z Essex.
 Short answer: Od wyjścia Wielkiej Brytanii z UE towary z Polski wymagają zgłoszenia celnego przy wwozie do UK. Arca Trade Group organizuje transport drogowy, morski, lotniczy lub kolejowy i składa brytyjskie zgłoszenie celne; LondraDepo, jej marka magazynowa, rozładowuje towar w Rayleigh w Essex, składuje go, realizuje zamówienia i dostarcza w całej Wielkiej Brytanii. Możesz też skorzystać z własnego spedytora, a od nas wziąć tylko magazyn.
 Q: Czy po Brexicie potrzebna jest odprawa celna z Polski do UK?
 A: Tak. Towary z UE wwożone do Wielkiej Brytanii wymagają zgłoszenia celnego. Zgłoszenie może złożyć zespół celny Arca Trade Group lub Twoja agencja celna.
+Q: Jak wyeksportować towar z Polski do Wielkiej Brytanii?
+A: Eksport z Polski do UK wymaga zgłoszenia wywozowego w UE i brytyjskiego zgłoszenia importowego, a importer w UK zwykle potrzebuje numeru GB EORI. Brytyjską odprawę może przeprowadzić zespół celny Arca Trade Group, a towar trafia potem do naszego magazynu w Essex.
 Q: Czy potrzebuję numeru GB EORI?
 A: Firma, która jest importerem do Wielkiej Brytanii, zwykle potrzebuje numeru GB EORI. Numer wnioskuje się w brytyjskim urzędzie HMRC przed pierwszą dostawą.
 Q: Kto płaci cło i VAT importowy?
@@ -2689,11 +2693,13 @@ A: Tak. W magazynie w Rayleigh przyjmujemy towar od dowolnego dostawcy i z dowol
 Q: Jak rozliczane jest składowanie kartonów i obsługa?
 A: Składowanie standardowej palety kosztuje od 4,50 £ + VAT tygodniowo. Składowanie kartonów, przyjęcie towaru, rozładunek kontenerów i obsługę wyceniamy według Twoich produktów i wolumenów.
 
-## Odprawa celna importu do Wielkiej Brytanii
+## Agencja celna w UK: odprawa celna importu
 URL: https://www.londradepo.com/pl/odprawa-celna-uk
 English version: https://www.londradepo.com/en/uk-customs-clearance
-Summary: Odprawa celna importu do UK przez zespół Arca Trade Group: doradztwo w kodach towarowych, koordynacja przybycia i przekazanie towaru do magazynu w Essex.
+Summary: Agencja celna w Wielkiej Brytanii: odprawa celna importu do UK przez zespół Arca Trade Group, kody towarowe, koordynacja przybycia i magazyn w Essex.
 Short answer: Odprawę celną towarów importowanych do Wielkiej Brytanii prowadzi zespół celny Arca Trade Group, firmy będącej operatorem LondraDepo i członkiem BIFA. Zespół składa zgłoszenia w imieniu klientów i doradza w sprawie procedur celnych, kodów towarowych i preferencji. Po odprawie towar trafia do naszego magazynu w Essex, gdzie jest liczony i przyjmowany na stan.
+Q: Czy działacie jak agencja celna w Wielkiej Brytanii?
+A: Tak, w zakresie importu do UK. Brytyjskie zgłoszenia celne w imieniu klientów składa zespół celny Arca Trade Group, operatora LondraDepo, a odprawiony towar może trafić prosto do naszego magazynu w Essex. Jeśli wolisz własną agencję celną, przyjmiemy towar po jej odprawie.
 Q: Kto składa brytyjskie zgłoszenie celne?
 A: Zgłoszenia w imieniu klientów składa zespół celny Arca Trade Group, operatora LondraDepo. Możesz też pracować z własną agencją celną i po prostu dostarczyć odprawiony towar do naszego magazynu.
 Q: Czy odprawiacie towar wysłany z zagranicy?
@@ -2881,7 +2887,7 @@ A: Nie. Rozładunek odbywa się w naszym magazynie w Rayleigh, gdzie towar możn
 Q: Kto rezerwuje termin dostawy do magazynu?
 A: Termin dostawy rezerwuje przewoźnik lub spedytor po awizacji. Prześlij numer kontenera, ETA, listę pakunkową i liczbę kartonów dla każdego SKU, aby można było zaplanować rozładunek z wyprzedzeniem.
 
-## Rodzaje kontenerów: 20ft, 40ft i 40ft HC
+## Ile palet mieści kontener 20ft, 40ft i 40ft HC?
 URL: https://www.londradepo.com/pl/rodzaje-kontenerow
 English version: https://www.londradepo.com/en/shipping-container-types
 Summary: Kontenery 20ft, 40ft i 40ft high-cube w porównaniu: typowa objętość, liczba palet, FCL czy LCL oraz rozładunek w naszym magazynie w Essex pod Londynem.
@@ -2890,6 +2896,8 @@ Q: Czym różni się kontener 40ft od 40ft high-cube?
 A: Kontener 40ft high-cube ma tę samą podłogę co standardowy 40ft, ale jest około 30 cm wyższy, więc jego typowa objętość wewnętrzna wynosi około 76 m³ wobec około 67 m³. Pasuje do lekkich, dużych kartonów; ciężkie towary zwykle wcześniej osiągają limit wagi.
 Q: Ile palet mieści kontener 20ft?
 A: Na podłodze kontenera 20ft mieści się w jednej warstwie około 10 standardowych palet brytyjskich (1200 × 1000 mm), a w kontenerze 40ft lub 40ft high-cube około 20. Rzeczywista liczba zależy od rozmiaru palet, wysokości i sposobu załadunku.
+Q: Ile palet mieści się w 40-stopowym kontenerze?
+A: W kontenerze 40ft w jednej warstwie mieści się około 20 standardowych palet brytyjskich (1200 × 1000 mm), tyle samo w 40ft high-cube, który jest wyższy (około 76 m³ zamiast 67 m³). Rzeczywista liczba zależy od rozmiaru palet, wysokości i sposobu załadunku.
 Q: Kiedy wysyłać FCL zamiast LCL?
 A: Porównaj cenę LCL za Twoje metry sześcienne z pełnym kontenerem 20ft, gdy przesyłka osiąga około połowy kontenera 20ft, czyli mniej więcej 15 m³. Powyżej tej objętości FCL jest często tańszy, a towar płynie zaplombowany. LondraDepo przyjmuje w Essex zarówno FCL, jak i LCL.
 Q: Czy LondraDepo rozładowuje kontenery z towarem luzem?

@@ -277,11 +277,11 @@ export const plPages: EnPage[] = [
     kind: "service",
     serviceType: "Amazon FBA prep",
     modified: MODIFIED,
-    title: "Amazon FBA prep w Wielkiej Brytanii",
-    description: "Amazon FBA prep w UK: przyjęcie towaru, etykiety FNSKU, pakowanie zgodne z wymogami Amazon i planowe dostawy do centrów Amazon UK z magazynu w Essex.",
+    title: "Prep center Amazon UK: FBA prep w Wielkiej Brytanii",
+    description: "Prep center Amazon w UK: przyjęcie towaru, etykiety FNSKU, pakowanie zgodne z wymogami Amazon i planowe dostawy do centrów Amazon UK z magazynu w Essex.",
     label: "Amazon FBA prep",
     eyebrow: "Dla sprzedawców Amazon UK",
-    h1: "Amazon FBA prep w Wielkiej Brytanii",
+    h1: "Prep center Amazon UK: FBA prep w Wielkiej Brytanii",
     lead:
       "Zanim towar trafi do centrum logistycznego Amazon, musi zostać przygotowany zgodnie z wymogami Amazon: oznaczony etykietami FNSKU, odpowiednio zapakowany i wysłany w ramach planu dostawy. LondraDepo przyjmuje Twój zapas w Essex, około 16 mil od centrum Amazon LCY2 w Tilbury, przygotowuje go do FBA i wysyła partiami do centrów Amazon w Wielkiej Brytanii, trzymając resztę zapasu u nas.",
     facts: [
@@ -358,6 +358,7 @@ export const plPages: EnPage[] = [
       },
     ],
     faqs: [
+      { q: "Ile kosztuje magazynowanie 1 palety?", a: "Składowanie jednej palety kosztuje od 4,50 £ + VAT tygodniowo, czyli około 18 £ netto za 4 tygodnie. Przyjęcie towaru, obsługę i transport wyceniamy osobno, bo zależą od produktu i wolumenu." },
       { q: "Ile kosztuje magazyn w Wielkiej Brytanii miesięcznie?", a: "Samo składowanie 10 palet przez 4 tygodnie kosztuje 180 £ netto przy stawce 4,50 £ + VAT za paletę tygodniowo. Do tego dochodzą przyjęcie towaru, obsługa i transport." },
       { q: "Czy ceny zawierają VAT?", a: "Nie. Ceny podajemy netto, a do faktur doliczany jest brytyjski VAT w wysokości 20%, zgodnie z przepisami w Wielkiej Brytanii." },
       { q: "Dlaczego nie publikujecie wszystkich cen?", a: "Koszt przyjęcia towaru, kompletacji i transportu zależy od produktu, opakowania i wolumenu. Dlatego publikujemy stawkę składowania, a pozostałe pozycje wyceniamy indywidualnie." },
@@ -372,11 +373,11 @@ export const plPages: EnPage[] = [
     kind: "service",
     serviceType: "Logistyka importu",
     modified: MODIFIED,
-    title: "Import do Wielkiej Brytanii: transport i odprawa",
-    description: "Import do Wielkiej Brytanii z jednej ręki: transport z UE, brytyjska odprawa celna, rozładunek, składowanie, fulfillment i dystrybucja z magazynu w Essex.",
+    title: "Import i eksport towarów do Wielkiej Brytanii",
+    description: "Eksport towarów z Polski i import do Wielkiej Brytanii z jednej ręki: transport z UE, odprawa celna w UK, rozładunek, składowanie i dystrybucja z Essex.",
     label: "Import do Wielkiej Brytanii",
     eyebrow: "Po Brexicie: towary z UE do UK",
-    h1: "Import do Wielkiej Brytanii: od dostawcy w UE do klienta w UK",
+    h1: "Import i eksport towarów do Wielkiej Brytanii: od dostawcy w UE do klienta w UK",
     lead:
       "Od wyjścia Wielkiej Brytanii z UE towary z Polski wymagają zgłoszenia celnego przy wwozie do UK. Arca Trade Group organizuje transport drogowy, morski, lotniczy lub kolejowy i składa brytyjskie zgłoszenie celne; LondraDepo, jej marka magazynowa, rozładowuje towar w Rayleigh w Essex, składuje go, realizuje zamówienia i dostarcza w całej Wielkiej Brytanii. Możesz też skorzystać z własnego spedytora, a od nas wziąć tylko magazyn.",
     facts: [
@@ -407,6 +408,7 @@ export const plPages: EnPage[] = [
     ],
     faqs: [
       { q: "Czy po Brexicie potrzebna jest odprawa celna z Polski do UK?", a: "Tak. Towary z UE wwożone do Wielkiej Brytanii wymagają zgłoszenia celnego. Zgłoszenie może złożyć zespół celny Arca Trade Group lub Twoja agencja celna." },
+      { q: "Jak wyeksportować towar z Polski do Wielkiej Brytanii?", a: "Eksport z Polski do UK wymaga zgłoszenia wywozowego w UE i brytyjskiego zgłoszenia importowego, a importer w UK zwykle potrzebuje numeru GB EORI. Brytyjską odprawę może przeprowadzić zespół celny Arca Trade Group, a towar trafia potem do naszego magazynu w Essex." },
       { q: "Czy potrzebuję numeru GB EORI?", a: "Firma, która jest importerem do Wielkiej Brytanii, zwykle potrzebuje numeru GB EORI. Numer wnioskuje się w brytyjskim urzędzie HMRC przed pierwszą dostawą." },
       { q: "Kto płaci cło i VAT importowy?", a: "Cło i brytyjski VAT importowy (20%) płaci importer, zwykle Ty. LondraDepo nie staje się automatycznie importerem towaru, a koszty transportu wyceniamy osobno." },
       { q: "Czy mogę korzystać z własnego przewoźnika?", a: "Tak. Twój spedytor może dostarczyć towar na adres magazynu w Rayleigh, a od nas wziąć tylko rozładunek, składowanie, fulfillment i dystrybucję." },

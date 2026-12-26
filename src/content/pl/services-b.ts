@@ -106,11 +106,11 @@ export const plServicesB: EnPage[] = [
     kind: "service",
     serviceType: "Odprawa celna",
     modified: MODIFIED,
-    title: "Odprawa celna importu do Wielkiej Brytanii",
-    description: "Odprawa celna importu do UK przez zespół Arca Trade Group: doradztwo w kodach towarowych, koordynacja przybycia i przekazanie towaru do magazynu w Essex.",
+    title: "Agencja celna w UK: odprawa celna importu",
+    description: "Agencja celna w Wielkiej Brytanii: odprawa celna importu do UK przez zespół Arca Trade Group, kody towarowe, koordynacja przybycia i magazyn w Essex.",
     label: "Odprawa celna w UK",
     eyebrow: "Import do Wielkiej Brytanii",
-    h1: "Odprawa celna importu do Wielkiej Brytanii",
+    h1: "Agencja celna w UK: odprawa celna importu do Wielkiej Brytanii",
     lead:
       "Odprawę celną towarów importowanych do Wielkiej Brytanii prowadzi zespół celny Arca Trade Group, firmy będącej operatorem LondraDepo i członkiem BIFA. Zespół składa zgłoszenia w imieniu klientów i doradza w sprawie procedur celnych, kodów towarowych i preferencji. Po odprawie towar trafia do naszego magazynu w Essex, gdzie jest liczony i przyjmowany na stan.",
     note:
@@ -128,6 +128,7 @@ export const plServicesB: EnPage[] = [
       },
     ],
     faqs: [
+      { q: "Czy działacie jak agencja celna w Wielkiej Brytanii?", a: "Tak, w zakresie importu do UK. Brytyjskie zgłoszenia celne w imieniu klientów składa zespół celny Arca Trade Group, operatora LondraDepo, a odprawiony towar może trafić prosto do naszego magazynu w Essex. Jeśli wolisz własną agencję celną, przyjmiemy towar po jej odprawie." },
       { q: "Kto składa brytyjskie zgłoszenie celne?", a: "Zgłoszenia w imieniu klientów składa zespół celny Arca Trade Group, operatora LondraDepo. Możesz też pracować z własną agencją celną i po prostu dostarczyć odprawiony towar do naszego magazynu." },
       { q: "Czy odprawiacie towar wysłany z zagranicy?", a: "Tak. Arca Trade Group odprawia towary wysyłane do Wielkiej Brytanii z Europy, w tym z Polski, oraz z innych krajów, a także może zorganizować transport morski, lotniczy, drogowy lub kolejowy." },
       { q: "Czy LondraDepo jest składem celnym?", a: "Nie. LondraDepo nie jest składem celnym zatwierdzonym przez HMRC. Towar składujemy dopiero po jego odprawie i dopuszczeniu do swobodnego obrotu w Wielkiej Brytanii." },

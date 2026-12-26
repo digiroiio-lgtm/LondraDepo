@@ -93,11 +93,11 @@ export const deServicesB: EnPage[] = [
     kind: "service",
     serviceType: "Zollabfertigung",
     modified: MODIFIED,
-    title: "Zollabfertigung für Importe nach Großbritannien",
-    description: "Zollabfertigung für Importe nach UK durch das Zollteam von Arca Trade Group: Beratung zu Warennummern, Ankunftskoordination und Übergabe ans Lager in Essex.",
+    title: "Zollagentur England: Zollabfertigung für UK-Importe",
+    description: "Zollagentur für England und ganz UK: Zollabfertigung von Importen durch das Zollteam von Arca Trade Group, Warennummern, Ankunft und Übergabe ans Lager in Essex.",
     label: "Zollabfertigung UK",
     eyebrow: "Import nach Großbritannien",
-    h1: "Zollabfertigung für Importe nach Großbritannien",
+    h1: "Zollagentur England: Zollabfertigung für Importe nach Großbritannien",
     lead:
       "Die Zollabfertigung von Waren, die nach Großbritannien importiert werden, übernimmt das Zollteam von Arca Trade Group, dem Betreiber von LondraDepo und Mitglied der BIFA. Das Team gibt Zollanmeldungen im Namen der Kunden ab und berät zu Zollverfahren, Warennummern und Präferenzen. Nach der Abfertigung wird die Ware an unser Lager in Essex geliefert, gezählt und in den Bestand eingebucht.",
     note:
@@ -115,6 +115,7 @@ export const deServicesB: EnPage[] = [
       },
     ],
     faqs: [
+      { q: "Arbeiten Sie als Zollagentur in England?", a: "Ja, für Importe nach Großbritannien. Das Zollteam von Arca Trade Group, dem Betreiber von LondraDepo, gibt die britischen Zollanmeldungen für Kunden ab, und die abgefertigte Ware kann direkt in unser Lager in Essex gehen. Sie können auch Ihre eigene Zollagentur nutzen." },
       { q: "Wer gibt die britische Zollanmeldung ab?", a: "Die Anmeldungen im Namen der Kunden gibt das Zollteam von Arca Trade Group ab, dem Betreiber von LondraDepo. Sie können auch mit Ihrem eigenen Zollagenten arbeiten und die verzollte Ware einfach an unser Lager liefern lassen." },
       { q: "Fertigen Sie Ware ab, die aus Deutschland oder anderen Ländern kommt?", a: "Ja. Arca Trade Group fertigt Ware ab, die aus Deutschland, der übrigen EU und anderen Ländern nach Großbritannien geliefert wird, und kann auch den Transport per See, Luft, Straße oder Bahn organisieren." },
       { q: "Ist LondraDepo ein Zolllager?", a: "Nein. LondraDepo ist kein von HMRC zugelassenes Zolllager. Wir lagern Ware erst, nachdem sie abgefertigt und in Großbritannien in den zollrechtlich freien Verkehr überführt wurde." },

@@ -90,12 +90,12 @@ export const deTools: EnPage[] = [
     kind: "service",
     serviceType: "Lagerkosten-Rechner",
     modified: MODIFIED,
-    title: "Palettenlager-Kostenrechner für UK",
+    title: "Lagerkosten berechnen: Palettenlager-Rechner UK",
     description:
       "Lagerkosten für Paletten in UK in Sekunden berechnen: Paletten × Wochen zu 4,50 £ zzgl. MwSt. pro Palette und Woche, danach ein vollständiges Angebot anfordern.",
     label: "Lagerkosten-Rechner",
     eyebrow: "Kostenloses Tool",
-    h1: "Palettenlager-Kostenrechner für UK",
+    h1: "Lagerkosten berechnen: Palettenlager-Kostenrechner für UK",
     lead:
       "Geben Sie die Zahl der Standardpaletten und die Wochen ein, und der Rechner zeigt Ihre Lagerkosten in UK zum veröffentlichten Startpreis von LondraDepo: 4,50 £ zzgl. MwSt. pro Palette und Woche. 10 Paletten über 4 Wochen kosten zum Beispiel ab 180 £ zzgl. MwSt. (216 £ inklusive 20 % MwSt.).",
     facts: [
@@ -145,6 +145,7 @@ export const deTools: EnPage[] = [
       },
     ],
     faqs: [
+      { q: "Wie lautet die Formel für Lagerkosten?", a: "Für die reine Palettenlagerung gilt: Anzahl Paletten × Anzahl Wochen × 4,50 £ zzgl. MwSt. 10 Paletten für 4 Wochen kosten also 180 £ netto. Wareneingang, Handling und Zustellung kommen je nach Produkt und Volumen hinzu." },
       { q: "Was kostet die Lagerung einer Palette in UK?", a: "Bei LondraDepo beginnt die Lagerung einer Standardpalette ab 4,50 £ zzgl. MwSt. pro Palette und Woche. 10 Paletten über 4 Wochen kosten zum Beispiel ab 180 £ zzgl. MwSt., also 216 £ inklusive MwSt." },
       { q: "Ist das Ergebnis des Rechners ein Endpreis?", a: "Nein. Es ist eine Schätzung des Startpreises für Standardpaletten. Palettengröße, Produktart, Lagerdauer und Aufwand können die Summe verändern, und weitere Leistungen werden separat kalkuliert." },
       { q: "Enthält die Schätzung Handling und Zustellung?", a: "Nein. Wareneingang, Entladung, Kommissionierung, Amazon Prep und Zustellung kalkulieren wir separat, sobald wir Ihre Produkte und Mengen kennen." },

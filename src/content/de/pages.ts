@@ -291,11 +291,11 @@ export const dePages: EnPage[] = [
     kind: "service",
     serviceType: "Amazon FBA Prep",
     modified: MODIFIED,
-    title: "Amazon FBA Prep in Großbritannien (Essex)",
-    description: "Amazon FBA Prep in UK: Wareneingang, FNSKU-Etiketten, Verpackung nach Amazon-Vorgaben und geplante Lieferungen an Amazon-Logistikzentren in UK aus Essex.",
+    title: "Amazon Prep Center UK: FBA Prep aus Essex",
+    description: "Amazon Prep Center in UK: Wareneingang, FNSKU-Etiketten, Verpackung nach Amazon-Vorgaben und geplante Lieferungen an Amazon-Logistikzentren aus Essex.",
     label: "Amazon FBA Prep UK",
     eyebrow: "Für Amazon-Verkäufer in Großbritannien",
-    h1: "Amazon FBA Prep in Großbritannien",
+    h1: "Amazon Prep Center in Großbritannien: FBA Prep aus Essex",
     lead:
       "Bevor Ware in ein Amazon-Logistikzentrum geht, muss sie nach den Vorgaben von Amazon vorbereitet werden: mit FNSKU-Etiketten versehen, passend verpackt und im Rahmen eines Versandplans geliefert. LondraDepo nimmt Ihren Bestand in Essex an, ca. 16 Meilen vom Amazon-Standort LCY2 entfernt, bereitet ihn für FBA vor und liefert ihn in Teilmengen an die Amazon-Logistikzentren in Großbritannien. Der restliche Bestand bleibt bei uns. LondraDepo ist kein offizieller Amazon-Partner.",
     facts: [
@@ -399,8 +399,8 @@ export const dePages: EnPage[] = [
     kind: "service",
     serviceType: "Importlogistik",
     modified: MODIFIED,
-    title: "Import nach Großbritannien: Transport und Zoll",
-    description: "Import nach Großbritannien aus einer Hand: Transport aus der EU, britische Zollabfertigung, Entladung, Lagerung, Fulfillment und Distribution aus Essex.",
+    title: "Import nach Großbritannien: Transporte nach England",
+    description: "Transporte nach England und Import nach Großbritannien aus einer Hand: Spedition aus der EU, britische Zollabfertigung, Entladung, Lagerung und Distribution.",
     label: "Import nach Großbritannien",
     eyebrow: "Nach dem Brexit: Waren aus der EU nach UK",
     h1: "Import nach Großbritannien: vom Lieferanten in der EU zum Kunden in UK",
@@ -434,6 +434,7 @@ export const dePages: EnPage[] = [
       },
     ],
     faqs: [
+      { q: "Organisieren Sie Transporte von Deutschland nach England?", a: "Ja. Arca Trade Group, der Betreiber von LondraDepo, organisiert Transporte per Lkw, See, Luft und Bahn aus Deutschland und der EU nach England sowie die britische Zollanmeldung. Der Transport wird separat kalkuliert; Sie können auch Ihren eigenen Spediteur einsetzen." },
       { q: "Ist nach dem Brexit eine Zollabfertigung von Deutschland nach UK nötig?", a: "Ja. Waren aus der EU benötigen bei der Einfuhr nach Großbritannien eine Zollanmeldung. Diese kann das Zollteam von Arca Trade Group oder Ihr eigener Zollagent abgeben." },
       { q: "Brauche ich eine GB-EORI-Nummer?", a: "Das Unternehmen, das als Importeur nach Großbritannien auftritt, benötigt in der Regel eine GB-EORI-Nummer. Sie wird vor der ersten Lieferung bei der britischen Behörde HMRC beantragt." },
       { q: "Wer zahlt Zoll und Einfuhrumsatzsteuer?", a: "Zoll und britische Einfuhrumsatzsteuer trägt der Importeur, in der Regel Sie. LondraDepo und Arca Trade Group werden nicht automatisch Importeur der Ware; Transportkosten kalkulieren wir separat." },

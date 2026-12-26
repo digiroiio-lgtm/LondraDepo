@@ -776,7 +776,7 @@ export const TR_PAGES: Record<string, TrPage> = {
     path: "/felixstowe-liman-depo",
     kind: "service",
     serviceType: "Port warehousing for Felixstowe",
-    title: "Felixstowe Limanı İçin Essex Depo | LondraDepo",
+    title: "Felixstowe Limanı: Konteyner Boşaltma ve Essex Depo | LondraDepo",
     description:
       "Felixstowe'a gelen konteynerler için Essex depo: yaklaşık 62 mil taşıma, boşaltma, haftalık £4,50 + KDV'den palet depolama, fulfillment ve Londra dağıtımı.",
     crumb: "Felixstowe Liman Depo",
@@ -908,9 +908,9 @@ export const TR_PAGES: Record<string, TrPage> = {
   "/blog/ingiltere-ithalat-maliyetleri": {
     path: "/blog/ingiltere-ithalat-maliyetleri",
     kind: "article",
-    title: "İngiltere İthalat Maliyetleri 2026: Vergi, KDV, Örnek Hesap",
+    title: "İngiltere Gümrük Vergisi ve İthalat Maliyetleri 2026",
     description:
-      "İngiltere'ye ithalat maliyeti: nakliye, gümrükleme, gümrük vergisi, %20 ithalat KDV'si, taşıma, boşaltma, depolama ve fulfillment; örnek hesapla.",
+      "İngiltere gümrük vergisi ve ithalat maliyeti: tarife koduna göre vergi, %20 ithalat KDV'si, nakliye, gümrükleme, boşaltma, depolama ve fulfillment; örnek hesapla.",
     crumb: "İngiltere İthalat Maliyetleri",
     eyebrow: "İthalat",
     h1: "İngiltere'ye İthalatın Maliyeti Nedir?",
@@ -1434,6 +1434,7 @@ export const TR_PAGES: Record<string, TrPage> = {
     faqs: [
       { q: "Bir sevkiyatın CBM'si nasıl hesaplanır?", a: "Her kolinin metre cinsinden uzunluğu, genişliği ve yüksekliği çarpılır, sonuç koli sayısıyla çarpılır. 60 × 40 × 40 cm'lik koli 0,6 × 0,4 × 0,4 = 0,096 m³'tür; 100 koli 9,6 m³ eder. LondraDepo hesaplayıcısı bunu yapar ve palet sayısını da tahmin eder." },
       { q: "20ft ve 40ft konteynere kaç CBM sığar?", a: "20ft konteynerin tipik iç hacmi yaklaşık 33 m³, 40ft'in yaklaşık 67 m³, 40ft high-cube'un yaklaşık 76 m³'tür. Koliler her boşluğu dolduramadığı için pratikte yüklenebilen hacim daha azdır." },
+      { q: "40 HC konteyner kaç CBM?", a: "40ft high-cube (40 HC) konteynerin tipik iç hacmi yaklaşık 76 m³'tür; standart 40ft yaklaşık 67 m³, 20ft yaklaşık 33 m³ alır. Pratikte istifleme boşlukları nedeniyle bunun bir kısmı kullanılır; hafif ve hacimli kolilerde 40 HC daha avantajlıdır." },
       { q: "Bir UK paletine kaç koli sığar?", a: "Koli ölçüsüne ve yükseklik sınırına bağlıdır. UK paleti 1200 × 1000 mm'dir; hesaplayıcı palet dahil 1,8 m yükseklikte taban üstündeki alanın yaklaşık %85'inin kullanılabildiğini varsayar. Koli ölçünüzü girerek tahmini görebilirsiniz." },
       { q: "UK paleti ile Euro palet arasındaki fark nedir?", a: "UK standart paleti 1200 × 1000 mm, Euro palet 1200 × 800 mm'dir. Amazon Freight'in UK rehberine göre Amazon UK depolarının çoğu ikisini de kabul eder; LondraDepo da Essex'te her iki paleti teslim alır ve depolar." },
       { q: "Hesaplayıcının sonucu teklif mi?", a: "Hayır, planlama tahminidir. LondraDepo ambalaj listenizi gördükten sonra mal kabulü, paletlemeyi, palet başına haftalık £4,50 + KDV'den depolamayı ve teslimatı fiyatlandırır." },

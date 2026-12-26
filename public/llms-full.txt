@@ -1460,7 +1460,7 @@ A: Evet. LondraDepo'yu işleten Arca Trade Group her iki limandan gümrükleme v
 Q: Konteyner London Gateway veya Tilbury'ye geldikten sonra ne olur?
 A: İthalat beyannamesi verilip konteyner tahliye edildikten sonra taşıyıcı onu yaklaşık 13–16 mil uzaklıktaki Rayleigh deposuna getirir. Boşaltır, ambalaj listesiyle sayar, görünür hasarı fotoğraflar ve stoğu Mintsoft WMS'e kaydederiz.
 
-## Felixstowe Limanı İçin Essex Depo
+## Felixstowe Limanı: Konteyner Boşaltma ve Essex Depo
 URL: https://www.londradepo.com/felixstowe-liman-depo
 English version: https://www.londradepo.com/en/felixstowe-port-warehousing
 Summary: Felixstowe'a gelen konteynerler için Essex depo: yaklaşık 62 mil taşıma, boşaltma, haftalık £4,50 + KDV'den palet depolama, fulfillment ve Londra dağıtımı.
@@ -1608,9 +1608,9 @@ A: Evet. Türkiye–UK Serbest Ticaret Anlaşması birçok ürün grubunda gümr
 Q: Amazon FBA mı yoksa FBM mi kullanmalıyım?
 A: LondraDepo, Amazon FBM (Fulfilled by Merchant) modelini destekler: ürünleri bizim depomuzda saklayıp Amazon siparişlerini Essex'ten karşılarsınız. FBA hazırlığı için /amazon-prep-uk sayfamıza bakabilirsiniz.
 
-## Türkiye'den İngiltere'ye Lojistik ve Ürün Gönderimi
+## İngiltere Lojistik: Türkiye'den Ürün Gönderimi
 URL: https://www.londradepo.com/turkiye-ingiltere-lojistik
-Summary: Türkiye'den İngiltere'ye lojistik ve ürün gönderimi: UK gümrük desteği, depolama ve sipariş karşılama. İhracat yapan işletmeler için rehber.
+Summary: İngiltere lojistik rehberi: Türkiye'den İngiltere'ye ürün gönderimi, UK gümrük desteği, Essex'te depolama ve sipariş karşılama. İhracatçılar için.
 Short answer: Türkiye'den UK'e ürün sevkiyatı, gümrükleme ve depolama sürecini anlayın. Nakliye ve gümrükleme Arca Trade Group, depolama ve sipariş karşılama LondraDepo tarafından tek grup içinde yönetilir.
 Q: Türkiye'den İngiltere'ye ürün nasıl gönderilir?
 A: Türkiye'den UK'e ürünler deniz, kara, hava veya demiryoluyla gönderilir. Uluslararası nakliye (deniz, hava, kara ve demiryolu) ve gümrükleme, LondraDepo'yu işleten çatı şirketimiz Arca Trade Group tarafından sağlanır; depolama ile birlikte tek teklifte planlanabilir. Dilerseniz kendi nakliyecinizle de çalışabilirsiniz. Ürünleriniz UK'ye ulaştığında depoya alınma, stok yönetimi ve sipariş karşılama süreçlerini LondraDepo yönetir.
@@ -1623,13 +1623,17 @@ A: UK ithalatı için genellikle: ticari fatura (commercial invoice), konşiment
 Q: Türkiye'den İngiltere'ye taşıma şekli nasıl seçilir?
 A: Taşıma şekli hacminize, süre ihtiyacınıza ve bütçenize göre seçilir: deniz, kara veya intermodal. Arca Trade Group Türkiye–İngiltere hattında nakliye ve gümrüklemeyi birlikte planlayıp ürünleri Essex depomuza teslim eder.
 
-## İngiltere'de Nasıl Satış Yapılır? 2026 Rehberi
+## İngiltere'de Satış ve Müşteri Bulma: 2026 Rehberi
 URL: https://www.londradepo.com/turkiyeden-ingiltereye-satis
 English version: https://www.londradepo.com/en/uk-market-entry
 Summary: Türkiye'den İngiltere'ye satış rehberi 2026: ürün gönderimi, gümrük, depolama, Amazon ve Shopify satışı, pick & pack ve UK lojistik. Adım adım.
 Short answer: Satış modeli seçiminden gümrüğe, depolamadan sipariş karşılamaya — Türkiye'den UK pazarına girmenin tüm adımlarını bu rehberde bulabilirsiniz.
 Q: Türkiye'den İngiltere'de satış yapmak için UK şirketi gerekir mi?
 A: Her zaman gerekmez. Birçok yurt dışı firma mevcut şirketi ve GB EORI numarasıyla İngiltere'ye ithalat yapıp UK deposundan satış yapar. Doğru yapı satış modelinize bağlıdır; vergi danışmanlığı almanızı öneririz.
+Q: İngiltere'de müşteri nasıl bulunur?
+A: Satış modeline göre değişir. Tüketiciye satışta Amazon UK ve Shopify mağazası en hızlı kanallardır; toptan ve B2B satışta İngiliz distribütörler, perakende alıcıları ve sektör fuarları öne çıkar. Hangi kanalı seçerseniz seçin, stoğun İngiltere'de olması hızlı teslimat ve güven sağlar.
+Q: Amazon İngiltere'de nasıl satış yapılır?
+A: Amazon UK satıcı hesabı açılır, ürünler listelenir ve stok FBA ile Amazon depolarına ya da FBM ile kendi deponuzdan gönderilir. LondraDepo resmi Amazon partneri değildir; Essex deposunda FBA hazırlığı yapıp ürünleri Amazon depolarına gönderebilir veya FBM siparişlerini doğrudan karşılayabiliriz.
 Q: İngiltere'de satışa başlamak için ilk adım nedir?
 A: İlk adım satış modelini seçmektir: Shopify, Amazon veya toptan. Ardından ürünlerinizin GTİP kodlarını belirleyin, GB EORI alın ve ürünleri teslim alacak, depolayacak ve siparişleri gönderecek bir UK deposuyla çalışın.
 Q: Ürünlerimi İngiltere'de nerede depolarım?
@@ -1885,6 +1889,8 @@ Q: Bir sevkiyatın CBM'si nasıl hesaplanır?
 A: Her kolinin metre cinsinden uzunluğu, genişliği ve yüksekliği çarpılır, sonuç koli sayısıyla çarpılır. 60 × 40 × 40 cm'lik koli 0,6 × 0,4 × 0,4 = 0,096 m³'tür; 100 koli 9,6 m³ eder. LondraDepo hesaplayıcısı bunu yapar ve palet sayısını da tahmin eder.
 Q: 20ft ve 40ft konteynere kaç CBM sığar?
 A: 20ft konteynerin tipik iç hacmi yaklaşık 33 m³, 40ft'in yaklaşık 67 m³, 40ft high-cube'un yaklaşık 76 m³'tür. Koliler her boşluğu dolduramadığı için pratikte yüklenebilen hacim daha azdır.
+Q: 40 HC konteyner kaç CBM?
+A: 40ft high-cube (40 HC) konteynerin tipik iç hacmi yaklaşık 76 m³'tür; standart 40ft yaklaşık 67 m³, 20ft yaklaşık 33 m³ alır. Pratikte istifleme boşlukları nedeniyle bunun bir kısmı kullanılır; hafif ve hacimli kolilerde 40 HC daha avantajlıdır.
 Q: Bir UK paletine kaç koli sığar?
 A: Koli ölçüsüne ve yükseklik sınırına bağlıdır. UK paleti 1200 × 1000 mm'dir; hesaplayıcı palet dahil 1,8 m yükseklikte taban üstündeki alanın yaklaşık %85'inin kullanılabildiğini varsayar. Koli ölçünüzü girerek tahmini görebilirsiniz.
 Q: UK paleti ile Euro palet arasındaki fark nedir?
@@ -2090,10 +2096,10 @@ A: Mümkünse evet. Ziyaret veya görüntülü tur raf düzenini, temizliği ve 
 Q: 3PL ile hangi sözleşme şartlarını kontrol etmeliyim?
 A: Sözleşme süresini, fesih bildirim süresini ve ayrılırken stoğun nasıl teslim edileceğini, ayrıca aylık minimum ücret olup olmadığını ve ürünleriniz için hangi sigortanın geçerli olduğunu kontrol edin.
 
-## İngiltere İthalat Maliyetleri 2026: Vergi, KDV, Örnek Hesap
+## İngiltere Gümrük Vergisi ve İthalat Maliyetleri 2026
 URL: https://www.londradepo.com/blog/ingiltere-ithalat-maliyetleri
 English version: https://www.londradepo.com/en/blog/uk-import-costs
-Summary: İngiltere'ye ithalat maliyeti: nakliye, gümrükleme, gümrük vergisi, %20 ithalat KDV'si, taşıma, boşaltma, depolama ve fulfillment; örnek hesapla.
+Summary: İngiltere gümrük vergisi ve ithalat maliyeti: tarife koduna göre vergi, %20 ithalat KDV'si, nakliye, gümrükleme, boşaltma, depolama ve fulfillment; örnek hesapla.
 Short answer: İngiltere'ye ithalatta iki tür maliyet vardır: devlet kalemleri (tarife koduna ve menşeye göre gümrük vergisi, genellikle vergi ve taşıma dahil değer üzerinden %20 ithalat KDV'si) ve lojistik kalemleri (nakliye, gümrükleme, taşıma, boşaltma, depolama, fulfillment). KDV kayıtlı ithalatçılar ertelenmiş KDV muhasebesiyle KDV'yi sınırda ödemeden beyan edebilir. Bir UK ithalatının maliyet kalemleri Kalem Neye göre belirlenir Kim tahsil eder Nakliye Taşıma şekli (deniz, kara, demiryolu, hava), hacim ve rota Nakliye firması Gümrükleme Beyanname ve kalem sayısı Gümrük müşaviri veya nakliye firması Gümrük vergisi Tarife kodu, gümrük kıymeti ve menşe; tercihli menşe ile %0'a inebilir HMRC İthalat KDV'si Genellikle vergi ve UK'ye taşıma dahil değerin %20'si; bazı ürünlerde %5 veya %0 HMRC (veya ertelenmiş KDV muhasebesi) Limandan depoya taşıma Limana mesafe ve konteyner tipi Taşıyıcı veya nakliye firması Boşaltma ve mal kabul Konteyner tipi, paletli veya dökme, SKU sayısı Depo Depolama Palet veya koli sayısı ve süre Depo (LondraDepo: palet başına haftalık £4,50 + KDV'den) Fulfillment ve teslimat Sipariş, sipariş başına ürün, koli veya palet teslimatı Depo ve kargo firmaları Örnek hesap: ithalat KDV'si nasıl hesaplanır? Hesabın sırasını göstermek için varsayımsal bir sevkiyat. Gerçek vergi oranınız ürününüzün tarife koduna ve menşeine bağlıdır.
 Q: İngiltere'de ithalat KDV'si ne kadar?
 A: İthalat KDV'si genellikle ürün değeri, gümrük vergisi ve UK'ye taşıma maliyeti dahil tutar üzerinden %20 standart oranla alınır. Bazı ürünlerde oran %5 veya %0'dır.

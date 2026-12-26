@@ -3633,10 +3633,10 @@ A: Ja. Rücksendungen von Kunden in Großbritannien gehen an unser Lager in Esse
 Q: Brauche ich für das Fulfillment eine eigene Firma in UK?
 A: Nicht unbedingt. Viele ausländische Händler lagern Ware in einem britischen Lager und verkaufen mit ihrem bestehenden Unternehmen und einer GB-EORI-Nummer. Lassen Sie die passende Struktur steuerlich prüfen.
 
-## Amazon FBA Prep in Großbritannien (Essex)
+## Amazon Prep Center UK: FBA Prep aus Essex
 URL: https://www.londradepo.com/de/amazon-fba-prep-uk
 English version: https://www.londradepo.com/en/amazon-prep-uk
-Summary: Amazon FBA Prep in UK: Wareneingang, FNSKU-Etiketten, Verpackung nach Amazon-Vorgaben und geplante Lieferungen an Amazon-Logistikzentren in UK aus Essex.
+Summary: Amazon Prep Center in UK: Wareneingang, FNSKU-Etiketten, Verpackung nach Amazon-Vorgaben und geplante Lieferungen an Amazon-Logistikzentren aus Essex.
 Short answer: Bevor Ware in ein Amazon-Logistikzentrum geht, muss sie nach den Vorgaben von Amazon vorbereitet werden: mit FNSKU-Etiketten versehen, passend verpackt und im Rahmen eines Versandplans geliefert. LondraDepo nimmt Ihren Bestand in Essex an, ca. 16 Meilen vom Amazon-Standort LCY2 entfernt, bereitet ihn für FBA vor und liefert ihn in Teilmengen an die Amazon-Logistikzentren in Großbritannien. Der restliche Bestand bleibt bei uns. LondraDepo ist kein offizieller Amazon-Partner.
 Q: Was versteht man unter Amazon FBA Prep?
 A: FBA Prep ist die Vorbereitung der Ware für die Lieferung an Amazon-Logistikzentren: FNSKU-Etiketten, Verpackung nach Amazon-Vorgaben und das Vorbereiten der Kartons für den Versandplan.
@@ -3665,11 +3665,13 @@ A: Es gibt keine feste Mindestmenge. Sie bezahlen den tatsächlich belegten Plat
 Q: Wie erhalte ich ein Angebot für meine Lagerlogistik?
 A: Senden Sie uns über das Formular Produktbeschreibung, Volumen und Vertriebskanäle. Das Team erstellt das Angebot auf Englisch und schickt es per E-Mail, manchmal nach einigen Rückfragen.
 
-## Import nach Großbritannien: Transport und Zoll
+## Import nach Großbritannien: Transporte nach England
 URL: https://www.londradepo.com/de/import-nach-grossbritannien
 English version: https://www.londradepo.com/en/uk-import-logistics
-Summary: Import nach Großbritannien aus einer Hand: Transport aus der EU, britische Zollabfertigung, Entladung, Lagerung, Fulfillment und Distribution aus Essex.
+Summary: Transporte nach England und Import nach Großbritannien aus einer Hand: Spedition aus der EU, britische Zollabfertigung, Entladung, Lagerung und Distribution.
 Short answer: Seit dem Austritt Großbritanniens aus der EU benötigen Waren aus Deutschland bei der Einfuhr nach UK eine Zollanmeldung. Arca Trade Group organisiert den Transport per Lkw, See, Luft oder Bahn und übernimmt die britische Zollanmeldung; LondraDepo, die Lagermarke der Gruppe, entlädt die Ware in Rayleigh in Essex, lagert sie, wickelt Aufträge ab und liefert in ganz Großbritannien aus. Sie können auch Ihren eigenen Spediteur einsetzen und bei uns nur das Lager nutzen.
+Q: Organisieren Sie Transporte von Deutschland nach England?
+A: Ja. Arca Trade Group, der Betreiber von LondraDepo, organisiert Transporte per Lkw, See, Luft und Bahn aus Deutschland und der EU nach England sowie die britische Zollanmeldung. Der Transport wird separat kalkuliert; Sie können auch Ihren eigenen Spediteur einsetzen.
 Q: Ist nach dem Brexit eine Zollabfertigung von Deutschland nach UK nötig?
 A: Ja. Waren aus der EU benötigen bei der Einfuhr nach Großbritannien eine Zollanmeldung. Diese kann das Zollteam von Arca Trade Group oder Ihr eigener Zollagent abgeben.
 Q: Brauche ich eine GB-EORI-Nummer?
@@ -3906,11 +3908,13 @@ A: Ja. Wir nehmen in Rayleigh Ware von jedem Lieferanten und aus jedem Land an. 
 Q: Wie werden Kartonlagerung und Handling berechnet?
 A: Die Lagerung einer Standardpalette beginnt bei 4,50 £ zzgl. MwSt. pro Woche. Kartonlagerung, Wareneingang, Containerentladung und Handling kalkulieren wir nach Ihren Produkten und Mengen.
 
-## Zollabfertigung für Importe nach Großbritannien
+## Zollagentur England: Zollabfertigung für UK-Importe
 URL: https://www.londradepo.com/de/zollabfertigung-uk
 English version: https://www.londradepo.com/en/uk-customs-clearance
-Summary: Zollabfertigung für Importe nach UK durch das Zollteam von Arca Trade Group: Beratung zu Warennummern, Ankunftskoordination und Übergabe ans Lager in Essex.
+Summary: Zollagentur für England und ganz UK: Zollabfertigung von Importen durch das Zollteam von Arca Trade Group, Warennummern, Ankunft und Übergabe ans Lager in Essex.
 Short answer: Die Zollabfertigung von Waren, die nach Großbritannien importiert werden, übernimmt das Zollteam von Arca Trade Group, dem Betreiber von LondraDepo und Mitglied der BIFA. Das Team gibt Zollanmeldungen im Namen der Kunden ab und berät zu Zollverfahren, Warennummern und Präferenzen. Nach der Abfertigung wird die Ware an unser Lager in Essex geliefert, gezählt und in den Bestand eingebucht.
+Q: Arbeiten Sie als Zollagentur in England?
+A: Ja, für Importe nach Großbritannien. Das Zollteam von Arca Trade Group, dem Betreiber von LondraDepo, gibt die britischen Zollanmeldungen für Kunden ab, und die abgefertigte Ware kann direkt in unser Lager in Essex gehen. Sie können auch Ihre eigene Zollagentur nutzen.
 Q: Wer gibt die britische Zollanmeldung ab?
 A: Die Anmeldungen im Namen der Kunden gibt das Zollteam von Arca Trade Group ab, dem Betreiber von LondraDepo. Sie können auch mit Ihrem eigenen Zollagenten arbeiten und die verzollte Ware einfach an unser Lager liefern lassen.
 Q: Fertigen Sie Ware ab, die aus Deutschland oder anderen Ländern kommt?
@@ -4216,11 +4220,13 @@ A: Die UK-Standardpalette misst 1200 × 1000 mm, die Europalette 1200 × 800 mm.
 Q: Ist das Ergebnis des Rechners ein Angebot?
 A: Nein. Es ist eine Planungsschätzung. LondraDepo kalkuliert Wareneingang, Palettierung, Lagerung ab 4,50 £ zzgl. MwSt. pro Palette und Woche sowie Zustellung, sobald wir Ihre Packliste kennen.
 
-## Palettenlager-Kostenrechner für UK
+## Lagerkosten berechnen: Palettenlager-Rechner UK
 URL: https://www.londradepo.com/de/lagerkosten-rechner
 English version: https://www.londradepo.com/en/uk-storage-cost-calculator
 Summary: Lagerkosten für Paletten in UK in Sekunden berechnen: Paletten × Wochen zu 4,50 £ zzgl. MwSt. pro Palette und Woche, danach ein vollständiges Angebot anfordern.
 Short answer: Geben Sie die Zahl der Standardpaletten und die Wochen ein, und der Rechner zeigt Ihre Lagerkosten in UK zum veröffentlichten Startpreis von LondraDepo: 4,50 £ zzgl. MwSt. pro Palette und Woche. 10 Paletten über 4 Wochen kosten zum Beispiel ab 180 £ zzgl. MwSt. (216 £ inklusive 20 % MwSt.). Ändern Sie Paletten und Wochen. Die Schätzung aktualisiert sich sofort; es wird nichts gesendet, bis Sie ein Angebot anfordern.
+Q: Wie lautet die Formel für Lagerkosten?
+A: Für die reine Palettenlagerung gilt: Anzahl Paletten × Anzahl Wochen × 4,50 £ zzgl. MwSt. 10 Paletten für 4 Wochen kosten also 180 £ netto. Wareneingang, Handling und Zustellung kommen je nach Produkt und Volumen hinzu.
 Q: Was kostet die Lagerung einer Palette in UK?
 A: Bei LondraDepo beginnt die Lagerung einer Standardpalette ab 4,50 £ zzgl. MwSt. pro Palette und Woche. 10 Paletten über 4 Wochen kosten zum Beispiel ab 180 £ zzgl. MwSt., also 216 £ inklusive MwSt.
 Q: Ist das Ergebnis des Rechners ein Endpreis?

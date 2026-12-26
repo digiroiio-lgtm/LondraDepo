@@ -15,7 +15,7 @@ const WHATSAPP = "https://wa.me/447554195190?text=Merhaba%2C%20Türkiye%27den%20
 const TEL = "tel:+447554195190";
 
 export const metadata: Metadata = {
-  title: "İngiltere'de Nasıl Satış Yapılır? 2026 Rehberi | LondraDepo",
+  title: "İngiltere'de Satış ve Müşteri Bulma: 2026 Rehberi | LondraDepo",
   description:
     "Türkiye'den İngiltere'ye satış rehberi 2026: ürün gönderimi, gümrük, depolama, Amazon ve Shopify satışı, pick & pack ve UK lojistik. Adım adım.",
   keywords: [
@@ -74,7 +74,9 @@ const jsonLd = {
 
 const faqs = [
   { q: "Türkiye'den İngiltere'de satış yapmak için UK şirketi gerekir mi?", a: "Her zaman gerekmez. Birçok yurt dışı firma mevcut şirketi ve GB EORI numarasıyla İngiltere'ye ithalat yapıp UK deposundan satış yapar. Doğru yapı satış modelinize bağlıdır; vergi danışmanlığı almanızı öneririz." },
-  { q: "İngiltere'de satışa başlamak için ilk adım nedir?", a: "İlk adım satış modelini seçmektir: Shopify, Amazon veya toptan. Ardından ürünlerinizin GTİP kodlarını belirleyin, GB EORI alın ve ürünleri teslim alacak, depolayacak ve siparişleri gönderecek bir UK deposuyla çalışın." },
+  { q: "İngiltere'de müşteri nasıl bulunur?", a: "Satış modeline göre değişir. Tüketiciye satışta Amazon UK ve Shopify mağazası en hızlı kanallardır; toptan ve B2B satışta İngiliz distribütörler, perakende alıcıları ve sektör fuarları öne çıkar. Hangi kanalı seçerseniz seçin, stoğun İngiltere'de olması hızlı teslimat ve güven sağlar." },
+      { q: "Amazon İngiltere'de nasıl satış yapılır?", a: "Amazon UK satıcı hesabı açılır, ürünler listelenir ve stok FBA ile Amazon depolarına ya da FBM ile kendi deponuzdan gönderilir. LondraDepo resmi Amazon partneri değildir; Essex deposunda FBA hazırlığı yapıp ürünleri Amazon depolarına gönderebilir veya FBM siparişlerini doğrudan karşılayabiliriz." },
+      { q: "İngiltere'de satışa başlamak için ilk adım nedir?", a: "İlk adım satış modelini seçmektir: Shopify, Amazon veya toptan. Ardından ürünlerinizin GTİP kodlarını belirleyin, GB EORI alın ve ürünleri teslim alacak, depolayacak ve siparişleri gönderecek bir UK deposuyla çalışın." },
   { q: "Ürünlerimi İngiltere'de nerede depolarım?", a: "Ürünlerinizi Rayleigh, Essex'teki LondraDepo deposunda tutabilirsiniz. Palet depolama haftalık palet başına £4,50 + KDV'den başlar; mal kabul, pick & pack ve teslimat ayrıca fiyatlandırılır." },
   { q: "Shopify ve Amazon siparişlerini aynı stoktan karşılayabilir miyim?", a: "Evet. LondraDepo'daki aynı UK stoğu Shopify siparişlerine, Amazon FBA hazırlığına veya FBM siparişlerine ve toptan palet siparişlerine hizmet verebilir; her kanal için ayrı depo gerekmez." },
   { q: "Az ürünle İngiltere pazarını test edebilir miyim?", a: "Evet. Sabit bir minimum yok; 1 deneme paletiyle başlayabilirsiniz. Operasyon örneklerimizdeki Ankara merkezli tortilla üreticisi bu şekilde başladı ve bugün aylık 6 × 40HC konteyner gönderiyor." },

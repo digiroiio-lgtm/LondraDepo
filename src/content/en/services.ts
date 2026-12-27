@@ -197,7 +197,7 @@ export const servicePages: EnPage[] = [
     tr: "/siparis-toplama-paketleme",
     kind: "service",
     serviceType: "Pick and pack",
-    title: "Pick and Pack Fulfilment Centre UK: Per Order",
+    title: "Pick and Pack Services UK: Priced per Order",
     description:
       "Pick and pack services from our Essex 3PL warehouse: picking, packing, shipping labels, order checks, returns and Mintsoft stock sync, priced per order.",
     label: "Pick and Pack",
@@ -874,9 +874,9 @@ export const servicePages: EnPage[] = [
     modified: "2026-11-28",
     kind: "service",
     serviceType: "Amazon fulfilment",
-    title: "Amazon Fulfilment UK: FBA or FBM from Essex",
+    title: "Amazon Fulfilment Services UK: FBA & FBM from Essex",
     description:
-      "Amazon fulfilment in the UK: FBA prep, FBM order fulfilment, storage from £4.50 + VAT per pallet a week, Mintsoft WMS and customs via Arca. No fixed minimum.",
+      "Amazon fulfilment services in the UK: FBA prep, FBM order fulfilment, storage from £4.50 + VAT per pallet a week, Mintsoft WMS and customs via Arca. No minimum.",
     label: "Amazon Fulfilment UK",
     h1: "Amazon Fulfilment in the UK: FBA Prep or FBM?",
     lead:
@@ -908,6 +908,7 @@ export const servicePages: EnPage[] = [
     ],
     faqs: [
       { q: "Is LondraDepo an official Amazon partner?", a: "No. LondraDepo is not an official Amazon partner. We provide stock storage and fulfilment support to businesses selling on Amazon." },
+      { q: "What do your Amazon fulfilment services include?", a: "Our Amazon fulfilment services cover receiving and storing your stock in Essex, FBA prep and planned deliveries into Amazon UK fulfilment centres, and FBM orders picked, packed and shipped straight to your customers. Stock is tracked in Mintsoft WMS. LondraDepo is an independent warehouse, not an official Amazon partner." },
       { q: "Do you also offer Amazon FBA prep?", a: "Yes. Our Amazon FBA prep service is described in detail on our Amazon Prep UK page." },
       { q: "What is the difference between Amazon FBA and FBM?", a: "With FBA, Amazon stores your stock and ships orders, so goods must be prepared to Amazon's rules first. With FBM, you or your warehouse ship each order. LondraDepo supports both: FBA prep in Essex and FBM fulfilment." },
       { q: "Can you send prepared stock into Amazon UK fulfilment centres?", a: "Yes. LondraDepo labels and packs your stock to Amazon's requirements in Essex and delivers it to the Amazon UK fulfilment centre assigned in your shipment plan." },

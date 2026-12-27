@@ -13,7 +13,7 @@ export const growthPages: EnPage[] = [
     serviceType: "Import logistics",
     title: "UK Import Logistics for Overseas Businesses",
     description:
-      "Import into the UK with one group: sea, air, road and rail freight plus customs clearance, then unloading, storage, fulfilment and UK distribution in Essex.",
+      "UK import and export logistics with one group: sea, air, road and rail freight plus customs clearance, then unloading, storage, fulfilment and distribution in Essex.",
     label: "UK Import Logistics",
     eyebrow: "For importers, manufacturers and distributors",
     h1: "UK Import Logistics: From Overseas Supplier to UK Customer",
@@ -70,6 +70,7 @@ export const growthPages: EnPage[] = [
     faqs: [
       { q: "Can an overseas company import goods into the UK without a UK office?", a: "Yes. Many overseas businesses import into the UK using a GB EORI number and a UK warehouse partner. The right importer of record set-up depends on your sales model, so take tax advice before the first shipment." },
       { q: "Can you arrange freight from Turkey, Europe or the Far East?", a: "Yes. Arca Trade Group, the company that operates LondraDepo, provides sea and air freight worldwide, road freight between the UK and Europe, and rail freight from the Far East and Europe to the UK." },
+      { q: "Do you handle export as well as import logistics?", a: "Our focus is goods coming into the UK. Arca Trade Group, which operates LondraDepo, arranges sea, air, road and rail freight and customs clearance, so we can quote the transport leg for import and export freight separately, while the Essex warehouse handles storage, fulfilment and distribution on the UK side." },
       { q: "Who completes the UK customs declaration?", a: "Arca Trade Group's customs clearance team completes declarations on behalf of customers. You can also use your own customs broker and deliver cleared goods to our warehouse." },
       { q: "Is LondraDepo the importer of record?", a: "No, not by default. Using our warehouse or our group's customs service does not make LondraDepo or Arca Trade Group the importer of record, and duty and import VAT remain the importer's responsibility." },
       { q: "Is your warehouse a bonded warehouse?", a: "No. LondraDepo is not an HMRC-authorised customs warehouse. Goods are stored after they have been cleared into free circulation." },

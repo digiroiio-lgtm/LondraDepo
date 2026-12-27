@@ -115,7 +115,7 @@ A: Stock is tracked in Mintsoft WMS. Stock levels are monitored in real time and
 Q: How are returns handled in UK ecommerce logistics?
 A: Returned items come back to the Essex warehouse, where they are checked and either put back into stock or set aside, as you instruct. Returns are quoted per item as part of your fulfilment proposal.
 
-## Pick and Pack Fulfilment Centre UK: Per Order
+## Pick and Pack Services UK: Priced per Order
 URL: https://www.londradepo.com/en/pick-and-pack
 Summary: Pick and pack services from our Essex 3PL warehouse: picking, packing, shipping labels, order checks, returns and Mintsoft stock sync, priced per order.
 Short answer: Pick and pack is the warehouse process of taking the right items off the shelf for an order (pick), packing them securely (pack) and preparing the parcel for dispatch. At LondraDepo, our Essex team picks, packs, labels and ships your online orders, with every movement updating stock in Mintsoft WMS.
@@ -310,12 +310,14 @@ A: Not necessarily. Many overseas sellers hold stock in a UK warehouse and sell 
 Q: What is the difference between ecommerce fulfilment and a 3PL?
 A: A 3PL (third-party logistics provider) is the company; ecommerce fulfilment is one of the services it offers. LondraDepo is a UK 3PL that also provides pallet storage, container unloading and B2B distribution alongside ecommerce fulfilment.
 
-## Amazon Fulfilment UK: FBA or FBM from Essex
+## Amazon Fulfilment Services UK: FBA & FBM from Essex
 URL: https://www.londradepo.com/en/amazon-fulfilment-uk
-Summary: Amazon fulfilment in the UK: FBA prep, FBM order fulfilment, storage from £4.50 + VAT per pallet a week, Mintsoft WMS and customs via Arca. No fixed minimum.
+Summary: Amazon fulfilment services in the UK: FBA prep, FBM order fulfilment, storage from £4.50 + VAT per pallet a week, Mintsoft WMS and customs via Arca. No minimum.
 Short answer: Amazon sellers in the UK use one of two models: Fulfilled by Amazon (FBA), where Amazon stores and ships your stock, or Fulfilled by Merchant (FBM), where you or your warehouse ship each order. LondraDepo supports businesses selling on Amazon in the UK with stock storage, order handling, pick and pack, labelling and UK delivery from Essex.
 Q: Is LondraDepo an official Amazon partner?
 A: No. LondraDepo is not an official Amazon partner. We provide stock storage and fulfilment support to businesses selling on Amazon.
+Q: What do your Amazon fulfilment services include?
+A: Our Amazon fulfilment services cover receiving and storing your stock in Essex, FBA prep and planned deliveries into Amazon UK fulfilment centres, and FBM orders picked, packed and shipped straight to your customers. Stock is tracked in Mintsoft WMS. LondraDepo is an independent warehouse, not an official Amazon partner.
 Q: Do you also offer Amazon FBA prep?
 A: Yes. Our Amazon FBA prep service is described in detail on our Amazon Prep UK page.
 Q: What is the difference between Amazon FBA and FBM?
@@ -344,12 +346,14 @@ A: Standard pallet storage starts from £4.50 + VAT per pallet per week, so 10 p
 
 ## UK Import Logistics for Overseas Businesses
 URL: https://www.londradepo.com/en/uk-import-logistics
-Summary: Import into the UK with one group: sea, air, road and rail freight plus customs clearance, then unloading, storage, fulfilment and UK distribution in Essex.
+Summary: UK import and export logistics with one group: sea, air, road and rail freight plus customs clearance, then unloading, storage, fulfilment and distribution in Essex.
 Short answer: International businesses can import into the UK through one group. Arca Trade Group arranges sea, air, road or rail freight and completes the UK customs declaration; LondraDepo, its warehousing brand, unloads the goods in Rayleigh, Essex, stores them, fulfils orders and distributes them across the UK. You can also bring your own freight forwarder and use only the warehouse.
 Q: Can an overseas company import goods into the UK without a UK office?
 A: Yes. Many overseas businesses import into the UK using a GB EORI number and a UK warehouse partner. The right importer of record set-up depends on your sales model, so take tax advice before the first shipment.
 Q: Can you arrange freight from Turkey, Europe or the Far East?
 A: Yes. Arca Trade Group, the company that operates LondraDepo, provides sea and air freight worldwide, road freight between the UK and Europe, and rail freight from the Far East and Europe to the UK.
+Q: Do you handle export as well as import logistics?
+A: Our focus is goods coming into the UK. Arca Trade Group, which operates LondraDepo, arranges sea, air, road and rail freight and customs clearance, so we can quote the transport leg for import and export freight separately, while the Essex warehouse handles storage, fulfilment and distribution on the UK side.
 Q: Who completes the UK customs declaration?
 A: Arca Trade Group's customs clearance team completes declarations on behalf of customers. You can also use your own customs broker and deliver cleared goods to our warehouse.
 Q: Is LondraDepo the importer of record?

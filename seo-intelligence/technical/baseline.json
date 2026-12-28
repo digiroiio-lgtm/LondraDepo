@@ -1,6 +1,6 @@
 {
- "date": "2026-12-25",
- "commit": "375b023",
+ "date": "2026-12-28",
+ "commit": "968c5dc",
  "urls": 334,
  "languages": [
   "tr",
@@ -11,7 +11,7 @@
   "it"
  ],
  "sitemap_tr_routes": 74,
- "faq_questions": 1664,
+ "faq_questions": 1676,
  "single_language_pages": [
   "/de/lager-fuer-deutsche-unternehmen",
   "/pl/magazyn-dla-polskich-firm",
@@ -21,11 +21,11 @@
   "/it/magazzino-per-aziende-italiane"
  ],
  "gsc_28d": {
-  "clicks": 80,
-  "impressions": 25161,
-  "avg_position": 38.4,
-  "prev_clicks": 16,
-  "prev_impressions": 14128
+  "clicks": 73,
+  "impressions": 25288,
+  "avg_position": 37.7,
+  "prev_clicks": 23,
+  "prev_impressions": 16399
  },
  "fr_urls": 20,
  "it_urls": 18

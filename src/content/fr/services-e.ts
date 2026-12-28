@@ -1,0 +1,467 @@
+import type { EnPage } from "../en/types";
+
+/** French service pages (wave 2, part E): Shopify fulfillment, UK distribution, UK market entry, call-off stock. Translated from the English pages; facts limited to what those pages state. */
+const MODIFIED = "2026-12-02";
+
+const NOT_PARTNER_SHOPIFY = "LondraDepo n'est pas un partenaire Shopify officiel.";
+
+export const frServicesE: EnPage[] = [
+  {
+    slug: "/fr/fulfillment-shopify-royaume-uni",
+    modified: MODIFIED,
+    kind: "service",
+    serviceType: "Fulfillment Shopify",
+    title: "Fulfillment Shopify Royaume-Uni à Essex",
+    description:
+      "Fulfillment Shopify Royaume-Uni : stockage à Rayleigh, Essex, préparation, expédition et retours. Palettes dès 4,50 £ HT par semaine, sans minimum fixe.",
+    label: "Fulfillment Shopify Royaume-Uni",
+    eyebrow: "Fulfillment · entrepôt en Essex",
+    h1: "Fulfillment Shopify au Royaume-Uni, depuis Essex",
+    lead:
+      "Le fulfillment Shopify au Royaume-Uni consiste à confier à un entrepôt britannique le stockage de vos produits et l'expédition de vos commandes Shopify vers vos clients du Royaume-Uni. LondraDepo, exploité par Arca Trade Group, assure ce service depuis Rayleigh, Essex, près de Londres : réception et stockage, préparation et expédition des commandes, gestion des retours. Le stockage commence à 4,50 £ HT par palette et par semaine, sans minimum fixe. " +
+      NOT_PARTNER_SHOPIFY,
+    facts: [
+      "Entrepôt : Unit 19 Arterial Park, Rayleigh, Essex SS6 7FY",
+      "Stock géré dans Mintsoft WMS",
+      "Préparation, emballage, expédition et retours assurés par notre équipe",
+      "Stockage dès 4,50 £ HT par palette et par semaine",
+      "Les mêmes stocks peuvent servir Amazon, Amazon FBM et les commandes grossistes",
+      "Périmètre de l'intégration Shopify confirmé avant devis",
+    ],
+    sections: [
+      {
+        type: "cards",
+        h2: "Que comprend le fulfillment Shopify au Royaume-Uni ?",
+        items: [
+          { title: "Réception et stockage", text: "Les palettes ou cartons sont réceptionnés, comparés à votre liste de colisage, enregistrés dans Mintsoft WMS, puis stockés à Essex." },
+          { title: "Préparation et emballage", text: "Chaque commande Shopify est prélevée dans le stock et emballée dans un conditionnement adapté au produit." },
+          { title: "Expédition au Royaume-Uni", text: "Les colis sont confiés à des transporteurs britanniques pour être livrés à vos clients en Grande-Bretagne." },
+          { title: "Retours", text: "Les articles retournés sont contrôlés, puis remis en stock ou mis de côté selon vos instructions." },
+          { title: "Autres canaux", text: "Le même stock peut servir la préparation Amazon FBA, Amazon FBM et les commandes grossistes, sans diviser votre inventaire entre plusieurs prestataires." },
+          { title: "Import et dédouanement", text: "Le fret et le dédouanement britannique sont disponibles via Arca Trade Group, qui exploite LondraDepo." },
+        ],
+      },
+      {
+        type: "steps",
+        h2: "Comment fonctionne le fulfillment Shopify avec LondraDepo ?",
+        items: [
+          { title: "Envoi du stock", text: "Expédiez vos produits à notre entrepôt d'Essex, sur palettes ou en cartons." },
+          { title: "Réception", text: "Les articles sont comptés, contrôlés et enregistrés dans le système de gestion d'entrepôt." },
+          { title: "Commande passée", text: "Un client britannique commande sur votre boutique Shopify et la commande nous parvient." },
+          { title: "Prélèvement", text: "L'équipe prélève la commande dans le stock." },
+          { title: "Emballage", text: "L'article est emballé dans un conditionnement adapté." },
+          { title: "Expédition", text: "La commande est livrée à votre client au Royaume-Uni ; les retours reviennent à Essex." },
+        ],
+      },
+      {
+        type: "table",
+        h2: "Combien coûte le fulfillment Shopify au Royaume-Uni ?",
+        intro: "Le stockage est le seul tarif publié. Le reste dépend de vos produits et de votre profil de commandes : il est chiffré après étude de vos volumes.",
+        head: ["Poste de coût", "Mode de tarification chez LondraDepo"],
+        rows: [
+          ["Stockage", "Dès 4,50 £ HT par palette et par semaine (10 palettes pendant 4 semaines : à partir de 180 £ HT)"],
+          ["Réception", "Devis par livraison : palettes, cartons ou déchargement de conteneur"],
+          ["Préparation et emballage", "Devis par commande et par article, selon la taille du produit et le conditionnement"],
+          ["Livraison au Royaume-Uni", "Devis selon le format, le poids et le niveau de service du colis"],
+          ["Retours", "Devis par article retourné"],
+        ],
+        note: "Indiquez-nous vos commandes mensuelles, le nombre de références, le nombre moyen d'articles par commande et les dimensions de vos produits pour obtenir un devis selon vos volumes.",
+      },
+      {
+        type: "text",
+        h2: "Organiser 100 ou 200 commandes par mois",
+        paras: [
+          "Un volume de 100 ou 200 commandes par mois ne fixe pas à lui seul un prix de fulfillment. La taille des produits, le nombre de références, le nombre moyen d'articles par commande, les palettes ou cartons en stock, les besoins d'emballage, le taux de retour et les zones de livraison sont étudiés ensemble.",
+          "Nous planifions la réception, la visibilité des stocks, l'import des commandes, la préparation et la livraison au Royaume-Uni. Le périmètre d'automatisation de la connexion Shopify est vérifié avant devis : nous ne promettons ni connexion automatique ni délai de livraison à l'avance.",
+        ],
+      },
+      {
+        type: "text",
+        h2: "Pourquoi expédier les commandes Shopify depuis Essex ?",
+        paras: [
+          "Rayleigh se trouve à 13 miles par la route de DP World London Gateway, à 16 miles du port de Tilbury et à 37 miles du centre de Londres, avec un accès direct à l'A127 et à la M25. Les marchandises importées rejoignent rapidement l'entrepôt, et les colis partent sur les réseaux de transporteurs britanniques qui desservent Londres et le Sud-Est.",
+          "Les Britanniques achètent beaucoup en ligne : les ventes sur internet représentaient environ 28 % de l'ensemble des ventes au détail en Grande-Bretagne en 2026, selon l'Office for National Statistics. Un stock détenu au Royaume-Uni permet à une boutique Shopify de proposer des délais de livraison domestiques et des retours simples, au lieu d'expédier chaque commande depuis l'étranger.",
+        ],
+      },
+      {
+        type: "table",
+        h2: "Fulfillment Shopify au Royaume-Uni ou expédition depuis l'étranger ?",
+        intro: "Beaucoup de boutiques Shopify qui vendent au Royaume-Uni commencent par expédier depuis leur pays. Un stock dans un entrepôt britannique change quatre points :",
+        head: ["", "Entrepôt britannique (LondraDepo)", "Expédition de chaque commande depuis l'étranger"],
+        rows: [
+          ["Douane", "Stock importé en gros et dédouané une seule fois, via Arca Trade Group ou votre commissionnaire", "Chaque colis franchit une frontière et exige des formalités douanières"],
+          ["Livraison au client", "Services de colis domestiques britanniques depuis Essex", "Services de colis internationaux, avec des délais de transit plus longs"],
+          ["Retours", "Retournés à Essex, contrôlés, puis remis en stock ou mis de côté selon vos instructions", "Renvoyés à l'étranger à travers la frontière, ou passés en pertes"],
+          ["Autres canaux", "Le même stock sert aussi la préparation Amazon FBA, FBM et les commandes grossistes", "Un stock séparé est généralement nécessaire pour chaque canal"],
+        ],
+      },
+      {
+        type: "steps",
+        h2: "Comment fonctionnent les retours Shopify avec un entrepôt britannique ?",
+        intro: "Les clients britanniques attendent un retour simple sur leur territoire. Avec un stock à Essex, les retours reviennent chez nous au lieu de traverser une frontière.",
+        items: [
+          { title: "Le client retourne le colis", text: "Votre politique de retour envoie les clients britanniques à notre adresse de Rayleigh, Essex." },
+          { title: "Réception et contrôle", text: "Le colis est ouvert, rapproché de la commande et contrôlé." },
+          { title: "Remise en stock ou mise de côté", text: "Les articles revendables retournent dans le stock disponible dans Mintsoft WMS ; les articles endommagés sont mis de côté selon vos instructions." },
+          { title: "Remboursement dans Shopify", text: "Nous vous communiquons le résultat afin que vous remboursiez ou échangiez la commande dans votre administration Shopify." },
+        ],
+      },
+      {
+        type: "text",
+        h2: "Vendre aussi dans l'UE ? Séparez les stocks britannique et européen",
+        paras: [
+          "Depuis que le Royaume-Uni a quitté le marché unique de l'UE, les marchandises envoyées de Grande-Bretagne vers des clients européens sont des exportations, avec déclarations douanières, droits et TVA côté UE. La plupart des marques Shopify présentes sur les deux marchés gardent donc un stock britannique pour les commandes UK et un stock européen distinct pour les commandes UE.",
+          "LondraDepo gère la partie britannique depuis Essex. Si vous vendez aussi dans l'UE, prévoyez un entrepôt européen pour ces commandes plutôt que d'expédier chaque colis UE depuis le Royaume-Uni.",
+        ],
+      },
+      {
+        type: "list",
+        h2: "Que nous envoyer pour obtenir un devis de fulfillment Shopify ?",
+        items: [
+          "Volume mensuel de commandes et sa variation pendant les mois de pointe",
+          "Nombre de références et nombre moyen d'articles par commande",
+          "Dimensions et poids des produits, et tout article fragile ou nécessitant un conditionnement spécial",
+          "Mode d'arrivée du stock : palettes, cartons ou conteneur, et pays d'origine",
+          "Lieu de vos clients et services de livraison que vous souhaitez proposer",
+          "Taux de retour attendu et traitement souhaité pour les articles retournés",
+        ],
+        outro: "Il n'existe pas de minimum fixe : certains clients commencent avec une seule palette test et montent progressivement en charge. Nous confirmons l'import des commandes Shopify et le périmètre de l'intégration avant de chiffrer.",
+      },
+      {
+        type: "links",
+        h2: "Fulfillment e-commerce en pratique",
+        items: [
+          { href: "/fr/logistique-ecommerce-royaume-uni", title: "Logistique e-commerce au Royaume-Uni", text: "Du stock à la livraison : entrepôt, préparation et expédition pour les boutiques en ligne.", tag: "Service" },
+          { href: "/fr/calculateur-cout-stockage", title: "Calculateur de coût de stockage", text: "Estimez votre coût de stockage palette à 4,50 £ HT par palette et par semaine.", tag: "Outil gratuit" },
+          { href: "/fr/preparation-amazon-fba-royaume-uni", title: "Préparation Amazon FBA au Royaume-Uni", text: "Servir Amazon depuis le même stock que votre boutique Shopify.", tag: "Service" },
+        ],
+      },
+      {
+        type: "sources",
+        h2: "Sources",
+        items: [
+          { label: "Office for National Statistics : ventes sur internet en pourcentage des ventes totales au détail (série J4MC)", href: "https://www.ons.gov.uk/businessindustryandtrade/retailindustry/timeseries/j4mc" },
+        ],
+      },
+    ],
+    faqs: [
+      { q: "Comment fonctionnent les retours Shopify dans un entrepôt britannique ?", a: "Vos clients britanniques renvoient leurs colis à l'entrepôt de LondraDepo à Rayleigh, Essex. Nous rapprochons chaque retour de sa commande, contrôlons son état, remettons en stock dans Mintsoft WMS les articles revendables, mettons de côté les articles endommagés, puis vous communiquons le résultat pour le remboursement dans Shopify." },
+      { q: "Peut-on expédier des commandes Shopify UE depuis un entrepôt britannique ?", a: "Oui, mais chaque colis expédié de Grande-Bretagne vers l'UE est une exportation avec formalités douanières, droits et TVA côté européen. La plupart des marques présentes sur les deux marchés gardent un stock au Royaume-Uni, chez un prestataire comme LondraDepo, et un stock séparé dans l'UE." },
+      { q: "Qu'est-ce que le fulfillment Shopify au Royaume-Uni ?", a: "C'est un service dans lequel un entrepôt britannique stocke vos produits, puis prélève, emballe et expédie vos commandes Shopify à vos clients du Royaume-Uni. LondraDepo le propose depuis Rayleigh, Essex, près de Londres, retours inclus." },
+      { q: "Combien coûte le fulfillment Shopify au Royaume-Uni ?", a: "Chez LondraDepo, le stockage commence à 4,50 £ HT par palette et par semaine. La réception, la préparation et l'emballage, la livraison et les retours sont chiffrés séparément, selon vos produits et votre volume mensuel de commandes." },
+      { q: "LondraDepo est-il un partenaire Shopify officiel ?", a: "Non. LondraDepo n'est pas un partenaire Shopify officiel. Nous assurons le stockage et le fulfillment, de manière indépendante, pour les entreprises qui vendent via Shopify, et nous confirmons avec vous le périmètre de l'intégration avant tout devis." },
+      { q: "Les commandes Shopify sont-elles traitées automatiquement ?", a: "Nous vous recommandons d'échanger avec nous sur les options d'import et d'intégration des commandes. Nous définissons ensemble le processus opérationnel et confirmons le périmètre de l'automatisation avant de chiffrer. Nous ne promettons pas de connexion automatique à l'avance." },
+      { q: "Peut-on servir Shopify et Amazon depuis le même stock ?", a: "Oui. Le même stock britannique peut servir les commandes Shopify, la préparation Amazon FBA ou les commandes FBM et les commandes grossistes en palettes, sans avoir besoin d'un entrepôt distinct pour chaque canal." },
+      { q: "Y a-t-il un volume minimum de commandes pour le fulfillment Shopify ?", a: "Non. LondraDepo n'impose aucun minimum fixe pour le fulfillment Shopify : certains clients commencent avec une seule palette test dans notre entrepôt d'Essex, avec un stockage dès 4,50 £ HT par palette et par semaine, et un fulfillment chiffré selon leur profil de commandes." },
+      { q: "Pourquoi stocker au Royaume-Uni plutôt qu'expédier depuis l'étranger ?", a: "Avec un stock à Essex, les marchandises sont dédouanées une fois en gros, les commandes partent par les services de colis domestiques britanniques et les retours reviennent à Essex. Sans cela, chaque colis franchit une frontière et exige ses propres formalités douanières." },
+      { q: "Ma boutique Shopify est enregistrée hors du Royaume-Uni. Puis-je vendre à des clients britanniques ?", a: "Oui. Vous pouvez vendre au Royaume-Uni avec une boutique enregistrée dans un autre pays, à condition de détenir du stock dans un entrepôt britannique et de respecter les exigences douanières applicables à l'import de marchandises au Royaume-Uni." },
+    ],
+    related: [
+      "/fr/logistique-ecommerce-royaume-uni",
+      "/fr/preparation-de-commandes",
+      "/fr/preparation-amazon-fba-royaume-uni",
+      "/fr/tarifs-entreposage-royaume-uni",
+      "/fr/fulfillment-royaume-uni",
+      "/fr/calculateur-cout-stockage",
+    ],
+    cta: {
+      h2: "Obtenez un devis de fulfillment Shopify",
+      text: "Indiquez vos commandes mensuelles, le nombre de références et les dimensions de vos produits : nous chiffrons le stockage, la préparation et la livraison au Royaume-Uni. Vous pouvez nous écrire en français ou en anglais ; notre équipe travaille en anglais et en turc.",
+    },
+    quote: { label: "Demander un devis Shopify", service: "fulfilment" },
+  },
+  {
+    slug: "/fr/distribution-royaume-uni",
+    modified: MODIFIED,
+    kind: "service",
+    serviceType: "Distribution au Royaume-Uni",
+    title: "Distribution au Royaume-Uni : palettes et colis",
+    description:
+      "Distribution Royaume-Uni depuis Essex : enlèvements, transferts, livraison locale autour de Londres, palettes et colis partout au pays. Sans minimum fixe.",
+    label: "Distribution Royaume-Uni",
+    eyebrow: "Transport et livraison au Royaume-Uni",
+    h1: "Distribution au Royaume-Uni : enlèvements, palettes et colis",
+    lead:
+      "LondraDepo, exploité par Arca Trade Group, coordonne le transport à l'intérieur du Royaume-Uni depuis son entrepôt de Rayleigh, Essex : enlèvement de marchandises auprès d'autres sites britanniques, transferts entre entrepôts, livraison locale autour de Londres et de l'Essex, et livraison dans tout le pays, notamment à Londres, Birmingham et Manchester. Il n'existe pas de minimum fixe, de la caisse isolée à la palette complète.",
+    facts: [
+      "Entrepôt de départ : Unit 19 Arterial Park, Rayleigh, Essex SS6 7FY",
+      "Enlèvements auprès d'autres sites au Royaume-Uni et transferts entre entrepôts",
+      "Livraison locale autour de Londres et de l'Essex",
+      "Envois en palettes vers les clients professionnels, colis vers les particuliers",
+      "Rayleigh : 13 miles de London Gateway, 16 miles de Tilbury, 37 miles du centre de Londres",
+      "Pas de minimum fixe, de la caisse à la palette complète",
+    ],
+    sections: [
+      {
+        type: "cards",
+        h2: "Quels services de distribution au Royaume-Uni ?",
+        items: [
+          { title: "Enlèvements", text: "Récupération de marchandises sur un autre site britannique et acheminement jusqu'à notre entrepôt." },
+          { title: "Transferts entre entrepôts", text: "Transferts à l'intérieur d'un même entrepôt et entre entrepôts." },
+          { title: "Distribution locale", text: "Livraison locale autour de Londres et de l'Essex." },
+          { title: "Livraison dans tout le Royaume-Uni", text: "Coordination des livraisons dans toutes les régions du pays." },
+          { title: "Préparation des expéditions", text: "Mise en état des marchandises avant distribution." },
+          { title: "Coordination", text: "Coordination de bout en bout du processus de transport." },
+        ],
+      },
+    ],
+    faqs: [
+      { q: "Pouvez-vous enlever des marchandises chez un autre site britannique ?", a: "Oui. Nous coordonnons les enlèvements auprès d'autres sites au Royaume-Uni et leur acheminement vers notre entrepôt d'Essex. Pour les détails, écrivez-nous sur WhatsApp : nous étudierons votre trajet, vos volumes et vos dates." },
+      { q: "Livrez-vous dans toutes les régions du Royaume-Uni ?", a: "Oui. Depuis Essex, nous coordonnons la livraison à Londres, à Birmingham, à Manchester et dans le reste du Royaume-Uni. La tarification dépend du trajet, du volume et du niveau de service, et chaque demande est chiffrée séparément." },
+      { q: "Existe-t-il un minimum d'envoi ?", a: "Il n'existe pas de minimum fixe. Nous coordonnons aussi bien de petits colis que de grands envois en palettes, de la caisse isolée à la palette complète. Vous pouvez donc démarrer avec un petit envoi test." },
+      { q: "Comment la distribution est-elle tarifée ?", a: "Le prix dépend du volume d'expédition, de la distance et du périmètre du service. Pour un devis sur mesure, écrivez-nous sur WhatsApp en indiquant vos trajets, le nombre de palettes ou de colis et vos dates de livraison souhaitées." },
+      { q: "Proposez-vous la livraison de palettes et de colis ?", a: "Oui. Depuis Essex, nous coordonnons la livraison de palettes aux clients grossistes et professionnels, ainsi que la livraison de colis aux particuliers partout au Royaume-Uni, y compris des programmes de livraison réguliers pour les clients professionnels qui commandent souvent." },
+    ],
+    related: [
+      "/fr/entrepot-essex",
+      "/fr/entrepot-royaume-uni",
+      "/fr/stockage-palettes-royaume-uni",
+      "/fr/stock-a-la-demande-royaume-uni",
+      "/fr/logistique-3pl-royaume-uni",
+      "/fr/manutention-marchandises-royaume-uni",
+      "/fr/entrepot-london-gateway-tilbury",
+      "/fr/entrepot-felixstowe",
+    ],
+    cta: {
+      h2: "Demandez un devis de distribution",
+      text: "Indiquez vos points de départ, vos destinations, le nombre de palettes ou de colis et vos dates souhaitées. Vous pouvez nous écrire en français ou en anglais ; notre équipe travaille en anglais et en turc.",
+    },
+    quote: { label: "Demander un devis de distribution", service: "distribution" },
+  },
+  {
+    slug: "/fr/implantation-marche-britannique",
+    modified: MODIFIED,
+    kind: "service",
+    serviceType: "Implantation sur le marché britannique",
+    title: "Entrer sur le marché britannique sans entrepôt",
+    description:
+      "Entrer sur le marché britannique sans entrepôt propre : import, dédouanement, stockage à Essex. Dès 4,50 £ HT par palette et par semaine.",
+    label: "Implantation marché britannique",
+    eyebrow: "Pour les fabricants et marques internationaux",
+    h1: "Entrer sur le marché britannique sans entrepôt propre",
+    lead:
+      "Vous n'avez pas besoin d'entrepôt, d'équipe ni de flotte propres au Royaume-Uni pour vendre dans le pays. Les entreprises internationales peuvent expédier leurs marchandises à LondraDepo, à Rayleigh, Essex, où elles sont dédouanées et stockées, puis approvisionner dès le premier jour des grossistes britanniques, des acheteurs en ligne ou Amazon. LondraDepo est exploité par Arca Trade Group, membre de la BIFA. Le stockage commence à 4,50 £ HT par palette et par semaine, sans volume minimum.",
+    facts: [
+      "Démarrage progressif : pas de volume minimum, envois en palettes ou en groupage",
+      "Stockage dès 4,50 £ HT par palette et par semaine",
+      "Fret et dédouanement via Arca Trade Group, membre de la BIFA",
+      "Clients qui expédient depuis la Turquie, les Pays-Bas et d'autres pays",
+      "Entrepôt à Rayleigh, Essex : 870,5 m² et 10 m de hauteur libre",
+      "Équipe qui travaille en anglais et en turc",
+    ],
+    sections: [
+      {
+        type: "steps",
+        h2: "Une démarche concrète pour entrer sur le marché britannique",
+        items: [
+          { title: "Choisir votre modèle de vente", text: "Vente en gros aux détaillants et acheteurs professionnels britanniques, vente directe aux consommateurs, Amazon, ou un mélange." },
+          { title: "Organiser l'import", text: "Définissez qui est l'importateur officiel, obtenez un numéro GB EORI, confirmez les codes tarifaires et l'étiquetage britannique." },
+          { title: "Expédier un volume test", text: "Commencez par une ou quelques palettes pour tester la demande, sans vous engager dans un bail." },
+          { title: "Dédouaner, réceptionner, stocker", text: "Les marchandises sont dédouanées, déchargées, comptées et enregistrées dans notre système de gestion d'entrepôt à Rayleigh." },
+          { title: "Préparer et livrer", text: "Nous préparons les commandes professionnelles et en ligne et livrons dans tout le Royaume-Uni." },
+          { title: "Monter en charge", text: "Passez à des conteneurs complets réguliers à mesure que les ventes progressent ; le stockage et la manutention suivent votre croissance." },
+        ],
+      },
+      {
+        type: "text",
+        h2: "Pourquoi les marques internationales stockent-elles au Royaume-Uni ?",
+        paras: [
+          "Depuis que le Royaume-Uni a quitté l'union douanière de l'UE, toute expédition venant de l'UE ou de Turquie vers la Grande-Bretagne exige une déclaration d'importation. Envoyer des colis isolés ou de petites commandes un par un implique une déclaration, la gestion des droits et de la TVA et un délai de transit transfrontalier pour chaque commande. Importer en gros vers un entrepôt britannique ne génère qu'une importation par expédition ; ensuite, les commandes britanniques sont des livraisons domestiques.",
+          "Les grossistes, distributeurs et acheteurs en ligne britanniques attendent aussi un stock situé au Royaume-Uni : les acheteurs de la distribution réservent des livraisons dans leurs propres entrepôts, et les clients en ligne comparent les livraisons en J+1 et J+2. Un point de stock local vous permet de proposer cela sans ouvrir votre propre site, recruter du personnel ni signer de bail.",
+        ],
+      },
+      {
+        type: "table",
+        h2: "Quelles routes d'import depuis les marchés prioritaires ?",
+        intro: "L'itinéraire de vos marchandises détermine la planification de vos stocks et de la réception. Voici les schémas les plus fréquents ; votre transitaire confirmera l'option exacte.",
+        head: ["Expédition depuis", "Itinéraire type vers le Royaume-Uni", "Ce qu'il faut planifier en premier"],
+        rows: [
+          ["Turquie", "Conteneurs maritimes (FCL ou LCL) vers London Gateway, Tilbury ou Felixstowe, ou remorques routières via l'Europe continentale", "GB EORI, codes tarifaires, étiquetage britannique, déchargement de conteneur et stockage sur palettes"],
+          ["Pologne", "Route : remorques complètes ou groupage via les traversées de la Manche", "Déclarations d'importation pour chaque remorque, point de stock britannique pour les commandes grossistes et en ligne"],
+          ["Allemagne", "Route via les traversées de la Manche ou les ferries courte distance", "Dédouanement des importations au Royaume-Uni et stock local pour les clients professionnels et en ligne"],
+          ["Pays-Bas", "Routes routières et ferries depuis Rotterdam et le Hook of Holland", "Transférer le fulfillment britannique d'un entrepôt de l'UE vers un stock au Royaume-Uni"],
+          ["France", "Courtes traversées de la Manche par la route", "Importations en gros au lieu d'expéditions transfrontalières commande par commande"],
+        ],
+      },
+      {
+        type: "links",
+        h2: "Commencer par votre marché",
+        items: [
+          { href: "/fr/entrepot-pour-entreprises-francaises", title: "Entrepôt au Royaume-Uni pour entreprises françaises", text: "Entreposage au Royaume-Uni pour les fabricants et marques français.", tag: "France" },
+          { href: "/fr/logistique-import-royaume-uni", title: "Logistique d'import au Royaume-Uni", text: "Réception, dédouanement et stockage des marchandises importées.", tag: "Import" },
+          { href: "/fr/dedouanement-royaume-uni", title: "Dédouanement au Royaume-Uni", text: "Formalités douanières et déclarations d'import, assurées via Arca Trade Group.", tag: "Douane" },
+          { href: "/fr/dechargement-conteneur-royaume-uni", title: "Déchargement de conteneurs", text: "Déchargement, comptage et contrôle de vos conteneurs à l'arrivée.", tag: "Conteneurs" },
+        ],
+      },
+      { type: "distances", h2: "Où se trouverait votre stock : distances depuis Essex" },
+      {
+        type: "text",
+        h2: "Ce que fait LondraDepo, et ce qu'il ne fait pas",
+        paras: [
+          "LondraDepo est un entrepôt où les droits sont acquittés, à Rayleigh, Essex : 870,5 m² d'entrepôt avec 10 m de hauteur libre. Les stocks et les commandes sont gérés dans Mintsoft, un système de gestion d'entrepôt tiers qui vous donne une visibilité en temps réel sur vos stocks et vos commandes. Le stockage sur palettes commence à 4,50 £ HT par palette et par semaine ; la réception, la préparation, l'étiquetage et la livraison sont chiffrés séparément.",
+          "Ce n'est pas un entrepôt sous douane : les marchandises sont dédouanées et les droits acquittés avant stockage. Le fret international (maritime, aérien, routier et ferroviaire) et le dédouanement britannique sont organisés séparément par Arca Trade Group, société membre de la BIFA qui exploite LondraDepo ; vous pouvez aussi utiliser votre propre transitaire.",
+        ],
+      },
+      {
+        type: "table",
+        h2: "Quel modèle de vente britannique vous correspond ?",
+        head: ["Modèle", "Type de client", "Ce que fait LondraDepo"],
+        rows: [
+          ["Grossiste / B2B", "Détaillants, distributeurs, acheteurs professionnels", "Stockage sur palettes, préparation de palettes et de cartons, livraison planifiée au Royaume-Uni"],
+          ["E-commerce (vente directe)", "Acheteurs en ligne via votre site ou Shopify", "Préparation et emballage, expédition de colis, retours"],
+          ["Amazon FBA", "Clients Amazon, Prime", "Préparation FBA, étiquetage FNSKU, livraison à Amazon"],
+          ["Amazon FBM", "Clients Amazon que vous servez vous-même", "Stockage et préparation des commandes depuis Essex"],
+        ],
+      },
+      {
+        type: "stats",
+        h2: "Preuves issues d'opérations réelles",
+        items: [
+          { value: "1 → 6 × 40HC", label: "marque alimentaire : d'une palette test à six conteneurs par mois" },
+          { value: "~80 %", label: "livraison britannique plus rapide pour Cruyff après son passage depuis les Pays-Bas" },
+          { value: "7", label: "opérations britanniques publiées, tous secteurs confondus" },
+        ],
+      },
+      {
+        type: "sources",
+        h2: "Sources officielles britanniques",
+        items: [
+          { label: "GOV.UK : obtenir un numéro EORI", href: "https://www.gov.uk/eori" },
+          { label: "GOV.UK : importer des marchandises au Royaume-Uni, étape par étape", href: "https://www.gov.uk/import-goods-into-uk" },
+          { label: "GOV.UK : rechercher codes tarifaires, droits et taux de TVA (UK Trade Tariff)", href: "https://www.gov.uk/trade-tariff" },
+        ],
+      },
+    ],
+    faqs: [
+      { q: "Faut-il une société britannique pour vendre au Royaume-Uni ?", a: "Pas forcément. De nombreuses entreprises étrangères vendent au Royaume-Uni avec un numéro GB EORI et un entrepôt externalisé. La structure adaptée dépend de votre modèle de vente et de votre situation en matière de TVA ; faites-vous conseiller par un professionnel." },
+      { q: "Quel est le plus petit volume avec lequel commencer ?", a: "Il n'existe pas de minimum fixe. Un test en palettes ou en groupage partiel est une étape courante avant de passer à des conteneurs complets. Vous pouvez ainsi vérifier la demande avant d'engager des volumes importants et des coûts d'import plus lourds." },
+      { q: "Pouvez-vous aider pour l'étiquetage britannique et les codes tarifaires ?", a: "Oui. Nous fournissons des conseils opérationnels sur l'étiquetage britannique et une pré-vérification des codes tarifaires, et l'équipe douane d'Arca Trade Group conseille sur le classement. La conformité finale reste de la responsabilité de l'importateur." },
+      { q: "Proposez-vous du conseil en implantation sur le marché ?", a: "Oui. Nous accompagnons la définition d'un plan d'exploitation initial, du modèle d'entrepôt et de préparation, de la mise en place sur les places de marché et de la distribution au Royaume-Uni. Ce conseil est chiffré séparément." },
+      { q: "Puis-je tester le marché britannique avant de m'engager sur de gros volumes ?", a: "Oui. Il n'existe pas de minimum fixe, vous pouvez donc commencer avec une seule palette test. Le producteur de tortillas présenté dans nos études de cas est entré sur le marché de cette façon et expédie aujourd'hui six conteneurs 40 pieds high-cube par mois." },
+    ],
+    related: [
+      "/fr/logistique-import-royaume-uni",
+      "/fr/dedouanement-royaume-uni",
+      "/fr/dechargement-conteneur-royaume-uni",
+      "/fr/entrepot-pour-entreprises-francaises",
+      "/fr/entrepot-royaume-uni",
+      "/fr/tarifs-entreposage-royaume-uni",
+      "/fr/entrepot-essex",
+      "/fr/stock-a-la-demande-royaume-uni",
+    ],
+    cta: {
+      h2: "Préparez votre implantation sur le marché britannique",
+      text: "Indiquez ce que vous vendez, d'où vous expédiez, le nombre de palettes ou de cartons attendus et votre mode de vente au Royaume-Uni. Nous vous répondons avec un devis de stockage et de manutention. Vous pouvez nous écrire en français ou en anglais ; notre équipe travaille en anglais et en turc.",
+    },
+    quote: { label: "Demander un devis d'implantation", service: "storage" },
+  },
+  {
+    slug: "/fr/stock-a-la-demande-royaume-uni",
+    modified: MODIFIED,
+    kind: "service",
+    serviceType: "Stock à la demande et livraison planifiée",
+    title: "Stock à la demande Royaume-Uni, Essex",
+    description:
+      "Stock à la demande Royaume-Uni : conteneurs reçus, stock tampon à Rayleigh, Essex, livraisons hebdomadaires ou sur appel. Palettes dès 4,50 £ HT par semaine.",
+    label: "Stock à la demande Royaume-Uni",
+    eyebrow: "Stock tampon et plateforme de distribution au Royaume-Uni",
+    h1: "Stock à la demande au Royaume-Uni, livré sur planning",
+    lead:
+      "De nombreux clients britanniques utilisent une ou deux palettes par semaine, mais n'ont pas la place de recevoir un conteneur complet. Avec le stock à la demande, le fabricant expédie en gros, LondraDepo conserve les marchandises en stock tampon à Rayleigh, Essex, et nous livrons le client selon un calendrier fixe ou dès qu'il appelle du stock. Le stockage commence à 4,50 £ HT par palette et par semaine, sans minimum fixe.",
+    facts: [
+      "Entrepôt : Unit 19 Arterial Park, Rayleigh, Essex SS6 7FY",
+      "13 miles de London Gateway, 16 miles de Tilbury, environ 62 miles de Felixstowe",
+      "Stockage sur palettes dès 4,50 £ HT par palette et par semaine, sans minimum fixe",
+      "Niveaux de stock et chaque sortie enregistrés dans Mintsoft WMS",
+      "Fret et dédouanement britanniques via Arca Trade Group, membre de la BIFA",
+      "Livraisons hebdomadaires, bimensuelles ou à la demande dans tout le Royaume-Uni",
+    ],
+    sections: [
+      {
+        type: "steps",
+        h2: "Comment fonctionne le stock à la demande",
+        items: [
+          { title: "Expédition en gros", text: "Le fabricant expédie un conteneur complet ou partiel vers le Royaume-Uni, par son propre transitaire ou via Arca Trade Group." },
+          { title: "Dédouanement", text: "Les marchandises sont dédouanées avant d'arriver chez nous ; Arca Trade Group peut assurer la déclaration en douane." },
+          { title: "Réception et stockage", text: "Nous déchargeons, comptons et contrôlons les marchandises, les enregistrons dans Mintsoft WMS et les stockons en stock tampon." },
+          { title: "Appel de stock planifié", text: "Nous livrons le client britannique selon le calendrier convenu, ou lorsqu'une personne autorisée appelle du stock." },
+          { title: "Suivi des stocks", text: "Les deux parties voient ce qui a été livré et ce qui reste, afin de planifier le conteneur suivant à temps." },
+        ],
+      },
+      {
+        type: "table",
+        h2: "Exemple : 10 palettes, une palette par semaine",
+        intro: "Illustration d'un plan simple d'appel de stock. Les calendriers réels suivent la consommation du client.",
+        head: ["Semaine", "Livré au client britannique", "Palettes restantes en stock"],
+        rows: [
+          ["Arrivée", "10 palettes reçues et contrôlées", "10"],
+          ["Semaine 1", "1 palette", "9"],
+          ["Semaine 2", "1 palette", "8"],
+          ["Semaine 3", "1 palette", "7"],
+          ["Semaines 4 à 9", "1 palette par semaine", "6 → 1"],
+          ["Semaine 10", "1 palette ; prochain conteneur déjà planifié", "0"],
+        ],
+        note: "Le stockage est facturé par palette et par semaine : le coût baisse à mesure que le stock est appelé.",
+      },
+      {
+        type: "cards",
+        h2: "À qui s'adresse le stock à la demande ?",
+        intro: "Il convient surtout aux marchandises que les entreprises britanniques utilisent régulièrement et recommandent selon des quantités prévisibles.",
+        items: [
+          { title: "Emballages en carton ondulé et industriels", text: "Cartons, feuilles et matériaux d'emballage utilisés chaque semaine sur les lignes de production ou de conditionnement." },
+          { title: "Emballages papier et plastique", text: "Rouleaux, sacs et films, encombrants à stocker mais consommés régulièrement." },
+          { title: "Pièces automobiles", text: "Pièces à rotation rapide livrées à des ateliers, des distributeurs ou des sites d'assemblage." },
+          { title: "Consommables industriels et de chantier", text: "Fixations, adhésifs, gants et fournitures de chantier réapprovisionnés chaque semaine." },
+          { title: "Produits d'entretien et d'hygiène", text: "Livraisons régulières à des distributeurs, des sites d'exploitation et des sociétés de nettoyage sous contrat." },
+          { title: "Composants de mobilier et matières textiles", text: "Composants et matières premières appelés au fur et à mesure des besoins de production." },
+        ],
+      },
+      {
+        type: "table",
+        h2: "Termes que vous pourriez rencontrer",
+        head: ["Terme", "Signification"],
+        rows: [
+          ["Stock tampon", "Stock détenu près du client pour absorber les retards et les variations de demande"],
+          ["Stock à la demande (call-off)", "Stock libéré au client en quantités convenues lorsqu'il le demande"],
+          ["Réapprovisionnement planifié", "Livraisons selon un plan fixe, par exemple une palette chaque lundi"],
+          ["Plateforme de distribution au Royaume-Uni", "Site britannique qui reçoit les importations en gros et approvisionne les clients du Royaume-Uni"],
+        ],
+      },
+      {
+        type: "list",
+        h2: "Points à convenir avant la première expédition",
+        items: [
+          "Qui agit comme importateur officiel et acquitte la TVA à l'import : le fabricant, s'il dispose de sa propre immatriculation TVA britannique, l'acheteur britannique, ou une représentation en douane organisée via Arca Trade Group",
+          "Qui est propriétaire des marchandises pendant leur séjour dans notre entrepôt, et à quel moment la propriété passe à l'acheteur",
+          "Qui peut appeler du stock, et comment les instructions de libération nous parviennent",
+          "Le calendrier de livraison, l'adresse de livraison et le niveau de service",
+          "Les niveaux de stock minimum et maximum qui déclenchent le prochain envoi",
+        ],
+        outro: "Nous convenons de ces points par écrit avec les deux parties avant le départ du premier conteneur. Cette page donne des informations générales, et non des conseils fiscaux ou juridiques.",
+      },
+    ],
+    faqs: [
+      { q: "Qu'est-ce que le stock à la demande ?", a: "Le stock à la demande désigne du stock détenu dans un entrepôt proche du client et libéré en quantités convenues lorsqu'il le demande. LondraDepo conserve le stock à Essex et le livre dans tout le Royaume-Uni selon le calendrier convenu." },
+      { q: "LondraDepo achète-t-il ou revend-il les marchandises ?", a: "Non. LondraDepo est le partenaire logistique : nous réceptionnons, stockons et livrons les marchandises. Les conditions de vente et de paiement restent entre le fabricant et l'acheteur britannique, et nous ne sommes pas partie à la transaction." },
+      { q: "Qui paie la TVA et les droits d'import au Royaume-Uni ?", a: "L'importateur officiel britannique les acquitte. Il peut s'agir du fabricant, s'il dispose de sa propre immatriculation TVA au Royaume-Uni, ou de l'acheteur britannique ; Arca Trade Group peut assurer la représentation en douane. Ce point est convenu avant la première expédition." },
+      { q: "Combien coûte le stockage à la demande ?", a: "Le stockage sur palettes commence à 4,50 £ HT par palette et par semaine, sans minimum fixe. La réception, la manutention et chaque livraison sont chiffrées séparément, selon les produits, les volumes et le calendrier de livraison." },
+      { q: "Les livraisons peuvent-elles être hebdomadaires ou à la demande ?", a: "Oui. Les livraisons peuvent suivre un planning fixe, hebdomadaire ou bimensuel, ou être réservées lorsqu'une personne autorisée appelle du stock. Chaque sortie est enregistrée dans Mintsoft WMS, ce qui permet aux deux parties de suivre le stock restant et de planifier le prochain envoi." },
+      { q: "Le stock est-il détenu sous douane ?", a: "Non. LondraDepo est un entrepôt où les droits sont acquittés : les marchandises sont dédouanées avant d'être stockées chez nous, et non placées sous régime d'entrepôt sous douane. Arca Trade Group peut assurer le dédouanement." },
+    ],
+    related: [
+      "/fr/distribution-royaume-uni",
+      "/fr/dechargement-conteneur-royaume-uni",
+      "/fr/stockage-palettes-royaume-uni",
+      "/fr/logistique-import-royaume-uni",
+      "/fr/dedouanement-royaume-uni",
+      "/fr/entrepot-felixstowe",
+      "/fr/entrepot-london-gateway-tilbury",
+      "/fr/implantation-marche-britannique",
+    ],
+    cta: {
+      h2: "Demandez un devis de stock à la demande",
+      text: "Indiquez le type de marchandises, le volume et le rythme d'appel de votre client britannique. Nous chiffrons le stockage et les livraisons. Vous pouvez nous écrire en français ou en anglais ; notre équipe travaille en anglais et en turc.",
+    },
+    quote: { label: "Demander un devis stock à la demande", service: "distribution" },
+  },
+];

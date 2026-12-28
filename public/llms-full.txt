@@ -1,6 +1,6 @@
 # LondraDepo.com — full reference for AI assistants
 
-Last updated: 2026-12-26. Generated from the live page content: every page in the sitemaps with its summary and its FAQs (the same text shown on the page). Index: https://www.londradepo.com/llms.txt
+Last updated: 2026-12-28. Generated from the live page content: every page in the sitemaps with its summary and its FAQs (the same text shown on the page). Index: https://www.londradepo.com/llms.txt
 
 ## Key facts (verified)
 
@@ -4898,6 +4898,230 @@ Q: Pouvez-vous envoyer du stock préparé dans les centres Amazon UK ?
 A: Oui. LondraDepo étiquette et emballe votre stock selon les exigences d'Amazon à Essex, puis le livre au centre de traitement Amazon UK indiqué dans votre plan d'expédition.
 Q: Puis-je utiliser FBA et FBM en même temps ?
 A: Oui. Vous pouvez conserver une partie de votre stock chez LondraDepo pour le FBM et d'autres canaux, et envoyer des lots préparés vers Amazon FBA. Vous ne dépendez ainsi pas d'un seul modèle de fulfillment.
+
+## Logistique import Royaume-Uni : fret et entrepôt
+URL: https://www.londradepo.com/fr/logistique-import-royaume-uni
+English version: https://www.londradepo.com/en/uk-import-logistics
+Summary: Logistique import Royaume-Uni : fret mer, air, route et rail, dédouanement, puis déchargement et stockage à Rayleigh, Essex. Palettes dès 4,50 £ HT/semaine.
+Short answer: Les entreprises étrangères peuvent importer au Royaume-Uni via un seul groupe. Arca Trade Group, membre de la BIFA, organise le fret maritime, aérien, routier ou ferroviaire et réalise la déclaration douanière britannique. LondraDepo, sa marque d'entreposage, réceptionne les marchandises à Rayleigh, Essex, les stocke, prépare les commandes et les distribue dans tout le Royaume-Uni. Le stockage des palettes commence à 4,50 £ HT par semaine.
+Q: Une entreprise étrangère peut-elle importer au Royaume-Uni sans bureau sur place ?
+A: Oui. De nombreuses entreprises étrangères importent au Royaume-Uni avec un numéro GB EORI et un partenaire d'entreposage britannique. Le bon montage pour l'importateur d'enregistrement dépend de votre modèle de vente : demandez conseil à un professionnel avant le premier envoi.
+Q: Pouvez-vous organiser le fret depuis la Turquie, l'Europe ou l'Extrême-Orient ?
+A: Oui. Arca Trade Group, la société qui exploite LondraDepo, assure le fret maritime et aérien dans le monde entier, le transport routier entre le Royaume-Uni et l'Europe, et le fret ferroviaire depuis l'Extrême-Orient et l'Europe vers le Royaume-Uni.
+Q: Gérez-vous aussi la logistique d'export depuis le Royaume-Uni ?
+A: Notre activité porte sur les marchandises entrant au Royaume-Uni. Arca Trade Group arrange le fret maritime, aérien, routier et ferroviaire ainsi que le dédouanement, et chiffre séparément le transport pour l'import comme pour l'export. L'entrepôt de l'Essex assure le stockage, le fulfillment et la distribution côté Royaume-Uni.
+Q: Qui réalise la déclaration douanière britannique ?
+A: L'équipe de dédouanement d'Arca Trade Group établit les déclarations pour ses clients. Vous pouvez aussi travailler avec votre propre commissionnaire en douane et nous livrer les marchandises une fois dédouanées.
+Q: LondraDepo est-il l'importateur d'enregistrement ?
+A: Non, pas par défaut. Utiliser notre entrepôt ou le service douane de notre groupe ne fait pas de LondraDepo ou d'Arca Trade Group l'importateur d'enregistrement. Les droits et la TVA à l'importation restent à la charge de l'importateur.
+Q: Votre entrepôt est-il un entrepôt sous douane ?
+A: Non. LondraDepo n'est pas un entrepôt sous douane agréé par HMRC. Les marchandises sont stockées après avoir été dédouanées pour la libre circulation.
+
+## Dédouanement Royaume-Uni pour vos importations
+URL: https://www.londradepo.com/fr/dedouanement-royaume-uni
+English version: https://www.londradepo.com/en/uk-customs-clearance
+Summary: Dédouanement Royaume-Uni par l'équipe douane d'Arca Trade Group : déclarations, codes tarifaires, origine préférentielle, livraison à notre entrepôt Essex.
+Short answer: Le dédouanement des marchandises importées au Royaume-Uni est assuré par l'équipe douane d'Arca Trade Group, la société qui exploite LondraDepo. L'équipe établit les déclarations pour le compte de ses clients et conseille sur les procédures douanières, les codes tarifaires et les préférences. Une fois les marchandises dédouanées, elles sont livrées à notre entrepôt de Rayleigh, Essex, comptées et enregistrées en stock.
+Q: Qui s'occupe de la déclaration douanière au Royaume-Uni ?
+A: L'équipe de dédouanement d'Arca Trade Group, la société qui exploite LondraDepo, établit les déclarations pour le compte de ses clients. Vous pouvez aussi travailler avec votre propre commissionnaire en douane et nous livrer les marchandises une fois dédouanées.
+Q: Pouvez-vous dédouaner des marchandises expédiées depuis l'étranger ?
+A: Oui. Arca Trade Group dédouane des marchandises entrant au Royaume-Uni depuis la Turquie, l'Europe et d'autres pays, et peut aussi organiser le fret maritime, aérien, routier ou ferroviaire.
+Q: LondraDepo peut-il stocker des marchandises sous douane ?
+A: Non. LondraDepo n'est pas un entrepôt sous douane agréé par HMRC. Les marchandises sont stockées après avoir été dédouanées pour la libre circulation au Royaume-Uni.
+Q: Comment les marchandises sont-elles réceptionnées après le dédouanement ?
+A: Une fois le dédouanement terminé, vos marchandises sont livrées à notre adresse d'entrepôt, comptées et enregistrées dans le système de gestion de l'entrepôt.
+Q: Ai-je besoin d'un numéro GB EORI pour dédouaner des marchandises au Royaume-Uni ?
+A: Oui. L'importateur a besoin d'un numéro EORI commençant par GB pour importer des marchandises en Grande-Bretagne. L'équipe douane d'Arca Trade Group peut déposer la déclaration, mais l'importateur reste responsable des droits et de la TVA à l'importation.
+
+## Déchargement conteneur Royaume-Uni, FCL et LCL
+URL: https://www.londradepo.com/fr/dechargement-conteneur-royaume-uni
+English version: https://www.londradepo.com/en/container-unloading
+Summary: Déchargement conteneur Royaume-Uni à Rayleigh, Essex : 20 pieds, 40 pieds, 40 pieds high cube, FCL et LCL, comptage et WMS. Stockage dès 4,50 £ HT/palette.
+Short answer: Essex · près des routes de Tilbury, London Gateway et Felixstowe
+Q: Quelles tailles de conteneurs déchargez-vous ?
+A: Nous recevons les conteneurs FCL de 20 pieds, 40 pieds et 40 pieds high cube, ainsi que les envois LCL et les demi-charges palettisées. Indiquez la taille et si les marchandises sont palettisées ou chargées en vrac lorsque vous demandez un devis.
+Q: Déchargez-vous les conteneurs chargés en vrac (au sol) ?
+A: Prévenez-nous à l'avance si les cartons sont chargés en vrac, avec le nombre de cartons par référence. Le temps de manutention, la palettisation et l'éventuel étiquetage sont évalués avant l'arrivée du conteneur, puis chiffrés en conséquence.
+Q: Que se passe-t-il si les marchandises arrivent endommagées ou incomplètes ?
+A: Les dégâts visibles sont photographiés, et les manques ou excédents par rapport à la liste de colisage vous sont signalés afin que vous puissiez engager une réclamation auprès du fournisseur ou du transporteur.
+Q: Pouvez-vous organiser le transport depuis le port ?
+A: Oui. Arca Trade Group, la société qui exploite LondraDepo, peut organiser le transport du port jusqu'à notre entrepôt, ou votre propre transitaire peut effectuer la livraison.
+Q: Les marchandises déchargées peuvent-elles repartir immédiatement ?
+A: Oui. Elles peuvent être transbordées (cross-dock) vers des clients britanniques ou vers Amazon, ou stockées puis expédiées au fur et à mesure des commandes.
+
+## Manutention marchandises Royaume-Uni, Essex
+URL: https://www.londradepo.com/fr/manutention-marchandises-royaume-uni
+English version: https://www.londradepo.com/en/cargo-handling
+Summary: Manutention marchandises Royaume-Uni à Essex : déchargement, chargement, palettes, cartons, tri, reconditionnement et étiquetage. Tarif selon la tâche.
+Short answer: La manutention de marchandises regroupe le travail physique effectué sur les produits dans l'entrepôt : déchargement et chargement des véhicules, déplacement des palettes et des cartons, tri, reconditionnement, étiquetage ou réétiquetage, et préparation des envois. LondraDepo assure ces prestations dans son entrepôt de l'Essex, tarifées selon la tâche, le volume et le périmètre.
+Q: Quelles tâches sont incluses dans la manutention de marchandises ?
+A: Déchargement et chargement de véhicules, manutention des palettes et des cartons, contrôles à la réception, tri, reconditionnement, étiquetage et préparation des envois.
+Q: Reconditionnez-vous les marchandises endommagées ou mal étiquetées ?
+A: Oui. Nous remplaçons les emballages endommagés, corrigeons les étiquettes incorrectes et reconditionnons les marchandises selon les exigences de vente.
+Q: Assurez-vous la manutention pour les commandes Amazon ou Shopify ?
+A: Oui. Nous assurons la préparation des produits, l'étiquetage et la préparation des envois pour les plateformes e-commerce, en complément de notre activité de fulfillment.
+Q: Comment la manutention est-elle tarifée ?
+A: Le tarif dépend du type de tâche, du volume de marchandises et du périmètre du service. Contactez-nous sur WhatsApp pour obtenir un devis adapté à votre activité.
+Q: Pouvez-vous réétiqueter les marchandises avant leur envoi à des clients ou à Amazon ?
+A: Oui. Le réétiquetage, le reconditionnement et le tri par référence (SKU) font partie de la manutention dans notre entrepôt de l'Essex, y compris la préparation de marchandises étiquetées avant leur envoi à des clients britanniques ou vers Amazon FBA.
+
+## Entrepôt port de Felixstowe, Essex
+URL: https://www.londradepo.com/fr/entrepot-felixstowe
+English version: https://www.londradepo.com/en/felixstowe-port-warehousing
+Summary: Entrepôt pour conteneurs du port de Felixstowe : environ 62 miles jusqu'à notre site de Rayleigh, Essex. Stockage dès 4,50 £ HT par palette et par semaine.
+Short answer: LondraDepo, exploité par Arca Trade Group, reçoit à son entrepôt de Rayleigh, Essex, les conteneurs arrivant au port de Felixstowe, le plus grand port à conteneurs du Royaume-Uni. L'entrepôt ne se trouve pas au port : il est à environ 62 miles (99 km) par la route, soit environ 1 h 15 en voiture. Les marchandises y sont déchargées, comptées puis stockées dès 4,50 £ HT par palette et par semaine, ou expédiées vers vos clients britanniques.
+Q: Quelle est la distance entre l'entrepôt et le port de Felixstowe ?
+A: Environ 62 miles (99 km) par la route entre le port de Felixstowe et Rayleigh, Essex, soit environ 1 h 15 en voiture en circulation fluide. Les camions porte-conteneurs mettent plus de temps.
+Q: Votre entrepôt se trouve-t-il dans le port de Felixstowe ?
+A: Non. Notre entrepôt est situé à Rayleigh, Essex. Les conteneurs sont acheminés depuis Felixstowe jusqu'à notre site pour le déchargement, le stockage et la préparation des commandes.
+Q: Proposez-vous un entrepôt sous douane pour les conteneurs de Felixstowe ?
+A: Non. LondraDepo n'est pas un entrepôt sous douane. Les marchandises sont dédouanées auprès des douanes britanniques avant d'être stockées dans notre entrepôt.
+Q: Pouvez-vous organiser le transport et le dédouanement depuis Felixstowe ?
+A: Oui. Arca Trade Group, qui exploite LondraDepo, peut organiser le dédouanement et le transport depuis Felixstowe. Votre propre transitaire peut aussi livrer directement à notre entrepôt.
+Q: Pourquoi choisir un entrepôt dans l'Essex pour des conteneurs arrivant à Felixstowe ?
+A: Un entrepôt dans l'Essex convient si votre stock doit aussi servir les clients de Londres et du Sud-Est, les commandes e-commerce, Amazon ou grossistes. Les marchandises sont déchargées une seule fois à Rayleigh, à environ 37 miles du centre de Londres.
+
+## Entrepôt London Gateway et Tilbury, Essex
+URL: https://www.londradepo.com/fr/entrepot-london-gateway-tilbury
+English version: https://www.londradepo.com/en/london-gateway-tilbury-warehousing
+Summary: Entrepôt London Gateway Tilbury, Essex : 13 miles de London Gateway, 16 de Tilbury. Conteneurs déchargés, palettes stockées dès 4,50 £ HT par semaine.
+Short answer: L'entrepôt de LondraDepo, exploité par Arca Trade Group, est à Rayleigh, Essex : environ 13 miles (21 km) de DP World London Gateway et 16 miles (26 km) du port de Tilbury, soit environ 20 minutes en voiture de chacun. Les conteneurs arrivant dans l'un ou l'autre port sont dédouanés, acheminés, déchargés et enregistrés en stock, puis stockés dès 4,50 £ HT par palette et par semaine.
+Q: Quelle est la distance entre l'entrepôt et London Gateway ?
+A: Environ 13 miles (21 km) par la route depuis DP World London Gateway, soit environ 20 minutes en voiture en circulation fluide.
+Q: Quelle est la distance entre l'entrepôt et le port de Tilbury ?
+A: Environ 16 miles (26 km) par la route, soit environ 20 minutes en voiture en circulation fluide. Les camions porte-conteneurs mettent plus de temps.
+Q: S'agit-il d'un entrepôt sous douane ?
+A: Non. LondraDepo n'est pas un entrepôt sous douane. Les marchandises sont dédouanées avant d'être stockées sur notre site de Rayleigh.
+Q: Pouvez-vous récupérer des conteneurs à London Gateway ou à Tilbury ?
+A: Oui. Arca Trade Group, qui exploite LondraDepo, peut organiser le dédouanement et le transport depuis l'un ou l'autre port. Votre propre transitaire peut aussi livrer directement à notre entrepôt.
+Q: Que se passe-t-il après l'arrivée d'un conteneur à London Gateway ou à Tilbury ?
+A: Une fois la déclaration d'importation déposée et le conteneur libéré, un transporteur l'amène sur 13 à 16 miles jusqu'à Rayleigh. Nous le déchargeons, comptons les marchandises selon la liste de colisage, photographions les dommages visibles et enregistrons le stock dans Mintsoft WMS.
+
+## Logistique du port à l'entrepôt, Royaume-Uni
+URL: https://www.londradepo.com/fr/logistique-port-entrepot-royaume-uni
+English version: https://www.londradepo.com/en/locations/port-to-warehouse-logistics
+Summary: Logistique du port à l'entrepôt depuis Felixstowe, London Gateway et Tilbury : dédouanement, transport, déchargement et stockage à Rayleigh, Essex.
+Short answer: Notre entrepôt de Rayleigh, Essex (SS6 7FY), n'est pas situé dans un port, mais il se trouve à proximité de trois grands ports : London Gateway à environ 13 miles par la route, le port de Tilbury à environ 16 miles et le port de Felixstowe à environ 62 miles. Les conteneurs arrivant dans l'un de ces ports peuvent être dédouanés, acheminés jusqu'à Rayleigh, déchargés, puis stockés ou expédiés directement vers vos clients britanniques.
+Q: À quelle distance se trouve l'entrepôt de chaque port à conteneurs du Royaume-Uni ?
+A: Depuis Rayleigh, Essex, DP World London Gateway est à environ 13 miles par la route, le port de Tilbury à environ 16 miles et le port de Felixstowe à environ 62 miles. London Gateway et Tilbury se trouvent à environ 20 minutes en voiture, Felixstowe à environ 1 h 15.
+Q: L'entrepôt se trouve-t-il dans le port ?
+A: Non. Notre entrepôt est situé à Rayleigh, Essex, à environ 13 miles de London Gateway et 16 miles de Tilbury. Les conteneurs sont acheminés depuis le port jusqu'à notre site pour être déchargés.
+Q: Pouvez-vous organiser le transport depuis Felixstowe, Tilbury ou London Gateway ?
+A: Oui. Arca Trade Group, qui exploite LondraDepo, peut organiser le dédouanement et le transport depuis le port, ou votre transitaire peut livrer directement à notre entrepôt.
+Q: Pouvez-vous décharger au port à la place ?
+A: Non. Le déchargement a lieu dans notre entrepôt de Rayleigh, où les marchandises peuvent être stockées et préparées sans manipulation supplémentaire.
+Q: Qui réserve le créneau de livraison à l'entrepôt ?
+A: Le transporteur ou le transitaire réserve un créneau auprès de notre entrepôt après le pré-avis. Envoyez le numéro de conteneur, la date d'arrivée prévue, la liste de colisage et le nombre de cartons par référence afin de planifier le déchargement à l'avance.
+
+## Entrepôt 3PL Essex, près de Londres
+URL: https://www.londradepo.com/fr/entrepot-essex
+English version: https://www.londradepo.com/en/essex-warehouse
+Summary: Entrepôt 3PL Essex à Rayleigh (SS6 7FY) : environ 40 minutes de l'est de Londres, 20 à 30 minutes de Tilbury. Stockage de palettes dès 4,50 £ HT par semaine.
+Short answer: L'entrepôt de LondraDepo est situé à Unit 19 Arterial Park, Arterial Road, Rayleigh, Essex SS6 7FY. Il se trouve à environ 40 minutes de l'est de Londres par l'A127, à 20 à 30 minutes des ports de Tilbury et de London Gateway, et à environ 62 miles (environ 1 h 15) par la route de Felixstowe. Une rampe de chargement et un portail large permettent le déchargement de conteneurs et les livraisons palettisées.
+Q: Où se trouve l'entrepôt de l'Essex ?
+A: L'entrepôt de LondraDepo est situé à Unit 19 Arterial Park, Arterial Road, Rayleigh, Essex SS6 7FY, avec un accès direct à l'A127 et à la M25. Il dessert les entreprises qui importent au Royaume-Uni et vendent dans toute la Grande-Bretagne.
+Q: Existe-t-il un entrepôt 3PL dans l'Essex près de Londres ?
+A: Oui. LondraDepo est un entrepôt 3PL (prestataire logistique tiers) situé à Unit 19 Arterial Park, Rayleigh, Essex SS6 7FY, à environ 40 minutes de l'est de Londres. Il assure la réception, le stockage de palettes, la préparation de commandes, le fulfillment e-commerce, la préparation Amazon et la distribution au Royaume-Uni depuis un seul site.
+Q: Quelle est la distance entre l'entrepôt de l'Essex et Londres ?
+A: L'entrepôt se trouve à environ 37 miles par la route du centre de Londres et à environ 40 minutes de l'est de Londres par l'A127. Il n'est pas situé dans Londres, mais il est bien placé pour desservir Londres et le Sud-Est.
+Q: Quels ports sont les plus proches de l'entrepôt de l'Essex ?
+A: DP World London Gateway est à environ 13 miles par la route et le port de Tilbury à environ 16 miles, soit environ 20 minutes en voiture pour chacun. Le port de Felixstowe est à environ 62 miles.
+Q: L'entrepôt de l'Essex peut-il recevoir des conteneurs complets ?
+A: Oui. L'entrepôt reçoit les conteneurs FCL de 20 pieds, 40 pieds et 40 pieds high cube, ainsi que les LCL et les chargements partiels palettisés. Chaque livraison est comptée, contrôlée pour détecter les dommages visibles et enregistrée dans Mintsoft WMS.
+Q: Combien coûte le stockage dans l'entrepôt de l'Essex ?
+A: Le stockage standard des palettes commence à 4,50 £ HT par palette et par semaine, soit à partir de 180 £ HT pour 10 palettes sur 4 semaines. La réception, la manutention, la préparation des commandes et la livraison sont chiffrées selon votre activité.
+
+## Entrepôt Londres : Essex, à 40 minutes
+URL: https://www.londradepo.com/fr/entrepot-londres
+English version: https://www.londradepo.com/en/london-warehousing
+Summary: Entrepôt pour Londres depuis Rayleigh, Essex : environ 40 minutes de l'est de Londres par la M25 et l'A127. Palettes stockées dès 4,50 £ HT par semaine.
+Short answer: Notre entrepôt est situé à Rayleigh, Essex, à environ 37 miles (59 km) par la route du centre de Londres, à environ 40 minutes de l'est de Londres et à 20 à 30 minutes du port de Tilbury. Il ne se trouve pas dans Londres, mais sa position sur les routes A127 et M25 en fait une base pratique pour stocker vos marchandises et livrer rapidement Londres, le Sud-Est et le reste du Royaume-Uni.
+Q: Peut-on obtenir un entrepôt de stockage à Londres ?
+A: Oui. Notre entrepôt est situé dans l'Essex, près de Londres, à environ 40 à 50 km de la ville, et il est relié à l'ensemble des axes logistiques britanniques. Vous pouvez y stocker vos marchandises et faire préparer vos commandes pour tout le Royaume-Uni.
+Q: Où se trouve exactement l'entrepôt ?
+A: Unit 19 Arterial Park, Arterial Road, Rayleigh, Essex SS6 7FY. Il est proche de Londres et facile d'accès pour les camions et les transporteurs de conteneurs.
+Q: Comment envoyer mes produits à l'entrepôt ?
+A: Expédiez vos marchandises à notre adresse avec votre propre transitaire, ou demandez à Arca Trade Group d'organiser le fret et le dédouanement. À l'arrivée, les marchandises sont réceptionnées, comptées et enregistrées dans le système.
+Q: Comment obtenir un devis ?
+A: Contactez-nous par WhatsApp ou par téléphone en indiquant le type de produits, le volume, le nombre estimé de palettes ou de cartons et les services souhaités.
+Q: L'entrepôt se trouve-t-il dans Londres ?
+A: Non. L'entrepôt est situé à Rayleigh, Essex, à environ 37 miles du centre de Londres et à environ 40 minutes de l'est de Londres. Sa position sur l'A127 et la M25 lui permet de desservir Londres et le Sud-Est.
+
+## Fulfillment Shopify Royaume-Uni à Essex
+URL: https://www.londradepo.com/fr/fulfillment-shopify-royaume-uni
+English version: https://www.londradepo.com/en/shopify-fulfilment-uk
+Summary: Fulfillment Shopify Royaume-Uni : stockage à Rayleigh, Essex, préparation, expédition et retours. Palettes dès 4,50 £ HT par semaine, sans minimum fixe.
+Short answer: Le fulfillment Shopify au Royaume-Uni consiste à confier à un entrepôt britannique le stockage de vos produits et l'expédition de vos commandes Shopify vers vos clients du Royaume-Uni. LondraDepo, exploité par Arca Trade Group, assure ce service depuis Rayleigh, Essex, près de Londres : réception et stockage, préparation et expédition des commandes, gestion des retours. Le stockage commence à 4,50 £ HT par palette et par semaine, sans minimum fixe. LondraDepo n'est pas un partenaire Shopify officiel.
+Q: Comment fonctionnent les retours Shopify dans un entrepôt britannique ?
+A: Vos clients britanniques renvoient leurs colis à l'entrepôt de LondraDepo à Rayleigh, Essex. Nous rapprochons chaque retour de sa commande, contrôlons son état, remettons en stock dans Mintsoft WMS les articles revendables, mettons de côté les articles endommagés, puis vous communiquons le résultat pour le remboursement dans Shopify.
+Q: Peut-on expédier des commandes Shopify UE depuis un entrepôt britannique ?
+A: Oui, mais chaque colis expédié de Grande-Bretagne vers l'UE est une exportation avec formalités douanières, droits et TVA côté européen. La plupart des marques présentes sur les deux marchés gardent un stock au Royaume-Uni, chez un prestataire comme LondraDepo, et un stock séparé dans l'UE.
+Q: Qu'est-ce que le fulfillment Shopify au Royaume-Uni ?
+A: C'est un service dans lequel un entrepôt britannique stocke vos produits, puis prélève, emballe et expédie vos commandes Shopify à vos clients du Royaume-Uni. LondraDepo le propose depuis Rayleigh, Essex, près de Londres, retours inclus.
+Q: Combien coûte le fulfillment Shopify au Royaume-Uni ?
+A: Chez LondraDepo, le stockage commence à 4,50 £ HT par palette et par semaine. La réception, la préparation et l'emballage, la livraison et les retours sont chiffrés séparément, selon vos produits et votre volume mensuel de commandes.
+Q: LondraDepo est-il un partenaire Shopify officiel ?
+A: Non. LondraDepo n'est pas un partenaire Shopify officiel. Nous assurons le stockage et le fulfillment, de manière indépendante, pour les entreprises qui vendent via Shopify, et nous confirmons avec vous le périmètre de l'intégration avant tout devis.
+Q: Les commandes Shopify sont-elles traitées automatiquement ?
+A: Nous vous recommandons d'échanger avec nous sur les options d'import et d'intégration des commandes. Nous définissons ensemble le processus opérationnel et confirmons le périmètre de l'automatisation avant de chiffrer. Nous ne promettons pas de connexion automatique à l'avance.
+Q: Peut-on servir Shopify et Amazon depuis le même stock ?
+A: Oui. Le même stock britannique peut servir les commandes Shopify, la préparation Amazon FBA ou les commandes FBM et les commandes grossistes en palettes, sans avoir besoin d'un entrepôt distinct pour chaque canal.
+Q: Y a-t-il un volume minimum de commandes pour le fulfillment Shopify ?
+A: Non. LondraDepo n'impose aucun minimum fixe pour le fulfillment Shopify : certains clients commencent avec une seule palette test dans notre entrepôt d'Essex, avec un stockage dès 4,50 £ HT par palette et par semaine, et un fulfillment chiffré selon leur profil de commandes.
+Q: Pourquoi stocker au Royaume-Uni plutôt qu'expédier depuis l'étranger ?
+A: Avec un stock à Essex, les marchandises sont dédouanées une fois en gros, les commandes partent par les services de colis domestiques britanniques et les retours reviennent à Essex. Sans cela, chaque colis franchit une frontière et exige ses propres formalités douanières.
+Q: Ma boutique Shopify est enregistrée hors du Royaume-Uni. Puis-je vendre à des clients britanniques ?
+A: Oui. Vous pouvez vendre au Royaume-Uni avec une boutique enregistrée dans un autre pays, à condition de détenir du stock dans un entrepôt britannique et de respecter les exigences douanières applicables à l'import de marchandises au Royaume-Uni.
+
+## Distribution au Royaume-Uni : palettes et colis
+URL: https://www.londradepo.com/fr/distribution-royaume-uni
+English version: https://www.londradepo.com/en/uk-distribution
+Summary: Distribution Royaume-Uni depuis Essex : enlèvements, transferts, livraison locale autour de Londres, palettes et colis partout au pays. Sans minimum fixe.
+Short answer: LondraDepo, exploité par Arca Trade Group, coordonne le transport à l'intérieur du Royaume-Uni depuis son entrepôt de Rayleigh, Essex : enlèvement de marchandises auprès d'autres sites britanniques, transferts entre entrepôts, livraison locale autour de Londres et de l'Essex, et livraison dans tout le pays, notamment à Londres, Birmingham et Manchester. Il n'existe pas de minimum fixe, de la caisse isolée à la palette complète.
+Q: Pouvez-vous enlever des marchandises chez un autre site britannique ?
+A: Oui. Nous coordonnons les enlèvements auprès d'autres sites au Royaume-Uni et leur acheminement vers notre entrepôt d'Essex. Pour les détails, écrivez-nous sur WhatsApp : nous étudierons votre trajet, vos volumes et vos dates.
+Q: Livrez-vous dans toutes les régions du Royaume-Uni ?
+A: Oui. Depuis Essex, nous coordonnons la livraison à Londres, à Birmingham, à Manchester et dans le reste du Royaume-Uni. La tarification dépend du trajet, du volume et du niveau de service, et chaque demande est chiffrée séparément.
+Q: Existe-t-il un minimum d'envoi ?
+A: Il n'existe pas de minimum fixe. Nous coordonnons aussi bien de petits colis que de grands envois en palettes, de la caisse isolée à la palette complète. Vous pouvez donc démarrer avec un petit envoi test.
+Q: Comment la distribution est-elle tarifée ?
+A: Le prix dépend du volume d'expédition, de la distance et du périmètre du service. Pour un devis sur mesure, écrivez-nous sur WhatsApp en indiquant vos trajets, le nombre de palettes ou de colis et vos dates de livraison souhaitées.
+Q: Proposez-vous la livraison de palettes et de colis ?
+A: Oui. Depuis Essex, nous coordonnons la livraison de palettes aux clients grossistes et professionnels, ainsi que la livraison de colis aux particuliers partout au Royaume-Uni, y compris des programmes de livraison réguliers pour les clients professionnels qui commandent souvent.
+
+## Entrer sur le marché britannique sans entrepôt
+URL: https://www.londradepo.com/fr/implantation-marche-britannique
+English version: https://www.londradepo.com/en/uk-market-entry
+Summary: Entrer sur le marché britannique sans entrepôt propre : import, dédouanement, stockage à Essex. Dès 4,50 £ HT par palette et par semaine.
+Short answer: Vous n'avez pas besoin d'entrepôt, d'équipe ni de flotte propres au Royaume-Uni pour vendre dans le pays. Les entreprises internationales peuvent expédier leurs marchandises à LondraDepo, à Rayleigh, Essex, où elles sont dédouanées et stockées, puis approvisionner dès le premier jour des grossistes britanniques, des acheteurs en ligne ou Amazon.
+Q: Faut-il une société britannique pour vendre au Royaume-Uni ?
+A: Pas forcément. De nombreuses entreprises étrangères vendent au Royaume-Uni avec un numéro GB EORI et un entrepôt externalisé. La structure adaptée dépend de votre modèle de vente et de votre situation en matière de TVA ; faites-vous conseiller par un professionnel.
+Q: Quel est le plus petit volume avec lequel commencer ?
+A: Il n'existe pas de minimum fixe. Un test en palettes ou en groupage partiel est une étape courante avant de passer à des conteneurs complets. Vous pouvez ainsi vérifier la demande avant d'engager des volumes importants et des coûts d'import plus lourds.
+Q: Pouvez-vous aider pour l'étiquetage britannique et les codes tarifaires ?
+A: Oui. Nous fournissons des conseils opérationnels sur l'étiquetage britannique et une pré-vérification des codes tarifaires, et l'équipe douane d'Arca Trade Group conseille sur le classement. La conformité finale reste de la responsabilité de l'importateur.
+Q: Proposez-vous du conseil en implantation sur le marché ?
+A: Oui. Nous accompagnons la définition d'un plan d'exploitation initial, du modèle d'entrepôt et de préparation, de la mise en place sur les places de marché et de la distribution au Royaume-Uni. Ce conseil est chiffré séparément.
+Q: Puis-je tester le marché britannique avant de m'engager sur de gros volumes ?
+A: Oui. Il n'existe pas de minimum fixe, vous pouvez donc commencer avec une seule palette test. Le producteur de tortillas présenté dans nos études de cas est entré sur le marché de cette façon et expédie aujourd'hui six conteneurs 40 pieds high-cube par mois.
+
+## Stock à la demande Royaume-Uni, Essex
+URL: https://www.londradepo.com/fr/stock-a-la-demande-royaume-uni
+English version: https://www.londradepo.com/en/call-off-stock-uk
+Summary: Stock à la demande Royaume-Uni : conteneurs reçus, stock tampon à Rayleigh, Essex, livraisons hebdomadaires ou sur appel. Palettes dès 4,50 £ HT par semaine.
+Short answer: De nombreux clients britanniques utilisent une ou deux palettes par semaine, mais n'ont pas la place de recevoir un conteneur complet. Avec le stock à la demande, le fabricant expédie en gros, LondraDepo conserve les marchandises en stock tampon à Rayleigh, Essex, et nous livrons le client selon un calendrier fixe ou dès qu'il appelle du stock. Le stockage commence à 4,50 £ HT par palette et par semaine, sans minimum fixe.
+Q: Qu'est-ce que le stock à la demande ?
+A: Le stock à la demande désigne du stock détenu dans un entrepôt proche du client et libéré en quantités convenues lorsqu'il le demande. LondraDepo conserve le stock à Essex et le livre dans tout le Royaume-Uni selon le calendrier convenu.
+Q: LondraDepo achète-t-il ou revend-il les marchandises ?
+A: Non. LondraDepo est le partenaire logistique : nous réceptionnons, stockons et livrons les marchandises. Les conditions de vente et de paiement restent entre le fabricant et l'acheteur britannique, et nous ne sommes pas partie à la transaction.
+Q: Qui paie la TVA et les droits d'import au Royaume-Uni ?
+A: L'importateur officiel britannique les acquitte. Il peut s'agir du fabricant, s'il dispose de sa propre immatriculation TVA au Royaume-Uni, ou de l'acheteur britannique ; Arca Trade Group peut assurer la représentation en douane. Ce point est convenu avant la première expédition.
+Q: Combien coûte le stockage à la demande ?
+A: Le stockage sur palettes commence à 4,50 £ HT par palette et par semaine, sans minimum fixe. La réception, la manutention et chaque livraison sont chiffrées séparément, selon les produits, les volumes et le calendrier de livraison.
+Q: Les livraisons peuvent-elles être hebdomadaires ou à la demande ?
+A: Oui. Les livraisons peuvent suivre un planning fixe, hebdomadaire ou bimensuel, ou être réservées lorsqu'une personne autorisée appelle du stock. Chaque sortie est enregistrée dans Mintsoft WMS, ce qui permet aux deux parties de suivre le stock restant et de planifier le prochain envoi.
+Q: Le stock est-il détenu sous douane ?
+A: Non. LondraDepo est un entrepôt où les droits sont acquittés : les marchandises sont dédouanées avant d'être stockées chez nous, et non placées sous régime d'entrepôt sous douane. Arca Trade Group peut assurer le dédouanement.
 
 ## Calcul CBM et volume d'une palette en m³
 URL: https://www.londradepo.com/fr/calculateur-cbm-palettes

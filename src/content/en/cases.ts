@@ -106,7 +106,7 @@ export const casePages: EnPage[] = [
     tr: "/case-studies/tortilla-uk-distribution",
     kind: "case",
     parent: "/en/case-studies",
-    article: { ...CASE_DATE, readMins: 4, section: "Food & FMCG" },
+    article: { ...CASE_DATE, modified: "2026-12-29", readMins: 4, section: "Food & FMCG" },
     title: "Tortilla UK Warehousing & Distribution Case Study",
     description:
       "How a Turkish tortilla producer entered the UK with one pallet and grew to six 40ft containers a month with UK warehousing and distribution.",
@@ -136,6 +136,19 @@ export const casePages: EnPage[] = [
         ],
       },
       { type: "stats", h2: "Results", items: [{ value: "1 pallet", label: "starting volume" }, { value: "6 × 40HC", label: "per month today" }, { value: "B2B + B2C", label: "UK channels" }] },
+      {
+        type: "links",
+        h2: "Buying tortillas for the UK market?",
+        intro: "LondraDepo stores and distributes goods; it does not sell them. If you are a buyer rather than a producer, start with a supplier.",
+        items: [
+          {
+            href: "https://tortillasupplier.com/tortilla-supplier-uk",
+            title: "TortillaSupplier: wholesale tortillas for UK buyers",
+            text: "Chilled and frozen tortilla and wrap formats for UK foodservice and retail, with private label options.",
+            tag: "External site",
+          },
+        ],
+      },
     ],
     faqs: [
       { q: "Can a food brand start a UK operation with a small volume?", a: "Yes. This producer started with a single pallet and grew to container-based volumes as demand increased." },

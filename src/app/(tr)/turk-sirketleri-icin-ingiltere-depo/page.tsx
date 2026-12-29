@@ -247,6 +247,13 @@ export default function TurkSirketleri() {
                 </div>
               ))}
             </div>
+            <p className="text-slate-600 text-sm text-center mt-8">
+              Fuar, müşteri görüşmesi veya depo ziyareti için İngiltere&apos;ye gelecekseniz{" "}
+              <a href="https://ukvizebasvuru.com/business-visa" className="text-[#0b2545] underline">
+                ticari ziyaret vizesi başvurusunda hazırlanacak belgelere
+              </a>{" "}
+              önceden bakın.
+            </p>
           </div>
         </section>
 

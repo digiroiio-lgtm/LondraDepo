@@ -101,7 +101,7 @@ export const frServicesB: EnPage[] = [
       { q: "Comment est géré mon stock britannique ?", a: "Le stock est suivi dans Mintsoft WMS. Les niveaux de stock sont surveillés en temps réel, et chaque entrée et sortie de marchandises est enregistrée. Vous disposez ainsi d'une vision claire de vos disponibilités au Royaume-Uni." },
       { q: "Comment les retours sont-ils traités en logistique e-commerce ?", a: "Les articles retournés reviennent dans notre entrepôt d'Essex, où ils sont contrôlés, puis remis en stock ou mis de côté selon vos instructions. Les retours sont chiffrés article par article dans votre proposition de fulfillment." },
     ],
-    related: ["/fr/fulfillment-royaume-uni", "/fr/preparation-de-commandes", "/fr/preparation-amazon-fba-royaume-uni", "/fr/tarifs-entreposage-royaume-uni", "/fr/entrepot-royaume-uni", "/fr/calculateur-cout-stockage"],
+    related: ["/fr/fulfillment-royaume-uni", "/fr/fulfillment-shopify-royaume-uni", "/fr/preparation-de-commandes", "/fr/preparation-amazon-fba-royaume-uni", "/fr/tarifs-entreposage-royaume-uni", "/fr/entrepot-royaume-uni", "/fr/calculateur-cout-stockage"],
     quote: { label: "Demander un devis e-commerce", service: "fulfilment" },
     cta: { h2: "Demandez un devis de logistique e-commerce", text: "Dites-nous ce que vous devez stocker et où se trouvent vos clients. Vous pouvez nous écrire en français ou en anglais ; notre équipe travaille en anglais et en turc." },
   },

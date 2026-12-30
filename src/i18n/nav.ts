@@ -234,6 +234,11 @@ export const NAV: Record<ViewLocale, NavConfig> = {
         ["/fr/preparation-de-commandes", "Préparation de commandes"],
         ["/fr/preparation-amazon-fba-royaume-uni", "Préparation Amazon FBA"],
         ["/fr/fulfillment-amazon-royaume-uni", "Fulfillment Amazon"],
+        ["/fr/fulfillment-shopify-royaume-uni", "Fulfillment Shopify"],
+        ["/fr/logistique-import-royaume-uni", "Logistique import"],
+        ["/fr/dedouanement-royaume-uni", "Dédouanement"],
+        ["/fr/dechargement-conteneur-royaume-uni", "Déchargement de conteneurs"],
+        ["/fr/distribution-royaume-uni", "Distribution"],
       ],
       company: [
         ["/fr/a-propos", "À propos"],

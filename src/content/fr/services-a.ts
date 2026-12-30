@@ -81,6 +81,8 @@ export const frServicesA: EnPage[] = [
       "/fr/entrepot-pour-entreprises-francaises",
       "/fr/calculateur-cout-stockage",
       "/fr/preparation-de-commandes",
+      "/fr/logistique-import-royaume-uni",
+      "/fr/entrepot-essex",
       "/fr/demande-de-devis",
     ],
     cta: { h2: "Vendre au Royaume-Uni sans entrepôt propre", text: "Utilisez notre entrepôt prêt à l'emploi et notre équipe, et concentrez-vous sur vos ventes." },

@@ -16,8 +16,10 @@ export default function StickyWhatsappCta({ lang = "tr" }: { lang?: Locale }) {
       data-tracked="1"
       data-cta-source="sticky_cta"
       onClick={() => trackWhatsappClick("sticky_cta", waVariant(t.href))}
-      style={{ bottom: "calc(1.5rem + var(--cookie-banner-h, 0px))" }}
-      className="fixed right-5 z-50 flex items-center gap-2 bg-green-700 hover:bg-green-800 text-white font-bold text-sm px-4 py-3 rounded-full shadow-xl transition"
+      // transform, not bottom: the cookie banner publishes its height after hydration, and moving a fixed element
+      // through `bottom` is counted as a layout shift (CLS). A transform gives the same position without one.
+      style={{ bottom: "1.5rem", transform: "translateY(calc(-1 * var(--cookie-banner-h, 0px)))" }}
+      className="fixed right-5 z-50 flex items-center gap-2 bg-green-700 hover:bg-green-800 text-white font-bold text-sm px-4 py-3 rounded-full shadow-xl transition-colors"
     >
       <svg
         className="w-6 h-6 fill-white flex-shrink-0"

@@ -15,7 +15,7 @@ const WHATSAPP = "https://wa.me/447554195190?text=Merhaba%2C%20İngiltere%20depo
 const TEL = "tel:+447554195190";
 
 export const metadata: Metadata = {
-  title: "İngiltere Depo Fiyatları 2026 ve Teklif: Palet £4,50 | LondraDepo",
+  title: "İngiltere Depo Fiyat Listesi ve Teklif: £4,50 | LondraDepo",
   description:
     "İngiltere'de standart palet depolama haftalık £4,50 + KDV'den başlar. Elleçleme, yükleme, yeniden paletleme, gümrükleme ve fulfillment için özel teklif alın.",
   keywords: [
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
   ],
   alternates: trAlternates("/ingiltere-depo-fiyatlari"),
   openGraph: {
-    title: "İngiltere Depo Fiyatları 2026 ve Teklif: Palet £4,50 | LondraDepo",
+    title: "İngiltere Depo Fiyat Listesi ve Teklif: £4,50 | LondraDepo",
     description: "Palet depolama haftalık £4,50 + KDV'den. Mal kabul, pick & pack, ambalaj ve kargo kalem kalem nasıl fiyatlanır?",
     url: `${SITE_URL}/ingiltere-depo-fiyatlari`,
     siteName: "LondraDepo.com",

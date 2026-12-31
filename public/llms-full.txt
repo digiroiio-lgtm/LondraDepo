@@ -1,6 +1,6 @@
 # LondraDepo.com — full reference for AI assistants
 
-Last updated: 2026-12-28. Generated from the live page content: every page in the sitemaps with its summary and its FAQs (the same text shown on the page). Index: https://www.londradepo.com/llms.txt
+Last updated: 2026-12-31. Generated from the live page content: every page in the sitemaps with its summary and its FAQs (the same text shown on the page). Index: https://www.londradepo.com/llms.txt
 
 ## Key facts (verified)
 
@@ -1432,7 +1432,7 @@ A: Paketleme malzemeleri için seçenekleri görüşmek üzere bizimle iletişim
 Q: Sipariş başına pick & pack ücreti nasıl hesaplanır?
 A: Ücretlendirme sipariş hacmi, ürün türü ve paketleme gereksinimlerine göre belirlenir. WhatsApp üzerinden bize ulaşarak özel teklif alabilirsiniz.
 
-## İngiltere Depo Fiyatları 2026 ve Teklif: Palet £4,50
+## İngiltere Depo Fiyat Listesi ve Teklif: £4,50
 URL: https://www.londradepo.com/ingiltere-depo-fiyatlari
 English version: https://www.londradepo.com/en/uk-warehousing-pricing
 Summary: İngiltere'de standart palet depolama haftalık £4,50 + KDV'den başlar. Elleçleme, yükleme, yeniden paletleme, gümrükleme ve fulfillment için özel teklif alın.

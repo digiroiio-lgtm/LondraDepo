@@ -2,7 +2,7 @@
 
 > UK warehousing, pallet storage, container unloading, ecommerce fulfilment, Amazon FBA prep and UK distribution from Rayleigh, Essex, near London, for Turkish and international businesses. Operated by Arca Trade Group Ltd. Turkish site at /, English at /en, Polish at /pl, German at /de, French at /fr, Italian at /it.
 
-Last updated: 2026-12-28. 347 pages. Full text with every page's summary and FAQs: https://www.londradepo.com/llms-full.txt
+Last updated: 2026-12-31. 347 pages. Full text with every page's summary and FAQs: https://www.londradepo.com/llms-full.txt
 
 ## Key facts
 
@@ -135,7 +135,7 @@ Last updated: 2026-12-28. 347 pages. Full text with every page's summary and FAQ
 - [Londra Depo: Doğu Londra'ya 40 Dakika, Essex](https://www.londradepo.com/londra-depo): Doğu Londra'ya 40 dakika mesafede Essex depo; A127 üzerinde, Tilbury Limanı'na 20–30 dakika. Mal kabul, depolama ve hızlı sipariş karşılama. (pair: https://www.londradepo.com/en/london-warehousing)
 - [İngiltere E-Ticaret Lojistiği | Sipariş Karşılama UK](https://www.londradepo.com/ingiltere-e-ticaret-lojistigi): İngiltere e-ticaret lojistiği: Shopify, Amazon ve online mağaza siparişleri için depolama, pick & pack, sipariş karşılama ve İngiltere teslimat. (pair: https://www.londradepo.com/en/uk-ecommerce-logistics)
 - [Sipariş Toplama ve Paketleme (Pick & Pack) İngiltere](https://www.londradepo.com/siparis-toplama-paketleme): İngiltere'de sipariş toplama ve paketleme hizmeti. Pick & pack, kargo etiketleme ve UK sevkiyat. Online mağaza siparişleriniz için depo operasyonu. (pair: https://www.londradepo.com/en/pick-and-pack)
-- [İngiltere Depo Fiyatları 2026 ve Teklif: Palet £4,50](https://www.londradepo.com/ingiltere-depo-fiyatlari): İngiltere'de standart palet depolama haftalık £4,50 + KDV'den başlar. Elleçleme, yükleme, yeniden paletleme, gümrükleme ve fulfillment için özel teklif alın. (pair: https://www.londradepo.com/en/uk-warehousing-pricing)
+- [İngiltere Depo Fiyat Listesi ve Teklif: £4,50](https://www.londradepo.com/ingiltere-depo-fiyatlari): İngiltere'de standart palet depolama haftalık £4,50 + KDV'den başlar. Elleçleme, yükleme, yeniden paletleme, gümrükleme ve fulfillment için özel teklif alın. (pair: https://www.londradepo.com/en/uk-warehousing-pricing)
 - [London Gateway ve Tilbury Yakını Depo](https://www.londradepo.com/london-gateway-tilbury-depo): London Gateway'e 13, Tilbury'ye 16 mil uzaklıkta Essex deposu: konteyner boşaltma, haftalık £4,50 + KDV'den palet depolama, fulfillment ve UK dağıtım. (pair: https://www.londradepo.com/en/london-gateway-tilbury-warehousing)
 - [Felixstowe Limanı: Konteyner Boşaltma ve Essex Depo](https://www.londradepo.com/felixstowe-liman-depo): Felixstowe'a gelen konteynerler için Essex depo: yaklaşık 62 mil taşıma, boşaltma, haftalık £4,50 + KDV'den palet depolama, fulfillment ve Londra dağıtımı. (pair: https://www.londradepo.com/en/felixstowe-port-warehousing)
 - [İngiltere Konteyner Boşaltma (FCL & LCL), Essex](https://www.londradepo.com/konteyner-bosaltma): Essex depomuzda 20ft, 40ft ve 40HC FCL ile LCL konteyner boşaltma: sayım, hasar fotoğrafı, yeniden paletleme, WMS kaydı, depolama veya UK içi sevk. (pair: https://www.londradepo.com/en/container-unloading)

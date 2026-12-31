@@ -156,6 +156,13 @@
    "score": 95,
    "urls": 334,
    "outcome": "healthy; PL/DE/TR/EN title-FAQ PRs #103-#106 verified; no code change"
+  },
+  {
+   "date": "2026-12-31",
+   "commit": "a0f1eb8",
+   "score": 95,
+   "urls": 347,
+   "outcome": "healthy; FR wave 2 (#107, 13 pages) verified live; no code change"
   }
  ]
 }

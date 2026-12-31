@@ -355,6 +355,20 @@
    ],
    "outcome": "NO MATERIAL CHANGE (measurement windows open, holiday volume)",
    "prs": []
+  },
+  {
+   "date": "2026-12-31",
+   "task": "growth (owner-directed)",
+   "model": "sonnet",
+   "subagents": [],
+   "sources": [
+    "GA4 web_vitals",
+    "local Playwright (throttled)"
+   ],
+   "outcome": "CLS: sticky WhatsApp button moved with transform (PR #109) merged at owner request; reproducible shift 0.027-0.029 -> 0; poor-CLS root cause unconfirmed",
+   "prs": [
+    "#109"
+   ]
   }
  ]
 }

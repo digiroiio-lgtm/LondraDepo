@@ -77,6 +77,12 @@
    "pr": 73,
    "status": "merged 2026-12-24 (owner request)",
    "check": "watch engagement/CWV (LCP) and generate_lead on photo-card pages for 28 days; baseline lead rate in lead-performance.json"
+  },
+  {
+   "id": "g-007",
+   "pr": 109,
+   "status": "merged 2026-12-31",
+   "check": "GA4 web_vitals CLS poor share on /teklif-al, /en/request-a-quote, /en/uk-import-logistics; baseline 9 poor of ~62 CLS samples (28d); re-check 2027-01-28"
   }
  ]
 }

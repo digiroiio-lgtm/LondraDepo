@@ -45,6 +45,18 @@
    "whatsapp_click": 23,
    "phone_call": 7,
    "crm": "not accessed"
+  },
+  {
+   "date": "2026-12-31",
+   "source": "GA4 events only",
+   "generate_lead": 3,
+   "form_start": 14,
+   "form_submit_attempt": 5,
+   "form_abandon": 4,
+   "whatsapp_click": 19,
+   "phone_call": 7,
+   "note": "fewer sessions over holidays",
+   "crm": "not accessed"
   }
  ]
 }

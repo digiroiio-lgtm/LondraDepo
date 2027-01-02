@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2027-01-02",
  "coverage": "IMPROVED: 6 of 8 priority sites read directly (hosts now allowed); Blue30 page content truncated; prep4fba.co.uk unreachable; Semrush has no API units left",
  "priority_set_this_run": [
   "blue30.co.uk",
@@ -21,14 +21,21 @@
    "domain": "blue30.co.uk",
    "class": "direct",
    "group": "Essex FBA prep/3PL",
-   "location": "Rochford or Canvey Island, Essex (sources conflict)",
+   "location": "Great Stambridge, Rochford, Essex (site; Canvey Island claim from directories not supported)",
    "services": [
-    "FBA prep",
-    "3PL storage",
-    "inbound"
+    "Amazon FBA prep (FNSKU, polybagging, bundling, kitting)",
+    "FBA shipping",
+    "FBM/SFP",
+    "D2C/B2B + Shopify/WooCommerce fulfilment",
+    "pick and pack, contract packing",
+    "3PL, freight forwarding",
+    "London Gateway port services and container unloading"
    ],
-   "pricing": "quote-only on site; third-party directory shows from £0.25/unit (unverified)",
-   "note": "closest local rival; verify"
+   "pricing": "FBA prep 'from £0.25 per unit' published; other fulfilment bespoke",
+   "note": "closest local rival; offers container unloading + London Gateway services like LondraDepo",
+   "verified": "2027-01-02",
+   "languages": "en-GB only",
+   "quote_process": "quote form, 2 working days; optional discovery call; SLA; onboarding 1-2 days"
   },
   {
    "name": "AMZ Prep",
@@ -40,7 +47,7 @@
     "FBA prep",
     "3PL"
    ],
-   "pricing": "third-party: from USD 0.40/unit, min 300 orders/mo",
+   "pricing": "$0.40/item, $1.00/order (USD; CAD equivalents), case forwarding $1.50/box; UK prices per country not published; 300 orders/month minimum; 37 UK cities from 5 centres",
    "note": "has UK 3PL cost calculator + assessment tool; leads SERP for 'Amazon FBA prep UK' and 'pallet storage cost per week UK'"
   },
   {
@@ -62,7 +69,8 @@
     "warehousing",
     "3PL/4PL"
    ],
-   "note": "large-scale (vendor figure >300k sq ft); different size class"
+   "note": "large-scale (vendor figure >300k sq ft); different size class",
+   "industries": "Retail, luxury, healthcare, aerospace, drinks, automotive + Chemicals, Furniture, Hi-Tech, Publishing (new on /your-industries/), Education, Government"
   },
   {
    "name": "Transmec",
@@ -75,7 +83,8 @@
     "cross-dock",
     "bonded area"
    ],
-   "note": "large-scale; has /en/london-gateway-warehouse page"
+   "note": "large-scale; has /en/london-gateway-warehouse page",
+   "languages": "Italian (/it/) and now English (/en/); no UK warehousing/TR/PL/DE content"
   },
   {
    "name": "Magnum Logistics",
@@ -93,22 +102,25 @@
    "name": "Epic Sourcing",
    "domain": "epicsourcing.co.uk",
    "class": "direct",
-   "note": "importer guide to warehousing/3PL"
+   "note": "importer guide to warehousing/3PL",
+   "pricing": "now published (GBP excl VAT): White Label £1,899; Private Label £3,299; Secret Label £5,891; 12% optional order fee; QC £449/report. China/Vietnam sourcing packages, not a warehouse tariff"
   }
  ],
  "candidates_to_verify": [
-  "Send2Hub",
-  "Denholm Good/Felixstowe Warehousing",
-  "Bleckmann",
-  "Green Fulfilment",
-  "Zunapro (appears in TR/PL/DE queries)"
+  "Send2Hub (Stoke-on-Trent; UK address + forwarding to Türkiye)",
+  "Felixstowe Warehousing / John Good (UK warehousing; UK agent for Turkey)",
+  "Davies Turner with Ekol Logistics (UK-Turkey multimodal; Bristol warehouse unverified)",
+  "Bleckmann (NL/BE/ES/UK/US fulfilment; positions UK for Polish brands)",
+  "Spring GDS (hubs UK/DE/IT/PL)",
+  "Zunapro"
  ],
- "changes_since_last": "No competitor change detectable; first direct reads. Verified: AMZ Prep lists UK sites Southampton, Peterborough, Northampton, Heathrow, Wallasey (not Southend as snippet said); Uniserve HQ Upminster Essex (Tilbury per snippet earlier); Blue30 Rochford per snippet only; ShipBob UK page has no Turkey mention (Turkey pages exist elsewhere, 144-542 days old per snippet).",
+ "changes_since_last": "2027-01-02 vs 2026-12-19: Epic Sourcing now publishes package prices; Transmec added English; Uniserve lists Furniture and other industries; AMZ Prep shows CAD/case-forwarding/volume tiers (USD unchanged); Blue30 now readable. No competitor added PL/DE/TR/FR pages. prep4fba.co.uk still unreachable (non-www host not allowed).",
  "next_run": "re-run site-level audit once hosts are allowed",
  "findings": [
   "AMZ Prep: only competitor with published from-prices ($0.40/item, $1.00/order; USD) and calculators; ISO 9001, Trustpilot 4.6/Clutch 4.9; English only",
   "Uniserve, ShipBob, Transmec, DP World: quote-only, no prices; English only (Transmec Italian only)",
   "No audited competitor offers PL/DE/TR/FR pages or targets Turkish/Polish exporters entering the UK; LondraDepo already has 6 language versions - a verified differentiator",
   "Competitor blogs: 3PL-selection/compliance topics; few pallet-storage or container-unloading guides"
- ]
+ ],
+ "unverified_search_only": true
 }

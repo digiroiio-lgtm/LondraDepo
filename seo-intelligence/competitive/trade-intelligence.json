@@ -140,5 +140,7 @@
   "release": "DfT PORT0502, 2026-12-10, provisional",
   "note": "supersedes earlier Q2 record-quarter snippet; London container group was 19.6 Mt in 2025 (+38%)"
  },
- "next_refresh": "HMRC/ONS Nov 2026 release ~mid-Jan 2027"
+ "next_refresh": "2027-01-15 release (run of 2027-01-16 is not scheduled; pick up at 2027-01-30 run)",
+ "checked": "2027-01-02",
+ "check_result": "No new ONS/UKTI/DfT release since 2026-12-11/10; next ONS country-by-commodity and UKTI Nov 2026 edition: 2027-01-15. No new 2027 import-control notice found (gov.uk search coverage weak)."
 }

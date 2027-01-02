@@ -369,6 +369,23 @@
    "prs": [
     "#109"
    ]
+  },
+  {
+   "date": "2027-01-02",
+   "task": "competitive",
+   "model": "sonnet",
+   "subagents": [
+    "competitor-page-inventory",
+    "trade-stats-collector"
+   ],
+   "sources": [
+    "GSC MCP",
+    "WebFetch competitor sites",
+    "ONS/UKTI/DfT release check",
+    "WebSearch"
+   ],
+   "outcome": "competitor deltas recorded; no new official trade data (next 2027-01-15); no code change; c-008 retracted",
+   "prs": []
   }
  ]
 }

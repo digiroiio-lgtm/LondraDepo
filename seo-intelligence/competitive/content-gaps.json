@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2027-01-02",
  "gaps": [
   {
    "id": "c-001",
@@ -19,7 +19,7 @@
   {
    "id": "c-006",
    "gap": "Furniture & homeware: Poland (£721m) and Germany (£644m) are the largest furniture import sources of the three; EN page exists (PR #77) - add PL/DE localisations only if EN page earns impressions in 28-56d window",
-   "status": "watch",
+   "status": "live (PR #96 merged 2026-12-20); measure 2027-01-16..2027-02-13",
    "evidence": "ONS 12m to Oct 2026"
   },
   {
@@ -30,9 +30,10 @@
   {
    "id": "c-008",
    "gap": "Guides competitors lack: pallet storage and container-unloading how-tos in PL/DE/TR (their blogs cover 3PL selection and compliance)",
-   "status": "candidate-draft-pr (owner approval)"
+   "status": "retracted 2027-01-02 (PL/DE/TR pallet-storage and container-unloading pages exist)"
   }
  ],
  "excluded": "No capability claims beyond verified site facts (not bonded, no Amazon partner status)",
- "correction": "2026-12-19: c-002 and c-003 of 2026-12-05 were wrong - pages exist: PL /pl/magazyn-dla-polskich-firm, DE /de/lager-fuer-deutsche-unternehmen, FR /fr/entrepot-pour-entreprises-francaises, EN /en/london-gateway-tilbury-warehousing, /en/felixstowe-port-warehousing, TR /london-gateway-tilbury-depo. Lesson: check src/lib/i18n-pairs.ts and content slugs before proposing pages."
+ "correction": "2026-12-19: c-002 and c-003 of 2026-12-05 were wrong - pages exist: PL /pl/magazyn-dla-polskich-firm, DE /de/lager-fuer-deutsche-unternehmen, FR /fr/entrepot-pour-entreprises-francaises, EN /en/london-gateway-tilbury-warehousing, /en/felixstowe-port-warehousing, TR /london-gateway-tilbury-depo. Lesson: check src/lib/i18n-pairs.ts and content slugs before proposing pages.",
+ "new_observation": "No competitor targets German exporters; Turkish/Polish are served only partially by generic providers (Send2Hub, Felixstowe Warehousing, Davies Turner/Ekol, Bleckmann, Spring GDS) - unverified snippets. No new page needed."
 }

@@ -45,7 +45,7 @@
   {
    "id": "c-005",
    "task": "competitive",
-   "title": "Hosts allowed 2026-12-05 (ONS, HMRC, Eurostat, competitors). Still open: Semrush API units exhausted; prep4fba.co.uk host; Blue30 page content truncated",
+   "title": "Hosts allowed. Still open: non-www prep4fba.co.uk host (competitor unreachable); Semrush API units (see c-010)",
    "status": "partly-done",
    "risk": "none"
   },
@@ -80,8 +80,8 @@
   {
    "id": "c-009",
    "task": "competitive",
-   "title": "Watch furniture/homeware (PL £721m, DE £644m): add PL/DE versions of the EN furniture page only after 28-56d GSC evidence",
-   "status": "watch",
+   "title": "Furniture pages PL/DE/TR live (#96); measure 2027-01-16..2027-02-13, EN page 372 impr pos 42",
+   "status": "live; measuring",
    "risk": "content-draft"
   },
   {
@@ -111,7 +111,21 @@
    "title": "Bonded storage demand (~1.4k impr/28d, pos ~20): owner decision on bonded partnership; never claim bonded",
    "status": "owner-decision",
    "risk": "major"
+  },
+  {
+   "id": "c-011",
+   "task": "competitive",
+   "title": "Owner decision (commercial): competitors Blue30 (FBA prep from £0.25/unit) and AMZ Prep (from $0.40/item) publish from-prices for prep/pick-pack; LondraDepo publishes only pallet storage. Consider publishing a verified from-price; no number invented here",
+   "status": "owner-decision",
+   "risk": "commercial"
+  },
+  {
+   "id": "c-012",
+   "task": "competitive",
+   "title": "Recommendation only: Blue30 (Rochford, Essex) offers container unloading and London Gateway services - closest local rival; differentiators to keep: published pallet price, calculators, 6 languages",
+   "status": "info",
+   "risk": "none"
   }
  ],
- "updated_at": "2026-12-19"
+ "updated_at": "2027-01-02"
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2027-01-02",
  "method": "Weights: trade 20, industry mix 20, warehouse suitability 20, logistics/geography 15, search demand & competition 15, commercial accessibility 10. Components lacking data neutral 50 and flagged. Provisional ranking, not a forecast. 2026-12-19: ONS trade values added.",
  "confidence": "low-medium",
  "scores": [
@@ -7,7 +7,7 @@
    "country": "Turkey",
    "score": 65,
    "prev": 66,
-   "evidence": "GSC 27d (21 Nov-17 Dec): 1,006 impr, 32 clicks, pos 9.3 - the only market with page-1 positions; ONS imports £12.9bn (-5.8%), clothing £842m and textiles £546m are its strongest lines; competitors do not target Turkish exporters (site audit)",
+   "evidence": "GSC 27d (21 Nov-17 Dec): 1,006 impr, 32 clicks, pos 9.3 - the only market with page-1 positions; ONS imports £12.9bn (-5.8%), clothing £842m and textiles £546m are its strongest lines; competitors do not target Turkish exporters (site audit) | 2026-12-04..2027-01-01: 1,314 impr, 24 clicks, pos 8.8 (up from 1,006/32/9.3 in the 27d to 17 Dec; holiday period)",
    "gaps": [
     "industry mix vs warehouse fit unverified"
    ]
@@ -25,7 +25,7 @@
    "country": "Poland",
    "score": 60,
    "prev": 55,
-   "evidence": "£15.1bn (+4.9%); furniture £721m is the largest of the three markets; GSC 599 impr, 4 clicks, pos 35.6; PL page exists",
+   "evidence": "£15.1bn (+4.9%); furniture £721m is the largest of the three markets; GSC 599 impr, 4 clicks, pos 35.6; PL page exists | GSC 4 Dec-1 Jan: 395 impr, 2 clicks, pos 35.4",
    "gaps": []
   },
   {
@@ -88,5 +88,6 @@
    "evidence": "£1.5bn (+4.0%)",
    "gaps": []
   }
- ]
+ ],
+ "note_2027_01_02": "Scores unchanged: no new official trade data; GSC volume low (holiday period)."
 }

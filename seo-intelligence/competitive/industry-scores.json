@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2027-01-02",
  "confidence": "low",
  "method": "Indicative only. Trade-size proxy from ONS product lines (TR/PL/DE) plus existing site coverage; pallet suitability, contract value and competition not evidenced. Revisit when lead data (CRM) is available.",
  "scores": [
@@ -38,5 +38,6 @@
    "score": null,
    "evidence": "not isolated in data"
   }
- ]
+ ],
+ "evidence_2027_01_02": "EN /en/industries/furniture-homeware: 372 impr, pos 42, 0 clicks (4 Dec-1 Jan); PL/DE/TR furniture pages 0-2 impr each (pages 2 weeks old). Uniserve now lists Furniture among industries. Scores unchanged."
 }

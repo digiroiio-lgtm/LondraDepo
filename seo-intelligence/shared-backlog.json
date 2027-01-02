@@ -87,8 +87,8 @@
   {
    "id": "c-010",
    "task": "competitive",
-   "title": "Owner: top up Semrush API units (competitor keyword gap and backlink data unavailable)",
-   "status": "owner-action",
+   "title": "Semrush parked by owner (2027-01-02): units bought but the Claude connector still reports no_api_units (likely wrong account or stale connection; fix = disconnect and reconnect Semrush in Claude with the purchasing account). Do not re-prompt; keyword-gap and backlink data stay unavailable until then.",
+   "status": "parked-by-owner",
    "risk": "none"
   },
   {
